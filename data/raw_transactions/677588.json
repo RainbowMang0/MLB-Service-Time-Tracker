@@ -1,7 +1,7 @@
 {
   "player_id": 677588,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:0d0c157c53bbc3be8c915193c3634261ba63869b52c4c8f09796a0c41e929ebf",
+  "fetched_at": "2026-11-29T20:01:05Z",
+  "checksum": "sha256:5fc8398fbf3cbfd9c76bcd22359471f7d5b3a688309fa9fb49d5ec12f483ce6b",
   "transactions": [
     {
       "id": 321900,
@@ -1149,6 +1149,26 @@
       "typeCode": "CLW",
       "typeDesc": "Claimed Off Waivers",
       "description": "Cleveland Guardians claimed DH José Tena off waivers from Washington Nationals."
+    },
+    {
+      "id": 951387,
+      "person": {
+        "id": 677588,
+        "fullName": "José Tena",
+        "link": "/api/v1/people/677588",
+        "nameSlug": "jose-tena-677588"
+      },
+      "toTeam": {
+        "id": 114,
+        "name": "Cleveland Guardians",
+        "link": "/api/v1/teams/114"
+      },
+      "date": "2026-11-28",
+      "effectiveDate": "2026-11-28",
+      "resolutionDate": "2026-11-28",
+      "typeCode": "DES",
+      "typeDesc": "Designated for Assignment",
+      "description": "Cleveland Guardians designated DH José Tena for assignment."
     }
   ]
 }

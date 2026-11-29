@@ -1,7 +1,7 @@
 {
   "player_id": 680779,
-  "fetched_at": "2026-11-27T20:47:01Z",
-  "checksum": "sha256:d538c5f86790caced0eea01952d4fc1ff257f50d84d84d15a76416130c82eef8",
+  "fetched_at": "2026-11-29T20:01:05Z",
+  "checksum": "sha256:5a9faa965040a63fbbbe55b539f28476f3673a1b5173b36e2bd78aea31fbb5f0",
   "transactions": [
     {
       "id": 407472,
@@ -1286,6 +1286,26 @@
       "typeCode": "NUM",
       "typeDesc": "Number Change",
       "description": "C Henry Davis changed number to 32."
+    },
+    {
+      "id": 951392,
+      "person": {
+        "id": 680779,
+        "fullName": "Henry Davis",
+        "link": "/api/v1/people/680779",
+        "nameSlug": "henry-davis-680779"
+      },
+      "toTeam": {
+        "id": 109,
+        "name": "Arizona Diamondbacks",
+        "link": "/api/v1/teams/109"
+      },
+      "date": "2026-11-27",
+      "effectiveDate": "2026-11-27",
+      "resolutionDate": "2026-11-27",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Arizona Diamondbacks activated C Henry Davis."
     },
     {
       "id": 951271,

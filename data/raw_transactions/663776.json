@@ -1,7 +1,7 @@
 {
   "player_id": 663776,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:3eef327fe021acad0e4cf6b5bf13738dc61972059aaca9c8f2a512a9f56b86c9",
+  "fetched_at": "2026-11-29T20:01:05Z",
+  "checksum": "sha256:406b11be09bff96792651432e650235f04bb347db373dba1efb945acfa541a52",
   "transactions": [
     {
       "id": 236807,
@@ -1105,6 +1105,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "LHP Patrick Sandoval elected free agency."
+    },
+    {
+      "id": 951397,
+      "person": {
+        "id": 663776,
+        "fullName": "Patrick Sandoval",
+        "link": "/api/v1/people/663776",
+        "nameSlug": "patrick-sandoval-663776"
+      },
+      "toTeam": {
+        "id": 115,
+        "name": "Colorado Rockies",
+        "link": "/api/v1/teams/115"
+      },
+      "date": "2026-11-29",
+      "effectiveDate": "2026-11-29",
+      "resolutionDate": "2026-11-29",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Colorado Rockies signed free agent LHP Patrick Sandoval."
     }
   ]
 }

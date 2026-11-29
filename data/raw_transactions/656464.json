@@ -1,7 +1,7 @@
 {
   "player_id": 656464,
-  "fetched_at": "2026-11-28T19:38:40Z",
-  "checksum": "sha256:c59495fefe9f3052f9d569bfb76e947a69b148772e4402a1a3ce303875097dd5",
+  "fetched_at": "2026-11-29T20:01:05Z",
+  "checksum": "sha256:ca82ba1750f57b7ce99a4c7bd39adcbbcefd06c0105149490e1ea86e185c8c61",
   "transactions": [
     {
       "id": 253599,
@@ -959,6 +959,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Kevin Ginkel elected free agency."
+    },
+    {
+      "id": 951394,
+      "person": {
+        "id": 656464,
+        "fullName": "Kevin Ginkel",
+        "link": "/api/v1/people/656464",
+        "nameSlug": "kevin-ginkel-656464"
+      },
+      "toTeam": {
+        "id": 142,
+        "name": "Minnesota Twins",
+        "link": "/api/v1/teams/142"
+      },
+      "date": "2026-11-28",
+      "effectiveDate": "2026-11-28",
+      "resolutionDate": "2026-11-28",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Minnesota Twins activated RHP Kevin Ginkel."
     },
     {
       "id": 951331,
