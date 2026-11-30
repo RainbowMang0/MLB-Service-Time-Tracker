@@ -539,9 +539,7 @@
     const historyFilter = el("history-filter") ? el("history-filter").value : "";
 
     let rows = allPlayers.filter((p) => {
-      // `${p.team}` stringifies null into the haystack, so a search for
-      // "null" matched all 4,208 players who are not on a roster -- the club
-      // is deliberately blank for them.
+      // Team is null off a roster; searching "null" must not match them.
       if (q && !`${p.name || ""} ${p.team || ""}`.toLowerCase().includes(q)) {
         return false;
       }
@@ -576,8 +574,15 @@
     return rows;
   }
 
+  let rosterFilterExplicit = false;
   function viewNeedsPreviousPlayers() {
     const roster = el("roster-filter");
+    const input = el("search-input");
+    if (roster && input && window.BLSTSearch) {
+      const next = window.BLSTSearch.effectiveRosterValue(
+        input.value, roster.value, rosterFilterExplicit);
+      if (roster.value !== next) roster.value = next;
+    }
     return !roster || roster.value !== "current";
   }
 
@@ -598,7 +603,10 @@
     const tbody = el("players-tbody");
 
     if (rows.length === 0) {
-      tbody.innerHTML = `<tr><td colspan="5" class="empty-state">No players match these filters.</td></tr>`;
+      const q = el("search-input").value.trim();
+      const say = window.BLSTSearch && window.BLSTSearch.emptyStateText;
+      const text = say ? say(q, el("roster-filter").value) : "No players match these filters.";
+      tbody.innerHTML = `<tr><td colspan="5" class="empty-state">${esc(text)}</td></tr>`;
       renderPagination(0, 0);
       return;
     }
@@ -668,12 +676,12 @@
             href
               ? `<a class="player-link" href="${esc(href)}" data-player-id="${esc(p.id)}">${esc(p.name) || "—"}</a>`
               : `<button type="button" class="player-link" data-player-id="${esc(p.id)}">${esc(p.name) || "—"}</button>`
-          }${partial}</td>
+          }${partial}${p.on_40_man ? "" : `<span class="off-roster off-roster-name">No longer on a 40-man</span>`}</td>
           <td class="num-col svc-col">${serviceCell}</td>
           <td>${
             p.on_40_man
               ? `${club ? `<span class="club-dot" style="${clubStyle(club)}"></span>` : ""}${esc(p.team) || "—"}`
-              : "—"
+              : `<span class="off-roster off-roster-team">No longer on a 40-man</span>`
           }</td>
           <td>${esc(p.position) || "—"}</td>
           <td><span class="badge ${status.cls}">${status.label}</span></td>
@@ -802,7 +810,10 @@
   function wireFilters() {
     // Any filter change invalidates the current page number -- landing the
     // user on "page 7 of 2" after narrowing a search is disorienting.
-    const onFilterChange = () => {
+    const onFilterChange = (event) => {
+      if (event && event.isTrusted && event.currentTarget && event.currentTarget.id === "roster-filter") {
+        rosterFilterExplicit = true;
+      }
       currentPage = 1;
       renderTable();
     };
