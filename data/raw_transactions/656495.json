@@ -1,7 +1,7 @@
 {
   "player_id": 656495,
-  "fetched_at": "2026-11-18T20:05:22Z",
-  "checksum": "sha256:0fda7c3a56691e5769559f37e90f9b1c019d448381e3461e200fe5bf737a0c82",
+  "fetched_at": "2026-11-30T00:40:34Z",
+  "checksum": "sha256:d4587137474bdc493778ae0468b39ee720e01a6ea6f0b125e32148df0a6e1ac8",
   "transactions": [
     {
       "id": 275828,
@@ -327,7 +327,7 @@
       "description": "3B Dalton Guthrie assigned to Jersey Shore BlueClaws."
     },
     {
-      "id": 479957,
+      "id": 479993,
       "person": {
         "id": 656495,
         "fullName": "Dalton Guthrie",
@@ -347,7 +347,7 @@
       "description": "Phillies Organization activated SS Dalton Guthrie. ABS test."
     },
     {
-      "id": 479993,
+      "id": 479957,
       "person": {
         "id": 656495,
         "fullName": "Dalton Guthrie",
@@ -965,30 +965,6 @@
       "description": "Gwinnett Stripers activated SS Dalton Guthrie."
     },
     {
-      "id": 710806,
-      "person": {
-        "id": 656495,
-        "fullName": "Dalton Guthrie",
-        "link": "/api/v1/people/656495",
-        "nameSlug": "dalton-guthrie-656495"
-      },
-      "fromTeam": {
-        "id": 137,
-        "name": "San Francisco Giants",
-        "link": "/api/v1/teams/137"
-      },
-      "toTeam": {
-        "id": 144,
-        "name": "Atlanta Braves",
-        "link": "/api/v1/teams/144"
-      },
-      "date": "2023-07-13",
-      "effectiveDate": "2023-07-13",
-      "typeCode": "CLW",
-      "typeDesc": "Claimed Off Waivers",
-      "description": "Atlanta Braves claimed SS Dalton Guthrie off waivers from San Francisco Giants."
-    },
-    {
       "id": 710807,
       "person": {
         "id": 656495,
@@ -1011,6 +987,30 @@
       "typeCode": "OPT",
       "typeDesc": "Optioned",
       "description": "Atlanta Braves optioned SS Dalton Guthrie to Gwinnett Stripers."
+    },
+    {
+      "id": 710806,
+      "person": {
+        "id": 656495,
+        "fullName": "Dalton Guthrie",
+        "link": "/api/v1/people/656495",
+        "nameSlug": "dalton-guthrie-656495"
+      },
+      "fromTeam": {
+        "id": 137,
+        "name": "San Francisco Giants",
+        "link": "/api/v1/teams/137"
+      },
+      "toTeam": {
+        "id": 144,
+        "name": "Atlanta Braves",
+        "link": "/api/v1/teams/144"
+      },
+      "date": "2023-07-13",
+      "effectiveDate": "2023-07-13",
+      "typeCode": "CLW",
+      "typeDesc": "Claimed Off Waivers",
+      "description": "Atlanta Braves claimed SS Dalton Guthrie off waivers from San Francisco Giants."
     },
     {
       "id": 713778,
@@ -1197,7 +1197,7 @@
       "description": "SS Dalton Guthrie assigned to Worcester Red Sox."
     },
     {
-      "id": 778324,
+      "id": 791625,
       "person": {
         "id": 656495,
         "fullName": "Dalton Guthrie",
@@ -1217,7 +1217,7 @@
       "description": "Worcester Red Sox placed SS Dalton Guthrie on the 7-day injured list."
     },
     {
-      "id": 791625,
+      "id": 778324,
       "person": {
         "id": 656495,
         "fullName": "Dalton Guthrie",
@@ -1458,6 +1458,26 @@
     },
     {
       "id": 950521,
+      "person": {
+        "id": 656495,
+        "fullName": "Dalton Guthrie",
+        "link": "/api/v1/people/656495",
+        "nameSlug": "dalton-guthrie-656495"
+      },
+      "toTeam": {
+        "id": 5482,
+        "name": "Algodoneros de Guasave",
+        "link": "/api/v1/teams/5482"
+      },
+      "date": "2026-11-17",
+      "effectiveDate": "2026-11-17",
+      "resolutionDate": "2026-11-17",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Algodoneros de Guasave placed LF Dalton Guthrie on the reserve list."
+    },
+    {
+      "id": 951303,
       "person": {
         "id": 656495,
         "fullName": "Dalton Guthrie",

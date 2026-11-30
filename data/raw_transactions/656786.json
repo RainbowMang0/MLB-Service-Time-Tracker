@@ -1,7 +1,7 @@
 {
   "player_id": 656786,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:e44c3c4cce3649ed32322ac0e9ae3c3a27af873e210a532264b7454d11179f72",
+  "fetched_at": "2026-11-30T00:40:34Z",
+  "checksum": "sha256:874022a0e630c075365714adafc9c462d074a34ac9a542cb4a49ed0ce7737ac8",
   "transactions": [
     {
       "id": 255163,
@@ -202,7 +202,7 @@
       "description": "Fayetteville Woodpeckers sent LHP Parker Mushinski on a rehab assignment to Tri-City ValleyCats."
     },
     {
-      "id": 423525,
+      "id": 464390,
       "person": {
         "id": 656786,
         "fullName": "Parker Mushinski",
@@ -222,7 +222,7 @@
       "description": "Fayetteville Woodpeckers activated LHP Parker Mushinski from the 7-day injured list."
     },
     {
-      "id": 464390,
+      "id": 423525,
       "person": {
         "id": 656786,
         "fullName": "Parker Mushinski",
@@ -718,7 +718,7 @@
       "description": "Houston Astros placed LHP Parker Mushinski on the 15-day injured list. Lumbar spine muscle spasm."
     },
     {
-      "id": 683650,
+      "id": 683730,
       "person": {
         "id": 656786,
         "fullName": "Parker Mushinski",
@@ -743,7 +743,7 @@
       "description": "Houston Astros sent LHP Parker Mushinski on a rehab assignment to Sugar Land Space Cowboys."
     },
     {
-      "id": 683730,
+      "id": 683650,
       "person": {
         "id": 656786,
         "fullName": "Parker Mushinski",
@@ -1440,7 +1440,7 @@
       "description": "LHP Parker Mushinski elected free agency."
     },
     {
-      "id": 892989,
+      "id": 877690,
       "person": {
         "id": 656786,
         "fullName": "Parker Mushinski",
@@ -1455,9 +1455,9 @@
       "date": "2025-11-21",
       "effectiveDate": "2025-11-21",
       "resolutionDate": "2025-11-21",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Albuquerque Isotopes activated LHP Parker Mushinski."
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Parker Mushinski assigned to Albuquerque Isotopes."
     },
     {
       "id": 877689,
@@ -1480,7 +1480,7 @@
       "description": "Colorado Rockies signed free agent LHP Parker Mushinski to a minor league contract."
     },
     {
-      "id": 877690,
+      "id": 892989,
       "person": {
         "id": 656786,
         "fullName": "Parker Mushinski",
@@ -1495,9 +1495,9 @@
       "date": "2025-11-21",
       "effectiveDate": "2025-11-21",
       "resolutionDate": "2025-11-21",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "LHP Parker Mushinski assigned to Albuquerque Isotopes."
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Albuquerque Isotopes activated LHP Parker Mushinski."
     },
     {
       "id": 884509,
@@ -1726,6 +1726,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "LHP Parker Mushinski elected free agency."
+    },
+    {
+      "id": 951256,
+      "person": {
+        "id": 656786,
+        "fullName": "Parker Mushinski",
+        "link": "/api/v1/people/656786",
+        "nameSlug": "parker-mushinski-656786"
+      },
+      "toTeam": {
+        "id": 431,
+        "name": "Gwinnett Stripers",
+        "link": "/api/v1/teams/431"
+      },
+      "date": "2026-11-19",
+      "effectiveDate": "2026-11-19",
+      "resolutionDate": "2026-11-19",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Parker Mushinski assigned to Gwinnett Stripers."
+    },
+    {
+      "id": 951255,
+      "person": {
+        "id": 656786,
+        "fullName": "Parker Mushinski",
+        "link": "/api/v1/people/656786",
+        "nameSlug": "parker-mushinski-656786"
+      },
+      "toTeam": {
+        "id": 144,
+        "name": "Atlanta Braves",
+        "link": "/api/v1/teams/144"
+      },
+      "date": "2026-11-19",
+      "effectiveDate": "2026-11-19",
+      "resolutionDate": "2026-11-19",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Atlanta Braves signed free agent LHP Parker Mushinski to a minor league contract."
     }
   ]
 }

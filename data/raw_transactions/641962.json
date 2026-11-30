@@ -1,7 +1,7 @@
 {
   "player_id": 641962,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:f388ac967dabad7c552133e60bd2195882f992c4c378f39d7cd7517e9f95409a",
+  "fetched_at": "2026-11-30T00:32:41Z",
+  "checksum": "sha256:148622bbb24ccce47fd09283fd446cc4191d93553baf066d75101f72c32c8b05",
   "transactions": [
     {
       "id": 230576,
@@ -784,26 +784,6 @@
       "description": "LHP CD Pelham and  assigned to San Antonio Missions from El Paso Chihuahuas."
     },
     {
-      "id": 689199,
-      "person": {
-        "id": 641962,
-        "fullName": "CD Pelham",
-        "link": "/api/v1/people/641962",
-        "nameSlug": "cd-pelham-641962"
-      },
-      "toTeam": {
-        "id": 510,
-        "name": "San Antonio Missions",
-        "link": "/api/v1/teams/510"
-      },
-      "date": "2023-05-04",
-      "effectiveDate": "2023-05-04",
-      "resolutionDate": "2023-05-04",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "San Antonio Missions transferred LHP CD Pelham to the Development List."
-    },
-    {
       "id": 695205,
       "person": {
         "id": 641962,
@@ -824,7 +804,7 @@
       "description": "San Antonio Missions transferred LHP CD Pelham to the Development List."
     },
     {
-      "id": 696180,
+      "id": 689199,
       "person": {
         "id": 641962,
         "fullName": "CD Pelham",
@@ -836,12 +816,12 @@
         "name": "San Antonio Missions",
         "link": "/api/v1/teams/510"
       },
-      "date": "2023-05-24",
-      "effectiveDate": "2023-05-24",
-      "resolutionDate": "2023-05-24",
+      "date": "2023-05-04",
+      "effectiveDate": "2023-05-04",
+      "resolutionDate": "2023-05-04",
       "typeCode": "SC",
       "typeDesc": "Status Change",
-      "description": "San Antonio Missions placed LHP CD Pelham on the 7-day injured list."
+      "description": "San Antonio Missions transferred LHP CD Pelham to the Development List."
     },
     {
       "id": 696060,
@@ -862,6 +842,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "San Antonio Missions activated LHP CD Pelham."
+    },
+    {
+      "id": 696180,
+      "person": {
+        "id": 641962,
+        "fullName": "CD Pelham",
+        "link": "/api/v1/people/641962",
+        "nameSlug": "cd-pelham-641962"
+      },
+      "toTeam": {
+        "id": 510,
+        "name": "San Antonio Missions",
+        "link": "/api/v1/teams/510"
+      },
+      "date": "2023-05-24",
+      "effectiveDate": "2023-05-24",
+      "resolutionDate": "2023-05-24",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "San Antonio Missions placed LHP CD Pelham on the 7-day injured list."
     },
     {
       "id": 697094,
@@ -1034,26 +1034,6 @@
       "description": "Leones de Yucatan released LHP CD Pelham."
     },
     {
-      "id": 777715,
-      "person": {
-        "id": 641962,
-        "fullName": "CD Pelham",
-        "link": "/api/v1/people/641962",
-        "nameSlug": "cd-pelham-641962"
-      },
-      "toTeam": {
-        "id": 404,
-        "name": "ACL Angels",
-        "link": "/api/v1/teams/404"
-      },
-      "date": "2024-05-31",
-      "effectiveDate": "2024-05-31",
-      "resolutionDate": "2024-05-31",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "LHP CD Pelham assigned to ACL Angels."
-    },
-    {
       "id": 777714,
       "person": {
         "id": 641962,
@@ -1072,6 +1052,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Los Angeles Angels signed free agent LHP CD Pelham to a minor league contract."
+    },
+    {
+      "id": 777715,
+      "person": {
+        "id": 641962,
+        "fullName": "CD Pelham",
+        "link": "/api/v1/people/641962",
+        "nameSlug": "cd-pelham-641962"
+      },
+      "toTeam": {
+        "id": 404,
+        "name": "ACL Angels",
+        "link": "/api/v1/teams/404"
+      },
+      "date": "2024-05-31",
+      "effectiveDate": "2024-05-31",
+      "resolutionDate": "2024-05-31",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP CD Pelham assigned to ACL Angels."
     },
     {
       "id": 778160,
@@ -1198,6 +1198,46 @@
       "description": "Tomateros de Culiacan activated LHP CD Pelham from the reserve list."
     },
     {
+      "id": 823142,
+      "person": {
+        "id": 641962,
+        "fullName": "CD Pelham",
+        "link": "/api/v1/people/641962",
+        "nameSlug": "cd-pelham-641962"
+      },
+      "toTeam": {
+        "id": 400,
+        "name": "Las Vegas Aviators",
+        "link": "/api/v1/teams/400"
+      },
+      "date": "2025-01-08",
+      "effectiveDate": "2025-01-08",
+      "resolutionDate": "2025-01-08",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Las Vegas Aviators activated LHP CD Pelham."
+    },
+    {
+      "id": 810524,
+      "person": {
+        "id": 641962,
+        "fullName": "CD Pelham",
+        "link": "/api/v1/people/641962",
+        "nameSlug": "cd-pelham-641962"
+      },
+      "toTeam": {
+        "id": 400,
+        "name": "Las Vegas Aviators",
+        "link": "/api/v1/teams/400"
+      },
+      "date": "2025-01-08",
+      "effectiveDate": "2025-01-08",
+      "resolutionDate": "2025-01-08",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP CD Pelham assigned to Las Vegas Aviators."
+    },
+    {
       "id": 810523,
       "person": {
         "id": 641962,
@@ -1236,46 +1276,6 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "LHP CD Pelham roster status changed by Athletics."
-    },
-    {
-      "id": 810524,
-      "person": {
-        "id": 641962,
-        "fullName": "CD Pelham",
-        "link": "/api/v1/people/641962",
-        "nameSlug": "cd-pelham-641962"
-      },
-      "toTeam": {
-        "id": 400,
-        "name": "Las Vegas Aviators",
-        "link": "/api/v1/teams/400"
-      },
-      "date": "2025-01-08",
-      "effectiveDate": "2025-01-08",
-      "resolutionDate": "2025-01-08",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "LHP CD Pelham assigned to Las Vegas Aviators."
-    },
-    {
-      "id": 823142,
-      "person": {
-        "id": 641962,
-        "fullName": "CD Pelham",
-        "link": "/api/v1/people/641962",
-        "nameSlug": "cd-pelham-641962"
-      },
-      "toTeam": {
-        "id": 400,
-        "name": "Las Vegas Aviators",
-        "link": "/api/v1/teams/400"
-      },
-      "date": "2025-01-08",
-      "effectiveDate": "2025-01-08",
-      "resolutionDate": "2025-01-08",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Las Vegas Aviators activated LHP CD Pelham."
     },
     {
       "id": 823143,
@@ -1462,26 +1462,6 @@
       "description": "Aguilas de Mexicali placed LHP CD Pelham on the reserve list."
     },
     {
-      "id": 883268,
-      "person": {
-        "id": 641962,
-        "fullName": "CD Pelham",
-        "link": "/api/v1/people/641962",
-        "nameSlug": "cd-pelham-641962"
-      },
-      "toTeam": {
-        "id": 237,
-        "name": "Midland RockHounds",
-        "link": "/api/v1/teams/237"
-      },
-      "date": "2026-01-23",
-      "effectiveDate": "2026-01-23",
-      "resolutionDate": "2026-01-23",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "LHP CD Pelham assigned to Midland RockHounds."
-    },
-    {
       "id": 883269,
       "person": {
         "id": 641962,
@@ -1502,7 +1482,7 @@
       "description": "Athletics signed free agent LHP CD Pelham to a minor league contract."
     },
     {
-      "id": 891759,
+      "id": 883268,
       "person": {
         "id": 641962,
         "fullName": "CD Pelham",
@@ -1510,16 +1490,16 @@
         "nameSlug": "cd-pelham-641962"
       },
       "toTeam": {
-        "id": 133,
-        "name": "Athletics",
-        "link": "/api/v1/teams/133"
+        "id": 237,
+        "name": "Midland RockHounds",
+        "link": "/api/v1/teams/237"
       },
-      "date": "2026-03-06",
-      "effectiveDate": "2026-03-06",
-      "resolutionDate": "2026-03-06",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "LHP CD Pelham roster status changed by Athletics."
+      "date": "2026-01-23",
+      "effectiveDate": "2026-01-23",
+      "resolutionDate": "2026-01-23",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP CD Pelham assigned to Midland RockHounds."
     },
     {
       "id": 890824,
@@ -1543,6 +1523,26 @@
     },
     {
       "id": 891763,
+      "person": {
+        "id": 641962,
+        "fullName": "CD Pelham",
+        "link": "/api/v1/people/641962",
+        "nameSlug": "cd-pelham-641962"
+      },
+      "toTeam": {
+        "id": 133,
+        "name": "Athletics",
+        "link": "/api/v1/teams/133"
+      },
+      "date": "2026-03-06",
+      "effectiveDate": "2026-03-06",
+      "resolutionDate": "2026-03-06",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "LHP CD Pelham roster status changed by Athletics."
+    },
+    {
+      "id": 891759,
       "person": {
         "id": 641962,
         "fullName": "CD Pelham",
@@ -1684,6 +1684,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "LHP CD Pelham elected free agency."
+    },
+    {
+      "id": 951359,
+      "person": {
+        "id": 641962,
+        "fullName": "CD Pelham",
+        "link": "/api/v1/people/641962",
+        "nameSlug": "cd-pelham-641962"
+      },
+      "toTeam": {
+        "id": 117,
+        "name": "Houston Astros",
+        "link": "/api/v1/teams/117"
+      },
+      "date": "2026-11-23",
+      "effectiveDate": "2026-11-23",
+      "resolutionDate": "2026-11-23",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Houston Astros signed free agent LHP CD Pelham to a minor league contract."
+    },
+    {
+      "id": 951360,
+      "person": {
+        "id": 641962,
+        "fullName": "CD Pelham",
+        "link": "/api/v1/people/641962",
+        "nameSlug": "cd-pelham-641962"
+      },
+      "toTeam": {
+        "id": 5434,
+        "name": "Sugar Land Space Cowboys",
+        "link": "/api/v1/teams/5434"
+      },
+      "date": "2026-11-23",
+      "effectiveDate": "2026-11-23",
+      "resolutionDate": "2026-11-23",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP CD Pelham assigned to Sugar Land Space Cowboys."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 642456,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:3dce8584d39dc7065506038441cda920eb9ec0c5c9594f1937787dd1f0f5d8ba",
+  "fetched_at": "2026-11-30T00:40:34Z",
+  "checksum": "sha256:4125828bb1aa68da96a6f9b46f27fd3762058f149f4eb17ecaa9e72fd8fe096b",
   "transactions": [
     {
       "id": 370554,
@@ -292,6 +292,26 @@
       "description": "Midland RockHounds activated CF Luis Barrera from the 7-day disabled list."
     },
     {
+      "id": 383624,
+      "person": {
+        "id": 642456,
+        "fullName": "Luis Barrera",
+        "link": "/api/v1/people/642456",
+        "nameSlug": "luis-barrera-642456"
+      },
+      "toTeam": {
+        "id": 672,
+        "name": "Tigres del Licey",
+        "link": "/api/v1/teams/672"
+      },
+      "date": "2018-11-20",
+      "effectiveDate": "2018-11-20",
+      "resolutionDate": "2018-11-20",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "OF Luis Barrera assigned to Tigres del Licey."
+    },
+    {
       "id": 383708,
       "person": {
         "id": 642456,
@@ -314,26 +334,6 @@
       "typeCode": "SE",
       "typeDesc": "Selected",
       "description": "Oakland Athletics selected the contract of Luis Barrera from Midland RockHounds."
-    },
-    {
-      "id": 383624,
-      "person": {
-        "id": 642456,
-        "fullName": "Luis Barrera",
-        "link": "/api/v1/people/642456",
-        "nameSlug": "luis-barrera-642456"
-      },
-      "toTeam": {
-        "id": 672,
-        "name": "Tigres del Licey",
-        "link": "/api/v1/teams/672"
-      },
-      "date": "2018-11-20",
-      "effectiveDate": "2018-11-20",
-      "resolutionDate": "2018-11-20",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "OF Luis Barrera assigned to Tigres del Licey."
     },
     {
       "id": 385597,
@@ -464,6 +464,26 @@
       "description": "Midland RockHounds placed CF Luis Barrera on the 7-day injured list."
     },
     {
+      "id": 427777,
+      "person": {
+        "id": 642456,
+        "fullName": "Luis Barrera",
+        "link": "/api/v1/people/642456",
+        "nameSlug": "luis-barrera-642456"
+      },
+      "toTeam": {
+        "id": 133,
+        "name": "Athletics",
+        "link": "/api/v1/teams/133"
+      },
+      "date": "2019-09-09",
+      "effectiveDate": "2019-09-09",
+      "resolutionDate": "2019-09-09",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Oakland Athletics placed CF Luis Barrera on the 60-day injured list. Right shoulder surgery."
+    },
+    {
       "id": 427776,
       "person": {
         "id": 642456,
@@ -486,26 +506,6 @@
       "typeCode": "CU",
       "typeDesc": "Recalled",
       "description": "Oakland Athletics recalled CF Luis Barrera from Midland RockHounds."
-    },
-    {
-      "id": 427777,
-      "person": {
-        "id": 642456,
-        "fullName": "Luis Barrera",
-        "link": "/api/v1/people/642456",
-        "nameSlug": "luis-barrera-642456"
-      },
-      "toTeam": {
-        "id": 133,
-        "name": "Athletics",
-        "link": "/api/v1/teams/133"
-      },
-      "date": "2019-09-09",
-      "effectiveDate": "2019-09-09",
-      "resolutionDate": "2019-09-09",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Oakland Athletics placed CF Luis Barrera on the 60-day injured list. Right shoulder surgery."
     },
     {
       "id": 431929,
@@ -640,7 +640,7 @@
       "description": "Oakland Athletics activated CF Luis Barrera."
     },
     {
-      "id": 455544,
+      "id": 471211,
       "person": {
         "id": 642456,
         "fullName": "Luis Barrera",
@@ -660,7 +660,7 @@
       "description": "OF Luis Barrera assigned to Tigres del Licey."
     },
     {
-      "id": 471211,
+      "id": 455544,
       "person": {
         "id": 642456,
         "fullName": "Luis Barrera",
@@ -704,26 +704,6 @@
       "description": "Oakland Athletics optioned LF Luis Barrera to Las Vegas Aviators."
     },
     {
-      "id": 483505,
-      "person": {
-        "id": 642456,
-        "fullName": "Luis Barrera",
-        "link": "/api/v1/people/642456",
-        "nameSlug": "luis-barrera-642456"
-      },
-      "toTeam": {
-        "id": 400,
-        "name": "Las Vegas Aviators",
-        "link": "/api/v1/teams/400"
-      },
-      "date": "2021-05-03",
-      "effectiveDate": "2021-05-03",
-      "resolutionDate": "2021-05-03",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "LF Luis Barrera assigned to Las Vegas Aviators."
-    },
-    {
       "id": 483464,
       "person": {
         "id": 642456,
@@ -746,6 +726,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "LF Luis Barrera assigned to Las Vegas Aviators from Athletics Alternate Training Site."
+    },
+    {
+      "id": 483505,
+      "person": {
+        "id": 642456,
+        "fullName": "Luis Barrera",
+        "link": "/api/v1/people/642456",
+        "nameSlug": "luis-barrera-642456"
+      },
+      "toTeam": {
+        "id": 400,
+        "name": "Las Vegas Aviators",
+        "link": "/api/v1/teams/400"
+      },
+      "date": "2021-05-03",
+      "effectiveDate": "2021-05-03",
+      "resolutionDate": "2021-05-03",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LF Luis Barrera assigned to Las Vegas Aviators."
     },
     {
       "id": 487116,
@@ -1118,7 +1118,7 @@
       "description": "LF Luis Barrera assigned to Tigres del Licey."
     },
     {
-      "id": 663853,
+      "id": 676994,
       "person": {
         "id": 642456,
         "fullName": "Luis Barrera",
@@ -1133,9 +1133,9 @@
       "date": "2022-12-15",
       "effectiveDate": "2022-12-15",
       "resolutionDate": "2022-12-15",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Los Angeles Angels signed free agent LF Luis Barrera to a minor league contract."
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "LF Luis Barrera roster status changed by Los Angeles Angels."
     },
     {
       "id": 670099,
@@ -1158,7 +1158,7 @@
       "description": "LF Luis Barrera roster status changed by Los Angeles Angels."
     },
     {
-      "id": 676994,
+      "id": 663853,
       "person": {
         "id": 642456,
         "fullName": "Luis Barrera",
@@ -1173,9 +1173,9 @@
       "date": "2022-12-15",
       "effectiveDate": "2022-12-15",
       "resolutionDate": "2022-12-15",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "LF Luis Barrera roster status changed by Los Angeles Angels."
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Los Angeles Angels signed free agent LF Luis Barrera to a minor league contract."
     },
     {
       "id": 663854,
@@ -1298,26 +1298,6 @@
       "description": "Acereros del Norte released LF Luis Barrera."
     },
     {
-      "id": 762804,
-      "person": {
-        "id": 642456,
-        "fullName": "Luis Barrera",
-        "link": "/api/v1/people/642456",
-        "nameSlug": "luis-barrera-642456"
-      },
-      "toTeam": {
-        "id": 569,
-        "name": "Tigres de Quintana Roo",
-        "link": "/api/v1/teams/569"
-      },
-      "date": "2023-05-28",
-      "effectiveDate": "2023-05-28",
-      "resolutionDate": "2023-05-28",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Tigres de Quintana Roo activated LF Luis Barrera."
-    },
-    {
       "id": 696776,
       "person": {
         "id": 642456,
@@ -1336,6 +1316,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "LF Luis Barrera assigned to Tigres de Quintana Roo."
+    },
+    {
+      "id": 762804,
+      "person": {
+        "id": 642456,
+        "fullName": "Luis Barrera",
+        "link": "/api/v1/people/642456",
+        "nameSlug": "luis-barrera-642456"
+      },
+      "toTeam": {
+        "id": 569,
+        "name": "Tigres de Quintana Roo",
+        "link": "/api/v1/teams/569"
+      },
+      "date": "2023-05-28",
+      "effectiveDate": "2023-05-28",
+      "resolutionDate": "2023-05-28",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Tigres de Quintana Roo activated LF Luis Barrera."
     },
     {
       "id": 729266,
@@ -1580,6 +1580,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "OF Luis Barrera assigned to Tigres del Licey."
+    },
+    {
+      "id": 951007,
+      "person": {
+        "id": 642456,
+        "fullName": "Luis Barrera",
+        "link": "/api/v1/people/642456",
+        "nameSlug": "luis-barrera-642456"
+      },
+      "toTeam": {
+        "id": 672,
+        "name": "Tigres del Licey",
+        "link": "/api/v1/teams/672"
+      },
+      "date": "2026-10-28",
+      "effectiveDate": "2026-10-28",
+      "resolutionDate": "2026-10-28",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Tigres del Licey activated OF Luis Barrera."
     }
   ]
 }

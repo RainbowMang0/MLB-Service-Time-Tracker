@@ -64,6 +64,7 @@
 <meta property="og:image" content="https://bigleagueservicetime.com/og.png" /><meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" /><meta name="twitter:card" content="summary_large_image" /><meta name="twitter:image" content="https://bigleagueservicetime.com/og.png" />
 
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="preload" href="data/home.json" as="fetch" crossorigin="anonymous" fetchpriority="high" />
 <link rel="stylesheet" href="styles.css" />
 <script defer src="app.js"></script>
 </head>
@@ -142,7 +143,7 @@
       <span id="disclaimer-text">Loading data…</span>
     </div>
 
-    <section aria-label="Player service time table" class="table-wrap">
+    <section aria-label="Player service time table" class="table-wrap is-loading">
       <table id="players-table">
         <thead>
           <tr>
@@ -195,7 +196,7 @@
            carries none at all, because the table is rendered client-side
            from index.json. -->
       <!-- KEY_PLAYERS_START -->
-      <p>Notable players on a 40-man roster right now: <a href="p/519317-giancarlo-stanton.html">Giancarlo Stanton</a>, <a href="p/519242-chris-sale.html">Chris Sale</a>, <a href="p/518692-freddie-freeman.html">Freddie Freeman</a>, <a href="p/547973-aroldis-chapman.html">Aroldis Chapman</a>, <a href="p/545361-mike-trout.html">Mike Trout</a>, <a href="p/514888-jose-altuve.html">Jose Altuve</a>, <a href="p/521692-salvador-perez.html">Salvador Perez</a>, <a href="p/543135-nathan-eovaldi.html">Nathan Eovaldi</a>.</p>
+      <p>Notable players on a 40-man roster right now: <a href="p/519317-giancarlo-stanton.html">Giancarlo Stanton</a>, <a href="p/519242-chris-sale.html">Chris Sale</a>, <a href="p/518692-freddie-freeman.html">Freddie Freeman</a>, <a href="p/547973-aroldis-chapman.html">Aroldis Chapman</a>, <a href="p/545361-mike-trout.html">Mike Trout</a>, <a href="p/514888-jose-altuve.html">Jose Altuve</a>, <a href="p/502671-paul-goldschmidt.html">Paul Goldschmidt</a>, <a href="p/521692-salvador-perez.html">Salvador Perez</a>.</p>
       <!-- KEY_PLAYERS_END -->
     </div>
 

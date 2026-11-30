@@ -1,7 +1,7 @@
 {
   "player_id": 665862,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:899c54971d1f9ba6411a423a8d1de9c48eff7ce7d4678bfbf59606fa847181c1",
+  "fetched_at": "2026-11-29T20:01:05Z",
+  "checksum": "sha256:57b88966acc0f82bab310672747d2ef7d9ef4e0a7cabc97c19636ca5c1443383",
   "transactions": [
     {
       "id": 248953,
@@ -1308,6 +1308,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "2B Jazz Chisholm Jr. elected free agency."
+    },
+    {
+      "id": 951396,
+      "person": {
+        "id": 665862,
+        "fullName": "Jazz Chisholm Jr.",
+        "link": "/api/v1/people/665862",
+        "nameSlug": "jazz-chisholm-jr-665862"
+      },
+      "toTeam": {
+        "id": 141,
+        "name": "Toronto Blue Jays",
+        "link": "/api/v1/teams/141"
+      },
+      "date": "2026-11-29",
+      "effectiveDate": "2026-11-29",
+      "resolutionDate": "2026-11-29",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Toronto Blue Jays signed free agent 2B Jazz Chisholm Jr.."
     }
   ]
 }

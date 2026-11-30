@@ -1,7 +1,7 @@
 {
   "player_id": 609275,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:2c3edde0b03f6e9a95da577d8b59c1fcfad2444520b12e526f2cd1edcb6a3cf4",
+  "fetched_at": "2026-11-30T00:32:41Z",
+  "checksum": "sha256:3079ba107ff7fc4880997698bc7e50cd95b398891847de8b19bd12be0a88ef61",
   "transactions": [
     {
       "id": 101130,
@@ -400,26 +400,6 @@
       "description": "Kansas City Royals selected the contract of Raul Mondesi from Northwest Arkansas Naturals."
     },
     {
-      "id": 291638,
-      "person": {
-        "id": 609275,
-        "fullName": "Adalberto Mondesi",
-        "link": "/api/v1/people/609275",
-        "nameSlug": "adalberto-mondesi-609275"
-      },
-      "toTeam": {
-        "id": 672,
-        "name": "Tigres del Licey",
-        "link": "/api/v1/teams/672"
-      },
-      "date": "2015-11-21",
-      "effectiveDate": "2015-11-21",
-      "resolutionDate": "2015-11-21",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Tigres del Licey activated SS Raul Mondesi."
-    },
-    {
       "id": 250609,
       "person": {
         "id": 609275,
@@ -438,6 +418,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "SS Raul Mondesi assigned to Tigres del Licey."
+    },
+    {
+      "id": 291638,
+      "person": {
+        "id": 609275,
+        "fullName": "Adalberto Mondesi",
+        "link": "/api/v1/people/609275",
+        "nameSlug": "adalberto-mondesi-609275"
+      },
+      "toTeam": {
+        "id": 672,
+        "name": "Tigres del Licey",
+        "link": "/api/v1/teams/672"
+      },
+      "date": "2015-11-21",
+      "effectiveDate": "2015-11-21",
+      "resolutionDate": "2015-11-21",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Tigres del Licey activated SS Raul Mondesi."
     },
     {
       "id": 259095,
@@ -509,26 +509,6 @@
       "description": "sent SS Raul Mondesi on a rehab assignment to Wilmington Blue Rocks."
     },
     {
-      "id": 276875,
-      "person": {
-        "id": 609275,
-        "fullName": "Adalberto Mondesi",
-        "link": "/api/v1/people/609275",
-        "nameSlug": "adalberto-mondesi-609275"
-      },
-      "toTeam": {
-        "id": 118,
-        "name": "Kansas City Royals",
-        "link": "/api/v1/teams/118"
-      },
-      "date": "2016-07-04",
-      "effectiveDate": "2016-07-04",
-      "resolutionDate": "2016-07-04",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Kansas City Royals reassigned SS Raul Mondesi to the minor leagues."
-    },
-    {
       "id": 276877,
       "person": {
         "id": 609275,
@@ -547,6 +527,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "SS Raul Mondesi assigned to Northwest Arkansas Naturals."
+    },
+    {
+      "id": 276875,
+      "person": {
+        "id": 609275,
+        "fullName": "Adalberto Mondesi",
+        "link": "/api/v1/people/609275",
+        "nameSlug": "adalberto-mondesi-609275"
+      },
+      "toTeam": {
+        "id": 118,
+        "name": "Kansas City Royals",
+        "link": "/api/v1/teams/118"
+      },
+      "date": "2016-07-04",
+      "effectiveDate": "2016-07-04",
+      "resolutionDate": "2016-07-04",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Kansas City Royals reassigned SS Raul Mondesi to the minor leagues."
     },
     {
       "id": 277667,
@@ -1036,31 +1036,6 @@
       "description": "Kansas City Royals sent SS Adalberto Mondesi on a rehab assignment to Northwest Arkansas Naturals."
     },
     {
-      "id": 487321,
-      "person": {
-        "id": 609275,
-        "fullName": "Adalberto Mondesi",
-        "link": "/api/v1/people/609275",
-        "nameSlug": "adalberto-mondesi-609275"
-      },
-      "fromTeam": {
-        "id": 118,
-        "name": "Kansas City Royals",
-        "link": "/api/v1/teams/118"
-      },
-      "toTeam": {
-        "id": 541,
-        "name": "Omaha Storm Chasers",
-        "link": "/api/v1/teams/541"
-      },
-      "date": "2021-05-19",
-      "effectiveDate": "2021-05-19",
-      "resolutionDate": "2021-05-19",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "Kansas City Royals sent SS Adalberto Mondesi on a rehab assignment to Omaha Storm Chasers."
-    },
-    {
       "id": 487424,
       "person": {
         "id": 609275,
@@ -1084,6 +1059,31 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "Kansas City Royals sent SS Adalberto Mondesi on a rehab assignment to Northwest Arkansas Naturals."
+    },
+    {
+      "id": 487321,
+      "person": {
+        "id": 609275,
+        "fullName": "Adalberto Mondesi",
+        "link": "/api/v1/people/609275",
+        "nameSlug": "adalberto-mondesi-609275"
+      },
+      "fromTeam": {
+        "id": 118,
+        "name": "Kansas City Royals",
+        "link": "/api/v1/teams/118"
+      },
+      "toTeam": {
+        "id": 541,
+        "name": "Omaha Storm Chasers",
+        "link": "/api/v1/teams/541"
+      },
+      "date": "2021-05-19",
+      "effectiveDate": "2021-05-19",
+      "resolutionDate": "2021-05-19",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "Kansas City Royals sent SS Adalberto Mondesi on a rehab assignment to Omaha Storm Chasers."
     },
     {
       "id": 490129,
@@ -1397,6 +1397,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "SS Adalberto Mondesi assigned to Aguilas Cibaenas."
+    },
+    {
+      "id": 950998,
+      "person": {
+        "id": 609275,
+        "fullName": "Adalberto Mondesi",
+        "link": "/api/v1/people/609275",
+        "nameSlug": "adalberto-mondesi-609275"
+      },
+      "toTeam": {
+        "id": 667,
+        "name": "Aguilas Cibaenas",
+        "link": "/api/v1/teams/667"
+      },
+      "date": "2026-10-08",
+      "effectiveDate": "2026-10-08",
+      "resolutionDate": "2026-10-08",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Aguilas Cibaenas activated SS Adalberto Mondesi."
     }
   ]
 }

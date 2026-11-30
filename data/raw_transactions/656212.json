@@ -1,7 +1,7 @@
 {
   "player_id": 656212,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:2cb3ee8ee048327bf0ff4dff66fb9abf8dab050fd5bd82d4f236a4836b830140",
+  "fetched_at": "2026-11-30T00:40:34Z",
+  "checksum": "sha256:ead9353d126b96bf900cfb6c14e83e800b803eb76e5ddfd105a925d634b98785",
   "transactions": [
     {
       "id": 317846,
@@ -204,26 +204,6 @@
       "description": "Minnesota Twins invited non-roster LHP Charlie Barnes to spring training."
     },
     {
-      "id": 464425,
-      "person": {
-        "id": 656212,
-        "fullName": "Charlie Barnes",
-        "link": "/api/v1/people/656212",
-        "nameSlug": "charlie-barnes-656212"
-      },
-      "toTeam": {
-        "id": 4124,
-        "name": "Pensacola Blue Wahoos",
-        "link": "/api/v1/teams/4124"
-      },
-      "date": "2020-10-02",
-      "effectiveDate": "2020-10-02",
-      "resolutionDate": "2020-10-02",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "LHP Charlie Barnes assigned to Pensacola Blue Wahoos."
-    },
-    {
       "id": 452793,
       "person": {
         "id": 656212,
@@ -248,7 +228,7 @@
       "description": "LHP Charlie Barnes assigned to Pensacola Blue Wahoos from Twins Alternate Training Site."
     },
     {
-      "id": 469034,
+      "id": 464425,
       "person": {
         "id": 656212,
         "fullName": "Charlie Barnes",
@@ -256,16 +236,16 @@
         "nameSlug": "charlie-barnes-656212"
       },
       "toTeam": {
-        "id": 3898,
-        "name": "Wichita Wind Surge",
-        "link": "/api/v1/teams/3898"
+        "id": 4124,
+        "name": "Pensacola Blue Wahoos",
+        "link": "/api/v1/teams/4124"
       },
-      "date": "2021-02-12",
-      "effectiveDate": "2021-02-12",
-      "resolutionDate": "2021-02-12",
+      "date": "2020-10-02",
+      "effectiveDate": "2020-10-02",
+      "resolutionDate": "2020-10-02",
       "typeCode": "ASG",
       "typeDesc": "Assigned",
-      "description": "LHP Charlie Barnes assigned to Wichita Wind Surge."
+      "description": "LHP Charlie Barnes assigned to Pensacola Blue Wahoos."
     },
     {
       "id": 466772,
@@ -288,7 +268,27 @@
       "description": "LHP Charlie Barnes assigned to Wichita Wind Surge."
     },
     {
-      "id": 474897,
+      "id": 469034,
+      "person": {
+        "id": 656212,
+        "fullName": "Charlie Barnes",
+        "link": "/api/v1/people/656212",
+        "nameSlug": "charlie-barnes-656212"
+      },
+      "toTeam": {
+        "id": 3898,
+        "name": "Wichita Wind Surge",
+        "link": "/api/v1/teams/3898"
+      },
+      "date": "2021-02-12",
+      "effectiveDate": "2021-02-12",
+      "resolutionDate": "2021-02-12",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Charlie Barnes assigned to Wichita Wind Surge."
+    },
+    {
+      "id": 469867,
       "person": {
         "id": 656212,
         "fullName": "Charlie Barnes",
@@ -305,7 +305,7 @@
       "resolutionDate": "2021-02-15",
       "typeCode": "ASG",
       "typeDesc": "Assigned",
-      "description": "P Charlie Barnes assigned to Minnesota Twins ."
+      "description": "Minnesota Twins invited non-roster LHP Charlie Barnes to spring training."
     },
     {
       "id": 469516,
@@ -328,7 +328,7 @@
       "description": "Minnesota Twins invited non-roster LHP Charlie Barnes to spring training."
     },
     {
-      "id": 469867,
+      "id": 474897,
       "person": {
         "id": 656212,
         "fullName": "Charlie Barnes",
@@ -345,7 +345,7 @@
       "resolutionDate": "2021-02-15",
       "typeCode": "ASG",
       "typeDesc": "Assigned",
-      "description": "Minnesota Twins invited non-roster LHP Charlie Barnes to spring training."
+      "description": "P Charlie Barnes assigned to Minnesota Twins ."
     },
     {
       "id": 483460,
@@ -1175,26 +1175,6 @@
       "description": "LHP Charlie Barnes elected free agency."
     },
     {
-      "id": 928452,
-      "person": {
-        "id": 656212,
-        "fullName": "Charlie Barnes",
-        "link": "/api/v1/people/656212",
-        "nameSlug": "charlie-barnes-656212"
-      },
-      "toTeam": {
-        "id": 119,
-        "name": "Los Angeles Dodgers",
-        "link": "/api/v1/teams/119"
-      },
-      "date": "2026-07-17",
-      "effectiveDate": "2026-07-17",
-      "resolutionDate": "2026-07-17",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Los Angeles Dodgers signed free agent LHP Charlie Barnes to a minor league contract."
-    },
-    {
       "id": 928453,
       "person": {
         "id": 656212,
@@ -1213,6 +1193,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "LHP Charlie Barnes assigned to Oklahoma City Comets."
+    },
+    {
+      "id": 928452,
+      "person": {
+        "id": 656212,
+        "fullName": "Charlie Barnes",
+        "link": "/api/v1/people/656212",
+        "nameSlug": "charlie-barnes-656212"
+      },
+      "toTeam": {
+        "id": 119,
+        "name": "Los Angeles Dodgers",
+        "link": "/api/v1/teams/119"
+      },
+      "date": "2026-07-17",
+      "effectiveDate": "2026-07-17",
+      "resolutionDate": "2026-07-17",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Los Angeles Dodgers signed free agent LHP Charlie Barnes to a minor league contract."
     },
     {
       "id": 929661,
@@ -1411,30 +1411,6 @@
       "description": "LHP Charlie Barnes elected free agency."
     },
     {
-      "id": 937495,
-      "person": {
-        "id": 656212,
-        "fullName": "Charlie Barnes",
-        "link": "/api/v1/people/656212",
-        "nameSlug": "charlie-barnes-656212"
-      },
-      "fromTeam": {
-        "id": 238,
-        "name": "Oklahoma City Comets",
-        "link": "/api/v1/teams/238"
-      },
-      "toTeam": {
-        "id": 119,
-        "name": "Los Angeles Dodgers",
-        "link": "/api/v1/teams/119"
-      },
-      "date": "2026-08-13",
-      "effectiveDate": "2026-08-13",
-      "typeCode": "CU",
-      "typeDesc": "Recalled",
-      "description": "Los Angeles Dodgers recalled LHP Charlie Barnes from Oklahoma City Comets."
-    },
-    {
       "id": 937496,
       "person": {
         "id": 656212,
@@ -1457,6 +1433,30 @@
       "typeCode": "OUT",
       "typeDesc": "Outrighted",
       "description": "Los Angeles Dodgers sent LHP Charlie Barnes outright to Oklahoma City Comets."
+    },
+    {
+      "id": 937495,
+      "person": {
+        "id": 656212,
+        "fullName": "Charlie Barnes",
+        "link": "/api/v1/people/656212",
+        "nameSlug": "charlie-barnes-656212"
+      },
+      "fromTeam": {
+        "id": 238,
+        "name": "Oklahoma City Comets",
+        "link": "/api/v1/teams/238"
+      },
+      "toTeam": {
+        "id": 119,
+        "name": "Los Angeles Dodgers",
+        "link": "/api/v1/teams/119"
+      },
+      "date": "2026-08-13",
+      "effectiveDate": "2026-08-13",
+      "typeCode": "CU",
+      "typeDesc": "Recalled",
+      "description": "Los Angeles Dodgers recalled LHP Charlie Barnes from Oklahoma City Comets."
     },
     {
       "id": 938319,
@@ -1517,6 +1517,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "LHP Charlie Barnes elected free agency."
+    },
+    {
+      "id": 951354,
+      "person": {
+        "id": 656212,
+        "fullName": "Charlie Barnes",
+        "link": "/api/v1/people/656212",
+        "nameSlug": "charlie-barnes-656212"
+      },
+      "toTeam": {
+        "id": 431,
+        "name": "Gwinnett Stripers",
+        "link": "/api/v1/teams/431"
+      },
+      "date": "2026-11-24",
+      "effectiveDate": "2026-11-24",
+      "resolutionDate": "2026-11-24",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Charlie Barnes assigned to Gwinnett Stripers."
+    },
+    {
+      "id": 951353,
+      "person": {
+        "id": 656212,
+        "fullName": "Charlie Barnes",
+        "link": "/api/v1/people/656212",
+        "nameSlug": "charlie-barnes-656212"
+      },
+      "toTeam": {
+        "id": 144,
+        "name": "Atlanta Braves",
+        "link": "/api/v1/teams/144"
+      },
+      "date": "2026-11-24",
+      "effectiveDate": "2026-11-24",
+      "resolutionDate": "2026-11-24",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Atlanta Braves signed free agent LHP Charlie Barnes to a minor league contract."
     }
   ]
 }

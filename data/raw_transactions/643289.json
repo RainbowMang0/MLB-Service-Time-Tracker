@@ -1,7 +1,7 @@
 {
   "player_id": 643289,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:81d443151c7ccec309415e0015a2005a0b73b886ceeea6a4c94c195b6b7ddfe0",
+  "fetched_at": "2026-11-29T20:01:05Z",
+  "checksum": "sha256:952657fe6a2a9c5aa867c64bc62cc15b253e1d2b822d87549eb9018d32522fdd",
   "transactions": [
     {
       "id": 164063,
@@ -1153,6 +1153,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "2B Mauricio Dubón elected free agency."
+    },
+    {
+      "id": 951341,
+      "person": {
+        "id": 643289,
+        "fullName": "Mauricio Dubón",
+        "link": "/api/v1/people/643289",
+        "nameSlug": "mauricio-dubon-643289"
+      },
+      "toTeam": {
+        "id": 144,
+        "name": "Atlanta Braves",
+        "link": "/api/v1/teams/144"
+      },
+      "date": "2026-11-28",
+      "effectiveDate": "2026-11-28",
+      "resolutionDate": "2026-11-28",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Atlanta Braves signed free agent LF Mauricio Dubón."
     }
   ]
 }

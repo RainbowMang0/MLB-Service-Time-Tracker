@@ -115,6 +115,9 @@ jobs:
       - name: Service-time rulebook
         run: python tests/test_rulebook.py
 
+      - name: 2020 opener
+        run: python tests/test_2020_opener.py
+
       - name: Rulebook publish holds and rollback
         run: python tests/test_rulebook_publish.py
 
@@ -201,6 +204,12 @@ jobs:
       # suite under tests/ is left out the same way.
       - name: Header search suggestions
         run: node --test tests/typeahead.test.cjs
+
+      # The homepage paints from home.json. A fallback to the full database,
+      # or a sample roster in app.js, would put a multi-megabyte download
+      # back on the first screen.
+      - name: Homepage does not fetch the full database
+        run: python tests/test_homepage_load.py
 
       # The three published files are derived from the database and are the
       # only two a visitor ever reads, so a bad derivation ships wrong numbers
