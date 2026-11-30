@@ -1,7 +1,7 @@
 {
   "player_id": 660623,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:72274ce717bd43d195309e7a8fe0cecd612f7c856ed07f523ff809ceb4fe0d77",
+  "fetched_at": "2026-11-30T00:40:34Z",
+  "checksum": "sha256:e393b9d3b9317e6323b02b5dc3692e115bc212dcbc841b193bb63c56cc4e4151",
   "transactions": [
     {
       "id": 369451,
@@ -696,7 +696,7 @@
       "description": "Atlanta Braves optioned RHP Huascar Ynoa to Braves Alternate Training Site."
     },
     {
-      "id": 453018,
+      "id": 477538,
       "person": {
         "id": 660623,
         "fullName": "Huascar Ynoa",
@@ -713,7 +713,7 @@
       "resolutionDate": "2020-10-06",
       "typeCode": "SC",
       "typeDesc": "Status Change",
-      "description": "Atlanta Braves activated RHP Huascar Ynoa."
+      "description": "Atlanta Braves activated P Huascar Ynoa."
     },
     {
       "id": 478694,
@@ -736,7 +736,7 @@
       "description": "Atlanta Braves activated RHP Huascar Ynoa."
     },
     {
-      "id": 477538,
+      "id": 453018,
       "person": {
         "id": 660623,
         "fullName": "Huascar Ynoa",
@@ -753,7 +753,7 @@
       "resolutionDate": "2020-10-06",
       "typeCode": "SC",
       "typeDesc": "Status Change",
-      "description": "Atlanta Braves activated P Huascar Ynoa."
+      "description": "Atlanta Braves activated RHP Huascar Ynoa."
     },
     {
       "id": 487036,
@@ -1018,6 +1018,25 @@
       "description": "Gwinnett Stripers placed RHP Huascar Ynoa on the 7-day injured list."
     },
     {
+      "id": 654113,
+      "person": {
+        "id": 660623,
+        "fullName": "Huascar Ynoa",
+        "link": "/api/v1/people/660623",
+        "nameSlug": "huascar-ynoa-660623"
+      },
+      "toTeam": {
+        "id": 144,
+        "name": "Atlanta Braves",
+        "link": "/api/v1/teams/144"
+      },
+      "date": "2022-09-28",
+      "effectiveDate": "2022-09-28",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "RHP Huascar Ynoa roster status changed by Atlanta Braves. Tommy John surgery."
+    },
+    {
       "id": 654119,
       "person": {
         "id": 660623,
@@ -1036,25 +1055,6 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Atlanta Braves placed RHP Huascar Ynoa on the 60-day injured list. Tommy John surgery."
-    },
-    {
-      "id": 654113,
-      "person": {
-        "id": 660623,
-        "fullName": "Huascar Ynoa",
-        "link": "/api/v1/people/660623",
-        "nameSlug": "huascar-ynoa-660623"
-      },
-      "toTeam": {
-        "id": 144,
-        "name": "Atlanta Braves",
-        "link": "/api/v1/teams/144"
-      },
-      "date": "2022-09-28",
-      "effectiveDate": "2022-09-28",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "RHP Huascar Ynoa roster status changed by Atlanta Braves. Tommy John surgery."
     },
     {
       "id": 654112,
@@ -1205,7 +1205,7 @@
       "description": "Atlanta Braves transferred RHP Huascar Ynoa from the 7-day injured list to the 60-day injured list. Right elbow stress reaction."
     },
     {
-      "id": 790447,
+      "id": 787161,
       "person": {
         "id": 660623,
         "fullName": "Huascar Ynoa",
@@ -1230,7 +1230,7 @@
       "description": "Atlanta Braves sent RHP Huascar Ynoa on a rehab assignment to FCL Braves."
     },
     {
-      "id": 787161,
+      "id": 790447,
       "person": {
         "id": 660623,
         "fullName": "Huascar Ynoa",
@@ -1280,7 +1280,7 @@
       "description": "Atlanta Braves sent RHP Huascar Ynoa on a rehab assignment to Gwinnett Stripers."
     },
     {
-      "id": 797458,
+      "id": 797508,
       "person": {
         "id": 660623,
         "fullName": "Huascar Ynoa",
@@ -1305,7 +1305,7 @@
       "description": "Atlanta Braves sent RHP Huascar Ynoa on a rehab assignment to Gwinnett Stripers."
     },
     {
-      "id": 797508,
+      "id": 797458,
       "person": {
         "id": 660623,
         "fullName": "Huascar Ynoa",
@@ -1390,6 +1390,26 @@
       "description": "RHP Huascar Ynoa assigned to Aguilas Cibaenas."
     },
     {
+      "id": 822492,
+      "person": {
+        "id": 660623,
+        "fullName": "Huascar Ynoa",
+        "link": "/api/v1/people/660623",
+        "nameSlug": "huascar-ynoa-660623"
+      },
+      "toTeam": {
+        "id": 1960,
+        "name": "St. Paul Saints",
+        "link": "/api/v1/teams/1960"
+      },
+      "date": "2024-12-09",
+      "effectiveDate": "2024-12-09",
+      "resolutionDate": "2024-12-09",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "St. Paul Saints activated RHP Huascar Ynoa."
+    },
+    {
       "id": 808015,
       "person": {
         "id": 660623,
@@ -1408,26 +1428,6 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Huascar Ynoa assigned to St. Paul Saints."
-    },
-    {
-      "id": 814324,
-      "person": {
-        "id": 660623,
-        "fullName": "Huascar Ynoa",
-        "link": "/api/v1/people/660623",
-        "nameSlug": "huascar-ynoa-660623"
-      },
-      "toTeam": {
-        "id": 142,
-        "name": "Minnesota Twins",
-        "link": "/api/v1/teams/142"
-      },
-      "date": "2024-12-09",
-      "effectiveDate": "2024-12-09",
-      "resolutionDate": "2024-12-09",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "RHP Huascar Ynoa roster status changed by Minnesota Twins."
     },
     {
       "id": 808014,
@@ -1450,7 +1450,7 @@
       "description": "Minnesota Twins signed free agent RHP Huascar Ynoa to a minor league contract."
     },
     {
-      "id": 822492,
+      "id": 814324,
       "person": {
         "id": 660623,
         "fullName": "Huascar Ynoa",
@@ -1458,16 +1458,16 @@
         "nameSlug": "huascar-ynoa-660623"
       },
       "toTeam": {
-        "id": 1960,
-        "name": "St. Paul Saints",
-        "link": "/api/v1/teams/1960"
+        "id": 142,
+        "name": "Minnesota Twins",
+        "link": "/api/v1/teams/142"
       },
       "date": "2024-12-09",
       "effectiveDate": "2024-12-09",
       "resolutionDate": "2024-12-09",
       "typeCode": "SC",
       "typeDesc": "Status Change",
-      "description": "St. Paul Saints activated RHP Huascar Ynoa."
+      "description": "RHP Huascar Ynoa roster status changed by Minnesota Twins."
     },
     {
       "id": 831235,
@@ -1570,26 +1570,6 @@
       "description": "Conspiradores de Queretaro released RHP Huascar Ynoa."
     },
     {
-      "id": 878151,
-      "person": {
-        "id": 660623,
-        "fullName": "Huascar Ynoa",
-        "link": "/api/v1/people/660623",
-        "nameSlug": "huascar-ynoa-660623"
-      },
-      "toTeam": {
-        "id": 667,
-        "name": "Aguilas Cibaenas",
-        "link": "/api/v1/teams/667"
-      },
-      "date": "2025-10-15",
-      "effectiveDate": "2025-10-15",
-      "resolutionDate": "2025-10-15",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Aguilas Cibaenas activated RHP Huascar Ynoa."
-    },
-    {
       "id": 873076,
       "person": {
         "id": 660623,
@@ -1608,6 +1588,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Huascar Ynoa assigned to Aguilas Cibaenas."
+    },
+    {
+      "id": 878151,
+      "person": {
+        "id": 660623,
+        "fullName": "Huascar Ynoa",
+        "link": "/api/v1/people/660623",
+        "nameSlug": "huascar-ynoa-660623"
+      },
+      "toTeam": {
+        "id": 667,
+        "name": "Aguilas Cibaenas",
+        "link": "/api/v1/teams/667"
+      },
+      "date": "2025-10-15",
+      "effectiveDate": "2025-10-15",
+      "resolutionDate": "2025-10-15",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Aguilas Cibaenas activated RHP Huascar Ynoa."
     },
     {
       "id": 876838,
@@ -1630,26 +1630,6 @@
       "description": "RHP Huascar Ynoa assigned to LIDOM All-Stars."
     },
     {
-      "id": 878152,
-      "person": {
-        "id": 660623,
-        "fullName": "Huascar Ynoa",
-        "link": "/api/v1/people/660623",
-        "nameSlug": "huascar-ynoa-660623"
-      },
-      "toTeam": {
-        "id": 108,
-        "name": "Los Angeles Angels",
-        "link": "/api/v1/teams/108"
-      },
-      "date": "2025-11-21",
-      "effectiveDate": "2025-11-21",
-      "resolutionDate": "2025-11-21",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Los Angeles Angels signed free agent RHP Huascar Ynoa to a minor league contract."
-    },
-    {
       "id": 878153,
       "person": {
         "id": 660623,
@@ -1668,6 +1648,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Huascar Ynoa assigned to Salt Lake Bees."
+    },
+    {
+      "id": 878152,
+      "person": {
+        "id": 660623,
+        "fullName": "Huascar Ynoa",
+        "link": "/api/v1/people/660623",
+        "nameSlug": "huascar-ynoa-660623"
+      },
+      "toTeam": {
+        "id": 108,
+        "name": "Los Angeles Angels",
+        "link": "/api/v1/teams/108"
+      },
+      "date": "2025-11-21",
+      "effectiveDate": "2025-11-21",
+      "resolutionDate": "2025-11-21",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Los Angeles Angels signed free agent RHP Huascar Ynoa to a minor league contract."
     },
     {
       "id": 884280,
@@ -1710,26 +1710,6 @@
       "description": "Salt Lake Bees released RHP Huascar Ynoa."
     },
     {
-      "id": 946422,
-      "person": {
-        "id": 660623,
-        "fullName": "Huascar Ynoa",
-        "link": "/api/v1/people/660623",
-        "nameSlug": "huascar-ynoa-660623"
-      },
-      "toTeam": {
-        "id": 667,
-        "name": "Aguilas Cibaenas",
-        "link": "/api/v1/teams/667"
-      },
-      "date": "2026-10-16",
-      "effectiveDate": "2026-10-16",
-      "resolutionDate": "2026-10-16",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Huascar Ynoa assigned to Aguilas Cibaenas."
-    },
-    {
       "id": 946397,
       "person": {
         "id": 660623,
@@ -1748,6 +1728,46 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Huascar Ynoa assigned to Gigantes del Cibao."
+    },
+    {
+      "id": 950995,
+      "person": {
+        "id": 660623,
+        "fullName": "Huascar Ynoa",
+        "link": "/api/v1/people/660623",
+        "nameSlug": "huascar-ynoa-660623"
+      },
+      "toTeam": {
+        "id": 667,
+        "name": "Aguilas Cibaenas",
+        "link": "/api/v1/teams/667"
+      },
+      "date": "2026-10-16",
+      "effectiveDate": "2026-10-16",
+      "resolutionDate": "2026-10-16",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Aguilas Cibaenas activated RHP Huascar Ynoa."
+    },
+    {
+      "id": 946422,
+      "person": {
+        "id": 660623,
+        "fullName": "Huascar Ynoa",
+        "link": "/api/v1/people/660623",
+        "nameSlug": "huascar-ynoa-660623"
+      },
+      "toTeam": {
+        "id": 667,
+        "name": "Aguilas Cibaenas",
+        "link": "/api/v1/teams/667"
+      },
+      "date": "2026-10-16",
+      "effectiveDate": "2026-10-16",
+      "resolutionDate": "2026-10-16",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Huascar Ynoa assigned to Aguilas Cibaenas."
     }
   ]
 }
