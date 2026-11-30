@@ -1,7 +1,7 @@
 {
   "player_id": 666142,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:de7daea8c1d438b1497b86870e1df62ba066b8d3a58a3ab6882751a149de1d8f",
+  "fetched_at": "2026-11-30T00:48:59Z",
+  "checksum": "sha256:2c5e43277398a596b81f019cf307c49f268c35161f30d61b67666b458d139f56",
   "transactions": [
     {
       "id": 270945,
@@ -88,7 +88,7 @@
       "description": "LHP Cole Ragans assigned to Spokane Indians from AZL Rangers."
     },
     {
-      "id": 332833,
+      "id": 470737,
       "person": {
         "id": 666142,
         "fullName": "Cole Ragans",
@@ -108,7 +108,7 @@
       "description": "LHP Cole Ragans assigned to Texas Rangers Futures."
     },
     {
-      "id": 470737,
+      "id": 332833,
       "person": {
         "id": 666142,
         "fullName": "Cole Ragans",
@@ -260,7 +260,7 @@
       "description": "LHP Cole Ragans assigned to Nashville Sounds."
     },
     {
-      "id": 468605,
+      "id": 466345,
       "person": {
         "id": 666142,
         "fullName": "Cole Ragans",
@@ -280,7 +280,7 @@
       "description": "LHP Cole Ragans assigned to Round Rock Express."
     },
     {
-      "id": 466345,
+      "id": 468605,
       "person": {
         "id": 666142,
         "fullName": "Cole Ragans",
@@ -989,7 +989,7 @@
       "description": "Kansas City Royals placed LHP Cole Ragans on the 15-day injured list retroactive to May 7, 2026. Left elbow impingement."
     },
     {
-      "id": 911234,
+      "id": 913322,
       "person": {
         "id": 666142,
         "fullName": "Cole Ragans",
@@ -1014,7 +1014,7 @@
       "description": "Kansas City Royals sent LHP Cole Ragans on a rehab assignment to Omaha Storm Chasers."
     },
     {
-      "id": 913322,
+      "id": 911234,
       "person": {
         "id": 666142,
         "fullName": "Cole Ragans",
@@ -1057,6 +1057,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Kansas City Royals placed LHP Cole Ragans on the 60-day injured list. Left elbow impingement."
+    },
+    {
+      "id": 951264,
+      "person": {
+        "id": 666142,
+        "fullName": "Cole Ragans",
+        "link": "/api/v1/people/666142",
+        "nameSlug": "cole-ragans-666142"
+      },
+      "toTeam": {
+        "id": 118,
+        "name": "Kansas City Royals",
+        "link": "/api/v1/teams/118"
+      },
+      "date": "2026-10-29",
+      "effectiveDate": "2026-10-29",
+      "resolutionDate": "2026-10-29",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Kansas City Royals activated LHP Cole Ragans from the 60-day injured list."
     }
   ]
 }
