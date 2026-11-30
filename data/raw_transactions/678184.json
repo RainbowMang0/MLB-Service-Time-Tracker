@@ -1,7 +1,7 @@
 {
   "player_id": 678184,
-  "fetched_at": "2026-11-21T18:47:39Z",
-  "checksum": "sha256:0ec1bdb2dd410039364f5bbc15c50ede21fc12ffe145757d8b98cdd638fafd86",
+  "fetched_at": "2026-11-30T01:05:18Z",
+  "checksum": "sha256:82f1187f5be43f781dc85973b7119b8f668180428dabfa901253942ea630b8ef",
   "transactions": [
     {
       "id": 332632,
@@ -553,6 +553,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Garrett Hawkins elected free agency."
+    },
+    {
+      "id": 950967,
+      "person": {
+        "id": 678184,
+        "fullName": "Garrett Hawkins",
+        "link": "/api/v1/people/678184",
+        "nameSlug": "garrett-hawkins-678184"
+      },
+      "toTeam": {
+        "id": 135,
+        "name": "San Diego Padres",
+        "link": "/api/v1/teams/135"
+      },
+      "date": "2026-11-21",
+      "effectiveDate": "2026-11-21",
+      "resolutionDate": "2026-11-21",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "San Diego Padres signed free agent RHP Garrett Hawkins to a minor league contract."
+    },
+    {
+      "id": 950968,
+      "person": {
+        "id": 678184,
+        "fullName": "Garrett Hawkins",
+        "link": "/api/v1/people/678184",
+        "nameSlug": "garrett-hawkins-678184"
+      },
+      "toTeam": {
+        "id": 4904,
+        "name": "El Paso Chihuahuas",
+        "link": "/api/v1/teams/4904"
+      },
+      "date": "2026-11-22",
+      "effectiveDate": "2026-11-22",
+      "resolutionDate": "2026-11-22",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Garrett Hawkins assigned to El Paso Chihuahuas."
     }
   ]
 }

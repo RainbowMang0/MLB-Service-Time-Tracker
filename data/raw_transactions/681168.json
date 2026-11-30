@@ -1,7 +1,7 @@
 {
   "player_id": 681168,
-  "fetched_at": "2026-11-26T21:01:30Z",
-  "checksum": "sha256:dbb151edb144d1c493ab52559cabd6ef019caa3dc33ea9086dc4a81ee6c69316",
+  "fetched_at": "2026-11-30T01:05:18Z",
+  "checksum": "sha256:50e8429c41bb3b7453268c2b4f2a78241bd287666deb82f48e424969a9524a23",
   "transactions": [
     {
       "id": 355300,
@@ -112,26 +112,6 @@
       "description": "RHP Luis Curvelo assigned to AZL Mariners from Everett AquaSox."
     },
     {
-      "id": 462955,
-      "person": {
-        "id": 681168,
-        "fullName": "Luis Curvelo",
-        "link": "/api/v1/people/681168",
-        "nameSlug": "luis-curvelo-681168"
-      },
-      "toTeam": {
-        "id": 403,
-        "name": "Everett AquaSox",
-        "link": "/api/v1/teams/403"
-      },
-      "date": "2019-08-19",
-      "effectiveDate": "2019-08-19",
-      "resolutionDate": "2019-08-19",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Luis Curvelo assigned to Everett AquaSox."
-    },
-    {
       "id": 424506,
       "person": {
         "id": 681168,
@@ -156,7 +136,27 @@
       "description": "RHP Luis Curvelo assigned to Everett AquaSox from AZL Mariners."
     },
     {
-      "id": 467564,
+      "id": 462955,
+      "person": {
+        "id": 681168,
+        "fullName": "Luis Curvelo",
+        "link": "/api/v1/people/681168",
+        "nameSlug": "luis-curvelo-681168"
+      },
+      "toTeam": {
+        "id": 403,
+        "name": "Everett AquaSox",
+        "link": "/api/v1/teams/403"
+      },
+      "date": "2019-08-19",
+      "effectiveDate": "2019-08-19",
+      "resolutionDate": "2019-08-19",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Luis Curvelo assigned to Everett AquaSox."
+    },
+    {
+      "id": 465347,
       "person": {
         "id": 681168,
         "fullName": "Luis Curvelo",
@@ -176,7 +176,7 @@
       "description": "RHP Luis Curvelo assigned to Mariners Organization."
     },
     {
-      "id": 465347,
+      "id": 467564,
       "person": {
         "id": 681168,
         "fullName": "Luis Curvelo",
@@ -408,26 +408,6 @@
       "description": "RHP Luis Curvelo roster status changed by Seattle Mariners."
     },
     {
-      "id": 752754,
-      "person": {
-        "id": 681168,
-        "fullName": "Luis Curvelo",
-        "link": "/api/v1/people/681168",
-        "nameSlug": "luis-curvelo-681168"
-      },
-      "toTeam": {
-        "id": 136,
-        "name": "Seattle Mariners",
-        "link": "/api/v1/teams/136"
-      },
-      "date": "2024-03-01",
-      "effectiveDate": "2024-03-01",
-      "resolutionDate": "2024-03-01",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Luis Curvelo assigned to Seattle Mariners."
-    },
-    {
       "id": 754435,
       "person": {
         "id": 681168,
@@ -446,6 +426,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "RHP Luis Curvelo roster status changed by Seattle Mariners."
+    },
+    {
+      "id": 752754,
+      "person": {
+        "id": 681168,
+        "fullName": "Luis Curvelo",
+        "link": "/api/v1/people/681168",
+        "nameSlug": "luis-curvelo-681168"
+      },
+      "toTeam": {
+        "id": 136,
+        "name": "Seattle Mariners",
+        "link": "/api/v1/teams/136"
+      },
+      "date": "2024-03-01",
+      "effectiveDate": "2024-03-01",
+      "resolutionDate": "2024-03-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Luis Curvelo assigned to Seattle Mariners."
     },
     {
       "id": 759980,
@@ -512,26 +512,6 @@
       "description": "RHP Luis Curvelo elected free agency."
     },
     {
-      "id": 806127,
-      "person": {
-        "id": 681168,
-        "fullName": "Luis Curvelo",
-        "link": "/api/v1/people/681168",
-        "nameSlug": "luis-curvelo-681168"
-      },
-      "toTeam": {
-        "id": 140,
-        "name": "Texas Rangers",
-        "link": "/api/v1/teams/140"
-      },
-      "date": "2024-11-13",
-      "effectiveDate": "2024-11-13",
-      "resolutionDate": "2024-11-13",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Texas Rangers signed free agent RHP Luis Curvelo."
-    },
-    {
       "id": 815469,
       "person": {
         "id": 681168,
@@ -550,6 +530,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Texas Rangers activated RHP Luis Curvelo."
+    },
+    {
+      "id": 806127,
+      "person": {
+        "id": 681168,
+        "fullName": "Luis Curvelo",
+        "link": "/api/v1/people/681168",
+        "nameSlug": "luis-curvelo-681168"
+      },
+      "toTeam": {
+        "id": 140,
+        "name": "Texas Rangers",
+        "link": "/api/v1/teams/140"
+      },
+      "date": "2024-11-13",
+      "effectiveDate": "2024-11-13",
+      "resolutionDate": "2024-11-13",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Texas Rangers signed free agent RHP Luis Curvelo."
     },
     {
       "id": 819935,
@@ -1075,6 +1075,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Round Rock Express activated RHP Luis Curvelo."
+    },
+    {
+      "id": 951207,
+      "person": {
+        "id": 681168,
+        "fullName": "Luis Curvelo",
+        "link": "/api/v1/people/681168",
+        "nameSlug": "luis-curvelo-681168"
+      },
+      "toTeam": {
+        "id": 695,
+        "name": "Leones del Caracas",
+        "link": "/api/v1/teams/695"
+      },
+      "date": "2026-10-13",
+      "effectiveDate": "2026-10-13",
+      "resolutionDate": "2026-10-13",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Leones del Caracas activated RHP Luis Curvelo."
     },
     {
       "id": 945723,

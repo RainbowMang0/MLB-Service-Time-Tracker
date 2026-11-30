@@ -1,7 +1,7 @@
 {
   "player_id": 679883,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:bb3b66982052998498b30f1f7c1e141ed184864896584424171bb04fee03e767",
+  "fetched_at": "2026-11-30T01:05:18Z",
+  "checksum": "sha256:594c9666271fe09637573311be4cb5907508fdfe9a6ba81f3a0a754bf9c97b83",
   "transactions": [
     {
       "id": 343629,
@@ -928,6 +928,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Kansas City Royals transferred RHP Luinder Avila from the 15-day injured list to the 60-day injured list. Right forearm tightness."
+    },
+    {
+      "id": 951265,
+      "person": {
+        "id": 679883,
+        "fullName": "Luinder Avila",
+        "link": "/api/v1/people/679883",
+        "nameSlug": "luinder-avila-679883"
+      },
+      "toTeam": {
+        "id": 118,
+        "name": "Kansas City Royals",
+        "link": "/api/v1/teams/118"
+      },
+      "date": "2026-10-29",
+      "effectiveDate": "2026-10-29",
+      "resolutionDate": "2026-10-29",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Kansas City Royals activated RHP Luinder Avila from the 60-day injured list."
     }
   ]
 }
