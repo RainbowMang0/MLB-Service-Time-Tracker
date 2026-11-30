@@ -1,28 +1,8 @@
 {
   "player_id": 695445,
-  "fetched_at": "2026-11-23T00:33:19Z",
-  "checksum": "sha256:4d3068c7cc9a469c4a7c8e8ea1079088ede4c1935c8a48347956b76b41d9318c",
+  "fetched_at": "2026-11-30T01:13:42Z",
+  "checksum": "sha256:b9f0170945fa48efb3fed6b624ba9889356f035771dacfe6ccd89098c59aa9fc",
   "transactions": [
-    {
-      "id": 504947,
-      "person": {
-        "id": 695445,
-        "fullName": "Chase Lee",
-        "link": "/api/v1/people/695445",
-        "nameSlug": "chase-lee-695445"
-      },
-      "toTeam": {
-        "id": 540,
-        "name": "Frisco RoughRiders",
-        "link": "/api/v1/teams/540"
-      },
-      "date": "2021-07-12",
-      "effectiveDate": "2021-07-12",
-      "resolutionDate": "2021-07-12",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Chase Lee assigned to Frisco RoughRiders."
-    },
     {
       "id": 504946,
       "person": {
@@ -42,6 +22,26 @@
       "typeCode": "SGN",
       "typeDesc": "Signed",
       "description": "Texas Rangers signed RHP Chase Lee."
+    },
+    {
+      "id": 504947,
+      "person": {
+        "id": 695445,
+        "fullName": "Chase Lee",
+        "link": "/api/v1/people/695445",
+        "nameSlug": "chase-lee-695445"
+      },
+      "toTeam": {
+        "id": 540,
+        "name": "Frisco RoughRiders",
+        "link": "/api/v1/teams/540"
+      },
+      "date": "2021-07-12",
+      "effectiveDate": "2021-07-12",
+      "resolutionDate": "2021-07-12",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Chase Lee assigned to Frisco RoughRiders."
     },
     {
       "id": 508530,
@@ -195,7 +195,7 @@
       "description": "Round Rock Express activated RHP Chase Lee from the 7-day injured list."
     },
     {
-      "id": 783390,
+      "id": 783126,
       "person": {
         "id": 695445,
         "fullName": "Chase Lee",
@@ -215,7 +215,7 @@
       "description": "Round Rock Express placed RHP Chase Lee on the 60-day injured list."
     },
     {
-      "id": 783126,
+      "id": 783390,
       "person": {
         "id": 695445,
         "fullName": "Chase Lee",
@@ -1057,7 +1057,7 @@
       "effectiveDate": "2026-11-20",
       "typeCode": "TR",
       "typeDesc": "Trade",
-      "description": "Toronto Blue Jays traded RHP Chase Lee to Colorado Rockies."
+      "description": "Toronto Blue Jays traded RHP Chase Lee to Colorado Rockies for cash."
     }
   ]
 }
