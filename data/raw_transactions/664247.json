@@ -1,7 +1,7 @@
 {
   "player_id": 664247,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:b03861cf305bef6a32cd931ec0177da902ed798a8d53f13a288116e4bdfd434c",
+  "fetched_at": "2026-11-30T00:48:59Z",
+  "checksum": "sha256:f41060736575c03614e7db7cf9c93c6912cd3e8add1af17e4af06ebe1e3b3270",
   "transactions": [
     {
       "id": 232756,
@@ -965,6 +965,26 @@
       "description": "Atlanta Braves designated RF Kyle Garlick for assignment."
     },
     {
+      "id": 469883,
+      "person": {
+        "id": 664247,
+        "fullName": "Kyle Garlick",
+        "link": "/api/v1/people/664247",
+        "nameSlug": "kyle-garlick-664247"
+      },
+      "toTeam": {
+        "id": 142,
+        "name": "Minnesota Twins",
+        "link": "/api/v1/teams/142"
+      },
+      "date": "2021-02-11",
+      "effectiveDate": "2021-02-11",
+      "resolutionDate": "2021-02-11",
+      "typeCode": "CLW",
+      "typeDesc": "Claimed Off Waivers",
+      "description": "Minnesota Twins claimed RF Kyle Garlick off waivers from ."
+    },
+    {
       "id": 462296,
       "person": {
         "id": 664247,
@@ -987,26 +1007,6 @@
       "typeCode": "CLW",
       "typeDesc": "Claimed Off Waivers",
       "description": "Minnesota Twins claimed RF Kyle Garlick off waivers from Atlanta Braves."
-    },
-    {
-      "id": 469883,
-      "person": {
-        "id": 664247,
-        "fullName": "Kyle Garlick",
-        "link": "/api/v1/people/664247",
-        "nameSlug": "kyle-garlick-664247"
-      },
-      "toTeam": {
-        "id": 142,
-        "name": "Minnesota Twins",
-        "link": "/api/v1/teams/142"
-      },
-      "date": "2021-02-11",
-      "effectiveDate": "2021-02-11",
-      "resolutionDate": "2021-02-11",
-      "typeCode": "CLW",
-      "typeDesc": "Claimed Off Waivers",
-      "description": "Minnesota Twins claimed RF Kyle Garlick off waivers from ."
     },
     {
       "id": 477270,
@@ -1196,26 +1196,6 @@
       "description": "Minnesota Twins sent RF Kyle Garlick outright to St. Paul Saints."
     },
     {
-      "id": 612028,
-      "person": {
-        "id": 664247,
-        "fullName": "Kyle Garlick",
-        "link": "/api/v1/people/664247",
-        "nameSlug": "kyle-garlick-664247"
-      },
-      "toTeam": {
-        "id": 142,
-        "name": "Minnesota Twins",
-        "link": "/api/v1/teams/142"
-      },
-      "date": "2022-03-13",
-      "effectiveDate": "2022-03-13",
-      "resolutionDate": "2022-03-13",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "RF Kyle Garlick roster status changed by Minnesota Twins."
-    },
-    {
       "id": 605914,
       "person": {
         "id": 664247,
@@ -1234,6 +1214,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "Minnesota Twins invited non-roster RF Kyle Garlick to spring training."
+    },
+    {
+      "id": 612028,
+      "person": {
+        "id": 664247,
+        "fullName": "Kyle Garlick",
+        "link": "/api/v1/people/664247",
+        "nameSlug": "kyle-garlick-664247"
+      },
+      "toTeam": {
+        "id": 142,
+        "name": "Minnesota Twins",
+        "link": "/api/v1/teams/142"
+      },
+      "date": "2022-03-13",
+      "effectiveDate": "2022-03-13",
+      "resolutionDate": "2022-03-13",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "RF Kyle Garlick roster status changed by Minnesota Twins."
     },
     {
       "id": 615055,
@@ -1930,26 +1930,6 @@
       "description": "RF Kyle Garlick elected free agency."
     },
     {
-      "id": 743174,
-      "person": {
-        "id": 664247,
-        "fullName": "Kyle Garlick",
-        "link": "/api/v1/people/664247",
-        "nameSlug": "kyle-garlick-664247"
-      },
-      "toTeam": {
-        "id": 2310,
-        "name": "Reno Aces",
-        "link": "/api/v1/teams/2310"
-      },
-      "date": "2024-02-23",
-      "effectiveDate": "2024-02-23",
-      "resolutionDate": "2024-02-23",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RF Kyle Garlick assigned to Reno Aces."
-    },
-    {
       "id": 743173,
       "person": {
         "id": 664247,
@@ -1968,6 +1948,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Arizona Diamondbacks signed free agent RF Kyle Garlick to a minor league contract and invited him to spring training."
+    },
+    {
+      "id": 743174,
+      "person": {
+        "id": 664247,
+        "fullName": "Kyle Garlick",
+        "link": "/api/v1/people/664247",
+        "nameSlug": "kyle-garlick-664247"
+      },
+      "toTeam": {
+        "id": 2310,
+        "name": "Reno Aces",
+        "link": "/api/v1/teams/2310"
+      },
+      "date": "2024-02-23",
+      "effectiveDate": "2024-02-23",
+      "resolutionDate": "2024-02-23",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RF Kyle Garlick assigned to Reno Aces."
     },
     {
       "id": 805014,
@@ -2091,6 +2091,26 @@
     },
     {
       "id": 946922,
+      "person": {
+        "id": 664247,
+        "fullName": "Kyle Garlick",
+        "link": "/api/v1/people/664247",
+        "nameSlug": "kyle-garlick-664247"
+      },
+      "toTeam": {
+        "id": 680,
+        "name": "Yaquis de Obregon",
+        "link": "/api/v1/teams/680"
+      },
+      "date": "2026-10-23",
+      "effectiveDate": "2026-10-23",
+      "resolutionDate": "2026-10-23",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Yaquis de Obregon placed LF Kyle Garlick on the reserve list."
+    },
+    {
+      "id": 951313,
       "person": {
         "id": 664247,
         "fullName": "Kyle Garlick",

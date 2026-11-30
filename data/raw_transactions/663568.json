@@ -1,7 +1,7 @@
 {
   "player_id": 663568,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:65562a84f7211ca290bde880ca8d238dd22e9b94ff7a52fd5c99543903291182",
+  "fetched_at": "2026-11-30T00:48:59Z",
+  "checksum": "sha256:3c052f9acf0a3bbf2ecb10d537ac162f6183d1fdfbeb6647faac318091de7ee6",
   "transactions": [
     {
       "id": 378536,
@@ -204,7 +204,7 @@
       "description": "Great Lakes Loons placed RHP Stephen Kolek on the temporarily inactive list."
     },
     {
-      "id": 408155,
+      "id": 464219,
       "person": {
         "id": 663568,
         "fullName": "Stephen Kolek",
@@ -224,7 +224,7 @@
       "description": "Great Lakes Loons activated RHP Stephen Kolek from the temporarily inactive list."
     },
     {
-      "id": 464219,
+      "id": 408155,
       "person": {
         "id": 663568,
         "fullName": "Stephen Kolek",
@@ -1212,6 +1212,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Kansas City Royals transferred RHP Stephen Kolek from the 15-day injured list to the 60-day injured list. Right flexor strain."
+    },
+    {
+      "id": 951266,
+      "person": {
+        "id": 663568,
+        "fullName": "Stephen Kolek",
+        "link": "/api/v1/people/663568",
+        "nameSlug": "stephen-kolek-663568"
+      },
+      "toTeam": {
+        "id": 118,
+        "name": "Kansas City Royals",
+        "link": "/api/v1/teams/118"
+      },
+      "date": "2026-10-29",
+      "effectiveDate": "2026-10-29",
+      "resolutionDate": "2026-10-29",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Kansas City Royals activated RHP Stephen Kolek from the 60-day injured list."
     }
   ]
 }
