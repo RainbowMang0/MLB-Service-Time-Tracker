@@ -1,7 +1,7 @@
 {
   "player_id": 641401,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:74e381da2638d795b2d8f8e427a73133cccfeaf5d97e89f84cc9803bb156daeb",
+  "fetched_at": "2026-11-30T00:32:41Z",
+  "checksum": "sha256:fe0fadb18a06b80d374a9662e01b845397efe60fdfa87fcb80417db2727f5121",
   "transactions": [
     {
       "id": 317811,
@@ -532,6 +532,30 @@
       "description": "Philadelphia Phillies optioned RHP Connor Brogdon to Phillies Alternate Training Site."
     },
     {
+      "id": 451350,
+      "person": {
+        "id": 641401,
+        "fullName": "Connor Brogdon",
+        "link": "/api/v1/people/641401",
+        "nameSlug": "connor-brogdon-641401"
+      },
+      "fromTeam": {
+        "id": 143,
+        "name": "Philadelphia Phillies",
+        "link": "/api/v1/teams/143"
+      },
+      "toTeam": {
+        "id": 3286,
+        "name": "Phillies Alternate Training Site",
+        "link": "/api/v1/teams/3286"
+      },
+      "date": "2020-09-13",
+      "effectiveDate": "2020-09-14",
+      "typeCode": "OPT",
+      "typeDesc": "Optioned",
+      "description": "Philadelphia Phillies optioned RHP Connor Brogdon to Phillies Alternate Training Site."
+    },
+    {
       "id": 451326,
       "person": {
         "id": 641401,
@@ -556,28 +580,24 @@
       "description": "Philadelphia Phillies recalled RHP Connor Brogdon from Phillies Alternate Training Site."
     },
     {
-      "id": 451350,
+      "id": 478464,
       "person": {
         "id": 641401,
         "fullName": "Connor Brogdon",
         "link": "/api/v1/people/641401",
         "nameSlug": "connor-brogdon-641401"
       },
-      "fromTeam": {
+      "toTeam": {
         "id": 143,
         "name": "Philadelphia Phillies",
         "link": "/api/v1/teams/143"
       },
-      "toTeam": {
-        "id": 3286,
-        "name": "Phillies Alternate Training Site",
-        "link": "/api/v1/teams/3286"
-      },
-      "date": "2020-09-13",
-      "effectiveDate": "2020-09-14",
-      "typeCode": "OPT",
-      "typeDesc": "Optioned",
-      "description": "Philadelphia Phillies optioned RHP Connor Brogdon to Phillies Alternate Training Site."
+      "date": "2020-09-16",
+      "effectiveDate": "2020-09-16",
+      "resolutionDate": "2020-09-16",
+      "typeCode": "CU",
+      "typeDesc": "Recalled",
+      "description": "Philadelphia Phillies recalled RHP Connor Brogdon."
     },
     {
       "id": 451534,
@@ -604,46 +624,6 @@
       "description": "Philadelphia Phillies recalled RHP Connor Brogdon from Phillies Alternate Training Site."
     },
     {
-      "id": 470924,
-      "person": {
-        "id": 641401,
-        "fullName": "Connor Brogdon",
-        "link": "/api/v1/people/641401",
-        "nameSlug": "connor-brogdon-641401"
-      },
-      "toTeam": {
-        "id": 3286,
-        "name": "Phillies Alternate Training Site",
-        "link": "/api/v1/teams/3286"
-      },
-      "date": "2020-09-16",
-      "effectiveDate": "2020-09-16",
-      "resolutionDate": "2020-09-16",
-      "typeCode": "OPT",
-      "typeDesc": "Optioned",
-      "description": "optioned RHP Connor Brogdon to Phillies Alternate Training Site."
-    },
-    {
-      "id": 478464,
-      "person": {
-        "id": 641401,
-        "fullName": "Connor Brogdon",
-        "link": "/api/v1/people/641401",
-        "nameSlug": "connor-brogdon-641401"
-      },
-      "toTeam": {
-        "id": 143,
-        "name": "Philadelphia Phillies",
-        "link": "/api/v1/teams/143"
-      },
-      "date": "2020-09-16",
-      "effectiveDate": "2020-09-16",
-      "resolutionDate": "2020-09-16",
-      "typeCode": "CU",
-      "typeDesc": "Recalled",
-      "description": "Philadelphia Phillies recalled RHP Connor Brogdon."
-    },
-    {
       "id": 477213,
       "person": {
         "id": 641401,
@@ -662,6 +642,26 @@
       "typeCode": "CU",
       "typeDesc": "Recalled",
       "description": "Philadelphia Phillies recalled P Connor Brogdon."
+    },
+    {
+      "id": 470924,
+      "person": {
+        "id": 641401,
+        "fullName": "Connor Brogdon",
+        "link": "/api/v1/people/641401",
+        "nameSlug": "connor-brogdon-641401"
+      },
+      "toTeam": {
+        "id": 3286,
+        "name": "Phillies Alternate Training Site",
+        "link": "/api/v1/teams/3286"
+      },
+      "date": "2020-09-16",
+      "effectiveDate": "2020-09-16",
+      "resolutionDate": "2020-09-16",
+      "typeCode": "OPT",
+      "typeDesc": "Optioned",
+      "description": "optioned RHP Connor Brogdon to Phillies Alternate Training Site."
     },
     {
       "id": 503494,
@@ -1192,7 +1192,7 @@
       "description": "Los Angeles Dodgers placed RHP Connor Brogdon on the 15-day injured list retroactive to April 10, 2024. Right plantar fasciitis."
     },
     {
-      "id": 771101,
+      "id": 768352,
       "person": {
         "id": 641401,
         "fullName": "Connor Brogdon",
@@ -1217,7 +1217,7 @@
       "description": "Los Angeles Dodgers sent RHP Connor Brogdon on a rehab assignment to Oklahoma City Baseball Club."
     },
     {
-      "id": 768352,
+      "id": 771101,
       "person": {
         "id": 641401,
         "fullName": "Connor Brogdon",
@@ -1376,6 +1376,26 @@
       "description": "RHP Connor Brogdon elected free agency."
     },
     {
+      "id": 809689,
+      "person": {
+        "id": 641401,
+        "fullName": "Connor Brogdon",
+        "link": "/api/v1/people/641401",
+        "nameSlug": "connor-brogdon-641401"
+      },
+      "toTeam": {
+        "id": 108,
+        "name": "Los Angeles Angels",
+        "link": "/api/v1/teams/108"
+      },
+      "date": "2024-12-23",
+      "effectiveDate": "2024-12-23",
+      "resolutionDate": "2024-12-23",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Los Angeles Angels signed free agent RHP Connor Brogdon to a minor league contract."
+    },
+    {
       "id": 809690,
       "person": {
         "id": 641401,
@@ -1414,26 +1434,6 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "RHP Connor Brogdon roster status changed by Los Angeles Angels."
-    },
-    {
-      "id": 809689,
-      "person": {
-        "id": 641401,
-        "fullName": "Connor Brogdon",
-        "link": "/api/v1/people/641401",
-        "nameSlug": "connor-brogdon-641401"
-      },
-      "toTeam": {
-        "id": 108,
-        "name": "Los Angeles Angels",
-        "link": "/api/v1/teams/108"
-      },
-      "date": "2024-12-23",
-      "effectiveDate": "2024-12-23",
-      "resolutionDate": "2024-12-23",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Los Angeles Angels signed free agent RHP Connor Brogdon to a minor league contract."
     },
     {
       "id": 835448,
@@ -1524,26 +1524,6 @@
       "description": "RHP Connor Brogdon elected free agency."
     },
     {
-      "id": 866811,
-      "person": {
-        "id": 641401,
-        "fullName": "Connor Brogdon",
-        "link": "/api/v1/people/641401",
-        "nameSlug": "connor-brogdon-641401"
-      },
-      "toTeam": {
-        "id": 561,
-        "name": "Salt Lake Bees",
-        "link": "/api/v1/teams/561"
-      },
-      "date": "2025-08-28",
-      "effectiveDate": "2025-08-28",
-      "resolutionDate": "2025-08-28",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Connor Brogdon assigned to Salt Lake Bees."
-    },
-    {
       "id": 866810,
       "person": {
         "id": 641401,
@@ -1562,6 +1542,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Los Angeles Angels signed free agent RHP Connor Brogdon to a minor league contract."
+    },
+    {
+      "id": 866811,
+      "person": {
+        "id": 641401,
+        "fullName": "Connor Brogdon",
+        "link": "/api/v1/people/641401",
+        "nameSlug": "connor-brogdon-641401"
+      },
+      "toTeam": {
+        "id": 561,
+        "name": "Salt Lake Bees",
+        "link": "/api/v1/teams/561"
+      },
+      "date": "2025-08-28",
+      "effectiveDate": "2025-08-28",
+      "resolutionDate": "2025-08-28",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Connor Brogdon assigned to Salt Lake Bees."
     },
     {
       "id": 869047,
@@ -1632,26 +1632,6 @@
       "description": "Los Angeles Angels sent RHP Connor Brogdon outright to Salt Lake Bees."
     },
     {
-      "id": 878121,
-      "person": {
-        "id": 641401,
-        "fullName": "Connor Brogdon",
-        "link": "/api/v1/people/641401",
-        "nameSlug": "connor-brogdon-641401"
-      },
-      "toTeam": {
-        "id": 114,
-        "name": "Cleveland Guardians",
-        "link": "/api/v1/teams/114"
-      },
-      "date": "2025-12-03",
-      "effectiveDate": "2025-12-03",
-      "resolutionDate": "2025-12-03",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Cleveland Guardians signed free agent RHP Connor Brogdon."
-    },
-    {
       "id": 883343,
       "person": {
         "id": 641401,
@@ -1670,6 +1650,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Cleveland Guardians activated RHP Connor Brogdon."
+    },
+    {
+      "id": 878121,
+      "person": {
+        "id": 641401,
+        "fullName": "Connor Brogdon",
+        "link": "/api/v1/people/641401",
+        "nameSlug": "connor-brogdon-641401"
+      },
+      "toTeam": {
+        "id": 114,
+        "name": "Cleveland Guardians",
+        "link": "/api/v1/teams/114"
+      },
+      "date": "2025-12-03",
+      "effectiveDate": "2025-12-03",
+      "resolutionDate": "2025-12-03",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Cleveland Guardians signed free agent RHP Connor Brogdon."
     },
     {
       "id": 899499,
@@ -1930,6 +1930,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Connor Brogdon elected free agency."
+    },
+    {
+      "id": 951358,
+      "person": {
+        "id": 641401,
+        "fullName": "Connor Brogdon",
+        "link": "/api/v1/people/641401",
+        "nameSlug": "connor-brogdon-641401"
+      },
+      "toTeam": {
+        "id": 512,
+        "name": "Toledo Mud Hens",
+        "link": "/api/v1/teams/512"
+      },
+      "date": "2026-11-24",
+      "effectiveDate": "2026-11-24",
+      "resolutionDate": "2026-11-24",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Connor Brogdon assigned to Toledo Mud Hens."
+    },
+    {
+      "id": 951357,
+      "person": {
+        "id": 641401,
+        "fullName": "Connor Brogdon",
+        "link": "/api/v1/people/641401",
+        "nameSlug": "connor-brogdon-641401"
+      },
+      "toTeam": {
+        "id": 116,
+        "name": "Detroit Tigers",
+        "link": "/api/v1/teams/116"
+      },
+      "date": "2026-11-24",
+      "effectiveDate": "2026-11-24",
+      "resolutionDate": "2026-11-24",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Detroit Tigers signed free agent RHP Connor Brogdon to a minor league contract."
     }
   ]
 }
