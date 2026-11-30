@@ -25,7 +25,14 @@
 .lockout-entry-headline { color: var(--text-primary); }
 .lockout-entry-summary { color: var(--text-secondary); font-size: 0.9rem; line-height: 1.55; }
 .lockout-entry-source { font-size: 0.82rem; color: var(--text-muted); }
-.lockout-entry-source a { color: var(--accent); text-decoration: none; }
+.lockout-entry-source a {
+  color: var(--accent);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  box-sizing: border-box;
+  min-height: 44px;
+}
 .lockout-entry-source a:hover { text-decoration: underline; }
 
 /* ===========================================================================
@@ -48,6 +55,8 @@
 .lockout-tabs a {
   display: inline-flex;
   align-items: center;
+  box-sizing: border-box;
+  min-height: 44px;
   padding: 8px 15px;
   border: 1px solid var(--glass-border);
   border-radius: 999px;
@@ -88,6 +97,8 @@
 .lockout-filter-btn {
   display: inline-flex;
   align-items: center;
+  box-sizing: border-box;
+  min-height: 44px;
   padding: 7px 14px;
   border: 1px solid var(--glass-border);
   border-radius: 999px;
@@ -182,6 +193,8 @@
 .cap-details > summary {
   display: inline-flex;
   align-items: center;
+  box-sizing: border-box;
+  min-height: 44px;
   gap: 6px;
   cursor: pointer;
   font-family: var(--mono);
@@ -230,7 +243,12 @@
   font-family: var(--mono);
   font-size: 0.82rem;
 }
-.cap-links a { color: var(--accent); }
+.cap-links a {
+  color: var(--accent);
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
 
 .cap-sources {
   margin: 10px 0 0;
@@ -241,6 +259,56 @@
 }
 .cap-sources li { margin-bottom: 6px; }
 .cap-source-date { color: var(--text-muted); }
+
+/* Service-time Q&A. The heading is the search target; the answers stay
+   at body size so a phone can read them without zooming. Tool links are
+   real tap targets, not inline words. */
+#service-time { scroll-margin-top: 4.5rem; }
+
+.lockout-qa-intro {
+  margin: 8px 0 0;
+  color: var(--text-secondary);
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+.tax-main h3 {
+  margin: 1.15rem 0 0.35rem;
+  font-size: 1.05rem;
+  line-height: 1.35;
+}
+
+.tax-main h3 + p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+.lockout-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.lockout-tools a {
+  display: inline-flex;
+  align-items: center;
+  box-sizing: border-box;
+  min-height: 44px;
+  padding: 0 14px;
+  border: 1px solid var(--glass-border);
+  border-radius: 999px;
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+  background: var(--glass-surface);
+  max-width: 100%;
+}
+
+.lockout-tools a:hover,
+.lockout-tools a:focus-visible { text-decoration: underline; }
 
 @media (max-width: 520px) {
   .cap-scale-value { font-size: 26px; }

@@ -334,9 +334,9 @@ html, body {
   display: flex;
   flex-wrap: wrap;
   gap: 6px 12px;
-  align-items: baseline;
+  align-items: center;
 }
-.lockout-banner a { color: var(--accent); text-decoration: none; font-weight: 600; }
+.lockout-banner a { color: var(--accent); text-decoration: none; font-weight: 600; display: inline-flex; align-items: center; box-sizing: border-box; min-height: 44px; min-width: 44px; max-width: 100%; white-space: normal; }
 .lockout-banner a:hover, .lockout-banner a:focus-visible { text-decoration: underline; }
 .lockout-banner-note { color: var(--text-muted); }
 

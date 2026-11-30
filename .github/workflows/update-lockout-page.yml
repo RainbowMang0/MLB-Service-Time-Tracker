@@ -14,8 +14,9 @@ name: Rebuild CBA & Lockout Page
 # Safe by construction, not just by review: build_lockout_page.py validates
 # the file before writing anything (bad JSON, a missing field, a non-https
 # source) and exits nonzero on a problem, so a bad edit here fails loud and
-# commits nothing -- it cannot take down any other page, because it never
-# touches any other file.
+# commits nothing. It writes only the lockout pages and
+# docs/lockout-status.json (the dates the homepage banner reads). It does
+# not touch any other page.
 #
 # It DOES share the daily job's concurrency group, though. Both this
 # workflow and update-service-time.yml write docs/lockout.html, and GitHub
@@ -63,4 +64,4 @@ jobs:
 
       - name: Commit and push
         run: |
-          scripts/commit_data.sh "chore: rebuild CBA & lockout tracker pages" docs/lockout.html docs/lockout-salary-cap.html
+          scripts/commit_data.sh "chore: rebuild CBA & lockout tracker pages" docs/lockout.html docs/lockout-salary-cap.html docs/lockout-status.json

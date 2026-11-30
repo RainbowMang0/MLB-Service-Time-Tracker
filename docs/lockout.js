@@ -9,6 +9,11 @@
  * calendar via Intl.DateTimeFormat with an explicit timeZone, never the
  * visitor's own local date -- a visitor in Tokyo or Los Angeles must see
  * the same status a visitor in New York does.
+ *
+ * After 11:59 p.m. ET on cba_expires the line stays factual: "Day N since
+ * the CBA expired", and day 1 is the next ET date. "Day N of the lockout"
+ * is used only once lockout_start has arrived. Zero and negative counts
+ * are never shown.
  */
 (function (global) {
   "use strict";
@@ -68,12 +73,25 @@
         }
       }
     } else if (nowInstant < expiresInstant) {
-      kind = today === data.cba_expires ? "expiring_today" : "countdown";
-      if (kind === "countdown") {
+      if (today === data.cba_expires) {
+        kind = "expiring_today";
+      } else {
         day = daysBetween(today, data.cba_expires);
+        // 0 or a negative would read "0 days until". That clock is the
+        // expiry-day state instead.
+        if (typeof day !== "number" || day < 1) {
+          kind = "expiring_today";
+          day = null;
+        } else {
+          kind = "countdown";
+        }
       }
     } else {
       kind = "expired_no_lockout";
+      // Day 1 is the first ET date after cba_expires. The 11:59 p.m.
+      // minute is still that date, so the count stays unset.
+      var since = daysBetween(data.cba_expires, today);
+      day = since >= 1 ? since : null;
     }
 
     var daysAtStake = null;
@@ -84,16 +102,24 @@
     return { kind: kind, day: day, daysAtStake: daysAtStake };
   }
 
+  // A day count safe to print. Zero and negative numbers never ship.
+  function shownDay(day) {
+    return typeof day === "number" && day >= 1 ? day : null;
+  }
+
   function tileValue(status) {
+    var day = shownDay(status.day);
     switch (status.kind) {
       case "countdown":
-        return status.day + (status.day === 1 ? " day" : " days");
+        return day === null ? "Expires tonight" : day + (day === 1 ? " day" : " days");
       case "expiring_today":
         return "Expires tonight";
       case "lockout":
-        return "Day " + status.day;
+        return day === null ? "Lockout" : "Day " + day;
       case "lockout_ended":
         return "Lockout ended";
+      case "expired_no_lockout":
+        return day === null ? "Expired" : "Day " + day;
       default:
         return "Expired";
     }
@@ -104,28 +130,29 @@
   // its own month-name table that could drift from the Python one.
   function sentence(status, labels) {
     var text;
+    var day = shownDay(status.day);
+    var when = labels && labels.cbaExpiresLabel ? labels.cbaExpiresLabel : "";
     switch (status.kind) {
       case "countdown":
-        text =
-          status.day +
-          (status.day === 1 ? " day" : " days") +
-          " until the CBA expires (" + labels.cbaExpiresLabel + ")";
+        text = day === null
+          ? "The CBA expires tonight at 11:59 p.m. ET"
+          : day + (day === 1 ? " day" : " days") + " until the CBA expires (" + when + ")";
         break;
       case "expiring_today":
         text = "The CBA expires tonight at 11:59 p.m. ET";
         break;
       case "lockout":
-        text = "Day " + status.day + " of the lockout";
+        text = day === null ? "Lockout" : "Day " + day + " of the lockout";
         break;
       case "lockout_ended":
-        text =
-          "Lockout ended " + labels.lockoutEndLabel +
-          " after " + status.day + (status.day === 1 ? " day" : " days");
+        text = day === null
+          ? "Lockout ended " + (labels && labels.lockoutEndLabel ? labels.lockoutEndLabel : "")
+          : "Lockout ended " + labels.lockoutEndLabel +
+            " after " + day + (day === 1 ? " day" : " days");
         break;
       default:
-        text =
-          "The CBA expired at 11:59 p.m. ET on " + labels.cbaExpiresLabel +
-          ". This page will update when a lockout or new agreement is confirmed.";
+        text = "The CBA expired on " + when + ".";
+        if (day !== null) text += " Day " + day + " since the CBA expired.";
     }
     if (status.daysAtStake !== null) {
       text +=

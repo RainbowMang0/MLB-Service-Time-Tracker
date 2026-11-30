@@ -458,8 +458,8 @@ def test_dec_2_12_01_am_et_is_expired():
     check("Dec 2 00:01 ET is 'expired_no_lockout'", status["kind"] == "expired_no_lockout")
     sentence = blp.render_sentence(status)
     check(
-        "the sentence names the exact expiry moment",
-        sentence.startswith("The CBA expired at 11:59 p.m. ET on Dec. 1, 2026."),
+        "the sentence names the expiry and starts the day count",
+        sentence == "The CBA expired on Dec. 1, 2026. Day 1 since the CBA expired.",
     )
     check("the sentence never says 'in this file'", "in this file" not in sentence)
     check("the sentence never implies a deal was reached", "resolved" not in sentence.lower())
@@ -595,7 +595,7 @@ def test_the_json_ld_parses_and_has_article_and_faqpage():
     )
 
     faq_answers = {q["name"]: q["acceptedAnswer"]["text"] for q in faq_node["mainEntity"]}
-    lockout_q = next(q for q in faq_answers if "accrue during an MLB lockout" in q)
+    lockout_q = next(q for q in faq_answers if "offseason lockout" in q)
     check(
         "FAQ 1 does not give a flat 'No'",
         not faq_answers[lockout_q].strip().startswith("No."),
