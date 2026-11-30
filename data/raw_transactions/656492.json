@@ -1,7 +1,7 @@
 {
   "player_id": 656492,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:82f026c33a474097b5f310a56ee1fc4f3181fa8b293409890450a18ecdd707f3",
+  "fetched_at": "2026-11-29T20:01:05Z",
+  "checksum": "sha256:86895999ffacda7b278ddaf6751b437ea0955d3524b3634959f426195fd1a2f9",
   "transactions": [
     {
       "id": 192829,
@@ -1249,6 +1249,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "LHP Foster Griffin elected free agency."
+    },
+    {
+      "id": 951388,
+      "person": {
+        "id": 656492,
+        "fullName": "Foster Griffin",
+        "link": "/api/v1/people/656492",
+        "nameSlug": "foster-griffin-656492"
+      },
+      "toTeam": {
+        "id": 114,
+        "name": "Cleveland Guardians",
+        "link": "/api/v1/teams/114"
+      },
+      "date": "2026-11-28",
+      "effectiveDate": "2026-11-28",
+      "resolutionDate": "2026-11-28",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Cleveland Guardians signed free agent LHP Foster Griffin."
     }
   ]
 }

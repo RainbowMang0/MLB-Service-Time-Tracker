@@ -1,7 +1,7 @@
 {
   "player_id": 543238,
-  "fetched_at": "2026-11-21T18:47:39Z",
-  "checksum": "sha256:8b2a009a1fd4322750ee495b57903b8e6bd336649766d17a603e7d56040f81dd",
+  "fetched_at": "2026-11-29T20:01:05Z",
+  "checksum": "sha256:6ee438dd212d0f596eaab7f565d3619767452f91d15049cd5d20f73cab2564da",
   "transactions": [
     {
       "id": 370548,
@@ -2965,6 +2965,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "LHP Anthony Gose elected free agency."
+    },
+    {
+      "id": 951344,
+      "person": {
+        "id": 543238,
+        "fullName": "Anthony Gose",
+        "link": "/api/v1/people/543238",
+        "nameSlug": "anthony-gose-543238"
+      },
+      "toTeam": {
+        "id": 678,
+        "name": "Tomateros de Culiacan",
+        "link": "/api/v1/teams/678"
+      },
+      "date": "2026-11-28",
+      "effectiveDate": "2026-11-28",
+      "resolutionDate": "2026-11-28",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Tomateros de Culiacan placed LHP Anthony Gose on the reserve list."
     }
   ]
 }

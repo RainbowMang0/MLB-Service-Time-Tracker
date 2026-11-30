@@ -1,7 +1,7 @@
 {
   "player_id": 506433,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:8218d2b232ecc166be5b7012a8694419f24643143d913037c00f142e8734daf1",
+  "fetched_at": "2026-11-30T00:01:03Z",
+  "checksum": "sha256:9f97675a44cb27892d2c0394a2ffa607dc7b52a8ca4bedd2ea9da4a82b137945",
   "transactions": [
     {
       "id": 108593,
@@ -761,6 +761,26 @@
       "description": "San Diego Padres placed RHP Yu Darvish on the 10-day injured list. Lower back tightness."
     },
     {
+      "id": 517488,
+      "person": {
+        "id": 506433,
+        "fullName": "Yu Darvish",
+        "link": "/api/v1/people/506433",
+        "nameSlug": "yu-darvish-506433"
+      },
+      "toTeam": {
+        "id": 135,
+        "name": "San Diego Padres",
+        "link": "/api/v1/teams/135"
+      },
+      "date": "2021-08-26",
+      "effectiveDate": "2021-08-26",
+      "resolutionDate": "2021-08-26",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "San Diego Padres activated RHP Yu Darvish from the 10-day injured list."
+    },
+    {
       "id": 514388,
       "person": {
         "id": 506433,
@@ -782,26 +802,6 @@
     },
     {
       "id": 517786,
-      "person": {
-        "id": 506433,
-        "fullName": "Yu Darvish",
-        "link": "/api/v1/people/506433",
-        "nameSlug": "yu-darvish-506433"
-      },
-      "toTeam": {
-        "id": 135,
-        "name": "San Diego Padres",
-        "link": "/api/v1/teams/135"
-      },
-      "date": "2021-08-26",
-      "effectiveDate": "2021-08-26",
-      "resolutionDate": "2021-08-26",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "San Diego Padres activated RHP Yu Darvish from the 10-day injured list."
-    },
-    {
-      "id": 517488,
       "person": {
         "id": 506433,
         "fullName": "Yu Darvish",
@@ -881,26 +881,6 @@
       "description": "San Diego Padres placed RHP Yu Darvish on the paternity list."
     },
     {
-      "id": 649088,
-      "person": {
-        "id": 506433,
-        "fullName": "Yu Darvish",
-        "link": "/api/v1/people/506433",
-        "nameSlug": "yu-darvish-506433"
-      },
-      "toTeam": {
-        "id": 135,
-        "name": "San Diego Padres",
-        "link": "/api/v1/teams/135"
-      },
-      "date": "2022-08-26",
-      "effectiveDate": "2022-08-26",
-      "resolutionDate": "2022-08-26",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "San Diego Padres activated RHP Yu Darvish from the paternity list."
-    },
-    {
       "id": 722324,
       "person": {
         "id": 506433,
@@ -919,6 +899,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "San Diego Padres placed RHP Yu Darvish on the 15-day injured list. Right elbow inflammation."
+    },
+    {
+      "id": 649088,
+      "person": {
+        "id": 506433,
+        "fullName": "Yu Darvish",
+        "link": "/api/v1/people/506433",
+        "nameSlug": "yu-darvish-506433"
+      },
+      "toTeam": {
+        "id": 135,
+        "name": "San Diego Padres",
+        "link": "/api/v1/teams/135"
+      },
+      "date": "2022-08-26",
+      "effectiveDate": "2022-08-26",
+      "resolutionDate": "2022-08-26",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "San Diego Padres activated RHP Yu Darvish from the paternity list."
     },
     {
       "id": 669151,
@@ -1239,6 +1239,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "San Diego Padres placed RHP Yu Darvish on the restricted list."
+    },
+    {
+      "id": 951261,
+      "person": {
+        "id": 506433,
+        "fullName": "Yu Darvish",
+        "link": "/api/v1/people/506433",
+        "nameSlug": "yu-darvish-506433"
+      },
+      "toTeam": {
+        "id": 135,
+        "name": "San Diego Padres",
+        "link": "/api/v1/teams/135"
+      },
+      "date": "2026-10-29",
+      "effectiveDate": "2026-10-29",
+      "resolutionDate": "2026-10-29",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "San Diego Padres activated RHP Yu Darvish from the restricted list."
     }
   ]
 }
