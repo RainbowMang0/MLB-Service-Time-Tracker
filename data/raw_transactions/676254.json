@@ -1,7 +1,7 @@
 {
   "player_id": 676254,
-  "fetched_at": "2026-11-16T21:43:16Z",
-  "checksum": "sha256:5cf0622dd62397f01aa427e39ea8fa1fc6cc7194cc25bd2f098c228eba555eac",
+  "fetched_at": "2026-11-30T00:56:54Z",
+  "checksum": "sha256:e50a1accb869b07bb4d8f5d55d580a77fbe96b2d02cfda2f591d29f9aa6523e0",
   "transactions": [
     {
       "id": 361240,
@@ -90,6 +90,26 @@
       "description": "RHP Ryan Walker assigned to Salem-Keizer Volcanoes from San Jose Giants."
     },
     {
+      "id": 463366,
+      "person": {
+        "id": 676254,
+        "fullName": "Ryan Walker",
+        "link": "/api/v1/people/676254",
+        "nameSlug": "ryan-walker-676254"
+      },
+      "toTeam": {
+        "id": 478,
+        "name": "Augusta GreenJackets",
+        "link": "/api/v1/teams/478"
+      },
+      "date": "2019-03-29",
+      "effectiveDate": "2019-03-29",
+      "resolutionDate": "2019-03-29",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Ryan Walker assigned to Augusta GreenJackets."
+    },
+    {
       "id": 392777,
       "person": {
         "id": 676254,
@@ -112,26 +132,6 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Ryan Walker assigned to Augusta GreenJackets from Salem-Keizer Volcanoes."
-    },
-    {
-      "id": 463366,
-      "person": {
-        "id": 676254,
-        "fullName": "Ryan Walker",
-        "link": "/api/v1/people/676254",
-        "nameSlug": "ryan-walker-676254"
-      },
-      "toTeam": {
-        "id": 478,
-        "name": "Augusta GreenJackets",
-        "link": "/api/v1/teams/478"
-      },
-      "date": "2019-03-29",
-      "effectiveDate": "2019-03-29",
-      "resolutionDate": "2019-03-29",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Ryan Walker assigned to Augusta GreenJackets."
     },
     {
       "id": 465712,
@@ -780,6 +780,26 @@
       "typeCode": "CU",
       "typeDesc": "Recalled",
       "description": "San Francisco Giants recalled RHP Ryan Walker from Sacramento River Cats."
+    },
+    {
+      "id": 951272,
+      "person": {
+        "id": 676254,
+        "fullName": "Ryan Walker",
+        "link": "/api/v1/people/676254",
+        "nameSlug": "ryan-walker-676254"
+      },
+      "toTeam": {
+        "id": 158,
+        "name": "Milwaukee Brewers",
+        "link": "/api/v1/teams/158"
+      },
+      "date": "2026-11-15",
+      "effectiveDate": "2026-11-15",
+      "resolutionDate": "2026-11-15",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Milwaukee Brewers activated RHP Ryan Walker."
     },
     {
       "id": 950283,

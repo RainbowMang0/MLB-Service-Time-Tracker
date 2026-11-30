@@ -1,7 +1,7 @@
 {
   "player_id": 670970,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:e9d2396f9ebac401a341cae691b55a7735de487fdb18c78362a87038d3c1ec63",
+  "fetched_at": "2026-11-30T00:56:54Z",
+  "checksum": "sha256:7ded73e46f0969e5e6e4a5cc644c1adf5edfb0db1c572637425ad13990a4b1d6",
   "transactions": [
     {
       "id": 280737,
@@ -68,7 +68,7 @@
       "description": "LHP Adrian Morejon assigned to Fort Wayne TinCaps from Tri-City Dust Devils."
     },
     {
-      "id": 332932,
+      "id": 470621,
       "person": {
         "id": 670970,
         "fullName": "Adrian Morejon",
@@ -88,7 +88,7 @@
       "description": "LHP Adrian Morejon assigned to San Diego Padres Futures."
     },
     {
-      "id": 470621,
+      "id": 332932,
       "person": {
         "id": 670970,
         "fullName": "Adrian Morejon",
@@ -633,31 +633,6 @@
       "description": "San Diego Padres placed LHP Adrian Morejon on the 60-day injured list. Recovery from Tommy John surgery."
     },
     {
-      "id": 620674,
-      "person": {
-        "id": 670970,
-        "fullName": "Adrian Morejon",
-        "link": "/api/v1/people/670970",
-        "nameSlug": "adrian-morejon-670970"
-      },
-      "fromTeam": {
-        "id": 135,
-        "name": "San Diego Padres",
-        "link": "/api/v1/teams/135"
-      },
-      "toTeam": {
-        "id": 103,
-        "name": "Lake Elsinore Storm",
-        "link": "/api/v1/teams/103"
-      },
-      "date": "2022-05-10",
-      "effectiveDate": "2022-05-10",
-      "resolutionDate": "2022-05-10",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "San Diego Padres sent LHP Adrian Morejon on a rehab assignment to Lake Elsinore Storm."
-    },
-    {
       "id": 620675,
       "person": {
         "id": 670970,
@@ -683,24 +658,29 @@
       "description": "San Diego Padres sent LHP Adrian Morejon on a rehab assignment to Lake Elsinore Storm."
     },
     {
-      "id": 629072,
+      "id": 620674,
       "person": {
         "id": 670970,
         "fullName": "Adrian Morejon",
         "link": "/api/v1/people/670970",
         "nameSlug": "adrian-morejon-670970"
       },
-      "toTeam": {
-        "id": 510,
-        "name": "San Antonio Missions",
-        "link": "/api/v1/teams/510"
+      "fromTeam": {
+        "id": 135,
+        "name": "San Diego Padres",
+        "link": "/api/v1/teams/135"
       },
-      "date": "2022-05-18",
-      "effectiveDate": "2022-05-18",
-      "resolutionDate": "2022-05-18",
+      "toTeam": {
+        "id": 103,
+        "name": "Lake Elsinore Storm",
+        "link": "/api/v1/teams/103"
+      },
+      "date": "2022-05-10",
+      "effectiveDate": "2022-05-10",
+      "resolutionDate": "2022-05-10",
       "typeCode": "ASG",
       "typeDesc": "Assigned",
-      "description": "sent LHP Adrian Morejon on a rehab assignment to San Antonio Missions."
+      "description": "San Diego Padres sent LHP Adrian Morejon on a rehab assignment to Lake Elsinore Storm."
     },
     {
       "id": 622273,
@@ -726,6 +706,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "San Diego Padres sent LHP Adrian Morejon on a rehab assignment to San Antonio Missions."
+    },
+    {
+      "id": 629072,
+      "person": {
+        "id": 670970,
+        "fullName": "Adrian Morejon",
+        "link": "/api/v1/people/670970",
+        "nameSlug": "adrian-morejon-670970"
+      },
+      "toTeam": {
+        "id": 510,
+        "name": "San Antonio Missions",
+        "link": "/api/v1/teams/510"
+      },
+      "date": "2022-05-18",
+      "effectiveDate": "2022-05-18",
+      "resolutionDate": "2022-05-18",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "sent LHP Adrian Morejon on a rehab assignment to San Antonio Missions."
     },
     {
       "id": 629034,
@@ -855,7 +855,7 @@
       "description": "San Diego Padres placed LHP Adrian Morejon on the 15-day injured list. Left shoulder inflammation."
     },
     {
-      "id": 635654,
+      "id": 637221,
       "person": {
         "id": 670970,
         "fullName": "Adrian Morejon",
@@ -880,7 +880,7 @@
       "description": "San Diego Padres sent LHP Adrian Morejon on a rehab assignment to El Paso Chihuahuas."
     },
     {
-      "id": 637221,
+      "id": 635654,
       "person": {
         "id": 670970,
         "fullName": "Adrian Morejon",
@@ -945,7 +945,7 @@
       "description": "San Diego Padres placed LHP Adrian Morejon on the 60-day injured list. Left elbow sprain."
     },
     {
-      "id": 695302,
+      "id": 695281,
       "person": {
         "id": 670970,
         "fullName": "Adrian Morejon",
@@ -970,7 +970,7 @@
       "description": "San Diego Padres sent LHP Adrian Morejon on a rehab assignment to Lake Elsinore Storm."
     },
     {
-      "id": 695281,
+      "id": 695302,
       "person": {
         "id": 670970,
         "fullName": "Adrian Morejon",
@@ -1377,6 +1377,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "LHP Adrian Morejon elected free agency."
+    },
+    {
+      "id": 951417,
+      "person": {
+        "id": 670970,
+        "fullName": "Adrian Morejon",
+        "link": "/api/v1/people/670970",
+        "nameSlug": "adrian-morejon-670970"
+      },
+      "toTeam": {
+        "id": 141,
+        "name": "Toronto Blue Jays",
+        "link": "/api/v1/teams/141"
+      },
+      "date": "2026-11-29",
+      "effectiveDate": "2026-11-29",
+      "resolutionDate": "2026-11-29",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Toronto Blue Jays signed free agent LHP Adrian Morejon."
     }
   ]
 }

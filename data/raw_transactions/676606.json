@@ -1,7 +1,7 @@
 {
   "player_id": 676606,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:e2adb14828381c8ade1c8bc7f4f92b585f8dc4ca24dfb98a5a5506f904f8e613",
+  "fetched_at": "2026-11-30T00:56:54Z",
+  "checksum": "sha256:1e7be3a4071e759e151b270a7a6381f8c953ab891a8d99d31d3fdde1ac4e7f40",
   "transactions": [
     {
       "id": 319312,
@@ -368,7 +368,31 @@
       "description": "Seattle Mariners optioned LHP Nick Margevicius to Tacoma Rainiers."
     },
     {
-      "id": 477710,
+      "id": 448099,
+      "person": {
+        "id": 676606,
+        "fullName": "Nick Margevicius",
+        "link": "/api/v1/people/676606",
+        "nameSlug": "nick-margevicius-676606"
+      },
+      "fromTeam": {
+        "id": 529,
+        "name": "Tacoma Rainiers",
+        "link": "/api/v1/teams/529"
+      },
+      "toTeam": {
+        "id": 136,
+        "name": "Seattle Mariners",
+        "link": "/api/v1/teams/136"
+      },
+      "date": "2020-07-23",
+      "effectiveDate": "2020-07-23",
+      "typeCode": "CU",
+      "typeDesc": "Recalled",
+      "description": "Seattle Mariners recalled LHP Nick Margevicius from Tacoma Rainiers."
+    },
+    {
+      "id": 477624,
       "person": {
         "id": 676606,
         "fullName": "Nick Margevicius",
@@ -428,31 +452,7 @@
       "description": "Seattle Mariners recalled P Nick Margevicius."
     },
     {
-      "id": 448099,
-      "person": {
-        "id": 676606,
-        "fullName": "Nick Margevicius",
-        "link": "/api/v1/people/676606",
-        "nameSlug": "nick-margevicius-676606"
-      },
-      "fromTeam": {
-        "id": 529,
-        "name": "Tacoma Rainiers",
-        "link": "/api/v1/teams/529"
-      },
-      "toTeam": {
-        "id": 136,
-        "name": "Seattle Mariners",
-        "link": "/api/v1/teams/136"
-      },
-      "date": "2020-07-23",
-      "effectiveDate": "2020-07-23",
-      "typeCode": "CU",
-      "typeDesc": "Recalled",
-      "description": "Seattle Mariners recalled LHP Nick Margevicius from Tacoma Rainiers."
-    },
-    {
-      "id": 477624,
+      "id": 477710,
       "person": {
         "id": 676606,
         "fullName": "Nick Margevicius",
@@ -659,26 +659,6 @@
       "description": "Seattle Mariners released LHP Nick Margevicius."
     },
     {
-      "id": 683070,
-      "person": {
-        "id": 676606,
-        "fullName": "Nick Margevicius",
-        "link": "/api/v1/people/676606",
-        "nameSlug": "nick-margevicius-676606"
-      },
-      "toTeam": {
-        "id": 464,
-        "name": "FCL Braves",
-        "link": "/api/v1/teams/464"
-      },
-      "date": "2023-04-04",
-      "effectiveDate": "2023-04-04",
-      "resolutionDate": "2023-04-04",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "LHP Nick Margevicius assigned to FCL Braves."
-    },
-    {
       "id": 683069,
       "person": {
         "id": 676606,
@@ -697,6 +677,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Atlanta Braves signed free agent LHP Nick Margevicius to a minor league contract."
+    },
+    {
+      "id": 683070,
+      "person": {
+        "id": 676606,
+        "fullName": "Nick Margevicius",
+        "link": "/api/v1/people/676606",
+        "nameSlug": "nick-margevicius-676606"
+      },
+      "toTeam": {
+        "id": 464,
+        "name": "FCL Braves",
+        "link": "/api/v1/teams/464"
+      },
+      "date": "2023-04-04",
+      "effectiveDate": "2023-04-04",
+      "resolutionDate": "2023-04-04",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Nick Margevicius assigned to FCL Braves."
     },
     {
       "id": 686844,
@@ -1007,26 +1007,6 @@
       "description": "LHP Nick Margevicius roster status changed by San Francisco Giants."
     },
     {
-      "id": 881058,
-      "person": {
-        "id": 676606,
-        "fullName": "Nick Margevicius",
-        "link": "/api/v1/people/676606",
-        "nameSlug": "nick-margevicius-676606"
-      },
-      "toTeam": {
-        "id": 105,
-        "name": "Sacramento River Cats",
-        "link": "/api/v1/teams/105"
-      },
-      "date": "2026-01-12",
-      "effectiveDate": "2026-01-12",
-      "resolutionDate": "2026-01-12",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "LHP Nick Margevicius assigned to Sacramento River Cats."
-    },
-    {
       "id": 881057,
       "person": {
         "id": 676606,
@@ -1047,7 +1027,7 @@
       "description": "San Francisco Giants signed free agent LHP Nick Margevicius to a minor league contract."
     },
     {
-      "id": 897920,
+      "id": 881058,
       "person": {
         "id": 676606,
         "fullName": "Nick Margevicius",
@@ -1059,12 +1039,12 @@
         "name": "Sacramento River Cats",
         "link": "/api/v1/teams/105"
       },
-      "date": "2026-03-27",
-      "effectiveDate": "2026-03-27",
-      "resolutionDate": "2026-03-27",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Sacramento River Cats placed LHP Nick Margevicius on the 7-day injured list."
+      "date": "2026-01-12",
+      "effectiveDate": "2026-01-12",
+      "resolutionDate": "2026-01-12",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Nick Margevicius assigned to Sacramento River Cats."
     },
     {
       "id": 894428,
@@ -1087,7 +1067,52 @@
       "description": "Sacramento River Cats placed LHP Nick Margevicius on the 7-day injured list."
     },
     {
+      "id": 897920,
+      "person": {
+        "id": 676606,
+        "fullName": "Nick Margevicius",
+        "link": "/api/v1/people/676606",
+        "nameSlug": "nick-margevicius-676606"
+      },
+      "toTeam": {
+        "id": 105,
+        "name": "Sacramento River Cats",
+        "link": "/api/v1/teams/105"
+      },
+      "date": "2026-03-27",
+      "effectiveDate": "2026-03-27",
+      "resolutionDate": "2026-03-27",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Sacramento River Cats placed LHP Nick Margevicius on the 7-day injured list."
+    },
+    {
       "id": 905746,
+      "person": {
+        "id": 676606,
+        "fullName": "Nick Margevicius",
+        "link": "/api/v1/people/676606",
+        "nameSlug": "nick-margevicius-676606"
+      },
+      "fromTeam": {
+        "id": 105,
+        "name": "Sacramento River Cats",
+        "link": "/api/v1/teams/105"
+      },
+      "toTeam": {
+        "id": 408,
+        "name": "ACL Giants",
+        "link": "/api/v1/teams/408"
+      },
+      "date": "2026-05-04",
+      "effectiveDate": "2026-05-04",
+      "resolutionDate": "2026-05-04",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "Sacramento River Cats sent LHP Nick Margevicius on a rehab assignment to ACL Giants."
+    },
+    {
+      "id": 907291,
       "person": {
         "id": 676606,
         "fullName": "Nick Margevicius",
@@ -1135,31 +1160,6 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "Sacramento River Cats sent LHP Nick Margevicius on a rehab assignment to Sacramento River Cats."
-    },
-    {
-      "id": 907291,
-      "person": {
-        "id": 676606,
-        "fullName": "Nick Margevicius",
-        "link": "/api/v1/people/676606",
-        "nameSlug": "nick-margevicius-676606"
-      },
-      "fromTeam": {
-        "id": 105,
-        "name": "Sacramento River Cats",
-        "link": "/api/v1/teams/105"
-      },
-      "toTeam": {
-        "id": 408,
-        "name": "ACL Giants",
-        "link": "/api/v1/teams/408"
-      },
-      "date": "2026-05-04",
-      "effectiveDate": "2026-05-04",
-      "resolutionDate": "2026-05-04",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "Sacramento River Cats sent LHP Nick Margevicius on a rehab assignment to ACL Giants."
     },
     {
       "id": 907292,
@@ -1270,6 +1270,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "LHP Nick Margevicius assigned to Naranjeros de Hermosillo."
+    },
+    {
+      "id": 951414,
+      "person": {
+        "id": 676606,
+        "fullName": "Nick Margevicius",
+        "link": "/api/v1/people/676606",
+        "nameSlug": "nick-margevicius-676606"
+      },
+      "toTeam": {
+        "id": 677,
+        "name": "Naranjeros de Hermosillo",
+        "link": "/api/v1/teams/677"
+      },
+      "date": "2026-11-29",
+      "effectiveDate": "2026-11-29",
+      "resolutionDate": "2026-11-29",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Naranjeros de Hermosillo placed LHP Nick Margevicius on the reserve list."
     }
   ]
 }

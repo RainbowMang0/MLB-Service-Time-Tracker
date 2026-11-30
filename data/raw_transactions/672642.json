@@ -1,7 +1,7 @@
 {
   "player_id": 672642,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:53dc5f6a9a5df4dea1a6be46c08c9569725e544f933ac127ee3af0f7efe9c7ae",
+  "fetched_at": "2026-11-30T00:56:54Z",
+  "checksum": "sha256:bf038665c25a4e12064725e03fe1a6b240c6d68a746eee0dcd8ef668add3b538",
   "transactions": [
     {
       "id": 290417,
@@ -156,17 +156,12 @@
       "description": "IF Steward Berroa assigned to GCL Blue Jays from Buffalo Bisons."
     },
     {
-      "id": 486588,
+      "id": 488575,
       "person": {
         "id": 672642,
         "fullName": "Steward Berroa",
         "link": "/api/v1/people/672642",
         "nameSlug": "steward-berroa-672642"
-      },
-      "fromTeam": {
-        "id": 1390,
-        "name": "FCL Blue Jays",
-        "link": "/api/v1/teams/1390"
       },
       "toTeam": {
         "id": 424,
@@ -175,9 +170,10 @@
       },
       "date": "2021-05-14",
       "effectiveDate": "2021-05-14",
+      "resolutionDate": "2021-05-14",
       "typeCode": "ASG",
       "typeDesc": "Assigned",
-      "description": "IF Steward Berroa assigned to Dunedin Blue Jays from GCL Blue Jays."
+      "description": "IF Steward Berroa assigned to Dunedin Blue Jays."
     },
     {
       "id": 489414,
@@ -200,12 +196,17 @@
       "description": "IF Steward Berroa assigned to Dunedin Blue Jays."
     },
     {
-      "id": 488575,
+      "id": 486588,
       "person": {
         "id": 672642,
         "fullName": "Steward Berroa",
         "link": "/api/v1/people/672642",
         "nameSlug": "steward-berroa-672642"
+      },
+      "fromTeam": {
+        "id": 1390,
+        "name": "FCL Blue Jays",
+        "link": "/api/v1/teams/1390"
       },
       "toTeam": {
         "id": 424,
@@ -214,10 +215,9 @@
       },
       "date": "2021-05-14",
       "effectiveDate": "2021-05-14",
-      "resolutionDate": "2021-05-14",
       "typeCode": "ASG",
       "typeDesc": "Assigned",
-      "description": "IF Steward Berroa assigned to Dunedin Blue Jays."
+      "description": "IF Steward Berroa assigned to Dunedin Blue Jays from GCL Blue Jays."
     },
     {
       "id": 517936,
@@ -244,26 +244,6 @@
       "description": "IF Steward Berroa assigned to New Hampshire Fisher Cats from Dunedin Blue Jays."
     },
     {
-      "id": 602213,
-      "person": {
-        "id": 672642,
-        "fullName": "Steward Berroa",
-        "link": "/api/v1/people/672642",
-        "nameSlug": "steward-berroa-672642"
-      },
-      "toTeam": {
-        "id": 670,
-        "name": "Gigantes del Cibao",
-        "link": "/api/v1/teams/670"
-      },
-      "date": "2021-10-27",
-      "effectiveDate": "2021-10-27",
-      "resolutionDate": "2021-10-27",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Gigantes del Cibao activated IF Steward Berroa."
-    },
-    {
       "id": 522733,
       "person": {
         "id": 672642,
@@ -282,6 +262,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "IF Steward Berroa assigned to Gigantes del Cibao."
+    },
+    {
+      "id": 602213,
+      "person": {
+        "id": 672642,
+        "fullName": "Steward Berroa",
+        "link": "/api/v1/people/672642",
+        "nameSlug": "steward-berroa-672642"
+      },
+      "toTeam": {
+        "id": 670,
+        "name": "Gigantes del Cibao",
+        "link": "/api/v1/teams/670"
+      },
+      "date": "2021-10-27",
+      "effectiveDate": "2021-10-27",
+      "resolutionDate": "2021-10-27",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Gigantes del Cibao activated IF Steward Berroa."
     },
     {
       "id": 611609,
@@ -347,7 +347,7 @@
       "description": "IF Steward Berroa assigned to Vancouver Canadians from New Hampshire Fisher Cats."
     },
     {
-      "id": 642199,
+      "id": 646227,
       "person": {
         "id": 672642,
         "fullName": "Steward Berroa",
@@ -367,7 +367,7 @@
       "description": "Vancouver Canadians placed IF Steward Berroa on the 7-day injured list."
     },
     {
-      "id": 646227,
+      "id": 642199,
       "person": {
         "id": 672642,
         "fullName": "Steward Berroa",
@@ -405,6 +405,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Vancouver Canadians transferred IF Steward Berroa from the 7-day injured list to the 60-day injured list."
+    },
+    {
+      "id": 670866,
+      "person": {
+        "id": 672642,
+        "fullName": "Steward Berroa",
+        "link": "/api/v1/people/672642",
+        "nameSlug": "steward-berroa-672642"
+      },
+      "toTeam": {
+        "id": 671,
+        "name": "Leones del Escogido",
+        "link": "/api/v1/teams/671"
+      },
+      "date": "2022-11-08",
+      "effectiveDate": "2022-11-08",
+      "resolutionDate": "2022-11-08",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Leones del Escogido activated IF Steward Berroa."
     },
     {
       "id": 660629,
@@ -447,26 +467,6 @@
       "description": "IF Steward Berroa assigned to Leones del Escogido."
     },
     {
-      "id": 670866,
-      "person": {
-        "id": 672642,
-        "fullName": "Steward Berroa",
-        "link": "/api/v1/people/672642",
-        "nameSlug": "steward-berroa-672642"
-      },
-      "toTeam": {
-        "id": 671,
-        "name": "Leones del Escogido",
-        "link": "/api/v1/teams/671"
-      },
-      "date": "2022-11-08",
-      "effectiveDate": "2022-11-08",
-      "resolutionDate": "2022-11-08",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Leones del Escogido activated IF Steward Berroa."
-    },
-    {
       "id": 673484,
       "person": {
         "id": 672642,
@@ -487,7 +487,7 @@
       "description": "IF Steward Berroa assigned to Toronto Blue Jays."
     },
     {
-      "id": 678441,
+      "id": 673810,
       "person": {
         "id": 672642,
         "fullName": "Steward Berroa",
@@ -507,7 +507,7 @@
       "description": "IF Steward Berroa roster status changed by Toronto Blue Jays."
     },
     {
-      "id": 673810,
+      "id": 678441,
       "person": {
         "id": 672642,
         "fullName": "Steward Berroa",
@@ -839,30 +839,6 @@
       "description": "RF Steward Berroa roster status changed by Oklahoma City Comets."
     },
     {
-      "id": 836405,
-      "person": {
-        "id": 672642,
-        "fullName": "Steward Berroa",
-        "link": "/api/v1/people/672642",
-        "nameSlug": "steward-berroa-672642"
-      },
-      "fromTeam": {
-        "id": 141,
-        "name": "Toronto Blue Jays",
-        "link": "/api/v1/teams/141"
-      },
-      "toTeam": {
-        "id": 119,
-        "name": "Los Angeles Dodgers",
-        "link": "/api/v1/teams/119"
-      },
-      "date": "2025-05-12",
-      "effectiveDate": "2025-05-12",
-      "typeCode": "TR",
-      "typeDesc": "Trade",
-      "description": "Toronto Blue Jays traded RF Steward Berroa to Los Angeles Dodgers for cash."
-    },
-    {
       "id": 836425,
       "person": {
         "id": 672642,
@@ -885,6 +861,30 @@
       "typeCode": "OPT",
       "typeDesc": "Optioned",
       "description": "Los Angeles Dodgers optioned RF Steward Berroa to Oklahoma City Comets."
+    },
+    {
+      "id": 836405,
+      "person": {
+        "id": 672642,
+        "fullName": "Steward Berroa",
+        "link": "/api/v1/people/672642",
+        "nameSlug": "steward-berroa-672642"
+      },
+      "fromTeam": {
+        "id": 141,
+        "name": "Toronto Blue Jays",
+        "link": "/api/v1/teams/141"
+      },
+      "toTeam": {
+        "id": 119,
+        "name": "Los Angeles Dodgers",
+        "link": "/api/v1/teams/119"
+      },
+      "date": "2025-05-12",
+      "effectiveDate": "2025-05-12",
+      "typeCode": "TR",
+      "typeDesc": "Trade",
+      "description": "Toronto Blue Jays traded RF Steward Berroa to Los Angeles Dodgers for cash."
     },
     {
       "id": 837678,
@@ -1630,6 +1630,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RF Steward Berroa assigned to Aguilas Cibaenas."
+    },
+    {
+      "id": 951023,
+      "person": {
+        "id": 672642,
+        "fullName": "Steward Berroa",
+        "link": "/api/v1/people/672642",
+        "nameSlug": "steward-berroa-672642"
+      },
+      "toTeam": {
+        "id": 667,
+        "name": "Aguilas Cibaenas",
+        "link": "/api/v1/teams/667"
+      },
+      "date": "2026-10-18",
+      "effectiveDate": "2026-10-18",
+      "resolutionDate": "2026-10-18",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Aguilas Cibaenas activated RF Steward Berroa."
     },
     {
       "id": 949012,

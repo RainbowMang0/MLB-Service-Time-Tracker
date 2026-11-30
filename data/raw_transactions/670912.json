@@ -1,7 +1,7 @@
 {
   "player_id": 670912,
-  "fetched_at": "2026-11-23T00:18:28Z",
-  "checksum": "sha256:065c2a90740a01751f3a92d6acfcf155574add57314127b726292c2f5c5d5adc",
+  "fetched_at": "2026-11-30T00:56:54Z",
+  "checksum": "sha256:f00eb0f2373230bb74cef45a4eb1d9241c577bcdc2652ba7d126e114ad80a591",
   "transactions": [
     {
       "id": 278376,
@@ -887,26 +887,6 @@
       "description": "Pittsburgh Pirates traded LHP Jose Quintana and RHP Chris Stratton to St. Louis Cardinals for RHP Johan Oviedo and 3B Malcom Nunez."
     },
     {
-      "id": 643241,
-      "person": {
-        "id": 670912,
-        "fullName": "Johan Oviedo",
-        "link": "/api/v1/people/670912",
-        "nameSlug": "johan-oviedo-670912"
-      },
-      "toTeam": {
-        "id": 484,
-        "name": "Indianapolis Indians",
-        "link": "/api/v1/teams/484"
-      },
-      "date": "2022-08-02",
-      "effectiveDate": "2022-08-02",
-      "resolutionDate": "2022-08-02",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Indianapolis Indians activated RHP Johan Oviedo."
-    },
-    {
       "id": 642334,
       "person": {
         "id": 670912,
@@ -925,6 +905,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Johan Oviedo assigned to Indianapolis Indians."
+    },
+    {
+      "id": 643241,
+      "person": {
+        "id": 670912,
+        "fullName": "Johan Oviedo",
+        "link": "/api/v1/people/670912",
+        "nameSlug": "johan-oviedo-670912"
+      },
+      "toTeam": {
+        "id": 484,
+        "name": "Indianapolis Indians",
+        "link": "/api/v1/teams/484"
+      },
+      "date": "2022-08-02",
+      "effectiveDate": "2022-08-02",
+      "resolutionDate": "2022-08-02",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Indianapolis Indians activated RHP Johan Oviedo."
     },
     {
       "id": 741414,
@@ -1062,7 +1062,7 @@
       "description": "Pittsburgh Pirates sent RHP Johan Oviedo on a rehab assignment to Bradenton Marauders."
     },
     {
-      "id": 859699,
+      "id": 856172,
       "person": {
         "id": 670912,
         "fullName": "Johan Oviedo",
@@ -1087,7 +1087,7 @@
       "description": "Pittsburgh Pirates sent RHP Johan Oviedo on a rehab assignment to Altoona Curve."
     },
     {
-      "id": 856172,
+      "id": 859699,
       "person": {
         "id": 670912,
         "fullName": "Johan Oviedo",
@@ -1445,7 +1445,7 @@
       "effectiveDate": "2026-11-20",
       "typeCode": "TR",
       "typeDesc": "Trade",
-      "description": "Arizona Diamondbacks traded LHP Luke Dotson to Boston Red Sox for RHP Johan Oviedo."
+      "description": "Arizona Diamondbacks traded LHP Luke Dotson and Future Considerations to Boston Red Sox for RHP Johan Oviedo."
     }
   ]
 }
