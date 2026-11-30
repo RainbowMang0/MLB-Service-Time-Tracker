@@ -57,6 +57,39 @@
     return "t/" + slugify(team) + ".html";
   }
 
+  // Shown wherever a player has no current club. The index stores a blank
+  // team for anyone off a 40-man, so a suggestion would otherwise be a name
+  // with nothing beside it.
+  var FORMER_LABEL = "No longer on a 40-man";
+
+  // The homepage table calls this. An empty search keeps the default roster
+  // menu ("current"). A name includes previous players unless the visitor
+  // has actually chosen a roster option (`explicit`).
+  function effectiveRosterValue(query, selected, explicit) {
+    if (explicit) return selected == null ? "" : selected;
+    return String(query || "").trim() ? "" : "current";
+  }
+
+  function emptyStateText(query, rosterValue) {
+    var q = String(query || "").trim();
+    if (!q) return "No players match these filters.";
+    var quoted = "\u201c" + q + "\u201d";
+    if (rosterValue === "current") {
+      return "No players on a 40-man roster match " + quoted
+        + ". Choose \u201cCurrent + previous players\u201d to include players who have left a roster.";
+    }
+    if (rosterValue === "previous") {
+      return "No previous players match " + quoted
+        + ". Choose \u201cCurrent + previous players\u201d to search current rosters too.";
+    }
+    return "No players match " + quoted + ". Check the spelling, or clear a filter.";
+  }
+
+  function labelFor(item) {
+    if (!item || item.type === "club") return item ? item.name : "";
+    return item.team ? item.name + " \u2014 " + item.team : item.name;
+  }
+
   // Players rank ahead of clubs (players are required, clubs a nice-to-
   // have), and within each an exact start-of-name match ranks ahead of a
   // mid-name one. `limit` caps the combined list, not each tier.
@@ -75,7 +108,10 @@
       if (!name) continue;
       var idx = name.indexOf(q);
       if (idx < 0) continue;
-      var entry = { type: "player", id: p.id, name: p.name, team: p.team, href: playerHref(p) };
+      var entry = {
+        type: "player", id: p.id, name: p.name,
+        team: p.team || FORMER_LABEL, former: !p.team, href: playerHref(p),
+      };
       if (idx === 0) startsWithPlayers.push(entry);
       else containsPlayers.push(entry);
     }
@@ -101,12 +137,17 @@
     slugify: slugify,
     decodeIndex: decodeIndex,
     buildSuggestions: buildSuggestions,
+    labelFor: labelFor,
+    effectiveRosterValue: effectiveRosterValue,
+    emptyStateText: emptyStateText,
+    FORMER_LABEL: FORMER_LABEL,
   };
 
   if (typeof module !== "undefined" && module.exports) {
     module.exports = api;
     return;
   }
+  window.BLSTSearch = api;
 
   // --- browser wiring ----------------------------------------------------
   if (typeof document === "undefined") return;
@@ -182,9 +223,18 @@
       input.removeAttribute("aria-activedescendant");
     }
 
-    function labelFor(item) {
-      if (item.type === "club") return item.name;
-      return item.team ? item.name + " — " + item.team : item.name;
+    function fillSuggestion(li, item) {
+      if (!item.former) {
+        li.textContent = labelFor(item);
+        return;
+      }
+      var name = document.createElement("span");
+      name.textContent = item.name;
+      var meta = document.createElement("span");
+      meta.className = "suggest-former";
+      meta.textContent = "\u2014 " + item.team;
+      li.appendChild(name);
+      li.appendChild(meta);
     }
 
     function renderList(suggestions) {
@@ -199,7 +249,8 @@
         var li = document.createElement("li");
         li.id = listId + "-opt-" + i;
         li.setAttribute("role", "option");
-        li.textContent = labelFor(item);
+        li.setAttribute("aria-label", labelFor(item));
+        fillSuggestion(li, item);
         li.addEventListener("mousedown", function (e) {
           // mousedown, not click: fires before the input's blur, so the
           // list is still open when the navigation below reads activeIndex.

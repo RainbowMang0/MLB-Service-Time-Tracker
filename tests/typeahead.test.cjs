@@ -79,11 +79,11 @@ test("a player with a page links to it; one without falls back to a filtered sea
   assert.equal(out.length, 2);
   assert.deepEqual(out[0], {
     type: "player", id: 1, name: "Aaron Judge", team: "Boston Red Sox",
-    href: "p/1-aaron-judge.html",
+    former: false, href: "p/1-aaron-judge.html",
   });
   assert.deepEqual(out[1], {
     type: "player", id: 2, name: "Aaron Nola", team: "Atlanta Braves",
-    href: "?q=Aaron%20Nola",
+    former: false, href: "?q=Aaron%20Nola",
   });
 });
 
@@ -138,4 +138,58 @@ test("an empty team (a player with no current club) is never offered as a club s
   // surface as a club match.
   assert.equal(out.length, 1);
   assert.equal(out[0].type, "player");
+});
+
+test("a player with no current club is labeled as no longer on a 40-man", () => {
+  const decoded = T.decodeIndex(samplePayload());
+  const out = T.buildSuggestions("retired", decoded);
+  assert.equal(out[0].former, true);
+  assert.equal(out[0].team, "No longer on a 40-man");
+  assert.equal(T.labelFor(out[0]), "Retired Guy \u2014 No longer on a 40-man");
+  assert.equal(
+    T.labelFor({ type: "player", name: "Aaron Judge", team: "Boston Red Sox" }),
+    "Aaron Judge \u2014 Boston Red Sox",
+  );
+});
+
+test("a name search includes previous players until the roster menu is chosen", () => {
+  assert.equal(T.effectiveRosterValue("", "current", false), "current");
+  assert.equal(T.effectiveRosterValue("   ", "current", false), "current");
+  assert.equal(T.effectiveRosterValue("Aaron Brooks", "current", false), "");
+  assert.equal(T.effectiveRosterValue("Aaron Brooks", "current", true), "current");
+  assert.equal(T.effectiveRosterValue("Aaron Brooks", "previous", true), "previous");
+  assert.equal(T.effectiveRosterValue("Aaron Brooks", "", true), "");
+  assert.equal(T.effectiveRosterValue("", "previous", true), "previous");
+  assert.equal(T.effectiveRosterValue("", "", false), "current");
+});
+
+test("an unmatched search says what to try next", () => {
+  assert.equal(T.emptyStateText("", "current"), "No players match these filters.");
+  assert.equal(T.emptyStateText("  ", ""), "No players match these filters.");
+  const pinned = T.emptyStateText("Aaron Brooks", "current");
+  assert.match(pinned, /Aaron Brooks/);
+  assert.match(pinned, /40-man roster/);
+  assert.match(pinned, /Current \+ previous players/);
+  const previousOnly = T.emptyStateText("Aaron Brooks", "previous");
+  assert.match(previousOnly, /No previous players match/);
+  const nobody = T.emptyStateText("zzzz-not-a-player", "");
+  assert.match(nobody, /zzzz-not-a-player/);
+  assert.match(nobody, /spelling/);
+});
+
+test("the homepage wires the roster widening and the former-player label", () => {
+  const fs = require("node:fs");
+  const path = require("node:path");
+  const root = path.join(__dirname, "..", "docs");
+  const app = fs.readFileSync(path.join(root, "app.js"), "utf8");
+  const html = fs.readFileSync(path.join(root, "index.html"), "utf8");
+  assert.equal(T.FORMER_LABEL, "No longer on a 40-man");
+  assert.ok(app.includes(T.FORMER_LABEL));
+  assert.ok(app.includes("effectiveRosterValue"));
+  assert.ok(app.includes("emptyStateText"));
+  assert.ok(app.includes("rosterFilterExplicit"));
+  const typeaheadAt = html.indexOf('src="search-typeahead.js"');
+  const appAt = html.indexOf('src="app.js"');
+  assert.ok(typeaheadAt !== -1 && typeaheadAt < appAt);
+  assert.equal(html.split("search-typeahead.js").length - 1, 1);
 });

@@ -521,7 +521,7 @@ html, body {
 .controls select {
   font: inherit;
   font-size: 0.9rem;
-  padding: 10px 12px;
+  padding: 10px 12px; min-height: 44px;
   border-radius: 9px;
   border: 1px solid var(--glass-border);
   backdrop-filter: blur(14px) saturate(160%);
@@ -703,8 +703,8 @@ tbody tr:hover td.player-name {
                       box-shadow: 0 0 8px color-mix(in srgb, var(--accent) 55%, transparent); }
 /* The track reads as an etched channel rather than a grey bar. */
 .svc-track { background: color-mix(in srgb, var(--baseline) 45%, transparent); }
-.svc-none { color: var(--text-muted); }
-
+.off-roster, .search-suggest .suggest-former { color: var(--text-secondary); } .off-roster { font-size: 1rem; font-weight: 600; line-height: 1.35; } .off-roster-name { display: none; } .off-roster-team { display: inline-block; max-width: 14rem; } .search-suggest .suggest-former { margin-left: 0.4em; }
+@media (max-width: 900px) { .off-roster-name { display: block; width: fit-content; margin-top: 4px; white-space: nowrap; } .off-roster-team { display: none; } }
 .player-name { font-weight: 600; }
 
 /* --- 3. Club identity ---------------------------------------------------
@@ -870,7 +870,7 @@ tbody td.player-name { border-left-color: var(--club-d, var(--club, transparent)
    micro-interaction on the row: an underline that draws in from the left
    instead of snapping on. Pure transform on a pseudo-element, so it never
    touches layout. */
-.player-link { position: relative; }
+.player-link { position: relative; } @media (max-width: 1024px) { .player-link { min-height: 44px; display: inline-flex; align-items: center; } }
 @media (prefers-reduced-motion: no-preference) {
   .player-link { border-bottom-color: transparent !important; }
   .player-link::after {
@@ -1366,7 +1366,7 @@ body.profile-open { overflow: hidden; }
 .top-search { flex: 1; display: flex; justify-content: flex-end; position: relative; }
 .top-search input {
   width: 100%; max-width: 340px; background: var(--surface-1); border: 1px solid var(--border); color: var(--text-primary);
-  border-radius: 8px; padding: 9px 12px 9px 34px; font: inherit; font-size: 0.92rem;
+  border-radius: 8px; padding: 9px 12px 9px 34px; font: inherit; font-size: 1rem; min-height: 44px;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%239fb0c4' stroke-width='2'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E");
   background-repeat: no-repeat; background-position: 10px center; background-size: 16px;
 }
@@ -1380,8 +1380,8 @@ body.profile-open { overflow: hidden; }
   box-shadow: 0 18px 40px rgba(0,0,0,0.45); z-index: 70; max-height: 60vh; overflow: auto;
 }
 .search-suggest li {
-  padding: 9px 10px; border-radius: 8px; font-size: 0.9rem; color: var(--text-primary); cursor: pointer;
-}
+  padding: 9px 10px; border-radius: 8px; font-size: 1rem; color: var(--text-primary); cursor: pointer; min-height: 44px; display: flex; align-items: center; flex-wrap: wrap;
+} .search-suggest li span { white-space: nowrap; }
 .search-suggest li.active, .search-suggest li:hover { background: var(--accent-wash); }
 .icon-btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-width: 44px; height: 44px; padding: 0 12px; border-radius: 8px;
@@ -1427,7 +1427,7 @@ summary.icon-btn::-webkit-details-marker { display: none; }
   .show-phone { display: inline-flex; }
   .hide-phone { display: none !important; }
   .site-top.search-open .top-search.hide-phone { display: flex !important; min-width: 0; }
-  .site-top.search-open .top-search input { max-width: none; }
+  .site-top.search-open .top-search input { max-width: none; } .site-top.search-open .search-suggest { position: fixed; left: 12px; right: 12px; top: 60px; width: auto; }
   .site-top-row { gap: 8px; padding: 8px 12px; }
   .tabs { padding: 0 6px; justify-content: space-between; }
   .tabs a { padding: 0 8px; font-size: 0.88rem; }
