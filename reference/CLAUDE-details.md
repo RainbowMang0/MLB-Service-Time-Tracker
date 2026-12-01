@@ -405,8 +405,8 @@ signing, a minor-league activation, and a minor leaguer included in a trade
 are not roster moves. A roster-status row by one of the 30, when he was not
 already up, is a call-up. An injured-list or disabled-list label carried
 from another year is not a placement. The correction runs only when the site
-already has a figure to agree with, so a backfill does not zero a season of
-more than ten games. A 2026 season for a player on a 40-man roster stays for
+already has a figure to agree with. An empty season list is the same as
+none, so a backfill does not zero a short season or a long one. A 2026 season for a player on a 40-man roster stays for
 review. A season the site already counts is left at that total.
 (`scripts/rulebook_thin.py`).
 

@@ -310,6 +310,21 @@ def test_a_2026_roster_season_stays_for_review():
     check("a 2026 season on the 40-man roster is not cleared", days(result, 2026) > 0)
 
 
+def test_replay_one_does_not_zero_a_player_with_nothing_published():
+    """replay_one passes an empty map when the player has no seasons yet."""
+    data = json.loads((ROOT / "docs" / "data" / "service_time.json").read_text(encoding="utf-8"))
+    player = next(row for row in data["players"] if int(row["id"]) == 150359)
+    bare = dict(player)
+    bare["seasons"] = []
+    horizon = dt.date.fromisoformat(data["generated_at"][:10])
+    result = pub.replay_one(bare, horizon)
+    check("an empty published map is not a figure of zero", pub._published_days(bare) == {})
+    check("Burnett 2003 is not zeroed on a backfill", days(result, 2003) > 0)
+    check("Burnett 2002 is not zeroed on a backfill", days(result, 2002) == CAP)
+    for year in range(1999, 2016):
+        check(f"Burnett {year} is not wiped when nothing is published", days(result, year) > 0)
+
+
 def test_the_named_players_match_the_site():
     data = json.loads((ROOT / "docs" / "data" / "service_time.json").read_text(encoding="utf-8"))
     horizon = dt.date.fromisoformat(data["generated_at"][:10])
@@ -357,6 +372,7 @@ def main():
     test_a_real_call_up_with_few_games_still_counts()
     test_a_published_full_year_is_not_removed()
     test_a_long_gap_does_not_clear_a_season_of_more_than_ten_games()
+    test_replay_one_does_not_zero_a_player_with_nothing_published()
     test_a_roster_status_callup_is_not_a_thin_season()
     test_a_2026_roster_season_stays_for_review()
     print("Named players")

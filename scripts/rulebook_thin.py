@@ -6,15 +6,15 @@ or run the clock through the end of it. An injured-list label from another
 year is not a placement.
 
 The correction runs only when the site already has a published figure to
-agree with. A backfill, which has none yet, does not zero a season of more
-than ten games. A gap of 30 days between games does not clear a season of
-more than ten games either.
+agree with. None and an empty season list are both nothing published, so a
+backfill does not zero a short season or a long one. A gap of 30 days
+between games does not clear a season of more than ten games either.
 """
 
 from __future__ import annotations
 
 from rulebook_guard import SHORT_INCREASE_DAYS
-from rulebook_limits import CUP_GAMES, untracked_gap
+from rulebook_limits import CUP_GAMES
 
 _ROSTER_STARTS = frozenset({
     "start.selected", "start.recalled", "start.purchased", "start.rule5",
@@ -31,6 +31,12 @@ _MINOR_COMPANY = frozenset({
     "neutral.minor-activation", "neutral.minor-signing", "neutral.amateur-signing",
     "neutral.minor-il", "neutral.draft", "neutral.minor-personal-list",
 })
+
+
+def _latest_season() -> int:
+    """The last season in the calendar the rulebook already reads."""
+    from rulebook import load_calendar
+    return max(load_calendar().seasons)
 
 
 def _days(lo, hi) -> int:
@@ -250,10 +256,11 @@ def corroborated_season(
     Returns pieces, credit pieces, raw days, option-service credit, and
     whether the option tally for the year should be cleared too.
 
-    Runs only when the site already has a published figure. A backfill has
-    none, so a season of more than ten games is left alone. A gap between
-    games clears a season only when he also played ten or fewer. A 2026
-    season for someone on a 40-man roster stays for a person to review.
+    Runs only when the site already has a published figure. None and an
+    empty map are both "nothing published", so a backfill does not zero a
+    short season or a long one. A gap between games clears a season only
+    when he also played ten or fewer. The latest season in the calendar,
+    for someone on a 40-man roster, stays for a person to review.
     """
     raw = roster_days + credit
     if (
@@ -263,9 +270,9 @@ def corroborated_season(
         and year not in appearance_years
     ):
         return [], [], 0, 0, False
-    # No published figure yet: do not apply this correction. A rebuild would
-    # otherwise zero seasons the feed has not been checked against the site.
-    if published_days is None or year == 2020 or (on_40_man and year == 2026):
+    # No published figure yet. None and {} are the same: replay_one passes
+    # an empty map when the player has no seasons on the site.
+    if not published_days or year == 2020 or (on_40_man and year == _latest_season()):
         return pieces, credit_pieces, raw, credit, False
 
     games = _known_games(year, appearance_counts, appearance_dates, appearance_checked, appearance_years)
