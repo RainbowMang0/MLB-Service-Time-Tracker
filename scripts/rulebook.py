@@ -24,6 +24,7 @@ from pathlib import Path
 
 import cba
 import rulebook_limits
+import rulebook_thin
 import season_openers
 from mlb_clubs import MLB_CLUB_IDS
 
@@ -740,6 +741,7 @@ def evaluate(
     ruleset: cba.Ruleset | None = None,
     book: dict | None = None,
     season_clubs: dict | None = None,
+    published_days: dict | None = None,
 ) -> dict:
     """Service time, option years, and injured-list spells for one player.
 
@@ -1243,17 +1245,15 @@ def evaluate(
                 for a, b in remaining:
                     credit += _span_days(a, b)
                     credit_pieces.append((a, b, frozenset({"accrual.option-under-20"})))
-        raw = roster_days + credit
-        if (
-            appearance_years is not None
-            and raw > 0
-            and year not in txn_years
-            and year not in appearance_years
-        ):
-            raw = 0
-            pieces = []
-            credit = 0
-            credit_pieces = []
+        pieces, credit_pieces, raw, credit, drop_opt = rulebook_thin.corroborated_season(
+            year=year, season_end=end, pieces=pieces, credit_pieces=credit_pieces,
+            roster_days=roster_days, credit=credit, rows=rows, debut=debut, cap=cap,
+            appearance_years=appearance_years, txn_years=txn_years, on_40_man=on_40_man,
+            appearance_counts=appearance_counts, appearance_dates=appearance_dates, appearance_checked=appearance_checked, published_days=published_days,
+        )
+        if drop_opt:
+            opt = 0
+            option_days.pop(year, None)
         # 1996 settlement: 75 wiped days. The 52/23 split is an assumption.
         # Only a player still accruing on the key date gets that year's share,
         # and the ordinary cap still applies.

@@ -10,6 +10,11 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
+from rulebook_limits import CUP_GAMES
+
+# Days a short season may not jump on its own. The publish guard holds it.
+SHORT_INCREASE_DAYS = 50
+
 # Spring options of exactly 20 days from the league opener. Publish the
 # rulebook figure. The higher number counted a shorter club opener.
 RELEASED = {
@@ -61,7 +66,7 @@ def measured_replaces(rule_days: int, earlier: int | None) -> bool:
 
 def short_increase(rule_days: int, published_days: int, games: int) -> bool:
     """An upward jump of 50 or more days in a season of 10 or fewer games."""
-    return games <= 10 and rule_days - published_days >= 50
+    return games <= CUP_GAMES and rule_days - published_days >= SHORT_INCREASE_DAYS
 
 
 _ENTRY_RULES = {
