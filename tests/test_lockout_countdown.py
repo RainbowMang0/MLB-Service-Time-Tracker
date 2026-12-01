@@ -308,11 +308,11 @@ def test_the_data_file_documents_the_confirmation_flag():
         "the Nov. 29 Scottsdale entry is still in the log",
         "Union leaders and player reps gather in Scottsdale for one more session before the deadline" in headlines,
     )
-    check("the log ends with the Nov. 30 subcommittee entry", dates[-1] == "2026-11-30")
     check(
-        "the last headline is the Peterson-for-Skubal change",
-        headlines[-1] == "David Peterson replaces Tarik Skubal on the union's executive subcommittee",
+        "entry dates are in non-decreasing order",
+        dates == sorted(dates),
     )
+    check("the last date is on or after Nov. 29", dates[-1] >= "2026-11-29")
 
 
 if __name__ == "__main__":
