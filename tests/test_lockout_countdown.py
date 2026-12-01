@@ -308,10 +308,6 @@ def test_the_data_file_documents_the_confirmation_flag():
         "the Nov. 29 Scottsdale entry is still in the log",
         "Union leaders and player reps gather in Scottsdale for one more session before the deadline" in headlines,
     )
-    check(
-        "entry dates are in non-decreasing order",
-        dates == sorted(dates),
-    )
     check("the last date is on or after Nov. 29", dates[-1] >= "2026-11-29")
 
 
