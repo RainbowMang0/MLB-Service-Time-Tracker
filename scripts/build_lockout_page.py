@@ -72,12 +72,17 @@ from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
+import lockout_copy  # noqa: E402
 import page_titles  # noqa: E402
 import write_player_pages as wpp  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 DATA_FILE = ROOT / "data" / "lockout_updates.json"
 OUT_FILE = ROOT / "docs" / "lockout.html"
+# Dates the browser countdown reads. The lockout page embeds the same
+# object; the homepage fetches this file so a lockout_start edit reaches
+# the banner without a hand edit to docs/index.html.
+STATUS_FILE = ROOT / "docs" / "lockout-status.json"
 
 # The salary cap & floor explainer is the lockout section's second page. It is
 # generated from its own small, hand-edited data file by the same convention as
@@ -521,10 +526,9 @@ def compute_status(data: dict, now: dt.datetime) -> dict:
                                lockout_end hasn't passed yet, or isn't set.
       "lockout_ended"        -- lockout_end has passed; the day count freezes
                                at the day the stoppage reached.
-      "expired_no_lockout"   -- past 11:59 p.m. ET on cba_expires, with no
-                               lockout_start on record yet. Not "resolved":
-                               this says only that the clock in the agreement
-                               ran out, never that a deal was reached.
+      "expired_no_lockout"   -- past 11:59 p.m. ET on cba_expires, and
+                               lockout_start has not arrived. Day 1 is the
+                               next ET date. Not a lockout, and not a deal.
 
     A lockout_start in the future (not yet <= today) is deliberately NOT
     "lockout" -- it falls through to whichever of the states above actually
@@ -557,11 +561,21 @@ def compute_status(data: dict, now: dt.datetime) -> dict:
             kind = "expiring_today"
             day = None
         else:
-            kind = "countdown"
             day = days_until(today, cba_expires)
+            # A countdown of 0 or less would read "0 days until" or a
+            # negative. That clock is the expiry-day state instead.
+            if day < 1:
+                kind = "expiring_today"
+                day = None
+            else:
+                kind = "countdown"
     else:
         kind = "expired_no_lockout"
-        day = None
+        # Day 1 is the first ET date after cba_expires. The 11:59 p.m.
+        # minute is still that date, so the count stays unset rather
+        # than reading "Day 0".
+        elapsed = (today - cba_expires).days
+        day = elapsed if elapsed >= 1 else None
 
     days_at_stake = None
     if delayed_from is not None and today >= delayed_from:
@@ -581,36 +595,51 @@ def compute_status(data: dict, now: dt.datetime) -> dict:
     }
 
 
+def _positive_day(day) -> int | None:
+    """A day count safe to print. Zero and negative numbers never ship."""
+    if isinstance(day, int) and not isinstance(day, bool) and day >= 1:
+        return day
+    return None
+
+
 def tile_value(status: dict) -> str:
     """The short string the stat tile shows -- the full sentence goes under
     it once, in render_sentence(), rather than being printed a second time."""
-    kind, day = status["kind"], status["day"]
+    kind, day = status["kind"], _positive_day(status.get("day"))
     if kind == "countdown":
-        return f"{day} day{'s' if day != 1 else ''}"
+        return "Expires tonight" if day is None else f"{day} day{'s' if day != 1 else ''}"
     if kind == "expiring_today":
         return "Expires tonight"
     if kind == "lockout":
-        return f"Day {day}"
+        return f"Day {day}" if day is not None else "Lockout"
     if kind == "lockout_ended":
         return "Lockout ended"
-    return "Expired"  # expired_no_lockout
+    if kind == "expired_no_lockout" and day is not None:
+        return f"Day {day}"
+    return "Expired"
 
 
 def render_sentence(status: dict) -> str:
-    kind, day = status["kind"], status["day"]
+    kind, day = status["kind"], _positive_day(status.get("day"))
     if kind == "countdown":
-        text = f"{day} day{'s' if day != 1 else ''} until the CBA expires ({status['cba_expires_label']})"
+        if day is None:
+            text = "The CBA expires tonight at 11:59 p.m. ET"
+        else:
+            text = f"{day} day{'s' if day != 1 else ''} until the CBA expires ({status['cba_expires_label']})"
     elif kind == "expiring_today":
         text = "The CBA expires tonight at 11:59 p.m. ET"
     elif kind == "lockout":
-        text = f"Day {day} of the lockout"
+        text = f"Day {day} of the lockout" if day is not None else "Lockout"
     elif kind == "lockout_ended":
-        text = f"Lockout ended {status['lockout_end_label']} after {day} day{'s' if day != 1 else ''}"
+        if day is None:
+            text = f"Lockout ended {status['lockout_end_label']}"
+        else:
+            text = f"Lockout ended {status['lockout_end_label']} after {day} day{'s' if day != 1 else ''}"
     else:
-        text = (
-            f"The CBA expired at 11:59 p.m. ET on {status['cba_expires_label']}. "
-            "This page will update when a lockout or new agreement is confirmed."
-        )
+        # Past expiry with no lockout on record. Do not call it a lockout.
+        text = f"The CBA expired on {status['cba_expires_label']}."
+        if day is not None:
+            text += f" Day {day} since the CBA expired."
     if status["days_at_stake"] is not None:
         n = status["days_at_stake"]
         text += f" — an estimated {n} service-time day{'s' if n != 1 else ''} at stake so far"
@@ -629,64 +658,6 @@ def last_updated(data: dict) -> dt.date:
 # ---------------------------------------------------------------------------
 # Rendering
 # ---------------------------------------------------------------------------
-
-def _faq_entries(cba_expires: dt.date) -> list[tuple[str, str]]:
-    cba_expires_full = format_date_full(cba_expires)
-    return [
-        (
-            "Does service time accrue during an MLB lockout?",
-            "Not during the offseason. Service time is only earned for days "
-            "on a major league roster during the championship season, so an "
-            "offseason lockout — one that starts in December, for example "
-            "— doesn't cost a day on its own; there's no season running for "
-            "the clock to measure. If a lockout ends up delaying the start "
-            "of a season and regular-season days are actually lost, whether "
-            "those days count toward service time depends on the settlement "
-            "that ends the stoppage — it has been handled differently "
-            "across past work stoppages.",
-        ),
-        (
-            "What's the difference between a lockout and a strike?",
-            "A lockout is called by the owners, who shut business down and "
-            "bar players from club facilities. A strike is called by the "
-            "players, who refuse to work. The 2021-22 work stoppage was a "
-            "lockout; earlier disputes in MLB history, including the "
-            "1994-95 stoppage, were players' strikes.",
-        ),
-        (
-            "When does the current CBA expire, and when could a lockout start?",
-            f"The agreement expires {cba_expires_full}, specifically 11:59 "
-            "p.m. ET that night. In the last round of bargaining, owners "
-            "locked players out within a day of the old deal expiring, so a "
-            "similar timeline is widely expected again if no new agreement "
-            "is reached first.",
-        ),
-        (
-            "Are free-agent signings and trades frozen during a lockout?",
-            "Yes. Clubs can't sign players to major league contracts, trade "
-            "players who are on a 40-man roster, or make other 40-man moves "
-            "while a lockout is in effect — which is why that kind of "
-            "business typically rushes to beat the deadline. Minor league "
-            "contracts, which don't touch a 40-man roster, can continue.",
-        ),
-        (
-            "Does a lockout affect salary arbitration or minor league options?",
-            "A lockout halts the business side of the sport broadly, which "
-            "has historically pushed back tender deadlines and "
-            "arbitration-related scheduling along with everything else. "
-            "Options apply only to players on the 40-man roster, so option "
-            "moves freeze right along with the other 40-man transactions "
-            "above — the option rule itself doesn't change.",
-        ),
-        (
-            "How long did the last MLB lockout last?",
-            "99 days: it began December 2, 2021 and ended March 10, 2022. "
-            "Opening Day moved from March 31 to April 7, but the two sides "
-            "agreed to play a full 162-game season on a compressed "
-            "schedule, so no games were ultimately missed.",
-        ),
-    ]
-
 
 def _stat_tile(value: str, label: str) -> str:
     return f'<div class="stat-tile"><div class="value">{html.escape(value)}</div><div class="label">{html.escape(label)}</div></div>'
@@ -709,17 +680,19 @@ def _render_entries(entries: list[dict]) -> str:
     return "<ul class='lockout-entries'>" + "".join(rows) + "</ul>"
 
 
-def _render_faq(cba_expires: dt.date) -> tuple[str, list[dict]]:
-    html_parts = []
-    ld_items = []
-    for q, a in _faq_entries(cba_expires):
-        html_parts.append(f"<h3>{html.escape(q)}</h3><p>{a}</p>")
-        ld_items.append({
-            "@type": "Question",
-            "name": q,
-            "acceptedAnswer": {"@type": "Answer", "text": a},
-        })
-    return "".join(html_parts), ld_items
+def client_payload(status: dict) -> dict:
+    """What docs/lockout.js recomputes from. Dates only — never a baked day count."""
+    return {
+        "cba_expires": status["cba_expires"],
+        "cba_expires_at": status["cba_expires_at"],
+        "lockout_start": status["lockout_start"],
+        "lockout_end": status["lockout_end"],
+        "regular_season_delayed_from": status["regular_season_delayed_from"],
+        "labels": {
+            "cbaExpiresLabel": status["cba_expires_label"],
+            "lockoutEndLabel": status["lockout_end_label"],
+        },
+    }
 
 
 def render(data: dict, now: dt.datetime) -> str:
@@ -729,17 +702,15 @@ def render(data: dict, now: dt.datetime) -> str:
     cba_expires = dt.date.fromisoformat(status["cba_expires"])
     cba_expires_label = status["cba_expires_label"]
 
-    desc = (
-        "2026 MLB CBA talks and the expected lockout. "
-        f"Countdown to {cba_expires_label}, sourced updates, and what a lockout "
-        "means for service time."
-    )
+    desc = page_titles.lockout_meta()
 
     tiles = [_stat_tile(tile_value(status), "Status")]
     if status["days_at_stake"] is not None:
         tiles.append(_stat_tile(str(status["days_at_stake"]), "Service-time days at stake"))
 
-    faq_html, faq_ld = _render_faq(cba_expires)
+    service_html, service_ld = lockout_copy.service_time_block()
+    faq_html, faq_ld = lockout_copy.faq_block(format_date_full(cba_expires))
+    faq_ld = service_ld + faq_ld
 
     graph = [
         {
@@ -760,20 +731,9 @@ def render(data: dict, now: dt.datetime) -> str:
         ]),
     ]
 
-    # Everything docs/lockout.js needs to recompute the status live, keyed
-    # the same as compute_status()'s own return value so the two stay easy to
-    # compare by eye.
-    status_json = json.dumps({
-        "cba_expires": status["cba_expires"],
-        "cba_expires_at": status["cba_expires_at"],
-        "lockout_start": status["lockout_start"],
-        "lockout_end": status["lockout_end"],
-        "regular_season_delayed_from": status["regular_season_delayed_from"],
-        "labels": {
-            "cbaExpiresLabel": status["cba_expires_label"],
-            "lockoutEndLabel": status["lockout_end_label"],
-        },
-    })
+    # Everything docs/lockout.js needs to recompute the status live. Dates
+    # only, so a page built before the deadline still flips on the clock.
+    status_json = json.dumps(client_payload(status))
 
     return f"""<!doctype html>
 <html lang="en">
@@ -819,7 +779,7 @@ def render(data: dict, now: dt.datetime) -> str:
           </svg>
           <span>CBA &amp; Lockout Tracker</span>
         </h1>
-        <p class="subtitle">Plain-English updates on the 2026 CBA talks, and what a lockout would mean for the game's clock.</p>
+        <p class="subtitle">The 2026 CBA deadline, whether a lockout has been confirmed, and what a lockout means for service time.</p>
       </div>
     </header>
 
@@ -828,11 +788,12 @@ def render(data: dict, now: dt.datetime) -> str:
       {_tab_strip("lockout.html")}
 
       <p class="lede">The current Basic Agreement between MLB and the
-      players' union expires <b>{html.escape(cba_expires_label)}</b> at 11:59
-      p.m. ET. Owners are widely expected to lock players out shortly after,
-      as they did in 2021. This page tracks that timeline and, once a
-      lockout starts, how long it has run. It reports public news, not a
-      prediction of how talks end.</p>
+      players' union ends at 11:59 p.m. ET on <b>{html.escape(cba_expires_label)}</b>.
+      Owners are widely expected to lock players out shortly afterward if no
+      new agreement is in place, as they did in 2021. The status line is the
+      clock: a countdown until that moment, then days since the agreement
+      ended. It becomes a lockout day count only once a lockout is confirmed.
+      This page reports public news, not a prediction of how talks end.</p>
 
       <section class="stat-tiles" aria-label="Lockout status" id="lockout-tiles">
         {''.join(tiles)}
@@ -852,6 +813,8 @@ def render(data: dict, now: dt.datetime) -> str:
           }} catch (e) {{ /* static build value stays as-is */ }}
         }})();
       </script>
+
+      {service_html}
 
       <section class="panel">
         <h2>Latest updates</h2>
@@ -884,47 +847,11 @@ def render(data: dict, now: dt.datetime) -> str:
           December 2, 2021 and ran 99 days, ending March 10, 2022. Opening
           Day moved from March 31 to April 7, but the sides later agreed to
           play a full 162-game season anyway, so no games were ultimately
-          missed. The current agreement expires {html.escape(cba_expires_label)}.
+          missed. The current agreement ends at 11:59 p.m. ET on {html.escape(cba_expires_label)}.
         </p>
       </section>
 
-      <section class="panel">
-        <h2>How a lockout affects service time, Super Two and arbitration</h2>
-        <p class="panel-note">
-          No <a href="service-time.html">service time</a> accrues while the
-          season is shut down — an offseason lockout itself doesn't cost a
-          day, because service time is only earned during the championship
-          season, and that includes off-days: a player is credited for every
-          day on the active roster or injured list, not just days his team
-          actually plays. What would matter is regular-season days actually
-          missed; in 2021-22 the eventual deal restored a full 162-game
-          season, so no player's service time or free-agency timeline ended
-          up shorter for it — that is public history, not a guarantee about
-          any future lockout. A lockout has historically pushed back
-          offseason business broadly, including salary arbitration
-          scheduling and tender deadlines, and it has no effect on the
-          <a href="super-two.html">Super Two</a> rule's mechanics themselves
-          — only on how much of a season there ends up being to measure it
-          against.
-        </p>
-      </section>
-
-      <section class="panel">
-        <h2>Minor league options, free agency and transactions</h2>
-        <p class="panel-note">
-          During a lockout, clubs cannot sign free agents, make trades, or
-          complete any other transaction involving a player on the 40-man
-          roster. Optioning a player is itself a 40-man roster move, so
-          option moves freeze right along with everything else in that
-          group; business involving players who are not on a 40-man roster
-          — most of the minor leagues — continues as normal. See
-          <a href="arbitration-eligible.html">who's arbitration-eligible this
-          winter</a> for the group whose contracts are usually decided right
-          around when a lockout would hit.
-        </p>
-      </section>
-
-      <section class="panel">
+      <section class="panel lockout-qa" id="lockout-faq">
         <h2>FAQ</h2>
         {faq_html}
       </section>
@@ -1191,11 +1118,20 @@ def render_salary_cap(data: dict) -> str:
 """
 
 
+def write_status(data: dict, now: dt.datetime, path: pathlib.Path = STATUS_FILE) -> None:
+    path.write_text(
+        json.dumps(client_payload(compute_status(data, now)), indent=2) + "\n",
+        encoding="utf-8",
+    )
+
+
 def build(data_file: pathlib.Path = DATA_FILE, out_file: pathlib.Path = OUT_FILE,
           now: dt.datetime | None = None) -> str:
-    data = load(data_file, today=(now.astimezone(ET).date() if now else None))
-    page = render(data, now or now_et())
+    moment = now or now_et()
+    data = load(data_file, today=moment.astimezone(ET).date())
+    page = render(data, moment)
     out_file.write_text(page, encoding="utf-8")
+    write_status(data, moment)
     return page
 
 
@@ -1229,6 +1165,8 @@ def main(argv: list[str] | None = None) -> int:
         page = render(data, now)
         args.out.write_text(page, encoding="utf-8")
         print(f"wrote {args.out}")
+        write_status(data, now)
+        print(f"wrote {STATUS_FILE}")
         cap_page = render_salary_cap(cap_data)
         SALARY_CAP_OUT_FILE.write_text(cap_page, encoding="utf-8")
         print(f"wrote {SALARY_CAP_OUT_FILE}")

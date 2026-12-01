@@ -105,11 +105,15 @@ test("Dec 1, 11:58 pm ET: still expiring today, one minute left", () => {
   assert.equal(status.kind, "expiring_today");
 });
 
-test("Dec 2, 12:01 am ET: expired, no lockout on record", () => {
+test("Dec 2, 12:01 am ET: expired, day 1 since, not a lockout", () => {
   const status = LS.computeStatus(BASE_DATA, utc(2026, 11, 2, 5, 1, 0)); // Dec 2 00:01 ET
+  const text = LS.sentence(status, { cbaExpiresLabel: "Dec. 1, 2026" });
   assert.equal(status.kind, "expired_no_lockout");
-  assert.match(LS.sentence(status, { cbaExpiresLabel: "Dec. 1, 2026" }), /^The CBA expired at 11:59 p\.m\. ET on Dec\. 1, 2026\./);
-  assert.ok(!LS.sentence(status, { cbaExpiresLabel: "Dec. 1, 2026" }).includes("in this file"));
+  assert.equal(status.day, 1);
+  assert.equal(text, "The CBA expired on Dec. 1, 2026. Day 1 since the CBA expired.");
+  assert.equal(LS.tileValue(status), "Day 1");
+  assert.equal(text.includes("of the lockout"), false);
+  assert.equal(text.includes("in this file"), false);
 });
 
 // -------------------------------------------------------------------------
@@ -139,6 +143,9 @@ test("a visitor in Tokyo sees the same status as a visitor in New York", () => {
     "2026-11-30T17:00:00Z", // Nov 30 noon ET / Dec 1 2am Tokyo
     "2026-12-01T05:00:00Z", // Dec 1 midnight ET / Dec 1 2pm Tokyo
     "2026-12-02T04:58:00Z", // Dec 1 23:58 ET / Dec 2 1:58pm Tokyo
+    "2026-12-02T04:58:59Z", // one second before expiry
+    "2026-12-02T04:59:00Z", // the expiry instant itself
+    "2026-12-02T05:00:00Z", // Dec 2 00:00 ET, day 1 since expiry
     "2026-12-02T05:01:00Z", // Dec 2 00:01 ET / Dec 2 2:01pm Tokyo
   ];
   for (const instant of instants) {
@@ -153,6 +160,9 @@ test("a visitor in Los Angeles sees the same status as a visitor in New York", (
     "2026-11-30T17:00:00Z",
     "2026-12-01T05:00:00Z",
     "2026-12-02T04:58:00Z",
+    "2026-12-02T04:58:59Z",
+    "2026-12-02T04:59:00Z",
+    "2026-12-02T05:00:00Z",
     "2026-12-02T05:01:00Z",
   ];
   for (const instant of instants) {
@@ -173,6 +183,105 @@ test("the tile value is short; the sentence is the long form", () => {
   assert.equal(tile, "30 days");
   assert.notEqual(tile, sentence);
   assert.ok(sentence.length > tile.length);
+});
+
+// -------------------------------------------------------------------------
+// The flip at 11:59 p.m. ET Dec 1, 2026, which is 2026-12-02T04:59:00Z.
+// Without lockout_start the wording stays "since the CBA expired".
+// -------------------------------------------------------------------------
+
+const LABELS = { cbaExpiresLabel: "Dec. 1, 2026", lockoutEndLabel: null };
+
+test("exactly 11:59 p.m. ET has expired, and the count is not day 0", () => {
+  const status = LS.computeStatus(BASE_DATA, new Date("2026-12-02T04:59:00Z"));
+  const text = LS.sentence(status, LABELS);
+  assert.equal(status.kind, "expired_no_lockout");
+  assert.equal(status.day, null);
+  assert.equal(text, "The CBA expired on Dec. 1, 2026.");
+  assert.equal(LS.tileValue(status), "Expired");
+  assert.equal(text.includes("0 day"), false);
+  assert.equal(text.includes("Day 0"), false);
+  assert.equal(text.includes("of the lockout"), false);
+});
+
+test("one second before 11:59 p.m. ET is still expiring tonight", () => {
+  const status = LS.computeStatus(BASE_DATA, new Date("2026-12-02T04:58:59Z"));
+  assert.equal(status.kind, "expiring_today");
+  assert.equal(status.day, null);
+  assert.equal(LS.sentence(status, LABELS), "The CBA expires tonight at 11:59 p.m. ET");
+  assert.equal(LS.tileValue(status), "Expires tonight");
+});
+
+test("midnight ET on Dec 2 is day 1 since the CBA expired", () => {
+  const status = LS.computeStatus(BASE_DATA, new Date("2026-12-02T05:00:00Z"));
+  assert.equal(status.kind, "expired_no_lockout");
+  assert.equal(status.day, 1);
+  assert.equal(
+    LS.sentence(status, LABELS),
+    "The CBA expired on Dec. 1, 2026. Day 1 since the CBA expired.",
+  );
+  assert.equal(LS.tileValue(status), "Day 1");
+});
+
+test("Dec 10 with no lockout on record is day 9 since expiry", () => {
+  const status = LS.computeStatus(BASE_DATA, utc(2026, 11, 10, 17, 0, 0));
+  const text = LS.sentence(status, LABELS);
+  assert.equal(status.kind, "expired_no_lockout");
+  assert.equal(status.day, 9);
+  assert.equal(text.includes("Day 9 since the CBA expired."), true);
+  assert.equal(text.includes("of the lockout"), false);
+});
+
+test("a future lockout_start after expiry does not claim a lockout", () => {
+  const data = { ...BASE_DATA, lockout_start: "2026-12-05" };
+  const status = LS.computeStatus(data, utc(2026, 11, 3, 17, 0, 0)); // Dec 3 noon ET
+  const text = LS.sentence(status, LABELS);
+  assert.equal(status.kind, "expired_no_lockout");
+  assert.equal(status.day, 2);
+  assert.equal(text.includes("Day 2 since the CBA expired."), true);
+  assert.equal(text.includes("of the lockout"), false);
+});
+
+test("lockout_start flips the wording on its own ET date, not a minute early", () => {
+  const data = { ...BASE_DATA, lockout_start: "2026-12-02" };
+  const before = LS.computeStatus(data, new Date("2026-12-02T04:59:00Z"));
+  assert.equal(before.kind, "expired_no_lockout");
+  assert.equal(LS.sentence(before, LABELS).includes("of the lockout"), false);
+  const on = LS.computeStatus(data, new Date("2026-12-02T05:00:00Z"));
+  assert.equal(on.kind, "lockout");
+  assert.equal(on.day, 1);
+  assert.equal(LS.sentence(on, LABELS), "Day 1 of the lockout");
+});
+
+test("a countdown of 0 or a negative is never printed", () => {
+  for (const day of [0, -1, -5]) {
+    const status = { kind: "countdown", day: day, daysAtStake: null };
+    const text = LS.sentence(status, LABELS);
+    const tile = LS.tileValue(status);
+    assert.equal(text, "The CBA expires tonight at 11:59 p.m. ET");
+    assert.equal(tile, "Expires tonight");
+    assert.equal(text.includes("0 day"), false);
+    assert.equal(String(day) === "0" || text.includes(String(day)) === false, true);
+  }
+});
+
+test("the hours around the deadline never say 0 days or a negative", () => {
+  const start = Date.parse("2026-11-29T05:00:00Z");
+  for (let hour = 0; hour < 8 * 24; hour++) {
+    const now = new Date(start + hour * 3600000);
+    const status = LS.computeStatus(BASE_DATA, now);
+    const text = LS.sentence(status, LABELS);
+    const tile = LS.tileValue(status);
+    assert.equal(/0 days? until/.test(text), false, text);
+    assert.equal(text.includes("Day 0"), false, text);
+    assert.equal(/-\d/.test(text), false, text);
+    assert.equal(/-\d/.test(tile), false, tile);
+    if (status.kind === "countdown") assert.ok(status.day >= 1, text);
+    if (status.kind === "expired_no_lockout") {
+      assert.equal(text.includes("of the lockout"), false, text);
+      if (status.day !== null) assert.ok(status.day >= 1, text);
+    }
+  }
 });
 
 // -------------------------------------------------------------------------

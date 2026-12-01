@@ -128,9 +128,31 @@
     </section>
 
     <div class="lockout-banner">
-      <a href="lockout.html">Tracking the 2026 CBA talks and the expected lockout →</a>
-      <span class="lockout-banner-note">the current agreement expires Dec. 1, 2026</span>
+      <a href="lockout.html">CBA deadline and what a lockout means for service time →</a>
+      <span class="lockout-banner-note" id="lockout-banner-note">Deadline: Dec. 1, 2026, 11:59 p.m. ET.</span>
     </div>
+    <script id="lockout-banner-data" type="application/json">{"cba_expires":"2026-12-01","cba_expires_at":"2026-12-01T23:59:00-05:00","lockout_start":null,"lockout_end":null,"regular_season_delayed_from":null,"labels":{"cbaExpiresLabel":"Dec. 1, 2026","lockoutEndLabel":null}}</script>
+    <script src="lockout.js"></script>
+    <script>
+      (function () {
+        var note = document.getElementById("lockout-banner-note");
+        var node = document.getElementById("lockout-banner-data");
+        if (!note || !node || !window.LockoutStatus) return;
+        function paint(data) {
+          try {
+            var status = LockoutStatus.computeStatus(data);
+            note.textContent = LockoutStatus.sentence(status, data.labels || {});
+          } catch (e) {}
+        }
+        try { paint(JSON.parse(node.textContent)); } catch (e) {}
+        fetch("lockout-status.json").then(function (res) {
+          if (!res.ok) return null;
+          return res.json();
+        }).then(function (data) {
+          if (data && data.cba_expires) paint(data);
+        }).catch(function () {});
+      })();
+    </script>
 
     <div class="lockout-banner">
       <a href="offseason.html">Offseason dates and lists →</a>

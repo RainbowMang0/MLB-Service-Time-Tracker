@@ -371,11 +371,19 @@ def alumni_letter_meta(count: int, letter: str) -> str:
 
 
 def lockout_title() -> str:
-    return fit_title("MLB CBA and 2026 lockout tracker")
+    return fit_title("MLB lockout tracker and service time")
 
 
 def lockout_og() -> str:
-    return og_title("MLB CBA and 2026 lockout tracker")
+    return og_title("MLB lockout tracker and service time")
+
+
+def lockout_meta() -> str:
+    return fit_meta(
+        "Does service time count during an MLB lockout? "
+        "Offseason days do not. What a lockout does to arbitration, "
+        "free agency, and 40-man roster moves."
+    )
 
 
 def salary_cap_title() -> str:
