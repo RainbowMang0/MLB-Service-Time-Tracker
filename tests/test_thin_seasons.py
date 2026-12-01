@@ -61,6 +61,7 @@ def test_a_short_cluster_does_not_fill_the_year():
         "2004-10-05",
         appearance_years={2002, 2003, 2004},
         appearance_counts={2002: 31, 2003: 4, 2004: 30},
+        published_days={2003: 0},
     )
     check("four games and no roster move add nothing", days(result, 2003) == 0)
     check("the full seasons around that year still count", days(result, 2002) == CAP and days(result, 2004) == CAP)
@@ -78,6 +79,7 @@ def test_a_carried_disabled_list_label_is_not_a_placement():
         "2003-10-05",
         appearance_years={2002, 2003},
         appearance_counts={2002: 20, 2003: 4},
+        published_days={2003: 0},
     )
     check("the year of the placement still counts", days(result, 2002) > 50)
     check("the label does not fill the next year", days(result, 2003) == 0)
@@ -99,6 +101,7 @@ def test_a_minor_league_activation_does_not_run_the_season():
         "2006-10-05",
         appearance_years={2004, 2006},
         appearance_counts={2004: 40, 2006: 100},
+        published_days={2005: 0},
     )
     check("the activation does not credit the season", days(result, 2005) == 0)
     check("the seasons he actually played still count", days(result, 2004) > 50 and days(result, 2006) == CAP)
@@ -114,6 +117,7 @@ def test_a_debut_cup_of_coffee_does_not_fill_the_year():
         "2004-10-05",
         appearance_years={2004},
         appearance_counts={2004: 6},
+        published_days={2004: 0},
     )
     check("six games and no roster move add nothing", days(result, 2004) == 0)
 
@@ -134,6 +138,7 @@ def test_a_college_signing_does_not_start_the_clock():
         "2022-10-05",
         appearance_years=set(),
         appearance_counts={},
+        published_days={2022: 0},
     )
     check("a signing before any major-league game adds nothing", days(result, 2022) == 0)
 
@@ -160,6 +165,7 @@ def test_a_minor_leaguer_in_a_trade_does_not_start_the_clock():
         "2025-11-20",
         appearance_years=set(),
         appearance_counts={},
+        published_days={2025: 0},
     )
     check("a minor leaguer in a trade adds nothing", days(result, 2025) == 0)
 
@@ -230,8 +236,78 @@ def test_a_published_full_year_is_not_removed():
         "2006-10-05",
         appearance_years={2006},
         appearance_counts={2006: 2},
+        published_days={2006: 0},
     )
-    check("the same year adds nothing when the site does not count it", days(dropped, 2006) == 0)
+    check("the same year adds nothing when the site shows zero", days(dropped, 2006) == 0)
+
+
+def _gap_dates(year):
+    """Games across the year with one hole of more than 30 days."""
+    dates = []
+    day = dt.date(year, 4, 5)
+    while day < dt.date(year, 5, 20):
+        dates.append(day)
+        day += dt.timedelta(days=4)
+    day = dt.date(year, 7, 10)
+    while day < dt.date(year, 9, 20):
+        dates.append(day)
+        day += dt.timedelta(days=4)
+    return dates
+
+
+def test_a_long_gap_does_not_clear_a_season_of_more_than_ten_games():
+    """Nelson Cruz 2007 played the year. One quiet stretch is not an empty season."""
+    dates = _gap_dates(2007)
+    calendar = t.cal(t.season(2007, "2007-04-01", "2007-09-30"))
+    common = dict(
+        appearance_years={2007},
+        appearance_counts={2007: len(dates)},
+        appearance_dates=dates,
+    )
+    on_site = t.run([], calendar, "2005-09-17", "2007-10-05", published_days={2007: 0}, **common)
+    check("more than ten games stay even when the site shows zero", days(on_site, 2007) > 10)
+    backfill = t.run([], calendar, "2005-09-17", "2007-10-05", **common)
+    check("a backfill does not zero that season", days(backfill, 2007) > 10)
+
+
+def test_a_roster_status_callup_is_not_a_thin_season():
+    """Oswaldo Navarro 2007: roster status changed by the Mariners on August 31."""
+    calendar = t.cal(t.season(2007, "2007-04-01", "2007-09-30"))
+    result = t.run(
+        [t.txn("2007-08-31", "SC", "SS X roster status changed by Seattle Mariners.", to=136)],
+        calendar,
+        "2006-09-09",
+        "2007-10-05",
+        appearance_years=set(),
+        appearance_counts={},
+        published_days={2007: 0},
+    )
+    check("a call-up phrased as a roster-status row still counts", days(result, 2007) > 0)
+    minor = t.run(
+        [t.txn("2007-08-31", "SC", "X roster status changed by Tacoma Rainiers.", to=529)],
+        calendar,
+        "2006-09-09",
+        "2007-10-05",
+        appearance_years=set(),
+        appearance_counts={},
+        published_days={2007: 0},
+    )
+    check("a minor-league roster-status row does not keep the season", days(minor, 2007) == 0)
+
+
+def test_a_2026_roster_season_stays_for_review():
+    calendar = t.cal(t.season(2026, "2026-03-25", "2026-09-27"))
+    result = t.run(
+        [],
+        calendar,
+        "2012-05-25",
+        "2026-10-05",
+        on_40_man=True,
+        appearance_years={2026},
+        appearance_counts={2026: 2},
+        published_days={2026: 0},
+    )
+    check("a 2026 season on the 40-man roster is not cleared", days(result, 2026) > 0)
 
 
 def test_the_named_players_match_the_site():
@@ -252,6 +328,19 @@ def test_the_named_players_match_the_site():
     upton = pub.replay_one(by_id[425834], horizon)
     check("Burnett's full seasons stay", days(burnett, 2002) == CAP and days(burnett, 2004) == CAP)
     check("Upton's next season stays", days(upton, 2006) == CAP)
+    kept = (
+        ("Nelson Cruz", 2007),
+        ("Juan Carlos Oviedo", 2008),
+        ("Wilson Valdez", 2007),
+        ("Corky Miller", 2008),
+        ("Royce Ring", 2007),
+        ("Oswaldo Navarro", 2007),
+        ("Jurickson Profar", 2026),
+    )
+    by_name = {player["name"]: player for player in data["players"]}
+    for name, year in kept:
+        result = pub.replay_one(by_name[name], horizon)
+        check(f"{name} {year} is not wiped", days(result, year) > 10)
 
 
 def main():
@@ -267,6 +356,9 @@ def main():
     print("Still counts")
     test_a_real_call_up_with_few_games_still_counts()
     test_a_published_full_year_is_not_removed()
+    test_a_long_gap_does_not_clear_a_season_of_more_than_ten_games()
+    test_a_roster_status_callup_is_not_a_thin_season()
+    test_a_2026_roster_season_stays_for_review()
     print("Named players")
     test_the_named_players_match_the_site()
     print(f"\n{PASS} passed, {FAIL} failed")

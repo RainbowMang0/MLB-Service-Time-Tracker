@@ -397,15 +397,18 @@ The `186/B` formula comes from contemporaneous reporting of the agreement, not
 from MLB's ledger. It reproduces Judge's known figure, which is decent
 evidence — but if a 2020-era player looks wrong, check here first.
 
-A thin season is not filled from a presumption. Ten games or fewer, and a
-year with no transactions and a gap of 30 days between games, do not open a
-full season when that year has no major-league roster move. A minor-league
-signing, a college or draft signing, a minor-league activation, and a minor
-leaguer included in a trade are not that move. An injured-list or
-disabled-list label carried from another year is not a placement. A season
-the site already counts is left at that total, so the correction does not
-move a published figure. The replay passes the published season days in for
-that limit (`scripts/rulebook_thin.py`).
+A thin season is not filled from a presumption. Ten games or fewer do not
+open a full season when the year has no major-league roster move. A gap of
+30 days between games does the same only in that ten-game season. It does
+not clear a longer season. A minor-league signing, a college or draft
+signing, a minor-league activation, and a minor leaguer included in a trade
+are not roster moves. A roster-status row by one of the 30, when he was not
+already up, is a call-up. An injured-list or disabled-list label carried
+from another year is not a placement. The correction runs only when the site
+already has a figure to agree with, so a backfill does not zero a season of
+more than ten games. A 2026 season for a player on a 40-man roster stays for
+review. A season the site already counts is left at that total.
+(`scripts/rulebook_thin.py`).
 
 ### 4. A retired player's clock has to be stopped explicitly
 

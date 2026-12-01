@@ -1246,9 +1246,10 @@ def evaluate(
                     credit += _span_days(a, b)
                     credit_pieces.append((a, b, frozenset({"accrual.option-under-20"})))
         pieces, credit_pieces, raw, credit, drop_opt = rulebook_thin.corroborated_season(
-            year, end, pieces, credit_pieces, roster_days, credit, rows,
-            appearance_years, txn_years, appearance_counts, appearance_dates,
-            appearance_checked, debut, published_days, cap,
+            year=year, season_end=end, pieces=pieces, credit_pieces=credit_pieces,
+            roster_days=roster_days, credit=credit, rows=rows, debut=debut, cap=cap,
+            appearance_years=appearance_years, txn_years=txn_years, on_40_man=on_40_man,
+            appearance_counts=appearance_counts, appearance_dates=appearance_dates, appearance_checked=appearance_checked, published_days=published_days,
         )
         if drop_opt:
             opt = 0

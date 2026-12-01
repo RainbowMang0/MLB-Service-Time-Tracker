@@ -9,6 +9,10 @@ from __future__ import annotations
 
 import datetime as dt
 
+# Ten major-league games or fewer. A cup of coffee does not open the
+# season at the league opener.
+CUP_GAMES = 10
+
 def spring_kept(rows, dfa_day: dt.date, opener: dt.date) -> bool:
     """A non-optioned spring designation is back by Opening Day."""
     status = None
@@ -73,7 +77,7 @@ def opening_restart(day, season_end, rows, grouped, appearance_counts, appearanc
     year_games = [item for item in (appearance_dates or []) if item.year == day.year]
     if checked_years is not None and day.year in checked_years and not year_games:
         return False
-    cup = played is not None and played <= 10
+    cup = played is not None and played <= CUP_GAMES
     if year_games and min(year_games) > day + dt.timedelta(days=6):
         cup = True
     if cup:
@@ -85,7 +89,7 @@ def opening_restart(day, season_end, rows, grouped, appearance_counts, appearanc
     if any(hit is not None and returns(hit) for _raw, hit in grouped.get(day, [])):
         return False
     blocking = set(BLOCKING_RETURNS)
-    if played is None or played <= 10:
+    if played is None or played <= CUP_GAMES:
         blocking |= ACTIVATION
     later_return = False
     proven_up = False
