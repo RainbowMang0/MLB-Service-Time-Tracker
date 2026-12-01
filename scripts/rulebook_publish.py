@@ -150,6 +150,7 @@ def replay_one(player: dict, horizon: dt.date) -> dict:
         appearance_counts=_games(player),
         appearance_dates=dates,
         appearance_checked=checked,
+        published_days=_published_days(player),
         season_clubs={
             int(row["y"]): [club for club in row.get("t") or [] if isinstance(club, int)]
             for row in player.get("seasons") or []

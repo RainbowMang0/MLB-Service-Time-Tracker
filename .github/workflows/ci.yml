@@ -130,6 +130,9 @@ jobs:
       - name: Rulebook limits
         run: python tests/test_rulebook_limits.py
 
+      - name: Thin seasons
+        run: python tests/test_thin_seasons.py
+
       - name: Snippet length, share image, and list links
         run: python tests/test_share_pages.py
 
