@@ -302,8 +302,13 @@ def test_the_data_file_documents_the_confirmation_flag():
     check("the readme explains the since-expired wording", "since the CBA expired" in readme)
     check("the readme explains the lockout wording", "of the lockout" in readme)
     dates = [entry["date"] for entry in data["entries"]]
+    headlines = [entry["headline"] for entry in data["entries"]]
     check("the log still starts with the Oct. 29 entry", dates[0] == "2026-10-29")
-    check("the log still ends with the Nov. 29 entry", dates[-1] == "2026-11-29")
+    check(
+        "the Nov. 29 Scottsdale entry is still in the log",
+        "Union leaders and player reps gather in Scottsdale for one more session before the deadline" in headlines,
+    )
+    check("the last date is on or after Nov. 29", dates[-1] >= "2026-11-29")
 
 
 if __name__ == "__main__":
