@@ -1001,9 +1001,7 @@ def _cap_sources(data: dict) -> str:
 
 
 def render_salary_cap(data: dict) -> str:
-    as_of = _parse_iso_date(data["as_of"], "salary-cap.as_of")
     updated = _parse_iso_date(data["updated"], "salary-cap.updated")
-    as_of_label = format_date_full(as_of)
 
     desc = data["meta_description"]
     tiles = "".join(_cap_tile(fig) for fig in data["figures"])
@@ -1089,7 +1087,7 @@ def render_salary_cap(data: dict) -> str:
       </section>
 
       <p class="lede cap-summary">{html.escape(data["summary"])}</p>
-      <p class="panel-note cap-asof">As of {html.escape(as_of_label)}. These are proposals reported during bargaining, not final terms.</p>
+      <p class="panel-note">These are proposals reported during bargaining, not final terms.</p>
 
       {scale_svg}
 

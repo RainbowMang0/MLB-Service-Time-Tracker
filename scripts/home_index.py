@@ -12,12 +12,16 @@ The census keys match ``renderStatTiles()`` in ``docs/app.js``:
   * ``yet_to_debut`` is players with zero credited days (``hasService``)
   * ``incomplete`` is players whose ``missing_seasons`` is not 0
     (``isComplete`` is false)
+  * ``unsigned_free_agents`` is the Still unsigned count on the free-agent
+    page, from the same split
 """
 
 from __future__ import annotations
 
 import json
 from pathlib import Path
+
+import free_agent_winter
 
 ROOT = Path(__file__).resolve().parents[1]
 HOME_FILE = ROOT / "docs" / "data" / "home.json"
@@ -32,13 +36,19 @@ def census_for(payload: dict) -> dict:
     rows = payload["players"]
     rostered = sum(1 for row in rows if row[on_ix] == 1)
     tracked = len(rows)
-    return {
+    census = {
         "tracked": tracked,
         "rostered": rostered,
         "previous": tracked - rostered,
         "yet_to_debut": sum(1 for row in rows if row[days_ix] == 0),
         "incomplete": sum(1 for row in rows if row[missing_ix] != 0),
     }
+    # The free-agent page counts this same set. Publishing it here is what
+    # keeps the homepage card from drifting off that page.
+    unsigned = free_agent_winter.unsigned_count_from_index(payload)
+    if unsigned is not None:
+        census["unsigned_free_agents"] = unsigned
+    return census
 
 
 def home_payload(payload: dict) -> dict:
