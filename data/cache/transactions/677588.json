@@ -426,5 +426,31 @@
     "effectiveDate": "2026-11-06",
     "resolutionDate": null,
     "id": 949808
+  },
+  {
+    "date": "2026-11-28",
+    "description": "Cleveland Guardians designated DH Jos\u00e9 Tena for assignment.",
+    "team": "Cleveland Guardians",
+    "team_id": null,
+    "from_team_id": null,
+    "to_team_id": 114,
+    "typeCode": "DES",
+    "typeDesc": "Designated for Assignment",
+    "effectiveDate": "2026-11-28",
+    "resolutionDate": "2026-11-28",
+    "id": 951387
+  },
+  {
+    "date": "2026-11-30",
+    "description": "Atlanta Braves claimed DH Jos\u00e9 Tena off waivers from Cleveland Guardians.",
+    "team": "Atlanta Braves",
+    "team_id": null,
+    "from_team_id": 114,
+    "to_team_id": 144,
+    "typeCode": "CLW",
+    "typeDesc": "Claimed Off Waivers",
+    "effectiveDate": "2026-11-30",
+    "resolutionDate": null,
+    "id": 951443
   }
 ]
