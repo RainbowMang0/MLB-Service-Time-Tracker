@@ -1,7 +1,7 @@
 {
   "player_id": 656775,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:a5cae3c5fd0164c706e3176548434c11ee8bcd1da251238329ae6bec07cd896d",
+  "fetched_at": "2026-12-01T01:18:39Z",
+  "checksum": "sha256:59e2cf9e14add94c97d806c995b59d612a932c9d451a2b8bf9b473db6638b265",
   "transactions": [
     {
       "id": 232090,
@@ -944,6 +944,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "CF Cedric Mullins elected free agency."
+    },
+    {
+      "id": 951419,
+      "person": {
+        "id": 656775,
+        "fullName": "Cedric Mullins",
+        "link": "/api/v1/people/656775",
+        "nameSlug": "cedric-mullins-656775"
+      },
+      "toTeam": {
+        "id": 140,
+        "name": "Texas Rangers",
+        "link": "/api/v1/teams/140"
+      },
+      "date": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "resolutionDate": "2026-11-30",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Texas Rangers signed free agent CF Cedric Mullins."
     }
   ]
 }

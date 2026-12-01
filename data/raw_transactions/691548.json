@@ -1,7 +1,7 @@
 {
   "player_id": 691548,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:2d27615dc9f7820cb197a2c73acd1b493382d5e1e695bc43b83c9afff0e6c29b",
+  "fetched_at": "2026-12-01T01:18:39Z",
+  "checksum": "sha256:5eba671b6a78d64427eebeabf3135107e9d7cdaf9f8a6f33cf1ffc0e04864c56",
   "transactions": [
     {
       "id": 417884,
@@ -937,6 +937,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Rolddy Muñoz assigned to Leones del Escogido."
+    },
+    {
+      "id": 951459,
+      "person": {
+        "id": 691548,
+        "fullName": "Rolddy Muñoz",
+        "link": "/api/v1/people/691548",
+        "nameSlug": "rolddy-munoz-691548"
+      },
+      "toTeam": {
+        "id": 144,
+        "name": "Atlanta Braves",
+        "link": "/api/v1/teams/144"
+      },
+      "date": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "resolutionDate": "2026-11-30",
+      "typeCode": "DES",
+      "typeDesc": "Designated for Assignment",
+      "description": "Atlanta Braves designated RHP Rolddy Muñoz for assignment."
     }
   ]
 }

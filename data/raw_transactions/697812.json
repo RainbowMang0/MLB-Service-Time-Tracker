@@ -1,7 +1,7 @@
 {
   "player_id": 697812,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:55b2139cbc6654dbd0d4b15d66dc1cd19f454f2666f418578a9b38ad1c4f9f63",
+  "fetched_at": "2026-12-01T01:18:39Z",
+  "checksum": "sha256:547c540237a6d285bf7d803a70ba1318176dc419638cd7ec72cae9716650151b",
   "transactions": [
     {
       "id": 512631,
@@ -1134,6 +1134,26 @@
       "typeCode": "CU",
       "typeDesc": "Recalled",
       "description": "Athletics recalled LHP Joe Rock from Las Vegas Aviators."
+    },
+    {
+      "id": 951441,
+      "person": {
+        "id": 697812,
+        "fullName": "Joe Rock",
+        "link": "/api/v1/people/697812",
+        "nameSlug": "joe-rock-697812"
+      },
+      "toTeam": {
+        "id": 133,
+        "name": "Athletics",
+        "link": "/api/v1/teams/133"
+      },
+      "date": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "resolutionDate": "2026-11-30",
+      "typeCode": "DES",
+      "typeDesc": "Designated for Assignment",
+      "description": "Athletics designated LHP Joe Rock for assignment."
     }
   ]
 }

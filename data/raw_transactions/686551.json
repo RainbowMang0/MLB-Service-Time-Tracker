@@ -1,7 +1,7 @@
 {
   "player_id": 686551,
-  "fetched_at": "2026-11-20T19:41:30Z",
-  "checksum": "sha256:db0df31fe1c1972dd1221b824b48ef0a6e013a0ec48eeeadaacf41da390b6e03",
+  "fetched_at": "2026-12-01T01:18:39Z",
+  "checksum": "sha256:342976dc7070110ff978e8c790fe3af5a391e51675c0ea1b5d3dd8453bdac8f5",
   "transactions": [
     {
       "id": 408968,
@@ -959,6 +959,26 @@
       "typeCode": "CLW",
       "typeDesc": "Claimed Off Waivers",
       "description": "Toronto Blue Jays claimed SS Christian Cairo off waivers from Los Angeles Dodgers."
+    },
+    {
+      "id": 951456,
+      "person": {
+        "id": 686551,
+        "fullName": "Christian Cairo",
+        "link": "/api/v1/people/686551",
+        "nameSlug": "christian-cairo-686551"
+      },
+      "toTeam": {
+        "id": 141,
+        "name": "Toronto Blue Jays",
+        "link": "/api/v1/teams/141"
+      },
+      "date": "2026-11-29",
+      "effectiveDate": "2026-11-29",
+      "resolutionDate": "2026-11-29",
+      "typeCode": "DES",
+      "typeDesc": "Designated for Assignment",
+      "description": "Toronto Blue Jays designated SS Christian Cairo for assignment."
     }
   ]
 }

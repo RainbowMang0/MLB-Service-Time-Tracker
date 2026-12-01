@@ -1,7 +1,7 @@
 {
   "player_id": 624641,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:6c223bae93b6455e66d01cf8663b3a79af68e4b7a43a46b613a6c1cd5bcaf7dc",
+  "fetched_at": "2026-12-01T01:18:39Z",
+  "checksum": "sha256:e9c80f78d1deb1221547bee5627bb2b3ca34bd2b2fe8f909a933b285184a25b6",
   "transactions": [
     {
       "id": 127807,
@@ -1325,6 +1325,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "SS Edmundo Sosa elected free agency."
+    },
+    {
+      "id": 951439,
+      "person": {
+        "id": 624641,
+        "fullName": "Edmundo Sosa",
+        "link": "/api/v1/people/624641",
+        "nameSlug": "edmundo-sosa-624641"
+      },
+      "toTeam": {
+        "id": 142,
+        "name": "Minnesota Twins",
+        "link": "/api/v1/teams/142"
+      },
+      "date": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "resolutionDate": "2026-11-30",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Minnesota Twins signed free agent 2B Edmundo Sosa."
     }
   ]
 }

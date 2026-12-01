@@ -1,7 +1,7 @@
 {
   "player_id": 621438,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:896461c77d498edfb262ebc512a9518dcec65e752540d138cd4de9c75dd70f05",
+  "fetched_at": "2026-12-01T01:18:39Z",
+  "checksum": "sha256:9f3c69df0fbc0848f66126d2391c70439ceded1236631ec26481cbc6dab52e7c",
   "transactions": [
     {
       "id": 123718,
@@ -1723,6 +1723,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "CF Tyrone Taylor elected free agency."
+    },
+    {
+      "id": 951434,
+      "person": {
+        "id": 621438,
+        "fullName": "Tyrone Taylor",
+        "link": "/api/v1/people/621438",
+        "nameSlug": "tyrone-taylor-621438"
+      },
+      "toTeam": {
+        "id": 145,
+        "name": "Chicago White Sox",
+        "link": "/api/v1/teams/145"
+      },
+      "date": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "resolutionDate": "2026-11-30",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Chicago White Sox signed free agent LF Tyrone Taylor."
     }
   ]
 }

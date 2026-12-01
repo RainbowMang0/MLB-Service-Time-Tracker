@@ -1,7 +1,7 @@
 {
   "player_id": 692585,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:1b208df7f15a7db0ba38856758b5aed94523545b48411ee01387135c05e06b5e",
+  "fetched_at": "2026-12-01T01:18:39Z",
+  "checksum": "sha256:933db439c5886594153bdd6b24055a09f7d6ec53caf65650e315d52ec35edbb1",
   "transactions": [
     {
       "id": 431254,
@@ -805,6 +805,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RF Yanquiel Fernández elected free agency."
+    },
+    {
+      "id": 951450,
+      "person": {
+        "id": 692585,
+        "fullName": "Yanquiel Fernández",
+        "link": "/api/v1/people/692585",
+        "nameSlug": "yanquiel-fernandez-692585"
+      },
+      "toTeam": {
+        "id": 686,
+        "name": "Criollos de Caguas",
+        "link": "/api/v1/teams/686"
+      },
+      "date": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "resolutionDate": "2026-11-30",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RF Yanquiel Fernández assigned to Criollos de Caguas."
     }
   ]
 }

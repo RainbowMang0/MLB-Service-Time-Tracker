@@ -1,7 +1,7 @@
 {
   "player_id": 676679,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:c6d851f6fa2d4d92db3bd0352265a9e43470fc5dccf2badfb0cedb41930e94c9",
+  "fetched_at": "2026-12-01T01:18:39Z",
+  "checksum": "sha256:75a5b359df1ef9dba5318fcadb911459469424517013e1cc64552bd85a149296",
   "transactions": [
     {
       "id": 323148,
@@ -1952,6 +1952,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "SS Luis Vázquez assigned to Criollos de Caguas."
+    },
+    {
+      "id": 951430,
+      "person": {
+        "id": 676679,
+        "fullName": "Luis Vázquez",
+        "link": "/api/v1/people/676679",
+        "nameSlug": "luis-vazquez-676679"
+      },
+      "toTeam": {
+        "id": 110,
+        "name": "Baltimore Orioles",
+        "link": "/api/v1/teams/110"
+      },
+      "date": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "resolutionDate": "2026-11-30",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Baltimore Orioles signed free agent SS Luis Vázquez to a minor league contract."
     }
   ]
 }

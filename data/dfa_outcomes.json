@@ -1,8 +1,92 @@
 {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "window_days": 7,
   "span_days": 60,
   "rows": [
+    {
+      "id": 697812,
+      "name": "Joe Rock",
+      "href": "/p/697812-joe-rock.html",
+      "club_id": 133,
+      "club": "Athletics",
+      "dfa_date": "2026-11-30",
+      "outcome": "pending",
+      "outcome_date": "",
+      "new_club_id": null,
+      "new_club": "",
+      "days_left": 6,
+      "service_time": "0.036"
+    },
+    {
+      "id": 807747,
+      "name": "Rikuu Nishida",
+      "href": "/p/807747-rikuu-nishida.html",
+      "club_id": 145,
+      "club": "Chicago White Sox",
+      "dfa_date": "2026-11-30",
+      "outcome": "pending",
+      "outcome_date": "",
+      "new_club_id": null,
+      "new_club": "",
+      "days_left": 6,
+      "service_time": "0.017"
+    },
+    {
+      "id": 691548,
+      "name": "Rolddy Muñoz",
+      "href": "/p/691548-rolddy-munoz.html",
+      "club_id": 144,
+      "club": "Atlanta Braves",
+      "dfa_date": "2026-11-30",
+      "outcome": "pending",
+      "outcome_date": "",
+      "new_club_id": null,
+      "new_club": "",
+      "days_left": 6,
+      "service_time": "0.008"
+    },
+    {
+      "id": 686551,
+      "name": "Christian Cairo",
+      "href": "/p/686551-christian-cairo.html",
+      "club_id": 141,
+      "club": "Toronto Blue Jays",
+      "dfa_date": "2026-11-29",
+      "outcome": "pending",
+      "outcome_date": "",
+      "new_club_id": null,
+      "new_club": "",
+      "days_left": 5,
+      "service_time": "0.003"
+    },
+    {
+      "id": 676105,
+      "name": "Jeff Criswell",
+      "href": "/p/676105-jeff-criswell.html",
+      "club_id": 115,
+      "club": "Colorado Rockies",
+      "dfa_date": "2026-11-29",
+      "outcome": "pending",
+      "outcome_date": "",
+      "new_club_id": null,
+      "new_club": "",
+      "days_left": 5,
+      "service_time": "1.141"
+    },
+    {
+      "id": 676566,
+      "name": "Shawn Ross",
+      "href": "/p/676566-shawn-ross.html",
+      "club_id": 141,
+      "club": "Toronto Blue Jays",
+      "dfa_date": "2026-11-29",
+      "outcome": "outright",
+      "outcome_date": "2026-11-30",
+      "new_club_id": null,
+      "new_club": "",
+      "days_left": null,
+      "service_time": "0.009"
+    },
     {
       "id": 677588,
       "name": "José Tena",
@@ -10,11 +94,11 @@
       "club_id": 114,
       "club": "Cleveland Guardians",
       "dfa_date": "2026-11-28",
-      "outcome": "pending",
-      "outcome_date": "",
-      "new_club_id": null,
-      "new_club": "",
-      "days_left": 5,
+      "outcome": "claim",
+      "outcome_date": "2026-11-30",
+      "new_club_id": 144,
+      "new_club": "Atlanta Braves",
+      "days_left": null,
       "service_time": "2.033"
     },
     {
@@ -28,7 +112,7 @@
       "outcome_date": "",
       "new_club_id": null,
       "new_club": "",
-      "days_left": 4,
+      "days_left": 3,
       "service_time": "4.008"
     },
     {
@@ -38,11 +122,11 @@
       "club_id": 115,
       "club": "Colorado Rockies",
       "dfa_date": "2026-11-27",
-      "outcome": "pending",
-      "outcome_date": "",
-      "new_club_id": null,
-      "new_club": "",
-      "days_left": 4,
+      "outcome": "claim",
+      "outcome_date": "2026-11-30",
+      "new_club_id": 140,
+      "new_club": "Texas Rangers",
+      "days_left": null,
       "service_time": "0.029"
     },
     {
@@ -56,7 +140,7 @@
       "outcome_date": "",
       "new_club_id": null,
       "new_club": "",
-      "days_left": 4,
+      "days_left": 3,
       "service_time": "1.136"
     },
     {
@@ -70,7 +154,7 @@
       "outcome_date": "",
       "new_club_id": null,
       "new_club": "",
-      "days_left": 4,
+      "days_left": 3,
       "service_time": "0.040"
     },
     {
@@ -80,11 +164,11 @@
       "club_id": 121,
       "club": "New York Mets",
       "dfa_date": "2026-11-25",
-      "outcome": "pending",
-      "outcome_date": "",
-      "new_club_id": null,
-      "new_club": "",
-      "days_left": 2,
+      "outcome": "claim",
+      "outcome_date": "2026-11-30",
+      "new_club_id": 136,
+      "new_club": "Seattle Mariners",
+      "days_left": null,
       "service_time": "0.020"
     },
     {
@@ -98,7 +182,7 @@
       "outcome_date": "",
       "new_club_id": null,
       "new_club": "",
-      "days_left": 2,
+      "days_left": 1,
       "service_time": "0.058"
     },
     {
@@ -112,7 +196,7 @@
       "outcome_date": "",
       "new_club_id": null,
       "new_club": "",
-      "days_left": 2,
+      "days_left": 1,
       "service_time": "0.039"
     },
     {

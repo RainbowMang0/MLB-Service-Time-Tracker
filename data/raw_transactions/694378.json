@@ -1,7 +1,7 @@
 {
   "player_id": 694378,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:5315179d5214213837e6741204721e6505a03880458aabc553d21c73f55979bd",
+  "fetched_at": "2026-12-01T01:18:39Z",
+  "checksum": "sha256:f74a371d2dbc60674cfc8642cb208e5055ba0b709dd505f16f9b7bf357f19cf9",
   "transactions": [
     {
       "id": 499292,
@@ -574,6 +574,26 @@
       "typeCode": "NUM",
       "typeDesc": "Number Change",
       "description": "SS Jacob Gonzalez changed number to 26."
+    },
+    {
+      "id": 951426,
+      "person": {
+        "id": 694378,
+        "fullName": "Jacob Gonzalez",
+        "link": "/api/v1/people/694378",
+        "nameSlug": "jacob-gonzalez-694378"
+      },
+      "toTeam": {
+        "id": 134,
+        "name": "Pittsburgh Pirates",
+        "link": "/api/v1/teams/134"
+      },
+      "date": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "resolutionDate": "2026-11-30",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Pittsburgh Pirates activated SS Jacob Gonzalez."
     }
   ]
 }

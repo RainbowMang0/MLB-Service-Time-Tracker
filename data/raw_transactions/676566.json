@@ -1,7 +1,7 @@
 {
   "player_id": 676566,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:06ad1fb649cd1384cb842b45add801b76b80a34e9ca5adcba3f595bfc5c9a17a",
+  "fetched_at": "2026-12-01T01:18:39Z",
+  "checksum": "sha256:30bf591f8cf9c869e98a31e482dd10e7525be6824c6895695fe0cb64a6cdd0b5",
   "transactions": [
     {
       "id": 378205,
@@ -834,6 +834,50 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "C Shawn Ross assigned to Indios de Mayaguez."
+    },
+    {
+      "id": 951455,
+      "person": {
+        "id": 676566,
+        "fullName": "Shawn Ross",
+        "link": "/api/v1/people/676566",
+        "nameSlug": "shawn-ross-676566"
+      },
+      "toTeam": {
+        "id": 141,
+        "name": "Toronto Blue Jays",
+        "link": "/api/v1/teams/141"
+      },
+      "date": "2026-11-29",
+      "effectiveDate": "2026-11-29",
+      "resolutionDate": "2026-11-29",
+      "typeCode": "DES",
+      "typeDesc": "Designated for Assignment",
+      "description": "Toronto Blue Jays designated C Shawn Ross for assignment."
+    },
+    {
+      "id": 951457,
+      "person": {
+        "id": 676566,
+        "fullName": "Shawn Ross",
+        "link": "/api/v1/people/676566",
+        "nameSlug": "shawn-ross-676566"
+      },
+      "fromTeam": {
+        "id": 141,
+        "name": "Toronto Blue Jays",
+        "link": "/api/v1/teams/141"
+      },
+      "toTeam": {
+        "id": 422,
+        "name": "Buffalo Bisons",
+        "link": "/api/v1/teams/422"
+      },
+      "date": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "typeCode": "OUT",
+      "typeDesc": "Outrighted",
+      "description": "Toronto Blue Jays sent C Shawn Ross outright to Buffalo Bisons."
     }
   ]
 }

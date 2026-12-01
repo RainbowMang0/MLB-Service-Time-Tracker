@@ -1,7 +1,7 @@
 {
   "player_id": 694633,
-  "fetched_at": "2026-11-17T20:33:14Z",
-  "checksum": "sha256:0ab471af7bcda79b2909a4a52778152f74e83b67d3b0932249f2821bce881be0",
+  "fetched_at": "2026-12-01T01:18:39Z",
+  "checksum": "sha256:add592ab1c4349cc9e623fd3e094cfa67b41916f5656ac56430a55ec1f1179ea",
   "transactions": [
     {
       "id": 500032,
@@ -1023,6 +1023,30 @@
       "typeCode": "CLW",
       "typeDesc": "Claimed Off Waivers",
       "description": "New York Yankees claimed RHP Chase Hampton off waivers from Baltimore Orioles."
+    },
+    {
+      "id": 951436,
+      "person": {
+        "id": 694633,
+        "fullName": "Chase Hampton",
+        "link": "/api/v1/people/694633",
+        "nameSlug": "chase-hampton-694633"
+      },
+      "fromTeam": {
+        "id": 147,
+        "name": "New York Yankees",
+        "link": "/api/v1/teams/147"
+      },
+      "toTeam": {
+        "id": 531,
+        "name": "Scranton/Wilkes-Barre Highlanders",
+        "link": "/api/v1/teams/531"
+      },
+      "date": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "typeCode": "OUT",
+      "typeDesc": "Outrighted",
+      "description": "New York Yankees sent RHP Chase Hampton outright to Scranton/Wilkes-Barre Highlanders."
     }
   ]
 }

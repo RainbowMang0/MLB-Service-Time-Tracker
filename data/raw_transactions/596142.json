@@ -1,7 +1,7 @@
 {
   "player_id": 596142,
-  "fetched_at": "2026-11-29T20:01:05Z",
-  "checksum": "sha256:d13f1e22d7608ebaf061f009a0a234b2c3677cc386fc23ea08607c5a122ad4cb",
+  "fetched_at": "2026-12-01T01:18:39Z",
+  "checksum": "sha256:3eaef6af8882cf08d7b1308f77b0a30baf9d956821a2e136427f18cdfb1baed3",
   "transactions": [
     {
       "id": 53148,
@@ -2413,6 +2413,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "C Gary Sánchez elected free agency."
+    },
+    {
+      "id": 951424,
+      "person": {
+        "id": 596142,
+        "fullName": "Gary Sánchez",
+        "link": "/api/v1/people/596142",
+        "nameSlug": "gary-sanchez-596142"
+      },
+      "toTeam": {
+        "id": 146,
+        "name": "Miami Marlins",
+        "link": "/api/v1/teams/146"
+      },
+      "date": "2026-11-29",
+      "effectiveDate": "2026-11-29",
+      "resolutionDate": "2026-11-29",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Miami Marlins activated C Gary Sánchez."
     },
     {
       "id": 951398,

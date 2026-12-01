@@ -1,7 +1,7 @@
 {
   "player_id": 656288,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:1e83a0038515da1e3edc45f0888e57c340da7e03cee7d34c85c500a74c80c52d",
+  "fetched_at": "2026-12-01T01:18:39Z",
+  "checksum": "sha256:f4c4879a50c56ffd3053aeb240a6e30fc042bf196ed2483e1a3912bb4b6da0ff",
   "transactions": [
     {
       "id": 255680,
@@ -888,6 +888,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Griffin Canning elected free agency."
+    },
+    {
+      "id": 951463,
+      "person": {
+        "id": 656288,
+        "fullName": "Griffin Canning",
+        "link": "/api/v1/people/656288",
+        "nameSlug": "griffin-canning-656288"
+      },
+      "toTeam": {
+        "id": 138,
+        "name": "St. Louis Cardinals",
+        "link": "/api/v1/teams/138"
+      },
+      "date": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "resolutionDate": "2026-11-30",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "St. Louis Cardinals signed free agent RHP Griffin Canning."
     }
   ]
 }

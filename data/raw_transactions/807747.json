@@ -1,7 +1,7 @@
 {
   "player_id": 807747,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:e9d25d09c484d7e0177cb89cad7d72f1a932a01dba316b513328e807625783b8",
+  "fetched_at": "2026-12-01T01:18:39Z",
+  "checksum": "sha256:e369c19ed9f254b7f01e5a191f90973065aa23e0f70934a871601b3f41497177",
   "transactions": [
     {
       "id": 712359,
@@ -582,6 +582,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Chicago White Sox activated RF Rikuu Nishida."
+    },
+    {
+      "id": 951435,
+      "person": {
+        "id": 807747,
+        "fullName": "Rikuu Nishida",
+        "link": "/api/v1/people/807747",
+        "nameSlug": "rikuu-nishida-807747"
+      },
+      "toTeam": {
+        "id": 145,
+        "name": "Chicago White Sox",
+        "link": "/api/v1/teams/145"
+      },
+      "date": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "resolutionDate": "2026-11-30",
+      "typeCode": "DES",
+      "typeDesc": "Designated for Assignment",
+      "description": "Chicago White Sox designated RF Rikuu Nishida for assignment."
     }
   ]
 }

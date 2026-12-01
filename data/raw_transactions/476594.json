@@ -1,7 +1,7 @@
 {
   "player_id": 476594,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:bf13e0879a20ca1b4b75862fe880db57e54047c3a42d92770642f4db8c7fefde",
+  "fetched_at": "2026-12-01T01:18:39Z",
+  "checksum": "sha256:b6855be44e31f61cdd2df1378349599f9847e1eb01a4e9384b65bf08cc77a01b",
   "transactions": [
     {
       "id": 9994,
@@ -2721,6 +2721,30 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "New York Mets activated RHP Robert Stock from the 15-day injured list."
+    },
+    {
+      "id": 951440,
+      "person": {
+        "id": 476594,
+        "fullName": "Robert Stock",
+        "link": "/api/v1/people/476594",
+        "nameSlug": "robert-stock-476594"
+      },
+      "fromTeam": {
+        "id": 121,
+        "name": "New York Mets",
+        "link": "/api/v1/teams/121"
+      },
+      "toTeam": {
+        "id": 133,
+        "name": "Athletics",
+        "link": "/api/v1/teams/133"
+      },
+      "date": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "typeCode": "CLW",
+      "typeDesc": "Claimed Off Waivers",
+      "description": "Athletics claimed RHP Robert Stock off waivers from New York Mets."
     }
   ]
 }

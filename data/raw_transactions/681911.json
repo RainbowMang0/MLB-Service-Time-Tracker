@@ -1,7 +1,7 @@
 {
   "player_id": 681911,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:91a24ba204f49781570949f54cd8848de14db7633f4f87e7c16d9ea7c517e0d3",
+  "fetched_at": "2026-12-01T01:18:39Z",
+  "checksum": "sha256:29f3aac9a08a319fb88684bfe34f73d17b113a27ab1bfb824dfb2b35f511d96f",
   "transactions": [
     {
       "id": 365264,
@@ -1063,6 +1063,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "LHP Alex Vesia elected free agency."
+    },
+    {
+      "id": 951452,
+      "person": {
+        "id": 681911,
+        "fullName": "Alex Vesia",
+        "link": "/api/v1/people/681911",
+        "nameSlug": "alex-vesia-681911"
+      },
+      "toTeam": {
+        "id": 121,
+        "name": "New York Mets",
+        "link": "/api/v1/teams/121"
+      },
+      "date": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "resolutionDate": "2026-11-30",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "New York Mets signed free agent LHP Alex Vesia."
     }
   ]
 }

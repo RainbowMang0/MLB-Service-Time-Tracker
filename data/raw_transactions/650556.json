@@ -1,7 +1,7 @@
 {
   "player_id": 650556,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:91e1aa5a903a25da439efd21b074f34fa25d3b60f75ccf45d264d2d13b899cac",
+  "fetched_at": "2026-12-01T01:18:39Z",
+  "checksum": "sha256:84c2cd541f7f5dc048bc85a4a6516cb9861d0ae9167c53464e383c21ebf71852",
   "transactions": [
     {
       "id": 179266,
@@ -1260,6 +1260,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Bryan Abreu elected free agency."
+    },
+    {
+      "id": 951454,
+      "person": {
+        "id": 650556,
+        "fullName": "Bryan Abreu",
+        "link": "/api/v1/people/650556",
+        "nameSlug": "bryan-abreu-650556"
+      },
+      "toTeam": {
+        "id": 135,
+        "name": "San Diego Padres",
+        "link": "/api/v1/teams/135"
+      },
+      "date": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "resolutionDate": "2026-11-30",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "San Diego Padres signed free agent RHP Bryan Abreu."
     }
   ]
 }

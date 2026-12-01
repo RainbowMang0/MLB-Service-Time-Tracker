@@ -1,7 +1,7 @@
 {
   "player_id": 676724,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:79d2402eab76e903261d2308c8e16d8b9bedce8f534605f88f9b0c6c3bf519ab",
+  "fetched_at": "2026-12-01T01:18:39Z",
+  "checksum": "sha256:fdd8364a941dd27ebece336dc04cafe38a2cac2ba622563ca56da9c6437b044d",
   "transactions": [
     {
       "id": 323016,
@@ -1646,6 +1646,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "New York Mets activated 1B Jared Young from the 7-day injured list."
+    },
+    {
+      "id": 951425,
+      "person": {
+        "id": 676724,
+        "fullName": "Jared Young",
+        "link": "/api/v1/people/676724",
+        "nameSlug": "jared-young-676724"
+      },
+      "toTeam": {
+        "id": 121,
+        "name": "New York Mets",
+        "link": "/api/v1/teams/121"
+      },
+      "date": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "resolutionDate": "2026-11-30",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "New York Mets activated 1B Jared Young."
     }
   ]
 }

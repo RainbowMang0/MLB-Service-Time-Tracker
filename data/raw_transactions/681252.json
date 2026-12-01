@@ -1,7 +1,7 @@
 {
   "player_id": 681252,
-  "fetched_at": "2026-11-26T21:01:30Z",
-  "checksum": "sha256:e4b67735271d2214209fce554437541e7356d1a12cfadb114da68891bac7ad38",
+  "fetched_at": "2026-12-01T01:18:39Z",
+  "checksum": "sha256:1687fc1a8a032586ad130c19fc9b9dc1037d065f0cb33a3308975c97dcf6665b",
   "transactions": [
     {
       "id": 407688,
@@ -987,6 +987,30 @@
       "typeCode": "DES",
       "typeDesc": "Designated for Assignment",
       "description": "New York Mets designated RHP Jack Anderson for assignment."
+    },
+    {
+      "id": 951428,
+      "person": {
+        "id": 681252,
+        "fullName": "Jack Anderson",
+        "link": "/api/v1/people/681252",
+        "nameSlug": "jack-anderson-681252"
+      },
+      "fromTeam": {
+        "id": 121,
+        "name": "New York Mets",
+        "link": "/api/v1/teams/121"
+      },
+      "toTeam": {
+        "id": 136,
+        "name": "Seattle Mariners",
+        "link": "/api/v1/teams/136"
+      },
+      "date": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "typeCode": "CLW",
+      "typeDesc": "Claimed Off Waivers",
+      "description": "Seattle Mariners claimed RHP Jack Anderson off waivers from New York Mets."
     }
   ]
 }

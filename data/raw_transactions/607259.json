@@ -1,7 +1,7 @@
 {
   "player_id": 607259,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:3f00c53cc57f0c3d1104e59c5c6431fd986d59c72431dea02404ccb6c02376c6",
+  "fetched_at": "2026-12-01T01:18:39Z",
+  "checksum": "sha256:495073d7e16bb7eec3eb874c27cebe4a6aae1a7893cf35dfd09e1350bd653f3e",
   "transactions": [
     {
       "id": 93175,
@@ -1477,6 +1477,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Nick Martinez elected free agency."
+    },
+    {
+      "id": 951429,
+      "person": {
+        "id": 607259,
+        "fullName": "Nick Martinez",
+        "link": "/api/v1/people/607259",
+        "nameSlug": "nick-martinez-607259"
+      },
+      "toTeam": {
+        "id": 145,
+        "name": "Chicago White Sox",
+        "link": "/api/v1/teams/145"
+      },
+      "date": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "resolutionDate": "2026-11-30",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Chicago White Sox signed free agent RHP Nick Martinez."
     }
   ]
 }

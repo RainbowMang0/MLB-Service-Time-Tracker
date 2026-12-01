@@ -1,7 +1,7 @@
 {
   "player_id": 802686,
-  "fetched_at": "2026-11-28T19:38:40Z",
-  "checksum": "sha256:8dc3e7872aafe59d3fdb47a538af05eabcef41689eb57cf44fb362e310e9fd1b",
+  "fetched_at": "2026-12-01T01:18:39Z",
+  "checksum": "sha256:d88a2714dfd26610a17aed84967e55749a5af26b481ba88b346bcca32ae948c8",
   "transactions": [
     {
       "id": 617097,
@@ -742,6 +742,30 @@
       "typeCode": "DES",
       "typeDesc": "Designated for Assignment",
       "description": "Colorado Rockies designated LHP Hayden Harris for assignment."
+    },
+    {
+      "id": 951433,
+      "person": {
+        "id": 802686,
+        "fullName": "Hayden Harris",
+        "link": "/api/v1/people/802686",
+        "nameSlug": "hayden-harris-802686"
+      },
+      "fromTeam": {
+        "id": 115,
+        "name": "Colorado Rockies",
+        "link": "/api/v1/teams/115"
+      },
+      "toTeam": {
+        "id": 140,
+        "name": "Texas Rangers",
+        "link": "/api/v1/teams/140"
+      },
+      "date": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "typeCode": "CLW",
+      "typeDesc": "Claimed Off Waivers",
+      "description": "Texas Rangers claimed LHP Hayden Harris off waivers from Colorado Rockies."
     }
   ]
 }

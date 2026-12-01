@@ -1,7 +1,7 @@
 {
   "player_id": 695049,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:259e56644e49ac42ed737e8480760e20a9255d0a4da0d90e4c70a8ec3d23ce50",
+  "fetched_at": "2026-12-01T01:18:39Z",
+  "checksum": "sha256:82d6527a8efaa58f6b40a70a64cfbb3f0a4fe09a6e704e499bd4492465140b14",
   "transactions": [
     {
       "id": 508875,
@@ -652,6 +652,30 @@
       "typeCode": "CU",
       "typeDesc": "Recalled",
       "description": "Los Angeles Angels recalled RHP Brett Kerry from Salt Lake Bees."
+    },
+    {
+      "id": 951444,
+      "person": {
+        "id": 695049,
+        "fullName": "Brett Kerry",
+        "link": "/api/v1/people/695049",
+        "nameSlug": "brett-kerry-695049"
+      },
+      "fromTeam": {
+        "id": 108,
+        "name": "Los Angeles Angels",
+        "link": "/api/v1/teams/108"
+      },
+      "toTeam": {
+        "id": 561,
+        "name": "Salt Lake Bees",
+        "link": "/api/v1/teams/561"
+      },
+      "date": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "typeCode": "OUT",
+      "typeDesc": "Outrighted",
+      "description": "Los Angeles Angels sent RHP Brett Kerry outright to Salt Lake Bees."
     }
   ]
 }

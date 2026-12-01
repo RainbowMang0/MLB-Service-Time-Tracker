@@ -1,7 +1,7 @@
 {
   "player_id": 682988,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:4cac94a9f09fdb90ecf6e13b4dd4a6b2e88b08ddf8ac5a5b2c9dd0907da7073c",
+  "fetched_at": "2026-12-01T01:18:39Z",
+  "checksum": "sha256:e9e968531c462b24c10fa5db86127c3a3767f65b0ac0693524deb73b4fa03e4d",
   "transactions": [
     {
       "id": 369865,
@@ -1096,6 +1096,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Arizona Diamondbacks activated 1B Tyler Locklear from the 60-day injured list."
+    },
+    {
+      "id": 951458,
+      "person": {
+        "id": 682988,
+        "fullName": "Tyler Locklear",
+        "link": "/api/v1/people/682988",
+        "nameSlug": "tyler-locklear-682988"
+      },
+      "toTeam": {
+        "id": 109,
+        "name": "Arizona Diamondbacks",
+        "link": "/api/v1/teams/109"
+      },
+      "date": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "resolutionDate": "2026-11-30",
+      "typeCode": "REL",
+      "typeDesc": "Released",
+      "description": "Arizona Diamondbacks released 1B Tyler Locklear."
     }
   ]
 }

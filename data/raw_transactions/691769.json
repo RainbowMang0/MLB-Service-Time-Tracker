@@ -1,7 +1,7 @@
 {
   "player_id": 691769,
-  "fetched_at": "2026-11-17T20:33:14Z",
-  "checksum": "sha256:8413e4c4b912636692ee14f6eb2411fd7726aa44cb33e92a95e74f1430cd9612",
+  "fetched_at": "2026-12-01T01:18:39Z",
+  "checksum": "sha256:6cd3cd1a2047dfb425e27320f9e3eb49231409560d6bb9b3fb0de87752eb323c",
   "transactions": [
     {
       "id": 419379,
@@ -806,6 +806,30 @@
       "typeCode": "CLW",
       "typeDesc": "Claimed Off Waivers",
       "description": "Washington Nationals claimed LHP Philip Abner off waivers from Baltimore Orioles."
+    },
+    {
+      "id": 951437,
+      "person": {
+        "id": 691769,
+        "fullName": "Philip Abner",
+        "link": "/api/v1/people/691769",
+        "nameSlug": "philip-abner-691769"
+      },
+      "fromTeam": {
+        "id": 120,
+        "name": "Washington Nationals",
+        "link": "/api/v1/teams/120"
+      },
+      "toTeam": {
+        "id": 147,
+        "name": "New York Yankees",
+        "link": "/api/v1/teams/147"
+      },
+      "date": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "typeCode": "CLW",
+      "typeDesc": "Claimed Off Waivers",
+      "description": "New York Yankees claimed LHP Philip Abner off waivers from Washington Nationals."
     }
   ]
 }
