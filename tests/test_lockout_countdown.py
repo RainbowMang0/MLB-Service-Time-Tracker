@@ -312,7 +312,9 @@ def test_the_lede_follows_whether_a_lockout_is_confirmed():
 def test_the_data_file_documents_the_confirmation_flag():
     data = json.loads((ROOT / "data" / "lockout_updates.json").read_text(encoding="utf-8"))
     readme = "\n".join(data["_README"])
-    check("lockout_start is still null", data["lockout_start"] is None)
+    check("lockout_start is the morning the lockout began", data["lockout_start"] == "2026-12-02")
+    check("the lockout has not ended", data["lockout_end"] is None)
+    check("no regular-season day has been marked missed", data["regular_season_delayed_from"] is None)
     check("the readme names lockout_start as the confirmation flag", "confirmation flag" in readme)
     check("the readme explains the since-expired wording", "since the CBA expired" in readme)
     check("the readme explains the lockout wording", "of the lockout" in readme)
@@ -323,7 +325,11 @@ def test_the_data_file_documents_the_confirmation_flag():
         "the Nov. 29 Scottsdale entry is still in the log",
         "Union leaders and player reps gather in Scottsdale for one more session before the deadline" in headlines,
     )
-    check("the last date is on or after Nov. 29", dates[-1] >= "2026-11-29")
+    check(
+        "the log records that the lockout began",
+        "MLB locks players out at 12:01 a.m. ET after talks end without a deal" in headlines,
+    )
+    check("the last date is on or after Dec. 2", dates[-1] >= "2026-12-02")
 
 
 if __name__ == "__main__":

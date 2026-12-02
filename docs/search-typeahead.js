@@ -16,15 +16,24 @@
     "þ": "th", "Þ": "Th",
   };
 
-  // Keep suggestion hrefs aligned with published player/club page URLs.
-  function slugify(name) {
-    var s = String(name || "");
+  // Same transliteration and NFKD split the page slugs use, then lowercase.
+  // Search matches on this so "acuna" finds Acuña and "jose ramirez" finds José Ramírez.
+  function foldLetters(value) {
+    var s = String(value || "");
     var out = "";
     for (var i = 0; i < s.length; i++) {
       out += TRANSLITERATE[s[i]] || s[i];
     }
-    out = out.normalize("NFKD").replace(/[\u0300-\u036f]/g, "");
-    out = out.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+    return out.normalize("NFKD").replace(/[\u0300-\u036f]/g, "");
+  }
+
+  function foldSearch(value) {
+    return foldLetters(value).toLowerCase();
+  }
+
+  // Keep suggestion hrefs aligned with published player/club page URLs.
+  function slugify(name) {
+    var out = foldSearch(name).replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
     return out || "player";
   }
 
@@ -95,7 +104,7 @@
   // mid-name one. `limit` caps the combined list, not each tier.
   function buildSuggestions(query, decoded, limit) {
     limit = limit || 8;
-    var q = String(query || "").trim().toLowerCase();
+    var q = foldSearch(String(query || "").trim());
     if (!q) return [];
 
     var players = (decoded && decoded.players) || [];
@@ -104,7 +113,7 @@
     var containsPlayers = [];
     for (var i = 0; i < players.length; i++) {
       var p = players[i];
-      var name = (p.name || "").toLowerCase();
+      var name = foldSearch(p.name || "");
       if (!name) continue;
       var idx = name.indexOf(q);
       if (idx < 0) continue;
@@ -121,7 +130,7 @@
     for (var j = 0; j < teams.length; j++) {
       var team = teams[j];
       if (!team) continue;
-      var tIdx = team.toLowerCase().indexOf(q);
+      var tIdx = foldSearch(team).indexOf(q);
       if (tIdx < 0) continue;
       var clubEntry = { type: "club", id: null, name: team, team: team, href: clubHref(team) };
       if (tIdx === 0) startsWithClubs.push(clubEntry);
@@ -135,6 +144,7 @@
 
   var api = {
     slugify: slugify,
+    foldSearch: foldSearch,
     decodeIndex: decodeIndex,
     buildSuggestions: buildSuggestions,
     labelFor: labelFor,

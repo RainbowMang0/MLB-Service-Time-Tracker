@@ -50,6 +50,7 @@ import alumni_sections  # noqa: E402
 import cba  # noqa: E402
 import club_groups  # noqa: E402
 import contracts  # noqa: E402
+import free_agent_winter  # noqa: E402
 import list_links  # noqa: E402
 import player_facts  # noqa: E402
 import site_tags  # noqa: E402
@@ -658,13 +659,30 @@ def _salary_block(player: dict) -> str:
     )
 
 
+def _standing(player: dict, season: int | None) -> str:
+    """The short status for a snippet and a subtitle.
+
+    A contract line wins. A signing this winter is next, so the page does not
+    still call him a free agent. Otherwise the service-time status.
+    """
+    label = contracts.label_for(player.get("id"), season)
+    if label:
+        return label
+    if free_agent_winter.link_status(player, season) == "signed":
+        signing = free_agent_winter.winter_signing(player.get("id"), season)
+        if signing and signing.team:
+            return f"Signed with the {signing.team} this winter"
+        return "Signed this winter"
+    return _status(player)
+
+
 def _description(player: dict, season: int | None = None, transactions: list | None = None) -> str:
     name = player.get("name") or "This player"
     service = player.get("service_time") or "0.000"
     where = _club_phrase(player, transactions) or "in the major leagues"
-    standing = contracts.label_for(player.get("id"), season) or _status(player)
     return page_titles.player_meta(
-        name, service, int(player.get("service_days_total") or 0), where, standing
+        name, service, int(player.get("service_days_total") or 0), where,
+        _standing(player, season),
     )
 
 
@@ -768,7 +786,7 @@ def render_club_index(
     rows = "".join(
         f"<tr><td><a href=\"{slug(club)}.html\">{html.escape(club)}</a></td>"
         f"<td class='n'>{len(players)}</td>"
-        f"<td class='n'>{len(club_groups.roster_groups(players, _still_open)['fa'])}</td>"
+        f"<td class='n'>{len(club_groups.roster_groups(players, _still_open, next_season)['fa'])}</td>"
         f"<td class='n'>{len(club_groups.hearing_players(players, _still_open))}</td>"
         f"<td class='n'>{sum(1 for p in players if p.get('super_two_candidate'))}</td></tr>"
         for club, players in sorted(by_club.items())
@@ -916,7 +934,7 @@ def _key_players_line(
         )
 
     def _open(p: dict) -> bool: return not (season and contracts.covers(p.get("id"), season))
-    fa = [p for p in players if p.get("free_agent_eligible") and _open(p)]
+    fa = club_groups.roster_groups(players, _open, season)["fa"]
     s2 = [p for p in players if p.get("super_two_candidate")]
     already_shown = {p["id"] for p in fa} | {p["id"] for p in s2}
     if arb_names is None:
@@ -1062,7 +1080,7 @@ def render_club(
     url = f"{SITE_URL}/{club_path(club)}"
     total = len(players)
     def _open(p): return not (next_season and contracts.covers(p.get("id"), next_season))
-    groups = club_groups.roster_groups(players, _open)
+    groups = club_groups.roster_groups(players, _open, next_season)
     # The number opens the winter list. That list includes Super Two, so the
     # card has to count those players too or the names under it will not match.
     shown_arb = arb_eligible if arb_eligible is not None else groups["arb"]
@@ -1244,37 +1262,9 @@ def render_club_free_agents(
     club: str, fa_now: list[dict], fa_next_season: list[dict], generated_at: str,
     next_season: int | None,
 ) -> str:
-    slug_ = slug(club)
-    name = html.escape(club)
-    url = f"{SITE_URL}/{club_free_agents_path(club)}"
-    fa_core = page_titles.club_fa_core(club, len(fa_now), next_season)
-    desc = page_titles.club_fa_meta(club, len(fa_now), len(fa_next_season), next_season)
-    body = (
-        f"<p class=\"foot-note\">{contracts.PROJECTION_NOTE}</p>"
-        + "<h2>Free agents now</h2>"
-        + _club_fa_table(fa_now, None)
-        + f"<h2>Free agents after {next_season}</h2>"
-        + _club_fa_table(fa_next_season, next_season)
-        + f"<p class=\"actions\"><a href=\"{slug_}.html\">&larr; {name} roster</a></p>"
-    )
-    graph = [
-        {"@type": "CollectionPage", "name": fa_core,
-         "url": url, "description": desc},
-        _breadcrumb_ld([
-            ("Big League Service Time Tracker", f"{SITE_URL}/"),
-            (club, f"{SITE_URL}/{club_path(club)}"),
-            ("Free agents", url),
-        ]),
-    ]
-    return _alumni_shell(
-        page_titles.club_fa_title(club, len(fa_now), next_season),
-        desc, url, _site_header(None),
-        _crumbs(
-            ("Players", BASE_PATH), (club, f"{slug_}.html"), ("Free agents", None)
-        ),
-        fa_core,
-        f"{len(fa_now)} free agents now, {len(fa_next_season)} projected after {next_season}.",
-        body, generated_at, graph,
+    """Club free agents. The split lives in free_agent_winter so the league page matches."""
+    return free_agent_winter.render_club(
+        club, fa_now, fa_next_season, generated_at, next_season
     )
 
 
@@ -1379,9 +1369,10 @@ def _player_links(player: dict, option_count, season_index, season: int | None =
     club = player.get("team") or ""
     live = bool(club) and club in {name for name, _abbr in CLUB_ABBR}
     eligible = select_arbitration_eligible([player], season)
+    winter = free_agent_winter.link_status(player, season)
     line = list_links.winter_line(
         base,
-        free_agent=bool(player.get("free_agent_eligible")),
+        free_agent=winter == "unsigned",
         arbitration=bool(eligible),
         super_two=bool(player.get("super_two_candidate")),
         non_tender=bool(select_non_tender_watch(eligible, season)),
@@ -1391,7 +1382,8 @@ def _player_links(player: dict, option_count, season_index, season: int | None =
         club_arbitration=f"{base}{club_arbitration_path(club)}" if live else "",
         club_non_tender=f"{base}{club_non_tender_path(club)}" if live else "",
     )
-    return line + list_links.contract_line(base)
+    signed = free_agent_winter.signed_sentence(player, season) if winter == "signed" else ""
+    return signed + line + list_links.contract_line(base)
 
 
 def render(
@@ -1540,7 +1532,7 @@ def render(
 <div class="viz-root">{header}<div class="wrap">
   {crumbs}
   <h1>{name} service time</h1>
-  <p class="subtitle">{club_label}{' · ' if club_label and position else ''}{position}{'' if contracts.label_for(player.get('id'), coming) else ' · ' + html.escape(_status(player))}</p>{contracts.signed_block(player.get("id"), coming)}
+  <p class="subtitle">{club_label}{' · ' if club_label and position else ''}{position}{'' if contracts.label_for(player.get('id'), coming) or free_agent_winter.link_status(player, coming) == 'signed' else ' · ' + html.escape(_status(player))}</p>{contracts.signed_block(player.get("id"), coming)}
   {_player_links(player, option_count, season_index, coming)}
   <p class="lede">{lede}</p>
 
@@ -3832,8 +3824,7 @@ def select_free_agents_now(players: list[dict], season: int | None = None, contr
     is: a long-departed player's free_agent_eligible flag is frozen and says
     nothing about this offseason's free agent class.
     """
-    return [p for p in players if p.get("on_40_man") and p.get("free_agent_eligible")
-            and contracts.filing_year(None, p.get("id"), season, contract_index) is None]
+    return [p for p in players if free_agent_winter.is_now(p, season, contract_index)]
 
 
 def free_agency_year(player: dict, next_season: int) -> int | None:
@@ -3999,91 +3990,11 @@ def _fa_year_rows(players: list[dict], depth: str = BASE_PATH) -> str:
 def render_free_agents(
     fa_now: list[dict], by_year: dict[int, list[dict]], generated_at: str,
 ) -> str:
-    """League-wide free agent page: who is a free agent now, and every
-    rostered player grouped by the season he could first reach free agency.
-    See select_free_agents_now() / select_free_agents_by_year()."""
-    url = f"{SITE_URL}/{FREE_AGENTS_PATH}"
-    gen_year = int((generated_at or "")[:4]) if generated_at else None
-    season_phrase = f" after the {gen_year} season" if gen_year else ""
-    club_count = len({p.get("team") for p in fa_now if p.get("team")})
+    """League free agents, split into still unsigned and signed this winter.
 
-    desc = page_titles.free_agents_meta(len(fa_now), gen_year)
-
-    now_rows = _fa_year_rows(fa_now)
-
-    year_sections = []
-    for year in sorted(by_year):
-        players = by_year[year]
-        year_sections.append(
-            f"<h2>Free agents after {year}</h2>"
-            f"<p class='subtitle'>{len(players)} rostered players, by club and "
-            "service time.</p>"
-            "<table><thead><tr><th>Player</th><th>Club</th>"
-            f"<th class='n'>Service time</th></tr></thead><tbody>{_fa_year_rows(players)}"
-            "</tbody></table>"
-        )
-
-    graph = [
-        {"@type": "CollectionPage", "name": "MLB free agents by year", "url": url,
-         "description": desc},
-        _breadcrumb_ld([
-            ("Big League Service Time Tracker", f"{SITE_URL}/"),
-            ("Free agents", url),
-        ]),
-    ]
-
-    return f"""<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-{HEAD_TAGS}
-<title>{html.escape(page_titles.free_agents_title(gen_year))}</title>
-<meta name="description" content="{html.escape(desc)}" />
-<link rel="canonical" href="{url}" />
-<meta property="og:type" content="website" />
-<meta property="og:title" content="{html.escape(page_titles.og_title(page_titles.free_agents_core(gen_year)))}" />
-<meta property="og:description" content="{html.escape(desc)}" />
-<meta property="og:url" content="{url}" />
-{_ld_script(graph)}
-<link rel="icon" href="{BASE_PATH}favicon.svg" type="image/svg+xml" />
-<link rel="stylesheet" href="{BASE_PATH}styles.css" />
-<link rel="stylesheet" href="{BASE_PATH}page.css" />
-<script>
-  try {{
-    var t = localStorage.getItem("mlb-service-time-theme");
-    if (t) document.documentElement.setAttribute("data-theme", t);
-  }} catch (e) {{}}
-</script>
-</head>
-<body>
-<div class="viz-root">{_site_header(FREE_AGENTS_PATH)}<div class="wrap">
-  {_crumbs(("Players", BASE_PATH), ("Free agents", None))}
-
-  <h1>MLB free agents{season_phrase}</h1>
-  <p class="subtitle">{len(fa_now)} players are free-agent eligible now, and everyone else is grouped by the year they could reach it. Eligible does not mean unsigned.</p>
-  <p class="foot-note">{contracts.PROJECTION_NOTE}</p>
-  {list_links.related_league_line(FREE_AGENTS_PATH, BASE_PATH)}
-  {_what_is("#free-agency")}
-
-  <h2>Free agents now{season_phrase}</h2>
-  <table class="arb-table"><thead><tr><th>Player</th><th>Club</th>
-  <th class="n">Service time</th></tr></thead><tbody>{now_rows}</tbody></table>
-
-  {''.join(year_sections)}
-
-  <p class="foot">
-    {_threshold_sentence()}
-    <a href="{BASE_PATH}service-time.html">what every threshold unlocks</a>.
-    Players near a threshold are estimates.
-    <br /><br />
-    {ESTIMATE_LINE}
-  </p>
-</div>{_site_footer()}{_search_script_tag()}</div>
-{ANALYTICS}
-</body>
-</html>
-"""
+    The page and the homepage card both come from free_agent_winter.partition.
+    """
+    return free_agent_winter.render_league(fa_now, by_year, generated_at)
 
 
 def _write_404() -> None:

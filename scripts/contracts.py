@@ -21,7 +21,10 @@ PATH = ROOT / "data" / "reference" / "contracts.json"
 
 # The free-agent pages are a service-time projection. This sentence is the
 # one they show. It does not name a source site or a data file.
-PROJECTION_NOTE = "projected by service time; players under contract are excluded"
+PROJECTION_NOTE = (
+    "Later years are projected from service time. "
+    "Players under contract, and players who have already signed, are not listed as unsigned."
+)
 
 STATUS_SIGNED = "signed"
 STATUS_OPTION_EXERCISED = "option_exercised"

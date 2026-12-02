@@ -112,13 +112,17 @@ def club_fa_title(club: str, now_count: int, next_season: int | None) -> str:
     return fit_title(club_fa_core(club, now_count, next_season))
 
 
-def club_fa_meta(club: str, now_count: int, later_count: int, next_season: int | None) -> str:
+def club_fa_meta(
+    club: str, now_count: int, later_count: int, next_season: int | None, signed: int = 0,
+) -> str:
     if now_count == 0:
-        now = f"No {club} players are free agents now"
+        now = f"No {club} players are still unsigned"
     elif now_count == 1:
-        now = f"1 {club} player is a free agent now"
+        now = f"1 {club} player is still unsigned"
     else:
-        now = f"{now_count} {club} players are free agents now"
+        now = f"{now_count} {club} players are still unsigned"
+    if signed:
+        now += f", and {signed} signed this winter"
     later = ""
     if next_season is not None:
         later = f", and {later_count} more {_be(later_count)} projected after {next_season}"
@@ -245,10 +249,11 @@ def free_agents_title(year: int | None) -> str:
     return fit_title(free_agents_core(year))
 
 
-def free_agents_meta(count: int, year: int | None) -> str:
+def free_agents_meta(count: int, year: int | None, signed: int = 0) -> str:
     when = f" after the {year} season" if year else ""
+    signed_bit = f" {signed} have signed." if signed else ""
     return fit_meta(
-        f"{count} players reach free agency{when}, plus later classes by year. "
+        f"{count} players are still unsigned{when}.{signed_bit} "
         "From this project's service-time data, not an official figure."
     )
 

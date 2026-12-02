@@ -20,7 +20,8 @@
     "  lockout_start              -- ISO date a lockout was actually declared,",
     "                               or null if none has been. This is the",
     "                               confirmation flag (there is no separate",
-    "                               lockout_started field). Leave it null.",
+    "                               lockout_started field). Leave it null",
+    "                               until a lockout is actually declared.",
     "                               After 11:59 p.m. ET on cba_expires the",
     "                               page says the CBA expired and counts",
     "                               'Day N since the CBA expired'. Day 1 is",
@@ -70,10 +71,10 @@
     "has happened, don't add an entry."
   ],
   "cba_expires": "2026-12-01",
-  "lockout_start": null,
+  "lockout_start": "2026-12-02",
   "lockout_end": null,
   "regular_season_delayed_from": null,
-  "updated": "2026-11-17",
+  "updated": "2026-12-02",
   "entries": [
     {
       "date": "2026-10-29",
@@ -354,6 +355,38 @@
       "source_name": "Associated Press (via MPR News)",
       "source_url": "https://www.mprnews.org/story/2026/12/01/major-league-baseball-within-hours-of-10th-work-stoppage-owners-players-fight-over-salary-cap",
       "category": "players_union"
+    },
+    {
+      "date": "2026-12-01",
+      "headline": "Players' union says owners locked out a thriving game to get a salary cap",
+      "summary": "In a statement, the MLBPA said owners started a lockout to roll back player rights and force a salary cap, which it said would cut pay, weaken free agency, and pit teammates against each other for the same money. The union said it had bargained for six months and that owners would not discuss any system without a cap. It said players want to play and are ready to keep bargaining for a deal.",
+      "source_name": "MLBPA",
+      "source_url": "https://www.mlbplayers.com/press-releases/mlb-players-stand-united-amid-owners-decision-to-shut-down-baseball",
+      "category": "players_union"
+    },
+    {
+      "date": "2026-12-01",
+      "headline": "Tarik Skubal is voted back onto the union's executive subcommittee",
+      "summary": "The Associated Press reported that player representatives voted Tarik Skubal back onto the eight-member executive subcommittee a day after David Peterson replaced him. Skubal said he had misread a text message. The union said Peterson agreed to step aside.",
+      "source_name": "Associated Press",
+      "source_url": "https://apnews.com/article/tarik-skubal-union-executive-subcommittee-70ec316491cc791972688fc7ea616885",
+      "category": "players_union"
+    },
+    {
+      "date": "2026-12-02",
+      "headline": "MLB locks players out at 12:01 a.m. ET after talks end without a deal",
+      "summary": "MLB.com reported that Tuesday's meetings in Scottsdale ended without a new agreement and with no further sessions planned, and that the league locked players out at 12:01 a.m. ET Wednesday. Free-agent signings, trades, and contact between clubs and players stop until there is a new deal. Commissioner Rob Manfred said he intends to offer new dates and that there is time to reach an agreement without losing games.",
+      "source_name": "MLB.com",
+      "source_url": "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026",
+      "category": "owners_league"
+    },
+    {
+      "date": "2026-12-02",
+      "headline": "League calls off the major-league Winter Meetings and the Rule 5 draft",
+      "summary": "The Associated Press reported that MLB, in formalizing the lockout, froze transactions involving major leaguers and called off the major-league portions of the Winter Meetings and the Rule 5 draft. The AP called it the sport's second lockout in five years.",
+      "source_name": "Associated Press",
+      "source_url": "https://apnews.com/article/mlb-lockout-220b246da55c482cba2f517a3cf3e371",
+      "category": "owners_league"
     }
   ]
 }

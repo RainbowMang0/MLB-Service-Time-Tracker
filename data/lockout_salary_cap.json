@@ -8,18 +8,21 @@
     "Every dollar figure on the page lives here, never in the builder, so a",
     "change to the proposal during bargaining is a one-number edit in one",
     "place. Keep it league-level only: no per-team payroll numbers, no payroll",
-    "tables -- those come from salary sites we do not republish. Team counts",
-    "may appear only as attributed reporting, with whose count it is and that",
-    "it depends on the date.",
+    "tables. Team counts may appear only as attributed reporting, with whose",
+    "count it is and that it depends on the date.",
     "",
-    "Every claim is tied to a source below. Confirm a number is still current",
-    "before changing it; proposals move during bargaining. Copy says",
-    "'public data', never 'public MLB data'.",
+    "Every claim is tied to a source below, or to an entry in",
+    "data/lockout_updates.json that links that source. Copy says",
+    "'public data', never 'public MLB data'. The page does not print an",
+    "as-of line or a last-updated line; as_of stays in this file only so the",
+    "record of when the figures were checked is not lost.",
     "",
     "FIELDS",
-    "  as_of     -- ISO date the figures on the page were last confirmed.",
-    "  updated   -- ISO date this file was last hand-edited.",
-    "  summary   -- the 2-3 sentence summary shown above the fold.",
+    "  as_of     -- ISO date the figures were last checked against the log",
+    "               and its linked sources. Not printed on the page.",
+    "  updated   -- ISO date this file was last hand-edited. The page's",
+    "               structured data uses it. It is not printed as a line of text.",
+    "  summary   -- the one-sentence summary under the tiles.",
     "  figures   -- the headline tiles: value, label, note. League-level only.",
     "  scale     -- the one simple horizontal scale we draw ourselves. min/max",
     "               bound it; each mark has an amount (millions), a value",
@@ -33,25 +36,21 @@
     "               data, same pattern as the tracker page.",
     "  sources   -- name, date and https url for every outlet cited above."
   ],
-  "as_of": "2026-11-04",
+  "as_of": "2026-12-01",
   "updated": "2026-12-02",
-  "meta_description": "MLB owners proposed a $245.3M cap and $171.2M floor for 2027. How it compares to the luxury tax, and what it could mean for service time.",
-  "summary": "In their first economic offer, on May 28, 2026, MLB's owners proposed a hard salary cap of $245.3 million and a salary floor of $171.2 million for 2027. The players' union has rejected any cap, pushing instead for a higher luxury-tax line and better pay for young players. The league says that fight is why it locked players out on December 2, 2026, after the agreement ended the night before.",
+  "meta_description": "The league's latest offer is a $258.2M cap and a $180.2M floor for 2028. The escrow holdback is no longer part of it.",
+  "summary": "The league's latest offer sets a $258.2 million salary cap and a $180.2 million payroll floor, both starting in 2028.",
   "figures": [
-    { "value": "$171.2M", "label": "Owners' proposed floor", "note": "2027" },
-    { "value": "$245.3M", "label": "Owners' proposed cap", "note": "2027" },
-    { "value": "$244M", "label": "2026 luxury-tax line", "note": "in force today" },
-    { "value": "$300M", "label": "Union's counter", "note": "2027 tax line" }
+    { "value": "$180.2M", "label": "Proposed floor", "note": "2028" },
+    { "value": "$258.2M", "label": "Proposed cap", "note": "2028" }
   ],
   "scale": {
     "min": 160,
-    "max": 310,
-    "caption": "Where the proposed floor and cap sit against today's luxury-tax line and the union's counter. League-level figures only.",
+    "max": 280,
+    "caption": "The payroll floor and salary cap in the league's latest offer, for 2028.",
     "marks": [
-      { "amount": 171.2, "value": "$171.2M", "label": "Proposed floor", "side": "top" },
-      { "amount": 244, "value": "$244M", "label": "2026 luxury tax", "side": "bottom" },
-      { "amount": 245.3, "value": "$245.3M", "label": "Proposed cap", "side": "top" },
-      { "amount": 300, "value": "$300M", "label": "Union counter", "side": "bottom" }
+      { "amount": 180.2, "value": "$180.2M", "label": "2028 floor", "side": "top" },
+      { "amount": 258.2, "value": "$258.2M", "label": "2028 cap", "side": "bottom" }
     ]
   },
   "sections": [
@@ -65,52 +64,55 @@
     },
     {
       "title": "The proposal, by the numbers",
-      "summary": "A $245.3M cap and a $171.2M floor for 2027, counted like luxury-tax payroll, packaged with a 50-50 revenue split.",
+      "summary": "A $258.2 million cap and a $180.2 million floor for 2028. Escrow is no longer part of the offer.",
       "bullets": [
-        "Cap: $245.3 million per team in 2027. No team could go over it.",
-        "Floor: $171.2 million per team in 2027. Every team would have to reach it.",
-        "Payroll would be counted the way the luxury tax counts it today: the average yearly value of each contract plus player benefits, which MLB estimates at about $20 million to $23 million per team in 2027.",
-        "The cap and floor come packaged with a 50-50 split of league revenue between players and teams, an escrow system that holds back part of player pay until revenue is final, and all local TV money pooled and shared equally among the 30 teams.",
-        "Proposed length: seven years, covering 2027 through 2033. How quickly a cap would phase in is still open -- in a later session the owners offered to start it in 2028 instead.",
-        "Using Opening Day 2026 payrolls, MLB said 12 teams were below the floor and 8 were above the cap. A later analysis by Sportico, using end-of-season payrolls, counted 12 below and 9 above. The number above the cap depends on which day's payrolls you use."
+        "Cap: $258.2 million per team in 2028. No team could go over it.",
+        "Floor: $180.2 million per team in 2028. Every team would have to reach it.",
+        "The league's first offer was a $245.3 million cap and a $171.2 million floor for 2027. The new cap is nearly $13 million higher, and the new floor is $9 million higher.",
+        "The cap and floor would start in 2028. For 2027 the current revenue-sharing plan and the competitive-balance tax would stay. In 2028 the offer moves to a 50/50 split of baseball revenue, with media money pooled.",
+        "Payroll would be counted the way the luxury tax counts it today: the average yearly value of each contract, plus benefits, and not amateur signing bonuses.",
+        "On November 24 the league withdrew the escrow piece, which would have held back part of player pay until revenue was final. A gap in one year would instead be made up by adjusting later seasons' cap and floor. The union said that still moves the money to the following season.",
+        "Using end-of-season 2026 payrolls, the league said 12 clubs were under the floor and 8 were over the cap."
       ]
     },
     {
       "title": "How it compares to today's luxury tax",
-      "summary": "The 2026 luxury-tax line is $244M. The proposed cap sits just above it -- but as a wall, not a toll.",
+      "summary": "The luxury tax would stay for 2027. The cap and floor would replace that approach in 2028.",
       "paragraphs": [
-        "Under the current deal, the 2026 competitive balance tax -- the luxury tax -- is set at $244 million. Teams above it pay a tax on the overage, and the rate climbs for repeat payers, but they can keep spending, and several clubs pass it every year.",
-        "The proposed cap sits just $1.3 million above that line. The difference is that it would be a wall, not a toll.",
-        "The union's own offer goes the other way: raise the tax line to $300 million in 2027, climbing toward $360 million later, and add a 'competitive-integrity tax' on teams that spend under $150 million."
+        "The luxury tax charges a club that spends over a set line. The club can keep spending. A hard cap would stop the club at the line.",
+        "Under this offer the luxury tax and today's revenue-sharing plan would remain in place for 2027. The cap, the floor, and a 50/50 split of baseball revenue would begin in 2028.",
+        "The players' union has rejected a salary cap, including the proposal to start one in 2028."
       ]
     },
     {
       "title": "The owners' case",
-      "summary": "MLB says large payroll gaps hurt competitive balance, and argues players would gain under a guaranteed revenue split.",
+      "summary": "The league says clubs need a full offseason to prepare, and that the 2028 figures would mean more major-league pay.",
       "paragraphs": [
-        "MLB says large gaps in payroll hurt competitive balance and fans' belief that their team can win. The league notes that since 2012 only one World Series champion, the 2015 Royals, came from a bottom-15 market, and says a cap and floor would hold the gap between the highest and lowest payrolls to about 1.4 times.",
-        "The league argues that the luxury tax, in place since 2003, has not closed that gap, and that players would do better under a guaranteed 50% revenue share -- it says league revenue has grown 247% since 2003 while player payroll grew 149%.",
-        "Business coverage from Sportico adds a financial angle: a cap would give owners more predictable costs and could lift franchise values, which it reports have grown more slowly than in the other major leagues."
+        "The league said this offseason is already underway, so clubs need a full offseason before they can operate under a cap and a floor. That is why the system would start in 2028 rather than 2027.",
+        "It said the 2028 cap and floor would put more money into major-league pay, give more clubs a way into the free-agent market, and make it easier for a club to keep players it developed.",
+        "Closing the owners' November meetings, Commissioner Rob Manfred said all 30 clubs back a cap and a floor."
       ]
     },
     {
       "title": "The players' case",
-      "summary": "The union has rejected any cap, calling it a limit on what players can earn.",
+      "summary": "The union has rejected a cap, and says dropping escrow does not change that.",
       "paragraphs": [
-        "The union has said from the start that it will not accept a cap. Interim executive director Bruce Meyer called it 'a form of institutionalized collusion' and said the plan would have cost players more than half a billion dollars had it been in place in 2026. Commissioner Rob Manfred disputes that, saying players would earn more in 2027 than in 2026.",
-        "The union also says players already receive more than half of revenue under MLB's own definitions, so a '50-50' split would be a step down, and it objects to escrow, which could claw back guaranteed money.",
-        "In the union's view, open free agency and salary arbitration let players earn their market value, and a hard cap would limit that."
+        "The union said moving the cap to 2028 does not answer its objections. Those include what it called lower player pay and the loss of guaranteed contracts.",
+        "After the league dropped the escrow holdback, the union said the change only pushes the money taken from players into the next season, and that the cap would still hold down salaries and limit player movement.",
+        "The union has not agreed to a cap."
       ]
     },
     {
       "title": "What it could mean for service time, arbitration and pre-arb players",
-      "summary": "Neither side has proposed scrapping service time. Here is how the pieces connect -- general explanation, plus each side's attributed offers.",
-      "note": "This is a general explanation plus clearly attributed proposals, not a prediction of how talks end.",
+      "summary": "The cap would wait until 2028. The offer's free-agency, minimum, and bonus changes would not.",
+      "note": "This describes the offer the league has put forward, not a prediction of how talks end.",
       "bullets": [
-        "Service time still runs the clock. Neither side has proposed scrapping it; it would still decide when a player reaches arbitration and free agency. MLB has offered earlier free agency -- a year sooner than under today's rules -- for players 30 and older, but only as part of a cap deal.",
-        "Arbitration: MLB's June offer keeps arbitration eligibility and criteria as they are today, though the league says it is open to changes. The union wants a $3 million minimum arbitration salary and to roughly double the number of younger players who qualify a year early as 'Super Two' players.",
-        "Pre-arbitration players: MLB has offered a $1 million minimum salary for a full season, with the bonus pool for pre-arbitration players growing from $50 million to $65 million and later $75 million. The union is asking for a $1.5 million minimum and a $180 million pool.",
-        "The general idea, not a forecast: under any hard cap, every dollar a team spends counts against the same ceiling, so raises for arbitration-eligible players would compete for room with free-agent signings. In capped leagues, cheap young players tend to become more valuable to their teams. How that would play out in baseball depends on details still being negotiated."
+        "Free agency: the league said it would accept a reserve period of five years for players who are 30, down from six. A club could still keep such a player for one more year at a salary equal to the average of the 125 highest-paid players. Applied to the past season, the league said 48% of players with five years of service would have reached free agency a year earlier.",
+        "That free-agency change, the higher minimum, and the larger pre-arbitration pool would take effect in 2027. The cap and floor themselves would wait until 2028.",
+        "Minimum salary: from $780,000 to $1 million in 2027 for a player with at least two years of service, and $900,000 for a player with fewer than two years. A player with fewer than two years would also get at least $100,000 from the pre-arbitration bonus program, so a full season with limited injured-list time would reach $1 million.",
+        "The pre-arbitration bonus pool would rise by 30%, from $50 million in 2026 to $65 million in 2027, and to $75 million over the term of an agreement.",
+        "A one-time bonus, paid from 2026 luxury-tax proceeds according to service accrued that year: $285,000 for a full year, $213,400 for three quarters of a year, $142,300 for half a year, and $71,100 for a quarter of a year.",
+        "The general idea, not a forecast: under a hard cap, a raise for an arbitration-eligible player and a free-agent signing would draw from the same ceiling."
       ],
       "links": [
         { "text": "See who's arbitration-eligible this winter", "href": "arbitration-eligible.html" },
@@ -119,43 +121,53 @@
     },
     {
       "title": "What to watch next",
-      "summary": "Whether either side moves on a cap now that the lockout is underway.",
+      "summary": "Whether either side moves on the cap, the floor, or the 2028 start.",
       "bullets": [
-        "Whether either side moves off its opening position on a cap, the luxury-tax line, or the floor.",
-        "The lockout began December 2, 2026. Day-by-day updates are on the Tracker tab.",
-        "Any counteroffer that changes the cap, floor, escrow, or phase-in. We update this page with a date and source when that happens.",
-        "The scheduled start of the 2027 season, March 24."
+        "Whether either side moves on the cap, the floor, or the year a cap would begin.",
+        "The lockout began December 2, 2026, after the agreement expired at 11:59 p.m. ET on December 1. Day-by-day updates are on the tracker.",
+        "The league has already withdrawn the escrow holdback. A further change to the cap or the floor would be a new proposal."
       ]
     }
   ],
   "faq": [
     {
       "q": "What salary cap did MLB owners propose?",
-      "a": "In their first economic offer, on May 28, 2026, MLB's owners proposed a hard salary cap of $245.3 million for 2027, paired with a $171.2 million salary floor every team would have to reach."
+      "a": "The latest offer is a $258.2 million cap and a $180.2 million floor for 2028. The first offer was a $245.3 million cap and a $171.2 million floor for 2027."
     },
     {
       "q": "Is the luxury tax the same as a salary cap?",
-      "a": "No. The 2026 luxury tax charges teams that spend over $244 million but still lets them spend as much as they want. A hard cap would stop them at the line."
+      "a": "No. The luxury tax charges a club that spends over a line and still lets it spend. A hard cap would stop the club at the line. Under this offer the tax would remain for 2027, and the cap and floor would start in 2028."
     },
     {
       "q": "Have the players agreed to a salary cap?",
-      "a": "No. The players' union has rejected any cap and instead proposed raising the luxury-tax line to $300 million, along with higher pay for younger players."
+      "a": "No. The players' union has rejected a salary cap, including the proposal to start one in 2028."
     },
     {
       "q": "Would a salary cap change service time?",
-      "a": "Neither side has proposed scrapping service time, which would still set a player's path to arbitration and free agency. MLB has offered earlier free agency for players 30 and older, but only as part of a cap deal."
+      "a": "The offer would shorten the reserve period to five years for players who are 30, and it would raise the minimum and the pre-arbitration pool in 2027. The cap and floor themselves would start in 2028."
     }
   ],
-  "sources_note": "Figures are from published proposals and news reports (public data), not our own payroll estimates.",
+  "sources_note": "Figures are from the league's proposals and from reporting linked in the bargaining log (public data), not our own payroll estimates.",
   "sources": [
-    { "name": "MLB.com -- initial economic proposal", "date": "May 28, 2026", "url": "https://www.mlb.com/news/mlb-makes-initial-economic-proposal-for-new-cba" },
-    { "name": "MLB.com -- proposed salary cap and floor system", "date": "July 31, 2026", "url": "https://www.mlb.com/news/mlb-proposed-salary-cap-floor-system" },
-    { "name": "MLB.com -- minimum salary and free agency proposal", "date": "June 25, 2026", "url": "https://www.mlb.com/news/mlb-cba-proposal-addresses-minimum-salary-free-agency" },
-    { "name": "MLB.com -- competitive balance tax glossary", "date": "Reference", "url": "https://www.mlb.com/glossary/transactions/competitive-balance-tax" },
-    { "name": "Associated Press -- owners propose a salary cap", "date": "May 28, 2026", "url": "https://apnews.com/article/mlb-salary-cap-96cc8ac5ee5328f3d5c904c55d7cc60f" },
-    { "name": "The Athletic -- MLB's hard-cap proposal", "date": "May 28, 2026", "url": "https://www.nytimes.com/athletic/7315605/2026/05/28/mlb-hard-salary-cap-union-lockout/" },
-    { "name": "USA Today -- union rejects the cap", "date": "June 1, 2026", "url": "https://www.usatoday.com/story/sports/mlb/columnist/bob-nightengale/2026/06/01/mlb-players-association-rejects-owners-salary-cap-lockout-threats/90360848007/" },
-    { "name": "Sportico -- the labor fight and a possible cap", "date": "October 29, 2026", "url": "https://www.sportico.com/leagues/baseball/2026/mlb-labor-fight-lockout-future-salary-cap-cba-1234956712/" },
-    { "name": "MLB.com -- lockout begins", "date": "December 2, 2026", "url": "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026" }
+    {
+      "name": "MLB.com -- cap and floor set for 2028",
+      "date": "November 3, 2026",
+      "url": "https://www.mlb.com/news/mlb-increases-cap-and-floor-in-latest-proposal-sets-2028-target"
+    },
+    {
+      "name": "ESPN -- escrow provision withdrawn",
+      "date": "November 24, 2026",
+      "url": "https://www.espn.com/mlb/story/_/id/50584880/mlb-drops-contract-escrow-provision-salary-cap-proposal"
+    },
+    {
+      "name": "MLB.com -- guaranteed contracts after the escrow change",
+      "date": "November 24, 2026",
+      "url": "https://www.mlb.com/news/mlb-proposal-to-mlbpa-guaranteed-contracts-escrow"
+    },
+    {
+      "name": "MLB.com -- lockout begins",
+      "date": "December 2, 2026",
+      "url": "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026"
+    }
   ]
 }
