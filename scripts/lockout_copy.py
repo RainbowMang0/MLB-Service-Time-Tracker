@@ -105,12 +105,60 @@ def service_time_pairs() -> list[tuple[str, str]]:
     ]
 
 
-def faq_pairs(expires_full: str) -> list[tuple[str, str]]:
+def lede_html(cba_expires_label: str, lockout_start_full: str | None = None) -> str:
+    """The paragraph above the status tile.
+
+    Before a lockout is confirmed the page still describes one as expected.
+    Once lockout_start has arrived, that wording would contradict the status
+    line, so the paragraph switches to what happened. Dates are passed in
+    already formatted; this file does not keep its own month-name table.
+    """
+    when = html.escape(cba_expires_label)
+    if lockout_start_full:
+        started = html.escape(lockout_start_full)
+        body = (
+            "The current Basic Agreement between MLB and the players' union "
+            f"ended at 11:59 p.m. ET on <b>{when}</b>. Owners locked players "
+            f"out on {started}. The status line counts the days of that "
+            "lockout. This page reports public news, not a prediction of "
+            "how talks end."
+        )
+    else:
+        body = (
+            "The current Basic Agreement between MLB and the players' union "
+            f"ends at 11:59 p.m. ET on <b>{when}</b>. Owners are widely "
+            "expected to lock players out shortly afterward if no new "
+            "agreement is in place, as they did in 2021. The status line is "
+            "the clock: a countdown until that moment, then days since the "
+            "agreement ended. It becomes a lockout day count only once a "
+            "lockout is confirmed. This page reports public news, not a "
+            "prediction of how talks end."
+        )
+    return f'<p class="lede">{body}</p>'
+
+
+def faq_pairs(expires_full: str, lockout_start_full: str | None = None) -> list[tuple[str, str]]:
     """The short FAQ that is not the service-time section.
 
     `expires_full` is the agreement's end date already spelled out, so this
-    file does not keep a second copy of the month-name table.
+    file does not keep a second copy of the month-name table. Pass
+    `lockout_start_full` once a lockout has actually begun; until then the
+    timing answer stays in the future tense.
     """
+    if lockout_start_full:
+        timing = (
+            "When did the current CBA expire, and when did the lockout start?",
+            f"The agreement ended at 11:59 p.m. ET on {expires_full}. "
+            f"Owners locked players out on {lockout_start_full}.",
+        )
+    else:
+        timing = (
+            "When does the current CBA expire, and when could a lockout start?",
+            f"The agreement ends at 11:59 p.m. ET on {expires_full}. In the "
+            "last round of bargaining, owners locked players out within a "
+            "day of the old deal expiring, so a similar timeline is widely "
+            "expected again if no new agreement is reached first.",
+        )
     return [
         (
             "What's the difference between a lockout and a strike?",
@@ -120,13 +168,7 @@ def faq_pairs(expires_full: str) -> list[tuple[str, str]]:
             "lockout; earlier disputes in MLB history, including the "
             "1994-95 stoppage, were players' strikes.",
         ),
-        (
-            "When does the current CBA expire, and when could a lockout start?",
-            f"The agreement ends at 11:59 p.m. ET on {expires_full}. In the "
-            "last round of bargaining, owners locked players out within a "
-            "day of the old deal expiring, so a similar timeline is widely "
-            "expected again if no new agreement is reached first.",
-        ),
+        timing,
         (
             "How long did the last MLB lockout last?",
             "99 days: it began December 2, 2021 and ended March 10, 2022. "
@@ -175,6 +217,6 @@ def service_time_block() -> tuple[str, list[dict]]:
     return body, _pairs_ld(pairs)
 
 
-def faq_block(expires_full: str) -> tuple[str, list[dict]]:
-    pairs = faq_pairs(expires_full)
+def faq_block(expires_full: str, lockout_start_full: str | None = None) -> tuple[str, list[dict]]:
+    pairs = faq_pairs(expires_full, lockout_start_full)
     return _pairs_html(pairs), _pairs_ld(pairs)

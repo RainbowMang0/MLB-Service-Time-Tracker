@@ -294,6 +294,21 @@ def test_the_homepage_banner_uses_the_same_clock():
         check("the fallback does not invent a lockout", payload["lockout_start"] is None)
 
 
+def test_the_lede_follows_whether_a_lockout_is_confirmed():
+    before = blp.render(base(), et(2026, 11, 30))
+    check("before the deadline the lede still says a lockout is expected",
+          "widely expected to lock players out" in before)
+    check("before the deadline the timing question is still prospective",
+          "when could a lockout start?" in before)
+    during = blp.render(base(lockout_start="2026-12-02"), et(2026, 12, 2))
+    check("a confirmed lockout is stated as fact",
+          "Owners locked players out on December 2, 2026." in during)
+    check("a confirmed lockout is not still described as expected",
+          "widely expected" not in during)
+    check("the timing question switches to the past",
+          "When did the current CBA expire, and when did the lockout start?" in during)
+
+
 def test_the_data_file_documents_the_confirmation_flag():
     data = json.loads((ROOT / "data" / "lockout_updates.json").read_text(encoding="utf-8"))
     readme = "\n".join(data["_README"])
@@ -323,6 +338,7 @@ if __name__ == "__main__":
     test_a_built_page_does_not_bake_the_day_count()
     test_the_service_time_section_is_on_the_page()
     test_the_homepage_banner_uses_the_same_clock()
+    test_the_lede_follows_whether_a_lockout_is_confirmed()
     test_the_data_file_documents_the_confirmation_flag()
     print(f"\n{PASS} passed, {FAIL} failed")
     sys.exit(1 if FAIL else 0)
