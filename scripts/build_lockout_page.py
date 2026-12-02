@@ -709,7 +709,18 @@ def render(data: dict, now: dt.datetime) -> str:
         tiles.append(_stat_tile(str(status["days_at_stake"]), "Service-time days at stake"))
 
     service_html, service_ld = lockout_copy.service_time_block()
-    faq_html, faq_ld = lockout_copy.faq_block(format_date_full(cba_expires))
+    confirmed = status["kind"] in ("lockout", "lockout_ended")
+    lockout_start_full = (
+        format_date_full(dt.date.fromisoformat(status["lockout_start"]))
+        if confirmed and status["lockout_start"] else None
+    )
+    lede = lockout_copy.lede_html(
+        format_date_full(cba_expires) if confirmed else cba_expires_label,
+        lockout_start_full,
+    )
+    faq_html, faq_ld = lockout_copy.faq_block(
+        format_date_full(cba_expires), lockout_start_full
+    )
     faq_ld = service_ld + faq_ld
 
     graph = [
@@ -787,13 +798,7 @@ def render(data: dict, now: dt.datetime) -> str:
 
       {_tab_strip("lockout.html")}
 
-      <p class="lede">The current Basic Agreement between MLB and the
-      players' union ends at 11:59 p.m. ET on <b>{html.escape(cba_expires_label)}</b>.
-      Owners are widely expected to lock players out shortly afterward if no
-      new agreement is in place, as they did in 2021. The status line is the
-      clock: a countdown until that moment, then days since the agreement
-      ended. It becomes a lockout day count only once a lockout is confirmed.
-      This page reports public news, not a prediction of how talks end.</p>
+      {lede}
 
       <section class="stat-tiles" aria-label="Lockout status" id="lockout-tiles">
         {''.join(tiles)}
