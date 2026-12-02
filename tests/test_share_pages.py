@@ -122,9 +122,18 @@ def test_player_and_alumni_links():
         "free_agent_eligible": True, "position": "CF", "mlb_debut": "2011-07-08",
     }
     page = wpp.render(trout, {}, "2026-11-09", [])
-    check("Trout links the free-agent list", 'href="/free-agents.html"' in page)
-    check("Trout links the Angels free-agent page",
-          'href="/t/los-angeles-angels-free-agents.html"' in page)
+    check("Trout is under contract, so the page does not call him a free agent",
+          "free agent list" not in page and "Signed through" in page)
+    open_fa = {
+        "id": 999000111, "name": "Open Free Agent", "team": "Los Angeles Angels",
+        "on_40_man": True, "service_time": "8.000", "service_days_total": 1400,
+        "free_agent_eligible": True, "position": "CF", "mlb_debut": "2018-04-01",
+    }
+    open_page = wpp.render(open_fa, {}, "2026-11-09", [])
+    check("an unsigned free agent links the free-agent list",
+          'href="/free-agents.html"' in open_page)
+    check("an unsigned free agent links his club's free-agent page",
+          'href="/t/los-angeles-angels-free-agents.html"' in open_page)
     check("Trout links the contract clock", 'href="/contract.html"' in page)
     check("a player on no list gets no empty winter row",
           "On this winter" not in wpp.render(

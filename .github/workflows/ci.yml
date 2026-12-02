@@ -93,6 +93,12 @@ jobs:
       - name: Contract years
         run: python tests/test_contracts.py
 
+      # Free-agent lists, the homepage card, player-page wording, accent
+      # search wiring, and the salary-cap offer. The accent match itself
+      # also runs in tests/typeahead.test.cjs.
+      - name: Free agents, player wording, and the salary-cap offer
+        run: python tests/test_site_qa.py
+
       # The day floor defines the Super Two class before the 22% rank.
       # Ties at the slot share the cutoff; a player one day under does not
       # pull the line up to the tie above him.

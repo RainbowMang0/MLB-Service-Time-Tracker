@@ -410,7 +410,9 @@
     // years ago. The tiles sat above a table that could be filtered to
     // current players, so the header described a different population than
     // the rows under it.
-    const fa = rostered.filter((p) => p.free_agent_eligible).length;
+    const fa = census && Number.isInteger(census.unsigned_free_agents)
+      ? census.unsigned_free_agents
+      : rostered.filter((p) => p.free_agent_eligible).length;
     const arb = rostered.filter((p) => p.arbitration_eligible && !p.free_agent_eligible).length;
     const superTwo = rostered.filter((p) => p.super_two_candidate).length;
     const partial = census
@@ -443,13 +445,13 @@
 
     const tiles = [
       {
-        label: "Free agency eligible",
+        label: "Unsigned free agents",
         value: fa,
         accent: "accent-good",
-        title: "Players currently on a 40-man roster with 6.000+ years of service. "
-          + "Players who have left the majors are not counted: eligibility is a "
-          + "statement about a current contract, and most of this database is "
-          + "retired players.",
+        title: "Rostered players who are free agents this winter and have not signed. "
+          + "This is the same count as Still unsigned on the free-agent page. "
+          + "Players under contract and players who signed this winter are not included. "
+          + "Players who have left a 40-man roster are not included.",
       },
       {
         label: "Arbitration eligible",
@@ -532,7 +534,7 @@
   }
 
   function getFilteredSorted() {
-    const q = el("search-input").value.trim().toLowerCase();
+    const q = window.BLSTSearch.foldSearch(el("search-input").value.trim());
     const team = el("team-filter").value;
     const status = el("status-filter").value;
     const rosterFilter = el("roster-filter").value;
@@ -540,7 +542,7 @@
 
     let rows = allPlayers.filter((p) => {
       // Team is null off a roster; searching "null" must not match them.
-      if (q && !`${p.name || ""} ${p.team || ""}`.toLowerCase().includes(q)) {
+      if (q && !window.BLSTSearch.foldSearch(`${p.name || ""} ${p.team || ""}`).includes(q)) {
         return false;
       }
       if (team && p.team !== team) return false;

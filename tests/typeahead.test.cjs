@@ -177,6 +177,37 @@ test("an unmatched search says what to try next", () => {
   assert.match(nobody, /spelling/);
 });
 
+test("accent-free search finds Acuña and José Ramírez", () => {
+  assert.equal(T.foldSearch("José Ramírez"), "jose ramirez");
+  assert.equal(T.foldSearch("ACUÑA"), "acuna");
+  const decoded = T.decodeIndex({
+    teams: ["Atlanta Braves", "Cleveland Guardians", "Seattle Mariners"],
+    players: [
+      [1, "Ronald Acuña Jr.", 0, 0, 1000, 1, 0, 0, 1, 1997],
+      [2, "José Ramírez", 1, 0, 1000, 1, 0, 0, 1, 1992],
+      [3, "Julio Rodríguez", 2, 0, 1000, 1, 0, 0, 1, 2000],
+    ],
+  });
+  const acuna = T.buildSuggestions("acuna", decoded);
+  assert.equal(acuna.length, 1);
+  assert.equal(acuna[0].name, "Ronald Acuña Jr.");
+  const ramirez = T.buildSuggestions("jose ramirez", decoded);
+  assert.equal(ramirez.length, 1);
+  assert.equal(ramirez[0].name, "José Ramírez");
+  const julio = T.buildSuggestions("JULIO RODRIGUEZ", decoded);
+  assert.equal(julio.length, 1);
+  assert.equal(julio[0].name, "Julio Rodríguez");
+});
+
+test("the homepage table search uses the same accent folding", () => {
+  const fs = require("node:fs");
+  const path = require("node:path");
+  const app = fs.readFileSync(path.join(__dirname, "..", "docs", "app.js"), "utf8");
+  const filter = app.slice(app.indexOf("function getFilteredSorted"));
+  assert.ok(filter.includes("BLSTSearch.foldSearch"));
+  assert.equal(filter.includes(".toLowerCase().includes"), false);
+});
+
 test("the homepage wires the roster widening and the former-player label", () => {
   const fs = require("node:fs");
   const path = require("node:path");
