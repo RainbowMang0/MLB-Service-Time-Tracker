@@ -1,6 +1,6 @@
 {
   "player_id": 605548,
-  "fetched_at": "2026-12-01T01:18:39Z",
+  "fetched_at": "2026-12-03T14:38:22Z",
   "checksum": "sha256:901282be654da7c67bd88703836fc0a6e09bcfbf957a35363c19befa6e499bf7",
   "transactions": [
     {
@@ -918,7 +918,7 @@
       "description": "Cleveland Indians recalled CF Bradley Zimmer from Columbus Clippers."
     },
     {
-      "id": 614845,
+      "id": 615384,
       "person": {
         "id": 605548,
         "fullName": "Bradley Zimmer",
@@ -958,7 +958,7 @@
       "description": "Toronto Blue Jays activated CF Bradley Zimmer."
     },
     {
-      "id": 615384,
+      "id": 614845,
       "person": {
         "id": 605548,
         "fullName": "Bradley Zimmer",
@@ -1189,7 +1189,7 @@
       "description": "CF Bradley Zimmer elected free agency."
     },
     {
-      "id": 663906,
+      "id": 663907,
       "person": {
         "id": 605548,
         "fullName": "Bradley Zimmer",
@@ -1197,36 +1197,16 @@
         "nameSlug": "bradley-zimmer-605548"
       },
       "toTeam": {
-        "id": 119,
-        "name": "Los Angeles Dodgers",
-        "link": "/api/v1/teams/119"
+        "id": 238,
+        "name": "Oklahoma City Comets",
+        "link": "/api/v1/teams/238"
       },
       "date": "2022-12-17",
       "effectiveDate": "2022-12-17",
       "resolutionDate": "2022-12-17",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Los Angeles Dodgers signed free agent CF Bradley Zimmer to a minor league contract."
-    },
-    {
-      "id": 667994,
-      "person": {
-        "id": 605548,
-        "fullName": "Bradley Zimmer",
-        "link": "/api/v1/people/605548",
-        "nameSlug": "bradley-zimmer-605548"
-      },
-      "toTeam": {
-        "id": 119,
-        "name": "Los Angeles Dodgers",
-        "link": "/api/v1/teams/119"
-      },
-      "date": "2022-12-17",
-      "effectiveDate": "2022-12-17",
-      "resolutionDate": "2022-12-17",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "CF Bradley Zimmer roster status changed by Los Angeles Dodgers."
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "CF Bradley Zimmer assigned to Oklahoma City Dodgers."
     },
     {
       "id": 671733,
@@ -1249,7 +1229,7 @@
       "description": "CF Bradley Zimmer roster status changed by Los Angeles Dodgers."
     },
     {
-      "id": 663907,
+      "id": 667994,
       "person": {
         "id": 605548,
         "fullName": "Bradley Zimmer",
@@ -1257,16 +1237,36 @@
         "nameSlug": "bradley-zimmer-605548"
       },
       "toTeam": {
-        "id": 238,
-        "name": "Oklahoma City Comets",
-        "link": "/api/v1/teams/238"
+        "id": 119,
+        "name": "Los Angeles Dodgers",
+        "link": "/api/v1/teams/119"
       },
       "date": "2022-12-17",
       "effectiveDate": "2022-12-17",
       "resolutionDate": "2022-12-17",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "CF Bradley Zimmer assigned to Oklahoma City Dodgers."
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "CF Bradley Zimmer roster status changed by Los Angeles Dodgers."
+    },
+    {
+      "id": 663906,
+      "person": {
+        "id": 605548,
+        "fullName": "Bradley Zimmer",
+        "link": "/api/v1/people/605548",
+        "nameSlug": "bradley-zimmer-605548"
+      },
+      "toTeam": {
+        "id": 119,
+        "name": "Los Angeles Dodgers",
+        "link": "/api/v1/teams/119"
+      },
+      "date": "2022-12-17",
+      "effectiveDate": "2022-12-17",
+      "resolutionDate": "2022-12-17",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Los Angeles Dodgers signed free agent CF Bradley Zimmer to a minor league contract."
     },
     {
       "id": 692271,
@@ -1473,26 +1473,6 @@
       "description": "Albuquerque Isotopes activated CF Bradley Zimmer."
     },
     {
-      "id": 741557,
-      "person": {
-        "id": 605548,
-        "fullName": "Bradley Zimmer",
-        "link": "/api/v1/people/605548",
-        "nameSlug": "bradley-zimmer-605548"
-      },
-      "toTeam": {
-        "id": 115,
-        "name": "Colorado Rockies",
-        "link": "/api/v1/teams/115"
-      },
-      "date": "2024-02-05",
-      "effectiveDate": "2024-02-05",
-      "resolutionDate": "2024-02-05",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "CF Bradley Zimmer roster status changed by Colorado Rockies."
-    },
-    {
       "id": 741387,
       "person": {
         "id": 605548,
@@ -1531,6 +1511,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "CF Bradley Zimmer assigned to Albuquerque Isotopes."
+    },
+    {
+      "id": 741557,
+      "person": {
+        "id": 605548,
+        "fullName": "Bradley Zimmer",
+        "link": "/api/v1/people/605548",
+        "nameSlug": "bradley-zimmer-605548"
+      },
+      "toTeam": {
+        "id": 115,
+        "name": "Colorado Rockies",
+        "link": "/api/v1/teams/115"
+      },
+      "date": "2024-02-05",
+      "effectiveDate": "2024-02-05",
+      "resolutionDate": "2024-02-05",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "CF Bradley Zimmer roster status changed by Colorado Rockies."
     },
     {
       "id": 756972,

@@ -1,7 +1,7 @@
 {
   "player_id": 680776,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:0081319f5aa3d59762c62e226c35f0b0a632e5ae56c42ed56ae3ddc83b733aff",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:262c53ec63b7529f7dd0f757797d072177bf22766e4d1040b02abd14c4be8494",
   "transactions": [
     {
       "id": 360100,
@@ -1357,6 +1357,30 @@
       "typeCode": "NUM",
       "typeDesc": "Number Change",
       "description": "LF Jarren Duran changed number to 16."
+    },
+    {
+      "id": 951608,
+      "person": {
+        "id": 680776,
+        "fullName": "Jarren Duran",
+        "link": "/api/v1/people/680776",
+        "nameSlug": "jarren-duran-680776"
+      },
+      "fromTeam": {
+        "id": 111,
+        "name": "Boston Red Sox",
+        "link": "/api/v1/teams/111"
+      },
+      "toTeam": {
+        "id": 135,
+        "name": "San Diego Padres",
+        "link": "/api/v1/teams/135"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "typeCode": "TR",
+      "typeDesc": "Trade",
+      "description": "Boston Red Sox traded LF Jarren Duran to San Diego Padres for RHP Ryan Lynch, RHP Kannon Kemp and OF Alex Conover."
     }
   ]
 }

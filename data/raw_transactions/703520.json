@@ -1,7 +1,7 @@
 {
   "player_id": 703520,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:51c022425d7eb48dcde506f22ed9ffa82e64244e9ac358f1fbd9e8ff9bd6f11f",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:2d1c90872aca47ae173f887405169757d73dfdb2d1cbdbc8f04a6954c3d28ee1",
   "transactions": [
     {
       "id": 620493,
@@ -586,6 +586,26 @@
       "typeCode": "SE",
       "typeDesc": "Selected",
       "description": "Toronto Blue Jays selected the contract of CF Brett Bateman from Buffalo Bisons."
+    },
+    {
+      "id": 951541,
+      "person": {
+        "id": 703520,
+        "fullName": "Brett Bateman",
+        "link": "/api/v1/people/703520",
+        "nameSlug": "brett-bateman-703520"
+      },
+      "toTeam": {
+        "id": 141,
+        "name": "Toronto Blue Jays",
+        "link": "/api/v1/teams/141"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Toronto Blue Jays activated CF Brett Bateman."
     }
   ]
 }

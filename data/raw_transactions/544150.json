@@ -1,7 +1,7 @@
 {
   "player_id": 544150,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:79d31a4026ac6492e5496c37edffc661be66238951d7a5dada712b345f1c3867",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:1af42e3290f91c715f3f542befb5d8435bbe03a84b5657be093c0502a6ed85a6",
   "transactions": [
     {
       "id": 371071,
@@ -2322,6 +2322,66 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Albert Suárez elected free agency."
+    },
+    {
+      "id": 951841,
+      "person": {
+        "id": 544150,
+        "fullName": "Albert Suárez",
+        "link": "/api/v1/people/544150",
+        "nameSlug": "albert-suarez-544150"
+      },
+      "toTeam": {
+        "id": 139,
+        "name": "Tampa Bay Rays",
+        "link": "/api/v1/teams/139"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Tampa Bay Rays signed free agent RHP Albert Suárez to a minor league contract."
+    },
+    {
+      "id": 951842,
+      "person": {
+        "id": 544150,
+        "fullName": "Albert Suárez",
+        "link": "/api/v1/people/544150",
+        "nameSlug": "albert-suarez-544150"
+      },
+      "toTeam": {
+        "id": 234,
+        "name": "Durham Bulls",
+        "link": "/api/v1/teams/234"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Albert Suárez assigned to Durham Bulls."
+    },
+    {
+      "id": 951714,
+      "person": {
+        "id": 544150,
+        "fullName": "Albert Suárez",
+        "link": "/api/v1/people/544150",
+        "nameSlug": "albert-suarez-544150"
+      },
+      "toTeam": {
+        "id": 695,
+        "name": "Leones del Caracas",
+        "link": "/api/v1/teams/695"
+      },
+      "date": "2026-12-02",
+      "effectiveDate": "2026-12-02",
+      "resolutionDate": "2026-12-02",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Albert Suárez assigned to Leones del Caracas."
     }
   ]
 }

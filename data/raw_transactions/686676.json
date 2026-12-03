@@ -1,7 +1,7 @@
 {
   "player_id": 686676,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:3d77dd0bce31ae85f9388c3442f0eac408322e788d6eb03847e8c5c2a0262da8",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:f9bd0488387b114b74440c2bafff489b5df3ef34048efb44a7c8f9e5013f8e81",
   "transactions": [
     {
       "id": 407728,
@@ -1042,6 +1042,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "C Korey Lee elected free agency."
+    },
+    {
+      "id": 951809,
+      "person": {
+        "id": 686676,
+        "fullName": "Korey Lee",
+        "link": "/api/v1/people/686676",
+        "nameSlug": "korey-lee-686676"
+      },
+      "toTeam": {
+        "id": 136,
+        "name": "Seattle Mariners",
+        "link": "/api/v1/teams/136"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Seattle Mariners signed free agent C Korey Lee to a minor league contract."
+    },
+    {
+      "id": 951810,
+      "person": {
+        "id": 686676,
+        "fullName": "Korey Lee",
+        "link": "/api/v1/people/686676",
+        "nameSlug": "korey-lee-686676"
+      },
+      "toTeam": {
+        "id": 529,
+        "name": "Tacoma Rainiers",
+        "link": "/api/v1/teams/529"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "C Korey Lee assigned to Tacoma Rainiers."
     }
   ]
 }

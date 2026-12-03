@@ -1,7 +1,7 @@
 {
   "player_id": 687288,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:06df09f1d43f8a651cb440e9b3a851abddf7cc62c9f8f5e7329f0880208926e3",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:2b51050d43fda850e648ed6ca53d3a4376fabd2d09b9b564fcafe18a32341eca",
   "transactions": [
     {
       "id": 640202,
@@ -450,6 +450,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Devereaux Harrison assigned to Buffalo Bisons from New Hampshire Fisher Cats."
+    },
+    {
+      "id": 951480,
+      "person": {
+        "id": 687288,
+        "fullName": "Devereaux Harrison",
+        "link": "/api/v1/people/687288",
+        "nameSlug": "devereaux-harrison-687288"
+      },
+      "toTeam": {
+        "id": 687,
+        "name": "Gigantes de Carolina",
+        "link": "/api/v1/teams/687"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Devereaux Harrison assigned to Gigantes de Carolina."
     }
   ]
 }

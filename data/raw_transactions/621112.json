@@ -1,7 +1,7 @@
 {
   "player_id": 621112,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:ccf859178bb14ee5110c8e47a3f0f9e8c69b0edc748bac3266884eb16d5cf935",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:c429c944228c7d8039ba8576c3f6fcda6925c7210b9cda6758a7981775113e1a",
   "transactions": [
     {
       "id": 124059,
@@ -2185,6 +2185,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Paul Blackburn elected free agency."
+    },
+    {
+      "id": 951612,
+      "person": {
+        "id": 621112,
+        "fullName": "Paul Blackburn",
+        "link": "/api/v1/people/621112",
+        "nameSlug": "paul-blackburn-621112"
+      },
+      "toTeam": {
+        "id": 147,
+        "name": "New York Yankees",
+        "link": "/api/v1/teams/147"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "New York Yankees signed free agent RHP Paul Blackburn."
     }
   ]
 }

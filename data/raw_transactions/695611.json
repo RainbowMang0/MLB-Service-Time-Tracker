@@ -1,7 +1,7 @@
 {
   "player_id": 695611,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:628789caee023f38142795d2b6c8a6afff0c7238b74e03f9687a8812e9825e03",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:b663f267fb351c2fc322ac20dbea0f13eec678d41685f720223d595eb9212ad7",
   "transactions": [
     {
       "id": 498237,
@@ -418,6 +418,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Athletics activated LHP Gage Jump from the 15-day injured list."
+    },
+    {
+      "id": 951483,
+      "person": {
+        "id": 695611,
+        "fullName": "Gage Jump",
+        "link": "/api/v1/people/695611",
+        "nameSlug": "gage-jump-695611"
+      },
+      "toTeam": {
+        "id": 133,
+        "name": "Athletics",
+        "link": "/api/v1/teams/133"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Athletics activated LHP Gage Jump."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 671790,
-  "fetched_at": "2026-11-27T20:47:01Z",
-  "checksum": "sha256:7be5be473f680f1e1e7d201bddc51c116a74f3e936c3c0cc63405a3041f87a98",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:6f8276ef22c17f16711931e3b84ef9f257f1d28a70ca776b0002470c5a2f4642",
   "transactions": [
     {
       "id": 283511,
@@ -1605,6 +1605,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Ronald Bolaños assigned to Yaquis de Obregon."
+    },
+    {
+      "id": 951865,
+      "person": {
+        "id": 671790,
+        "fullName": "Ronald Bolaños",
+        "link": "/api/v1/people/671790",
+        "nameSlug": "ronald-bolanos-671790"
+      },
+      "toTeam": {
+        "id": 680,
+        "name": "Yaquis de Obregon",
+        "link": "/api/v1/teams/680"
+      },
+      "date": "2026-12-02",
+      "effectiveDate": "2026-12-02",
+      "resolutionDate": "2026-12-02",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Yaquis de Obregon placed RHP Ronald Bolaños on the reserve list."
     }
   ]
 }

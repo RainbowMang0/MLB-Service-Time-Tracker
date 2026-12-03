@@ -1,7 +1,7 @@
 {
   "player_id": 702885,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:3768b45b38f6b86893be1b0e44fbeed8f782898556294d31ec8398e3a6557736",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:6483edbed6385dc03531cd0fb46659e6915c97cfb1fd26302f5164671c851282",
   "transactions": [
     {
       "id": 506660,
@@ -290,6 +290,26 @@
       "typeCode": "CU",
       "typeDesc": "Recalled",
       "description": "San Francisco Giants recalled LHP Cesar Perdomo from Sacramento River Cats."
+    },
+    {
+      "id": 951652,
+      "person": {
+        "id": 702885,
+        "fullName": "Cesar Perdomo",
+        "link": "/api/v1/people/702885",
+        "nameSlug": "cesar-perdomo-702885"
+      },
+      "toTeam": {
+        "id": 137,
+        "name": "San Francisco Giants",
+        "link": "/api/v1/teams/137"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "NUM",
+      "typeDesc": "Number Change",
+      "description": "LHP Cesar Perdomo changed number to 61."
     }
   ]
 }

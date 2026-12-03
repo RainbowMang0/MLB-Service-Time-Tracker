@@ -1,7 +1,7 @@
 {
   "player_id": 650402,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:45bdc19815a37638a1703b581cd0bb32fdfd052f5c7f72d6e8d68c6182208f66",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:b7bfd7e5cce534bf25b99f84c719c7eefb3233462b4ae3053b068913953f29c9",
   "transactions": [
     {
       "id": 179034,
@@ -1378,6 +1378,66 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "2B Gleyber Torres elected free agency."
+    },
+    {
+      "id": 951532,
+      "person": {
+        "id": 650402,
+        "fullName": "Gleyber Torres",
+        "link": "/api/v1/people/650402",
+        "nameSlug": "gleyber-torres-650402"
+      },
+      "toTeam": {
+        "id": 143,
+        "name": "Philadelphia Phillies",
+        "link": "/api/v1/teams/143"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Philadelphia Phillies signed free agent 2B Gleyber Torres."
+    },
+    {
+      "id": 951535,
+      "person": {
+        "id": 650402,
+        "fullName": "Gleyber Torres",
+        "link": "/api/v1/people/650402",
+        "nameSlug": "gleyber-torres-650402"
+      },
+      "toTeam": {
+        "id": 143,
+        "name": "Philadelphia Phillies",
+        "link": "/api/v1/teams/143"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Philadelphia Phillies activated 2B Gleyber Torres."
+    },
+    {
+      "id": 951713,
+      "person": {
+        "id": 650402,
+        "fullName": "Gleyber Torres",
+        "link": "/api/v1/people/650402",
+        "nameSlug": "gleyber-torres-650402"
+      },
+      "toTeam": {
+        "id": 695,
+        "name": "Leones del Caracas",
+        "link": "/api/v1/teams/695"
+      },
+      "date": "2026-12-02",
+      "effectiveDate": "2026-12-02",
+      "resolutionDate": "2026-12-02",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "2B Gleyber Torres assigned to Leones del Caracas."
     }
   ]
 }

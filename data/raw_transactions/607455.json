@@ -1,7 +1,7 @@
 {
   "player_id": 607455,
-  "fetched_at": "2026-11-22T23:48:47Z",
-  "checksum": "sha256:d1169cce1c69139652c08aa337f1c8de4233b1ea622be9a0cc8518faccf5acbd",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:e977d728c596ff50a8ec956841b79a32d85348a118fac36eb81a2db7cdeca75f",
   "transactions": [
     {
       "id": 123724,
@@ -2408,6 +2408,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "LHP Anthony Banda elected free agency."
+    },
+    {
+      "id": 951672,
+      "person": {
+        "id": 607455,
+        "fullName": "Anthony Banda",
+        "link": "/api/v1/people/607455",
+        "nameSlug": "anthony-banda-607455"
+      },
+      "toTeam": {
+        "id": 109,
+        "name": "Arizona Diamondbacks",
+        "link": "/api/v1/teams/109"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Arizona Diamondbacks signed free agent LHP Anthony Banda to a minor league contract."
+    },
+    {
+      "id": 951673,
+      "person": {
+        "id": 607455,
+        "fullName": "Anthony Banda",
+        "link": "/api/v1/people/607455",
+        "nameSlug": "anthony-banda-607455"
+      },
+      "toTeam": {
+        "id": 2310,
+        "name": "Reno Aces",
+        "link": "/api/v1/teams/2310"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Anthony Banda assigned to Reno Aces."
     }
   ]
 }

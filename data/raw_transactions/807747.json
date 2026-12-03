@@ -1,7 +1,7 @@
 {
   "player_id": 807747,
-  "fetched_at": "2026-12-01T01:18:39Z",
-  "checksum": "sha256:e369c19ed9f254b7f01e5a191f90973065aa23e0f70934a871601b3f41497177",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:ae1ac58cc8468f4a905265b06cab1969d1d5100d00fd2c040f3f249a14a6158d",
   "transactions": [
     {
       "id": 712359,
@@ -602,6 +602,30 @@
       "typeCode": "DES",
       "typeDesc": "Designated for Assignment",
       "description": "Chicago White Sox designated RF Rikuu Nishida for assignment."
+    },
+    {
+      "id": 951537,
+      "person": {
+        "id": 807747,
+        "fullName": "Rikuu Nishida",
+        "link": "/api/v1/people/807747",
+        "nameSlug": "rikuu-nishida-807747"
+      },
+      "fromTeam": {
+        "id": 145,
+        "name": "Chicago White Sox",
+        "link": "/api/v1/teams/145"
+      },
+      "toTeam": {
+        "id": 115,
+        "name": "Colorado Rockies",
+        "link": "/api/v1/teams/115"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "typeCode": "TR",
+      "typeDesc": "Trade",
+      "description": "Colorado Rockies traded LHP Garrett Brewer to Chicago White Sox for RF Rikuu Nishida."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 656484,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:1e0a81238f43b0c5e815999673fdf4da0c0a0bc5b80d4be0a8ae97041992def7",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:735416cee190c46d7fb5eb989fc95aa24ba3fc674a714cef872e5b17d0c0d4ae",
   "transactions": [
     {
       "id": 255105,
@@ -1738,6 +1738,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "SS Tristan Gray elected free agency."
+    },
+    {
+      "id": 951742,
+      "person": {
+        "id": 656484,
+        "fullName": "Tristan Gray",
+        "link": "/api/v1/people/656484",
+        "nameSlug": "tristan-gray-656484"
+      },
+      "toTeam": {
+        "id": 5434,
+        "name": "Sugar Land Space Cowboys",
+        "link": "/api/v1/teams/5434"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS Tristan Gray assigned to Sugar Land Space Cowboys."
+    },
+    {
+      "id": 951741,
+      "person": {
+        "id": 656484,
+        "fullName": "Tristan Gray",
+        "link": "/api/v1/people/656484",
+        "nameSlug": "tristan-gray-656484"
+      },
+      "toTeam": {
+        "id": 117,
+        "name": "Houston Astros",
+        "link": "/api/v1/teams/117"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Houston Astros signed free agent SS Tristan Gray to a minor league contract."
     }
   ]
 }

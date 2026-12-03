@@ -1,7 +1,7 @@
 {
   "player_id": 669398,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:2ae0db5e074b7a34b7b5a223a48244561c0d3d2e18df2358bfb9e4d75d70a2ca",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:e0849112c209ad03324d227b8a8ddac2c2cf9dc3b5000f2c57fbc186c366316e",
   "transactions": [
     {
       "id": 341766,
@@ -958,6 +958,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "San Diego Padres activated 3B Gage Workman."
+    },
+    {
+      "id": 951639,
+      "person": {
+        "id": 669398,
+        "fullName": "Gage Workman",
+        "link": "/api/v1/people/669398",
+        "nameSlug": "gage-workman-669398"
+      },
+      "toTeam": {
+        "id": 135,
+        "name": "San Diego Padres",
+        "link": "/api/v1/teams/135"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "DES",
+      "typeDesc": "Designated for Assignment",
+      "description": "San Diego Padres designated 3B Gage Workman for assignment."
     }
   ]
 }

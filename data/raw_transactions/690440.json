@@ -1,7 +1,7 @@
 {
   "player_id": 690440,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:60f41a7ebd6bae9fbd4dae35e952d84eb6927d1fb89064fffcd8ddfb7782f4fc",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:1be0df85cabefd6043aebb53af4ac9a5fdbabf5d4ae782bedca73156ccc99991",
   "transactions": [
     {
       "id": 412573,
@@ -570,6 +570,26 @@
       "typeCode": "CU",
       "typeDesc": "Recalled",
       "description": "New York Yankees recalled RHP Bradley Hanner from FCL Yankees."
+    },
+    {
+      "id": 951638,
+      "person": {
+        "id": 690440,
+        "fullName": "Bradley Hanner",
+        "link": "/api/v1/people/690440",
+        "nameSlug": "bradley-hanner-690440"
+      },
+      "toTeam": {
+        "id": 147,
+        "name": "New York Yankees",
+        "link": "/api/v1/teams/147"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "DES",
+      "typeDesc": "Designated for Assignment",
+      "description": "New York Yankees designated RHP Bradley Hanner for assignment."
     }
   ]
 }

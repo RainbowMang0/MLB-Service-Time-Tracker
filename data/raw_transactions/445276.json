@@ -1,7 +1,7 @@
 {
   "player_id": 445276,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:9a1afcb31b503ce4c5abfd85d211b2f4d39f7c8f39c2419738c2de74d3b9da1b",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:436095ecfc30c7c8d348e90c51ab88dd11581f92c8471862c29d16bd035f31fc",
   "transactions": [
     {
       "id": 7108,
@@ -1391,6 +1391,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Kenley Jansen elected free agency."
+    },
+    {
+      "id": 951492,
+      "person": {
+        "id": 445276,
+        "fullName": "Kenley Jansen",
+        "link": "/api/v1/people/445276",
+        "nameSlug": "kenley-jansen-445276"
+      },
+      "toTeam": {
+        "id": 137,
+        "name": "San Francisco Giants",
+        "link": "/api/v1/teams/137"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "San Francisco Giants signed free agent RHP Kenley Jansen."
     }
   ]
 }

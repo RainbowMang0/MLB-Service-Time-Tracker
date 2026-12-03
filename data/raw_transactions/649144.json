@@ -1,7 +1,7 @@
 {
   "player_id": 649144,
-  "fetched_at": "2026-11-20T19:41:30Z",
-  "checksum": "sha256:5ffa5b9bae609bb19c60e935e46bedbd760e21b6aae4945c381f312be517e799",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:b0c14ac64db99e2f69a2cc914d5bbdeddd0609e932f397bcb079f7793e10c37b",
   "transactions": [
     {
       "id": 173693,
@@ -1104,6 +1104,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Adelaide Giants placed LHP Alex Wells on the reserve list."
+    },
+    {
+      "id": 951548,
+      "person": {
+        "id": 649144,
+        "fullName": "Alex Wells",
+        "link": "/api/v1/people/649144",
+        "nameSlug": "alex-wells-649144"
+      },
+      "toTeam": {
+        "id": 4064,
+        "name": "Adelaide Giants",
+        "link": "/api/v1/teams/4064"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Adelaide Giants activated LHP Alex Wells from the reserve list."
     }
   ]
 }

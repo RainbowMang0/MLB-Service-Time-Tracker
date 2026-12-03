@@ -1,7 +1,7 @@
 {
   "player_id": 684049,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:5d8d9948dc640a7ebc2d5f2a86c47ac98aff8ec92290668fcfe7122fcbb56dbd",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:f5d2b0969189bc4507ef4a12796f071a1ef2fa7e9889aed9b432d4d175e70a25",
   "transactions": [
     {
       "id": 385838,
@@ -1122,6 +1122,26 @@
       "typeCode": "CU",
       "typeDesc": "Recalled",
       "description": "Miami Marlins recalled RHP Brandan Bidois from Jacksonville Jumbo Shrimp."
+    },
+    {
+      "id": 951567,
+      "person": {
+        "id": 684049,
+        "fullName": "Brandan Bidois",
+        "link": "/api/v1/people/684049",
+        "nameSlug": "brandan-bidois-684049"
+      },
+      "toTeam": {
+        "id": 146,
+        "name": "Miami Marlins",
+        "link": "/api/v1/teams/146"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "DES",
+      "typeDesc": "Designated for Assignment",
+      "description": "Miami Marlins designated RHP Brandan Bidois for assignment."
     }
   ]
 }

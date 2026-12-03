@@ -1,7 +1,7 @@
 {
   "player_id": 678218,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:358902ade1153fe7328bf923e7ffb0ccc09cb5017a9169f346e1b185f3351e76",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:d2771574931dc39c82947e92e4d091940981a53a83c58992ec37df1e7245a911",
   "transactions": [
     {
       "id": 332967,
@@ -910,6 +910,26 @@
       "typeCode": "NUM",
       "typeDesc": "Number Change",
       "description": "C Brandon Valenzuela changed number to 59."
+    },
+    {
+      "id": 951542,
+      "person": {
+        "id": 678218,
+        "fullName": "Brandon Valenzuela",
+        "link": "/api/v1/people/678218",
+        "nameSlug": "brandon-valenzuela-678218"
+      },
+      "toTeam": {
+        "id": 141,
+        "name": "Toronto Blue Jays",
+        "link": "/api/v1/teams/141"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Toronto Blue Jays activated C Brandon Valenzuela."
     }
   ]
 }

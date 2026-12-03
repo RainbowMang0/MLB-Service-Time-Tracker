@@ -1,7 +1,7 @@
 {
   "player_id": 660162,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:1ef6c10440afde25c259b200143b828a0905f2a8a2f894246621e148f4e7dd9a",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:38a4a170e50c79683338deec417dba92ee97e2dac3c2a5098382609b5414e78e",
   "transactions": [
     {
       "id": 215101,
@@ -1590,6 +1590,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "3B Yoán Moncada elected free agency."
+    },
+    {
+      "id": 951719,
+      "person": {
+        "id": 660162,
+        "fullName": "Yoán Moncada",
+        "link": "/api/v1/people/660162",
+        "nameSlug": "yoan-moncada-660162"
+      },
+      "toTeam": {
+        "id": 112,
+        "name": "Chicago Cubs",
+        "link": "/api/v1/teams/112"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Chicago Cubs signed free agent 3B Yoán Moncada to a minor league contract."
+    },
+    {
+      "id": 951720,
+      "person": {
+        "id": 660162,
+        "fullName": "Yoán Moncada",
+        "link": "/api/v1/people/660162",
+        "nameSlug": "yoan-moncada-660162"
+      },
+      "toTeam": {
+        "id": 451,
+        "name": "Iowa Cubs",
+        "link": "/api/v1/teams/451"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "3B Yoán Moncada assigned to Iowa Cubs."
     }
   ]
 }

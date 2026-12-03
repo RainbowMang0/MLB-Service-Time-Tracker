@@ -1,7 +1,7 @@
 {
   "player_id": 676105,
-  "fetched_at": "2026-12-01T01:18:39Z",
-  "checksum": "sha256:3f05ffb569137923aa010903786bcf183b74845728b5f32975e4f2235332c255",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:d0a2993025f47244b2a7a410f88d7edfea768acf72752b8c02149e314063aae4",
   "transactions": [
     {
       "id": 389757,
@@ -974,6 +974,30 @@
       "typeCode": "DES",
       "typeDesc": "Designated for Assignment",
       "description": "Colorado Rockies designated RHP Jeff Criswell for assignment."
+    },
+    {
+      "id": 951611,
+      "person": {
+        "id": 676105,
+        "fullName": "Jeff Criswell",
+        "link": "/api/v1/people/676105",
+        "nameSlug": "jeff-criswell-676105"
+      },
+      "fromTeam": {
+        "id": 115,
+        "name": "Colorado Rockies",
+        "link": "/api/v1/teams/115"
+      },
+      "toTeam": {
+        "id": 117,
+        "name": "Houston Astros",
+        "link": "/api/v1/teams/117"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "typeCode": "TR",
+      "typeDesc": "Trade",
+      "description": "Colorado Rockies traded RHP Jeff Criswell to Houston Astros for RHP Charlie Weber."
     }
   ]
 }

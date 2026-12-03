@@ -1,7 +1,7 @@
 {
   "player_id": 664126,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:478eed2cda456a41404fc774d95aebc9ce7b9f71d7f608b63eb96be987b6be6e",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:fcbf12d7e4ec27aee758933555c951f01a3ca715b66e02ede5a59db82d7f4a32",
   "transactions": [
     {
       "id": 230672,
@@ -1449,6 +1449,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Pete Fairbanks elected free agency."
+    },
+    {
+      "id": 951654,
+      "person": {
+        "id": 664126,
+        "fullName": "Pete Fairbanks",
+        "link": "/api/v1/people/664126",
+        "nameSlug": "pete-fairbanks-664126"
+      },
+      "toTeam": {
+        "id": 138,
+        "name": "St. Louis Cardinals",
+        "link": "/api/v1/teams/138"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "St. Louis Cardinals signed free agent RHP Pete Fairbanks."
     }
   ]
 }

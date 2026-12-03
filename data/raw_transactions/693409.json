@@ -1,7 +1,7 @@
 {
   "player_id": 693409,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:79ca3a6da4ea4f93aea70433eb4268b0c20dde339fa1d04f189cb8d70c3ebcd8",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:27d9fd62697a689fddb2600084d5d726a7782976dd505e0b30d7e179e26a40c8",
   "transactions": [
     {
       "id": 437663,
@@ -909,6 +909,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "3B César Prieto assigned to Estrellas Orientales."
+    },
+    {
+      "id": 951640,
+      "person": {
+        "id": 693409,
+        "fullName": "César Prieto",
+        "link": "/api/v1/people/693409",
+        "nameSlug": "cesar-prieto-693409"
+      },
+      "toTeam": {
+        "id": 138,
+        "name": "St. Louis Cardinals",
+        "link": "/api/v1/teams/138"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "DES",
+      "typeDesc": "Designated for Assignment",
+      "description": "St. Louis Cardinals designated 3B César Prieto for assignment."
     }
   ]
 }

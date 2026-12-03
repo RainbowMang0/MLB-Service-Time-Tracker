@@ -1,7 +1,7 @@
 {
   "player_id": 664774,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:3482f7c006512c5d40bc2adec27fc351db545f1338b5f01e0f834fe2b896873d",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:13b5297b30646c3d6af3f7bb2236a6a4a52ce10c7a2ce5fa41dbd2db5c90f24c",
   "transactions": [
     {
       "id": 233866,
@@ -1836,6 +1836,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "1B LaMonte Wade Jr. elected free agency."
+    },
+    {
+      "id": 951687,
+      "person": {
+        "id": 664774,
+        "fullName": "LaMonte Wade Jr.",
+        "link": "/api/v1/people/664774",
+        "nameSlug": "lamonte-wade-jr-664774"
+      },
+      "toTeam": {
+        "id": 109,
+        "name": "Arizona Diamondbacks",
+        "link": "/api/v1/teams/109"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Arizona Diamondbacks signed free agent LF LaMonte Wade Jr. to a minor league contract."
+    },
+    {
+      "id": 951688,
+      "person": {
+        "id": 664774,
+        "fullName": "LaMonte Wade Jr.",
+        "link": "/api/v1/people/664774",
+        "nameSlug": "lamonte-wade-jr-664774"
+      },
+      "toTeam": {
+        "id": 2310,
+        "name": "Reno Aces",
+        "link": "/api/v1/teams/2310"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LF LaMonte Wade Jr. assigned to Reno Aces."
     }
   ]
 }

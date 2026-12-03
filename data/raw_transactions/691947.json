@@ -1,7 +1,7 @@
 {
   "player_id": 691947,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:f04abd8ea49b68be6ce9e710307a5369c35503e06638d3f9ecaa92412b1e7c04",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:905b0b9db9964ebc44e16bca726a1e2ce306a1d7b1955eaf905d176d9a0c145f",
   "transactions": [
     {
       "id": 495497,
@@ -453,6 +453,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Los Angeles Dodgers activated LHP Ronan Kopp."
+    },
+    {
+      "id": 951568,
+      "person": {
+        "id": 691947,
+        "fullName": "Ronan Kopp",
+        "link": "/api/v1/people/691947",
+        "nameSlug": "ronan-kopp-691947"
+      },
+      "toTeam": {
+        "id": 119,
+        "name": "Los Angeles Dodgers",
+        "link": "/api/v1/teams/119"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "DES",
+      "typeDesc": "Designated for Assignment",
+      "description": "Los Angeles Dodgers designated LHP Ronan Kopp for assignment."
     }
   ]
 }

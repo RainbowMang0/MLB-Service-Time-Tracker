@@ -1,7 +1,7 @@
 {
   "player_id": 702021,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:abaf54676b595b8d05a7dc7f302b5e5c18d4bc0e5062e4c355c51b2935e2a018",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:b8d37a20d710c81d04b42f3451a6cffb0a2cf43c836f77533dd43318d81bb022",
   "transactions": [
     {
       "id": 507012,
@@ -446,6 +446,26 @@
       "typeCode": "TR",
       "typeDesc": "Trade",
       "description": "Washington Nationals traded LHP Foster Griffin to Cleveland Guardians for LHP Will Dion, LHP Josh Hartle, OF Nick Mitchell and RHP Kendeglys Virguez."
+    },
+    {
+      "id": 951647,
+      "person": {
+        "id": 702021,
+        "fullName": "Will Dion",
+        "link": "/api/v1/people/702021",
+        "nameSlug": "will-dion-702021"
+      },
+      "toTeam": {
+        "id": 120,
+        "name": "Washington Nationals",
+        "link": "/api/v1/teams/120"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "NUM",
+      "typeDesc": "Number Change",
+      "description": "LHP Will Dion changed number to 47."
     }
   ]
 }

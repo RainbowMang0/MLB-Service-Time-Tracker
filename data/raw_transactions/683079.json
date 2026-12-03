@@ -1,7 +1,7 @@
 {
   "player_id": 683079,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:d4a34b6862d7ca9adc180b8067e503e302582a1d9c3d94096a3c75c4eaf1ff25",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:6dd24fd919c23122f882086ef6a040dc05546f1e10a50e53dc8a965541efc934",
   "transactions": [
     {
       "id": 373598,
@@ -826,6 +826,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "C Omar Martinez elected free agency."
+    },
+    {
+      "id": 951847,
+      "person": {
+        "id": 683079,
+        "fullName": "Omar Martinez",
+        "link": "/api/v1/people/683079",
+        "nameSlug": "omar-martinez-683079"
+      },
+      "toTeam": {
+        "id": 141,
+        "name": "Toronto Blue Jays",
+        "link": "/api/v1/teams/141"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Toronto Blue Jays signed free agent C Omar Martinez to a minor league contract."
+    },
+    {
+      "id": 951848,
+      "person": {
+        "id": 683079,
+        "fullName": "Omar Martinez",
+        "link": "/api/v1/people/683079",
+        "nameSlug": "omar-martinez-683079"
+      },
+      "toTeam": {
+        "id": 422,
+        "name": "Buffalo Bisons",
+        "link": "/api/v1/teams/422"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "C Omar Martinez assigned to Buffalo Bisons."
     }
   ]
 }

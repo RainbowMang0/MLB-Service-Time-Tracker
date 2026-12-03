@@ -1,7 +1,7 @@
 {
   "player_id": 691788,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:f258814d5092bf2c6192ae224c03f74d9f7f6da8ddfdd320124ec0ab5664f9a2",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:8e07c1ea180b8cf31a0c61fb08248c33c308e04ee80d4f174df3c13ad7aea389",
   "transactions": [
     {
       "id": 419412,
@@ -599,6 +599,26 @@
       "typeCode": "CU",
       "typeDesc": "Recalled",
       "description": "Miami Marlins recalled C Joe Mack from Jacksonville Jumbo Shrimp."
+    },
+    {
+      "id": 951644,
+      "person": {
+        "id": 691788,
+        "fullName": "Joe Mack",
+        "link": "/api/v1/people/691788",
+        "nameSlug": "joe-mack-691788"
+      },
+      "toTeam": {
+        "id": 146,
+        "name": "Miami Marlins",
+        "link": "/api/v1/teams/146"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "NUM",
+      "typeDesc": "Number Change",
+      "description": "C Joe Mack changed number to 34."
     }
   ]
 }

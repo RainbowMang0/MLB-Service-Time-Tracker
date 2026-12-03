@@ -1,7 +1,7 @@
 {
   "player_id": 671162,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:d85d74e120ba257eca4d3702ab0777d8c3bfddfd6122023f46976690485b7e06",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:5de7bd8f5402c0dcf58c00e92896f4f5a07886cafe1a81922dd5469d77d1c2b0",
   "transactions": [
     {
       "id": 279069,
@@ -1257,6 +1257,26 @@
       "typeCode": "CU",
       "typeDesc": "Recalled",
       "description": "Kansas City Royals recalled LHP Connor Thomas from Omaha Storm Chasers."
+    },
+    {
+      "id": 951868,
+      "person": {
+        "id": 671162,
+        "fullName": "Connor Thomas",
+        "link": "/api/v1/people/671162",
+        "nameSlug": "connor-thomas-671162"
+      },
+      "toTeam": {
+        "id": 118,
+        "name": "Kansas City Royals",
+        "link": "/api/v1/teams/118"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Kansas City Royals activated LHP Connor Thomas."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 691277,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:3abb184b1e10f6e69299f9d606d2a62ce3a2bf59b64e7b82e8d5bffa8c064440",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:4da184e8b7bcc7a58c8773c038f59c89bb520272f5991f45db3b2aad5c6fe7a2",
   "transactions": [
     {
       "id": 415056,
@@ -1064,6 +1064,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "1B Deyvison De Los Santos assigned to Gigantes del Cibao."
+    },
+    {
+      "id": 951643,
+      "person": {
+        "id": 691277,
+        "fullName": "Deyvison De Los Santos",
+        "link": "/api/v1/people/691277",
+        "nameSlug": "deyvison-de-los-santos-691277"
+      },
+      "toTeam": {
+        "id": 146,
+        "name": "Miami Marlins",
+        "link": "/api/v1/teams/146"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "NUM",
+      "typeDesc": "Number Change",
+      "description": "1B Deyvison De Los Santos changed number to 21."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 805300,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:708e65594cc6dd4109e477a76daf52cb24d2bcd0f13145ca5b96a4390facbbed",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:dd7bae27fd8a29249e779a7f65f9506e5c69b4e550eb9beb64156bff454f5a90",
   "transactions": [
     {
       "id": 636575,
@@ -546,6 +546,26 @@
       "typeCode": "NUM",
       "typeDesc": "Number Change",
       "description": "CF Jakob Marsee changed number to 87."
+    },
+    {
+      "id": 951642,
+      "person": {
+        "id": 805300,
+        "fullName": "Jakob Marsee",
+        "link": "/api/v1/people/805300",
+        "nameSlug": "jakob-marsee-805300"
+      },
+      "toTeam": {
+        "id": 146,
+        "name": "Miami Marlins",
+        "link": "/api/v1/teams/146"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "NUM",
+      "typeDesc": "Number Change",
+      "description": "CF Jakob Marsee changed number to 11."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 662139,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:273113ae5be2b13c78d0918ae882ba114ce1bf692b0ac417b811ae7aa4b15b77",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:8c0ad1169934e6f09b589388d6bea91f4c9711c2eba85319f29d3db780938917",
   "transactions": [
     {
       "id": 255276,
@@ -1194,6 +1194,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "CF Daulton Varsho elected free agency."
+    },
+    {
+      "id": 951536,
+      "person": {
+        "id": 662139,
+        "fullName": "Daulton Varsho",
+        "link": "/api/v1/people/662139",
+        "nameSlug": "daulton-varsho-662139"
+      },
+      "toTeam": {
+        "id": 143,
+        "name": "Philadelphia Phillies",
+        "link": "/api/v1/teams/143"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Philadelphia Phillies signed free agent CF Daulton Varsho."
     }
   ]
 }

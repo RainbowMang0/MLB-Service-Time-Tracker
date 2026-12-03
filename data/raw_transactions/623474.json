@@ -1,7 +1,7 @@
 {
   "player_id": 623474,
-  "fetched_at": "2026-11-21T18:47:39Z",
-  "checksum": "sha256:041825c13f62549d71b79c6cec050e12f6c381073b0d2397bc08974fefb0537a",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:8eb70593d49364eb9052018f5ffd3d1e90d54e363705afaad52af7d060c42ad5",
   "transactions": [
     {
       "id": 231377,
@@ -2109,6 +2109,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Jimmy Herget elected free agency."
+    },
+    {
+      "id": 951619,
+      "person": {
+        "id": 623474,
+        "fullName": "Jimmy Herget",
+        "link": "/api/v1/people/623474",
+        "nameSlug": "jimmy-herget-623474"
+      },
+      "toTeam": {
+        "id": 113,
+        "name": "Cincinnati Reds",
+        "link": "/api/v1/teams/113"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Cincinnati Reds signed free agent RHP Jimmy Herget."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 645302,
-  "fetched_at": "2026-11-30T00:40:34Z",
-  "checksum": "sha256:994046518dae8493cc478f618df56db6202f7ffd3446c2b735c0371400f2944a",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:61698e245ee251dfa2375a1393daf9de2f92f0d17d3753c81e6b6174e2dca9bd",
   "transactions": [
     {
       "id": 162893,
@@ -1550,6 +1550,46 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RF Victor Robles assigned to Leones del Escogido."
+    },
+    {
+      "id": 951782,
+      "person": {
+        "id": 645302,
+        "fullName": "Victor Robles",
+        "link": "/api/v1/people/645302",
+        "nameSlug": "victor-robles-645302"
+      },
+      "toTeam": {
+        "id": 531,
+        "name": "Scranton/Wilkes-Barre Highlanders",
+        "link": "/api/v1/teams/531"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "OF Victor Robles assigned to Scranton/Wilkes-Barre Highlanders."
+    },
+    {
+      "id": 951781,
+      "person": {
+        "id": 645302,
+        "fullName": "Victor Robles",
+        "link": "/api/v1/people/645302",
+        "nameSlug": "victor-robles-645302"
+      },
+      "toTeam": {
+        "id": 147,
+        "name": "New York Yankees",
+        "link": "/api/v1/teams/147"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "New York Yankees signed free agent OF Victor Robles to a minor league contract."
     }
   ]
 }

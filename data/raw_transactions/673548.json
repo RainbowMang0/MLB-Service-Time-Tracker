@@ -1,7 +1,7 @@
 {
   "player_id": 673548,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:86f39aa5e042c812c33a487aa6bd64d2e7092c8a7cc94f764150ec9cd42a14b5",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:752ea1f231ad31d3faa9b526b7180c4cb8f9e0c8f0f12a4a3fb12efe09163b94",
   "transactions": [
     {
       "id": 615553,
@@ -652,6 +652,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RF Seiya Suzuki elected free agency."
+    },
+    {
+      "id": 951499,
+      "person": {
+        "id": 673548,
+        "fullName": "Seiya Suzuki",
+        "link": "/api/v1/people/673548",
+        "nameSlug": "seiya-suzuki-673548"
+      },
+      "toTeam": {
+        "id": 135,
+        "name": "San Diego Padres",
+        "link": "/api/v1/teams/135"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "San Diego Padres signed free agent RF Seiya Suzuki."
     }
   ]
 }

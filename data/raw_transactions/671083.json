@@ -1,7 +1,7 @@
 {
   "player_id": 671083,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:01ae2e222d0750a7bbad2ada54096b1cfe577994932a236f35e8c6415d7aa348",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:912c0792d4289c7f2e7b4618fc9b77ab9fe355fd52ac2fab42dd198b0201ed34",
   "transactions": [
     {
       "id": 278957,
@@ -2020,6 +2020,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "3B Buddy Kennedy elected free agency."
+    },
+    {
+      "id": 951709,
+      "person": {
+        "id": 671083,
+        "fullName": "Buddy Kennedy",
+        "link": "/api/v1/people/671083",
+        "nameSlug": "buddy-kennedy-671083"
+      },
+      "toTeam": {
+        "id": 112,
+        "name": "Chicago Cubs",
+        "link": "/api/v1/teams/112"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Chicago Cubs signed free agent 3B Buddy Kennedy to a minor league contract."
+    },
+    {
+      "id": 951710,
+      "person": {
+        "id": 671083,
+        "fullName": "Buddy Kennedy",
+        "link": "/api/v1/people/671083",
+        "nameSlug": "buddy-kennedy-671083"
+      },
+      "toTeam": {
+        "id": 451,
+        "name": "Iowa Cubs",
+        "link": "/api/v1/teams/451"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "3B Buddy Kennedy assigned to Iowa Cubs."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 686934,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:f0d80d6f9e673326a90ee28a98e6e5246233c911200ea7a620f0b2b696ef6961",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:bf8627fd93deeb19abdeb163fdd44a68bf364a2ce51442711d0f083adda2baa6",
   "transactions": [
     {
       "id": 646751,
@@ -602,6 +602,26 @@
       "typeCode": "CU",
       "typeDesc": "Recalled",
       "description": "Philadelphia Phillies recalled RHP Alex McFarlane from Lehigh Valley IronPigs."
+    },
+    {
+      "id": 951516,
+      "person": {
+        "id": 686934,
+        "fullName": "Alex McFarlane",
+        "link": "/api/v1/people/686934",
+        "nameSlug": "alex-mcfarlane-686934"
+      },
+      "toTeam": {
+        "id": 143,
+        "name": "Philadelphia Phillies",
+        "link": "/api/v1/teams/143"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "NUM",
+      "typeDesc": "Number Change",
+      "description": "RHP Alex McFarlane changed number to 47."
     }
   ]
 }

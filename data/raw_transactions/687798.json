@@ -1,7 +1,7 @@
 {
   "player_id": 687798,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:aa2a5639495559c1774c14be1ec764bdac93b2422b2ad79590b6ebfc76053676",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:aea1c367cefb7ad0e07f30de875be2cd35c41d96d19d9dc5213b62dd813df723",
   "transactions": [
     {
       "id": 407547,
@@ -1592,6 +1592,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Nick Robertson elected free agency."
+    },
+    {
+      "id": 951793,
+      "person": {
+        "id": 687798,
+        "fullName": "Nick Robertson",
+        "link": "/api/v1/people/687798",
+        "nameSlug": "nick-robertson-687798"
+      },
+      "toTeam": {
+        "id": 134,
+        "name": "Pittsburgh Pirates",
+        "link": "/api/v1/teams/134"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Pittsburgh Pirates signed free agent RHP Nick Robertson to a minor league contract."
+    },
+    {
+      "id": 951794,
+      "person": {
+        "id": 687798,
+        "fullName": "Nick Robertson",
+        "link": "/api/v1/people/687798",
+        "nameSlug": "nick-robertson-687798"
+      },
+      "toTeam": {
+        "id": 484,
+        "name": "Indianapolis Indians",
+        "link": "/api/v1/teams/484"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Nick Robertson assigned to Indianapolis Indians."
     }
   ]
 }

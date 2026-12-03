@@ -1,7 +1,7 @@
 {
   "player_id": 608032,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:d7b2dbce8d262ce8e9d5e1efa535fac622bd0abf1846a04dba09dd34f5d17f8f",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:973b349b91787db133ac19f8ec4438aa3b7db7fae94c5a72607bb5a97e02e53e",
   "transactions": [
     {
       "id": 370831,
@@ -1499,6 +1499,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Carlos Estévez elected free agency."
+    },
+    {
+      "id": 951821,
+      "person": {
+        "id": 608032,
+        "fullName": "Carlos Estévez",
+        "link": "/api/v1/people/608032",
+        "nameSlug": "carlos-estevez-608032"
+      },
+      "toTeam": {
+        "id": 105,
+        "name": "Sacramento River Cats",
+        "link": "/api/v1/teams/105"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Carlos Estévez assigned to Sacramento River Cats."
+    },
+    {
+      "id": 951820,
+      "person": {
+        "id": 608032,
+        "fullName": "Carlos Estévez",
+        "link": "/api/v1/people/608032",
+        "nameSlug": "carlos-estevez-608032"
+      },
+      "toTeam": {
+        "id": 137,
+        "name": "San Francisco Giants",
+        "link": "/api/v1/teams/137"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "San Francisco Giants signed free agent RHP Carlos Estévez to a minor league contract."
     }
   ]
 }

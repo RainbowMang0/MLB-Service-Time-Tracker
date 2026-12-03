@@ -1,7 +1,7 @@
 {
   "player_id": 666211,
-  "fetched_at": "2026-11-21T18:47:39Z",
-  "checksum": "sha256:030d6d5cf8268dcf3149af695fdfb4447e87c66576688ef787559ac7cf8642a4",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:3b0a46fb01553ddfbcfe59e59540cfb45b25762df8e2c5617b6310203cbcf4ff",
   "transactions": [
     {
       "id": 241898,
@@ -2097,6 +2097,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "LF Taylor Trammell elected free agency."
+    },
+    {
+      "id": 951701,
+      "person": {
+        "id": 666211,
+        "fullName": "Taylor Trammell",
+        "link": "/api/v1/people/666211",
+        "nameSlug": "taylor-trammell-666211"
+      },
+      "toTeam": {
+        "id": 144,
+        "name": "Atlanta Braves",
+        "link": "/api/v1/teams/144"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Atlanta Braves signed free agent LF Taylor Trammell to a minor league contract."
+    },
+    {
+      "id": 951702,
+      "person": {
+        "id": 666211,
+        "fullName": "Taylor Trammell",
+        "link": "/api/v1/people/666211",
+        "nameSlug": "taylor-trammell-666211"
+      },
+      "toTeam": {
+        "id": 431,
+        "name": "Gwinnett Stripers",
+        "link": "/api/v1/teams/431"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LF Taylor Trammell assigned to Gwinnett Stripers."
     }
   ]
 }

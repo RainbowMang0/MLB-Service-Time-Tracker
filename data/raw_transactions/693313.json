@@ -1,7 +1,7 @@
 {
   "player_id": 693313,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:d19aceb2a2a318532e9ab2bfcf3138ecae421ef8d07516a8329af001e62e27c2",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:b5ce1312fea54a4ff88139fba6ca0c768fb8b2c629f6de1d15c8905f065f81cc",
   "transactions": [
     {
       "id": 508842,
@@ -472,6 +472,30 @@
       "typeCode": "CU",
       "typeDesc": "Recalled",
       "description": "San Francisco Giants recalled RHP Carson Seymour from Sacramento River Cats."
+    },
+    {
+      "id": 951607,
+      "person": {
+        "id": 693313,
+        "fullName": "Carson Seymour",
+        "link": "/api/v1/people/693313",
+        "nameSlug": "carson-seymour-693313"
+      },
+      "fromTeam": {
+        "id": 137,
+        "name": "San Francisco Giants",
+        "link": "/api/v1/teams/137"
+      },
+      "toTeam": {
+        "id": 141,
+        "name": "Toronto Blue Jays",
+        "link": "/api/v1/teams/141"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "typeCode": "TR",
+      "typeDesc": "Trade",
+      "description": "San Francisco Giants traded RHP Carson Seymour to Toronto Blue Jays for LHP Brendan Cellucci."
     }
   ]
 }

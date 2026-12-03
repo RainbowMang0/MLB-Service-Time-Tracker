@@ -1,7 +1,7 @@
 {
   "player_id": 677870,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:68700cf938699bdd2532645b78e07df640a649180970fc0d9009fd32c068496f",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:18a8817bc72e0c762dcf9d7c81606074276342d65846dacfe426c9599cd9529a",
   "transactions": [
     {
       "id": 324985,
@@ -1592,6 +1592,46 @@
       "typeCode": "REL",
       "typeDesc": "Released",
       "description": "Miami Marlins released 3B Leo Jiménez."
+    },
+    {
+      "id": 951827,
+      "person": {
+        "id": 677870,
+        "fullName": "Leo Jiménez",
+        "link": "/api/v1/people/677870",
+        "nameSlug": "leo-jimenez-677870"
+      },
+      "toTeam": {
+        "id": 105,
+        "name": "Sacramento River Cats",
+        "link": "/api/v1/teams/105"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS Leo Jiménez assigned to Sacramento River Cats."
+    },
+    {
+      "id": 951826,
+      "person": {
+        "id": 677870,
+        "fullName": "Leo Jiménez",
+        "link": "/api/v1/people/677870",
+        "nameSlug": "leo-jimenez-677870"
+      },
+      "toTeam": {
+        "id": 137,
+        "name": "San Francisco Giants",
+        "link": "/api/v1/teams/137"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "San Francisco Giants signed free agent SS Leo Jiménez to a minor league contract."
     }
   ]
 }

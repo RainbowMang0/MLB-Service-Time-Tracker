@@ -1,7 +1,7 @@
 {
   "player_id": 650633,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:290a371f917126b1bf27732cf3675329126c3748de6275e26b36e5c9614857f1",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:7ae5958228082f509db4e9aaa000a5122f56ccd04800cadff7b27f56f89045e3",
   "transactions": [
     {
       "id": 179390,
@@ -1178,6 +1178,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Michael King elected free agency."
+    },
+    {
+      "id": 951498,
+      "person": {
+        "id": 650633,
+        "fullName": "Michael King",
+        "link": "/api/v1/people/650633",
+        "nameSlug": "michael-king-650633"
+      },
+      "toTeam": {
+        "id": 135,
+        "name": "San Diego Padres",
+        "link": "/api/v1/teams/135"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "San Diego Padres signed free agent RHP Michael King."
     }
   ]
 }

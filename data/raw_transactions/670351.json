@@ -1,7 +1,7 @@
 {
   "player_id": 670351,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:a93927ed0036b790ce39f6e9c69d48fe001ca1fb34453563193f9392d4441b28",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:89d638b9409e4e7f53782050ff214d70fca838ce082e3f7cc3a52227f3abf6a4",
   "transactions": [
     {
       "id": 296140,
@@ -1652,6 +1652,26 @@
       "typeCode": "REL",
       "typeDesc": "Released",
       "description": "Syracuse Mets released 3B Jose Rojas."
+    },
+    {
+      "id": 951892,
+      "person": {
+        "id": 670351,
+        "fullName": "Jose Rojas",
+        "link": "/api/v1/people/670351",
+        "nameSlug": "jose-rojas-670351"
+      },
+      "toTeam": {
+        "id": 674,
+        "name": "Charros de Jalisco",
+        "link": "/api/v1/teams/674"
+      },
+      "date": "2026-12-02",
+      "effectiveDate": "2026-12-02",
+      "resolutionDate": "2026-12-02",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "3B Jose Rojas assigned to Charros de Jalisco."
     }
   ]
 }

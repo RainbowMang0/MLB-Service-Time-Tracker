@@ -1,7 +1,7 @@
 {
   "player_id": 542266,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:6129c7b9d4a29e06f8a270193716c793008d25bdc79e20a8a39d387475162522",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:d6cda2e52c318272304c9b473f1bf5dbac20e536dc21e85b178e2176cbb57803",
   "transactions": [
     {
       "id": 48392,
@@ -1033,6 +1033,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Carlos Contreras assigned to Tecos de los Dos Laredos."
+    },
+    {
+      "id": 951508,
+      "person": {
+        "id": 542266,
+        "fullName": "Carlos Contreras",
+        "link": "/api/v1/people/542266",
+        "nameSlug": "carlos-contreras-542266"
+      },
+      "toTeam": {
+        "id": 672,
+        "name": "Tigres del Licey",
+        "link": "/api/v1/teams/672"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Carlos Contreras assigned to Tigres del Licey."
     }
   ]
 }

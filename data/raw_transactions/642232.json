@@ -1,7 +1,7 @@
 {
   "player_id": 642232,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:c27733590c9b44bd12d8a1c5db8a6bb8c28b2705d9b879b15ffb8294f1d99797",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:10a0808524d10c03d8a81965832ee343e48227be618bd1e1cf3373b5393ef177",
   "transactions": [
     {
       "id": 193497,
@@ -2053,6 +2053,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "LHP Ryan Yarbrough elected free agency."
+    },
+    {
+      "id": 951615,
+      "person": {
+        "id": 642232,
+        "fullName": "Ryan Yarbrough",
+        "link": "/api/v1/people/642232",
+        "nameSlug": "ryan-yarbrough-642232"
+      },
+      "toTeam": {
+        "id": 112,
+        "name": "Chicago Cubs",
+        "link": "/api/v1/teams/112"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Chicago Cubs signed free agent LHP Ryan Yarbrough."
     }
   ]
 }

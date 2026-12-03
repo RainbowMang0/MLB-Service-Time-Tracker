@@ -1,7 +1,7 @@
 {
   "player_id": 673820,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:35fd56ff61128090e7aac470108cbc200dcb24a20a32a35bc0ef8b12c680b24a",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:9cd10c70db995563e6613a67fc17825dbba80c3ec42aaac6cc3191e57f8663a3",
   "transactions": [
     {
       "id": 298170,
@@ -1406,6 +1406,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Robinson Piña elected free agency."
+    },
+    {
+      "id": 951515,
+      "person": {
+        "id": 673820,
+        "fullName": "Robinson Piña",
+        "link": "/api/v1/people/673820",
+        "nameSlug": "robinson-pina-673820"
+      },
+      "toTeam": {
+        "id": 669,
+        "name": "Estrellas Orientales",
+        "link": "/api/v1/teams/669"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Robinson Piña assigned to Estrellas Orientales."
     }
   ]
 }

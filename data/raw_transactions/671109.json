@@ -1,7 +1,7 @@
 {
   "player_id": 671109,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:3e539447cc374cf21b5b7d62be91fbd9a12be3328503a5658fe26250637ac620",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:806c87df4e87fdf594ad60f92c4b0029eedd41b01d4be08ca308d9db4a91ab05",
   "transactions": [
     {
       "id": 278996,
@@ -1376,6 +1376,46 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "LHP Jake Eder assigned to Gigantes del Cibao."
+    },
+    {
+      "id": 951837,
+      "person": {
+        "id": 671109,
+        "fullName": "Jake Eder",
+        "link": "/api/v1/people/671109",
+        "nameSlug": "jake-eder-671109"
+      },
+      "toTeam": {
+        "id": 139,
+        "name": "Tampa Bay Rays",
+        "link": "/api/v1/teams/139"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Tampa Bay Rays signed free agent LHP Jake Eder to a minor league contract."
+    },
+    {
+      "id": 951838,
+      "person": {
+        "id": 671109,
+        "fullName": "Jake Eder",
+        "link": "/api/v1/people/671109",
+        "nameSlug": "jake-eder-671109"
+      },
+      "toTeam": {
+        "id": 234,
+        "name": "Durham Bulls",
+        "link": "/api/v1/teams/234"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Jake Eder assigned to Durham Bulls."
     }
   ]
 }

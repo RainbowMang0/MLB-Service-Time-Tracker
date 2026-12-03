@@ -1,7 +1,7 @@
 {
   "player_id": 602922,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:e7b13919a9c88ba3a48c5502939c8a50923cfa6e4c04263b649dee1330b1095c",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:9dd2391b1487f1332c54e5a70335b9f17f28c789e6abfca1981223a145da96f3",
   "transactions": [
     {
       "id": 80757,
@@ -2179,6 +2179,30 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "3B José Rondon assigned to Leones del Caracas."
+    },
+    {
+      "id": 951609,
+      "person": {
+        "id": 602922,
+        "fullName": "José Rondon",
+        "link": "/api/v1/people/602922",
+        "nameSlug": "jose-rondon-602922"
+      },
+      "fromTeam": {
+        "id": 695,
+        "name": "Leones del Caracas",
+        "link": "/api/v1/teams/695"
+      },
+      "toTeam": {
+        "id": 699,
+        "name": "Tigres de Aragua",
+        "link": "/api/v1/teams/699"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "typeCode": "TR",
+      "typeDesc": "Trade",
+      "description": "Leones del Caracas traded 3B José Rondon and 1B Aldrem Corredor to Tigres de Aragua for LHP Franklin Gómez."
     }
   ]
 }

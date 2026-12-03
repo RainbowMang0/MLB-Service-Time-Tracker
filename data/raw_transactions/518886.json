@@ -1,7 +1,7 @@
 {
   "player_id": 518886,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:3f2b28ded600ecd21cd2b3588dc4967db53fda2b0a43c5f10987b9af6a41194b",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:e071602721a5e6014991580132735896dfb68fc7259146e81d86f6cabb90ff05",
   "transactions": [
     {
       "id": 3650,
@@ -1733,6 +1733,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Craig Kimbrel elected free agency."
+    },
+    {
+      "id": 951527,
+      "person": {
+        "id": 518886,
+        "fullName": "Craig Kimbrel",
+        "link": "/api/v1/people/518886",
+        "nameSlug": "craig-kimbrel-518886"
+      },
+      "toTeam": {
+        "id": 118,
+        "name": "Kansas City Royals",
+        "link": "/api/v1/teams/118"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Kansas City Royals signed free agent RHP Craig Kimbrel."
     }
   ]
 }

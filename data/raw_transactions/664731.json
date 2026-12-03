@@ -1,7 +1,7 @@
 {
   "player_id": 664731,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:4695f6ff2c932dcc5aaa6b371acf2504d5d1451072d000c262f62e913d01b1e9",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:8e9dd56a083830dddc9b04a09b52ac1ce2d735de3b07384ddc0f397c7439c54e",
   "transactions": [
     {
       "id": 370425,
@@ -1540,6 +1540,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "C P.J. Higgins elected free agency."
+    },
+    {
+      "id": 951722,
+      "person": {
+        "id": 664731,
+        "fullName": "P.J. Higgins",
+        "link": "/api/v1/people/664731",
+        "nameSlug": "p-j-higgins-664731"
+      },
+      "toTeam": {
+        "id": 416,
+        "name": "Louisville Bats",
+        "link": "/api/v1/teams/416"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "C P.J. Higgins assigned to Louisville Bats."
+    },
+    {
+      "id": 951721,
+      "person": {
+        "id": 664731,
+        "fullName": "P.J. Higgins",
+        "link": "/api/v1/people/664731",
+        "nameSlug": "p-j-higgins-664731"
+      },
+      "toTeam": {
+        "id": 113,
+        "name": "Cincinnati Reds",
+        "link": "/api/v1/teams/113"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Cincinnati Reds signed free agent C P.J. Higgins to a minor league contract."
     }
   ]
 }

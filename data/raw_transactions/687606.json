@@ -1,7 +1,7 @@
 {
   "player_id": 687606,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:880165f8a5a0ba355c979e450ee61613eb3500be5ff77267488171a833cf8649",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:74b1548b897795e9a1a81d4df98d4f64353f013bfe290899892c23a7d1ba18f2",
   "transactions": [
     {
       "id": 408780,
@@ -1370,6 +1370,26 @@
       "typeCode": "CLW",
       "typeDesc": "Claimed Off Waivers",
       "description": "Cincinnati Reds claimed RHP Paxton Schultz off waivers from Washington Nationals."
+    },
+    {
+      "id": 951625,
+      "person": {
+        "id": 687606,
+        "fullName": "Paxton Schultz",
+        "link": "/api/v1/people/687606",
+        "nameSlug": "paxton-schultz-687606"
+      },
+      "toTeam": {
+        "id": 113,
+        "name": "Cincinnati Reds",
+        "link": "/api/v1/teams/113"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "DES",
+      "typeDesc": "Designated for Assignment",
+      "description": "Cincinnati Reds designated RHP Paxton Schultz for assignment."
     }
   ]
 }

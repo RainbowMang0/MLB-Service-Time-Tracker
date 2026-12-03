@@ -1,7 +1,7 @@
 {
   "player_id": 687551,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:090b123c7990cc027372188ddd3ca5867c72c4cd62813be339ef95d6bdb5f91f",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:1b613bcd28229a4ca364bc176505536faefbcd3434109b7aa7ee416cf3b4e186",
   "transactions": [
     {
       "id": 605191,
@@ -904,6 +904,26 @@
       "typeCode": "NUM",
       "typeDesc": "Number Change",
       "description": "CF Drew Gilbert changed number to 0."
+    },
+    {
+      "id": 951648,
+      "person": {
+        "id": 687551,
+        "fullName": "Drew Gilbert",
+        "link": "/api/v1/people/687551",
+        "nameSlug": "drew-gilbert-687551"
+      },
+      "toTeam": {
+        "id": 137,
+        "name": "San Francisco Giants",
+        "link": "/api/v1/teams/137"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "NUM",
+      "typeDesc": "Number Change",
+      "description": "CF Drew Gilbert changed number to 1."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 650859,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:4020d7db079a7879ffde9b4db513272900188a5c3203e144351bf48ec59f31c0",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:2b7925ab92e895f4b85b7236d913604fe0035464aa74e8cc7fc1955cb8fdfffd",
   "transactions": [
     {
       "id": 180085,
@@ -1609,6 +1609,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "LF Luis Rengifo elected free agency."
+    },
+    {
+      "id": 951802,
+      "person": {
+        "id": 650859,
+        "fullName": "Luis Rengifo",
+        "link": "/api/v1/people/650859",
+        "nameSlug": "luis-rengifo-650859"
+      },
+      "toTeam": {
+        "id": 135,
+        "name": "San Diego Padres",
+        "link": "/api/v1/teams/135"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "San Diego Padres signed free agent LF Luis Rengifo to a minor league contract."
+    },
+    {
+      "id": 951803,
+      "person": {
+        "id": 650859,
+        "fullName": "Luis Rengifo",
+        "link": "/api/v1/people/650859",
+        "nameSlug": "luis-rengifo-650859"
+      },
+      "toTeam": {
+        "id": 4904,
+        "name": "El Paso Chihuahuas",
+        "link": "/api/v1/teams/4904"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LF Luis Rengifo assigned to El Paso Chihuahuas."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 666126,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:9c29803122c8e923eb9875d48805f774e89faa8c4adf311d03163c35c878d560",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:9894d51c55b37f98f9f4d0bcfaf5fbc6ec315ab62d74e2c8c1cf2512f73bb1b8",
   "transactions": [
     {
       "id": 364700,
@@ -1051,6 +1051,26 @@
       "typeCode": "NUM",
       "typeDesc": "Number Change",
       "description": "RF Carlos Cortes changed number to 26."
+    },
+    {
+      "id": 951569,
+      "person": {
+        "id": 666126,
+        "fullName": "Carlos Cortes",
+        "link": "/api/v1/people/666126",
+        "nameSlug": "carlos-cortes-666126"
+      },
+      "toTeam": {
+        "id": 133,
+        "name": "Athletics",
+        "link": "/api/v1/teams/133"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "DES",
+      "typeDesc": "Designated for Assignment",
+      "description": "Athletics designated RF Carlos Cortes for assignment."
     }
   ]
 }

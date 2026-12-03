@@ -1,7 +1,7 @@
 {
   "player_id": 665804,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:c8e39dcf8f1f53a0c0922223be593b7ff747c2dda17935cee4c644503ff9492d",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:ccaaca2661ffd5d56c6bf9ae09be1f7108bda3db9e81dba71d4b5a062676d134",
   "transactions": [
     {
       "id": 249016,
@@ -1137,6 +1137,26 @@
       "typeCode": "NUM",
       "typeDesc": "Number Change",
       "description": "C Miguel Amaya changed number to 9."
+    },
+    {
+      "id": 951503,
+      "person": {
+        "id": 665804,
+        "fullName": "Miguel Amaya",
+        "link": "/api/v1/people/665804",
+        "nameSlug": "miguel-amaya-665804"
+      },
+      "toTeam": {
+        "id": 671,
+        "name": "Leones del Escogido",
+        "link": "/api/v1/teams/671"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "C Miguel Amaya assigned to Leones del Escogido."
     }
   ]
 }

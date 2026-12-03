@@ -1,7 +1,7 @@
 {
   "player_id": 650644,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:5d19db23b96fc21eef7713db75bb7e13d98c9efda3d194e05f4153f9f5e57683",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:36abd5801120a74a696292cfdcab57c67b1cf77a9d38696ec2b4a9f24e4e9652",
   "transactions": [
     {
       "id": 179406,
@@ -1494,6 +1494,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Aaron Civale elected free agency."
+    },
+    {
+      "id": 951561,
+      "person": {
+        "id": 650644,
+        "fullName": "Aaron Civale",
+        "link": "/api/v1/people/650644",
+        "nameSlug": "aaron-civale-650644"
+      },
+      "toTeam": {
+        "id": 111,
+        "name": "Boston Red Sox",
+        "link": "/api/v1/teams/111"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Boston Red Sox signed free agent RHP Aaron Civale."
     }
   ]
 }

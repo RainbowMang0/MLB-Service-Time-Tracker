@@ -1,7 +1,7 @@
 {
   "player_id": 543238,
-  "fetched_at": "2026-11-29T20:01:05Z",
-  "checksum": "sha256:6ee438dd212d0f596eaab7f565d3619767452f91d15049cd5d20f73cab2564da",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:1aa1715222b2e724a1e076a48531c743abfd48e55524321d6a06a1d628415b63",
   "transactions": [
     {
       "id": 370548,
@@ -2985,6 +2985,46 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Tomateros de Culiacan placed LHP Anthony Gose on the reserve list."
+    },
+    {
+      "id": 951822,
+      "person": {
+        "id": 543238,
+        "fullName": "Anthony Gose",
+        "link": "/api/v1/people/543238",
+        "nameSlug": "anthony-gose-543238"
+      },
+      "toTeam": {
+        "id": 137,
+        "name": "San Francisco Giants",
+        "link": "/api/v1/teams/137"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "San Francisco Giants signed free agent LHP Anthony Gose to a minor league contract."
+    },
+    {
+      "id": 951823,
+      "person": {
+        "id": 543238,
+        "fullName": "Anthony Gose",
+        "link": "/api/v1/people/543238",
+        "nameSlug": "anthony-gose-543238"
+      },
+      "toTeam": {
+        "id": 105,
+        "name": "Sacramento River Cats",
+        "link": "/api/v1/teams/105"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Anthony Gose assigned to Sacramento River Cats."
     }
   ]
 }

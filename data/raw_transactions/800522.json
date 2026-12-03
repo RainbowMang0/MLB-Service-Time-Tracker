@@ -1,7 +1,7 @@
 {
   "player_id": 800522,
-  "fetched_at": "2026-11-19T20:04:15Z",
-  "checksum": "sha256:b16abfc7ff710e873d3de2d85b72149e81743b133179831df676d6d3b5ea2d43",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:81cfacbe26f92ca87e8d445763b282e9963457988816b0b550496855ddae2528",
   "transactions": [
     {
       "id": 626788,
@@ -848,6 +848,26 @@
       "typeCode": "SE",
       "typeDesc": "Selected",
       "description": "Detroit Tigers selected the contract of C Josue Briceño from Toledo Mud Hens."
+    },
+    {
+      "id": 951674,
+      "person": {
+        "id": 800522,
+        "fullName": "Josue Briceño",
+        "link": "/api/v1/people/800522",
+        "nameSlug": "josue-briceno-800522"
+      },
+      "toTeam": {
+        "id": 695,
+        "name": "Leones del Caracas",
+        "link": "/api/v1/teams/695"
+      },
+      "date": "2026-12-02",
+      "effectiveDate": "2026-12-02",
+      "resolutionDate": "2026-12-02",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "C Josue Briceño assigned to Leones del Caracas."
     }
   ]
 }

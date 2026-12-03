@@ -1,7 +1,7 @@
 {
   "player_id": 681909,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:c2fd3aa71cc0a56e3d6f1092b8aeabb172f6764f67e932dcf2d6de3d7894f1df",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:c27eacfc697302700b8f15f7d13e809331325bcedeb971394e0e340505442b06",
   "transactions": [
     {
       "id": 362876,
@@ -1532,6 +1532,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Chicago Cubs activated CF Justin Dean."
+    },
+    {
+      "id": 951616,
+      "person": {
+        "id": 681909,
+        "fullName": "Justin Dean",
+        "link": "/api/v1/people/681909",
+        "nameSlug": "justin-dean-681909"
+      },
+      "toTeam": {
+        "id": 112,
+        "name": "Chicago Cubs",
+        "link": "/api/v1/teams/112"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "DES",
+      "typeDesc": "Designated for Assignment",
+      "description": "Chicago Cubs designated CF Justin Dean for assignment."
     }
   ]
 }

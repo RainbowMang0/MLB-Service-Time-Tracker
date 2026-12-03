@@ -1,7 +1,7 @@
 {
   "player_id": 676914,
-  "fetched_at": "2026-11-21T18:47:39Z",
-  "checksum": "sha256:71370a9268c5aebf4acf22e4879b2c8e3db1283c023fd35ce685911d2b391d44",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:80261bd2e93f12324b2a8d57d435420bfbab98f65b18e349994b6b9772591cc6",
   "transactions": [
     {
       "id": 320825,
@@ -997,6 +997,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "LF Davis Schneider elected free agency."
+    },
+    {
+      "id": 951737,
+      "person": {
+        "id": 676914,
+        "fullName": "Davis Schneider",
+        "link": "/api/v1/people/676914",
+        "nameSlug": "davis-schneider-676914"
+      },
+      "toTeam": {
+        "id": 116,
+        "name": "Detroit Tigers",
+        "link": "/api/v1/teams/116"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Detroit Tigers signed free agent LF Davis Schneider to a minor league contract."
+    },
+    {
+      "id": 951738,
+      "person": {
+        "id": 676914,
+        "fullName": "Davis Schneider",
+        "link": "/api/v1/people/676914",
+        "nameSlug": "davis-schneider-676914"
+      },
+      "toTeam": {
+        "id": 512,
+        "name": "Toledo Mud Hens",
+        "link": "/api/v1/teams/512"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LF Davis Schneider assigned to Toledo Mud Hens."
     }
   ]
 }

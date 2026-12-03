@@ -1,7 +1,7 @@
 {
   "player_id": 650333,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:3f11c0fd68fa895e14b4b821495d9a72cce146a0e70de42ba240f93f568d0344",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:2e704c2a326bad204876542338222456bffad52a0a38f68915e11b440b02de50",
   "transactions": [
     {
       "id": 178897,
@@ -1331,6 +1331,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "2B Luis Arraez elected free agency."
+    },
+    {
+      "id": 951563,
+      "person": {
+        "id": 650333,
+        "fullName": "Luis Arraez",
+        "link": "/api/v1/people/650333",
+        "nameSlug": "luis-arraez-650333"
+      },
+      "toTeam": {
+        "id": 147,
+        "name": "New York Yankees",
+        "link": "/api/v1/teams/147"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "New York Yankees signed free agent 1B Luis Arraez."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 682997,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:c4f5e7040275e1f59d3359e5b1c1b7fc128824f9f09c5deb9b3933cc473b58e3",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:b671cc3604d6d5b52b812e0840ed3ffa2882cff254e82860923f95714fc66da6",
   "transactions": [
     {
       "id": 369879,
@@ -1023,6 +1023,26 @@
       "typeCode": "CU",
       "typeDesc": "Recalled",
       "description": "Pittsburgh Pirates recalled LF Tyler Callihan from Indianapolis Indians."
+    },
+    {
+      "id": 951546,
+      "person": {
+        "id": 682997,
+        "fullName": "Tyler Callihan",
+        "link": "/api/v1/people/682997",
+        "nameSlug": "tyler-callihan-682997"
+      },
+      "toTeam": {
+        "id": 134,
+        "name": "Pittsburgh Pirates",
+        "link": "/api/v1/teams/134"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "DES",
+      "typeDesc": "Designated for Assignment",
+      "description": "Pittsburgh Pirates designated LF Tyler Callihan for assignment."
     }
   ]
 }

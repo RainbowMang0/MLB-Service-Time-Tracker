@@ -1,7 +1,7 @@
 {
   "player_id": 647336,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:90ece20b49277bcddbe18da74669975d7f91571763fa42207bce9cee47b56ee7",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:ba0d3a682974fed2f7d0db6472eedcf2e2a15c59795b5b3fe324c8ae2e80182b",
   "transactions": [
     {
       "id": 180605,
@@ -1644,6 +1644,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Michael Soroka elected free agency."
+    },
+    {
+      "id": 951604,
+      "person": {
+        "id": 647336,
+        "fullName": "Michael Soroka",
+        "link": "/api/v1/people/647336",
+        "nameSlug": "michael-soroka-647336"
+      },
+      "toTeam": {
+        "id": 158,
+        "name": "Milwaukee Brewers",
+        "link": "/api/v1/teams/158"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Milwaukee Brewers signed free agent RHP Michael Soroka."
     }
   ]
 }

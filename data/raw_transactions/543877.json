@@ -1,7 +1,7 @@
 {
   "player_id": 543877,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:bcf4348af4a10147f31a2cfafbce598fdf68b6d2f32d15e4d10ca15c1ff45a97",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:9c536d161e8038c2d48e8a35c4a02780d14abf9424494485749f8d95d4027299",
   "transactions": [
     {
       "id": 15473,
@@ -1642,6 +1642,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "C Christian Vázquez elected free agency."
+    },
+    {
+      "id": 951478,
+      "person": {
+        "id": 543877,
+        "fullName": "Christian Vázquez",
+        "link": "/api/v1/people/543877",
+        "nameSlug": "christian-vazquez-543877"
+      },
+      "toTeam": {
+        "id": 685,
+        "name": "Cangrejeros de Santurce",
+        "link": "/api/v1/teams/685"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "C Christian Vázquez assigned to Cangrejeros de Santurce."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 686632,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:12c4b40197900121d101519913fa4c432e43ba4f280cd9d3f11da0bb9da2f8b5",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:948b2ca0f555ed042906b7c69f8f7f60eeeb4e76a2ceeba50ba0346c425d6eca",
   "transactions": [
     {
       "id": 603723,
@@ -681,6 +681,26 @@
       "typeCode": "CU",
       "typeDesc": "Recalled",
       "description": "Kansas City Royals recalled RHP Steven Zobac from Northwest Arkansas Naturals."
+    },
+    {
+      "id": 951529,
+      "person": {
+        "id": 686632,
+        "fullName": "Steven Zobac",
+        "link": "/api/v1/people/686632",
+        "nameSlug": "steven-zobac-686632"
+      },
+      "toTeam": {
+        "id": 118,
+        "name": "Kansas City Royals",
+        "link": "/api/v1/teams/118"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "DES",
+      "typeDesc": "Designated for Assignment",
+      "description": "Kansas City Royals designated RHP Steven Zobac for assignment."
     }
   ]
 }

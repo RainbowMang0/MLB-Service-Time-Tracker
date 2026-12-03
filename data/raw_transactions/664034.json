@@ -1,7 +1,7 @@
 {
   "player_id": 664034,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:8b6fb67f8a4f6bc3deae8168d71ac4f803573a56064147e0d136def2023b8166",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:b1b7c5cfda43ba07a68576c66e51f9899ada53eba68a0c6eafa3d48e40c0169f",
   "transactions": [
     {
       "id": 231252,
@@ -1210,6 +1210,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "1B Ty France elected free agency."
+    },
+    {
+      "id": 951501,
+      "person": {
+        "id": 664034,
+        "fullName": "Ty France",
+        "link": "/api/v1/people/664034",
+        "nameSlug": "ty-france-664034"
+      },
+      "toTeam": {
+        "id": 135,
+        "name": "San Diego Padres",
+        "link": "/api/v1/teams/135"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "San Diego Padres signed free agent 1B Ty France."
     }
   ]
 }

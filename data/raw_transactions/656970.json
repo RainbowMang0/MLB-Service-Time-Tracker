@@ -1,7 +1,7 @@
 {
   "player_id": 656970,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:662915e8cc0733f6c4470c8587188eba34a4068fdc3084d4316e13f85665419c",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:54274551254f3eabe924ad245b578cc04bdd7b279e27c80291c2c8ade30dfc16",
   "transactions": [
     {
       "id": 277594,
@@ -2128,6 +2128,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Caliente de Durango activated LHP Devin Smeltzer from the reserve list."
+    },
+    {
+      "id": 951494,
+      "person": {
+        "id": 656970,
+        "fullName": "Devin Smeltzer",
+        "link": "/api/v1/people/656970",
+        "nameSlug": "devin-smeltzer-656970"
+      },
+      "toTeam": {
+        "id": 668,
+        "name": "Toros del Este",
+        "link": "/api/v1/teams/668"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Devin Smeltzer assigned to Toros del Este."
     }
   ]
 }

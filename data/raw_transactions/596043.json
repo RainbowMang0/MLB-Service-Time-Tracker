@@ -1,7 +1,7 @@
 {
   "player_id": 596043,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:eb66904c25d51edf582bb1b50f9f4d40d7f8a0d04f4c2411fea54de62eb6a397",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:b3e44837e4bb1555605c5a1ea5c6cc455239b37a2bdac82924b61a5ac627ca1f",
   "transactions": [
     {
       "id": 197645,
@@ -1629,6 +1629,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Sultanes de Monterrey activated RHP Daniel Mengden from the reserve list."
+    },
+    {
+      "id": 951488,
+      "person": {
+        "id": 596043,
+        "fullName": "Daniel Mengden",
+        "link": "/api/v1/people/596043",
+        "nameSlug": "daniel-mengden-596043"
+      },
+      "toTeam": {
+        "id": 670,
+        "name": "Gigantes del Cibao",
+        "link": "/api/v1/teams/670"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Daniel Mengden assigned to Gigantes del Cibao."
     }
   ]
 }

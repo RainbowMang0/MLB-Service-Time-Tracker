@@ -1,7 +1,7 @@
 {
   "player_id": 678391,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:5fe71f8128f52b16279ee123ae5bc2458d3f042e8a6e145879a6cab90ea26a7b",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:769572bdb61551d860cc5b2250c6eaf3295fc67c8c09dd8ef08a3128ae4fc05b",
   "transactions": [
     {
       "id": 335523,
@@ -1347,6 +1347,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Tigres de Aragua activated 3B Jorbit Vivas."
+    },
+    {
+      "id": 951645,
+      "person": {
+        "id": 678391,
+        "fullName": "Jorbit Vivas",
+        "link": "/api/v1/people/678391",
+        "nameSlug": "jorbit-vivas-678391"
+      },
+      "toTeam": {
+        "id": 120,
+        "name": "Washington Nationals",
+        "link": "/api/v1/teams/120"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "NUM",
+      "typeDesc": "Number Change",
+      "description": "3B Jorbit Vivas changed number to 13."
     }
   ]
 }

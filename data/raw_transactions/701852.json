@@ -1,7 +1,7 @@
 {
   "player_id": 701852,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:4c4b480454f80e9e4e0f50466fad1750e164dfd8ed7382874913c89d7d91c080",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:0a73b7650fa4bcbd52634c14a597cd201af5e4fb940e182eca100075911f9585",
   "transactions": [
     {
       "id": 714541,
@@ -538,6 +538,26 @@
       "typeCode": "SE",
       "typeDesc": "Selected",
       "description": "San Francisco Giants selected the contract of C Drew Cavanaugh from Sacramento River Cats."
+    },
+    {
+      "id": 951651,
+      "person": {
+        "id": 701852,
+        "fullName": "Drew Cavanaugh",
+        "link": "/api/v1/people/701852",
+        "nameSlug": "drew-cavanaugh-701852"
+      },
+      "toTeam": {
+        "id": 137,
+        "name": "San Francisco Giants",
+        "link": "/api/v1/teams/137"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "NUM",
+      "typeDesc": "Number Change",
+      "description": "C Drew Cavanaugh changed number to 19."
     }
   ]
 }

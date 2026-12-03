@@ -1,7 +1,7 @@
 {
   "player_id": 596112,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:826eae9e760f64e963b32e708168fc84e9029218de126bb4d3d46eeceeba2fa3",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:95bb0a5f2e9f44f4e0f02bc799553928603bad684f36139d060749ec59328791",
   "transactions": [
     {
       "id": 100583,
@@ -1855,6 +1855,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Robert Stephenson elected free agency."
+    },
+    {
+      "id": 951753,
+      "person": {
+        "id": 596112,
+        "fullName": "Robert Stephenson",
+        "link": "/api/v1/people/596112",
+        "nameSlug": "robert-stephenson-596112"
+      },
+      "toTeam": {
+        "id": 119,
+        "name": "Los Angeles Dodgers",
+        "link": "/api/v1/teams/119"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Los Angeles Dodgers signed free agent RHP Robert Stephenson to a minor league contract."
+    },
+    {
+      "id": 951754,
+      "person": {
+        "id": 596112,
+        "fullName": "Robert Stephenson",
+        "link": "/api/v1/people/596112",
+        "nameSlug": "robert-stephenson-596112"
+      },
+      "toTeam": {
+        "id": 238,
+        "name": "Oklahoma City Comets",
+        "link": "/api/v1/teams/238"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Robert Stephenson assigned to Oklahoma City Comets."
     }
   ]
 }

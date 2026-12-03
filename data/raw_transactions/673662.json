@@ -1,7 +1,7 @@
 {
   "player_id": 673662,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:f9d893c1a561a10da71d94ef357f684463ca79df030b69c0f7fffe46fb2ffd33",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:344c0e1c25b8e91a51bc7eb998c7284aac70512633139bc3c71b2e2cec0ac5d2",
   "transactions": [
     {
       "id": 313988,
@@ -882,6 +882,26 @@
       "typeCode": "CU",
       "typeDesc": "Recalled",
       "description": "Seattle Mariners recalled LHP Robinson Ortiz from Tacoma Rainiers."
+    },
+    {
+      "id": 951509,
+      "person": {
+        "id": 673662,
+        "fullName": "Robinson Ortiz",
+        "link": "/api/v1/people/673662",
+        "nameSlug": "robinson-ortiz-673662"
+      },
+      "toTeam": {
+        "id": 672,
+        "name": "Tigres del Licey",
+        "link": "/api/v1/teams/672"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Robinson Ortiz assigned to Tigres del Licey."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 702352,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:c256e8683f2c54b178d099f91096330a7ff7da9015dae2a677f3de88d67ab2fe",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:c5e8843f6b368593e1a0d68106b06b145542b944da306116d6ec5ce485151cbf",
   "transactions": [
     {
       "id": 501834,
@@ -1438,6 +1438,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Spencer Bivens assigned to Estrellas Orientales."
+    },
+    {
+      "id": 951528,
+      "person": {
+        "id": 702352,
+        "fullName": "Spencer Bivens",
+        "link": "/api/v1/people/702352",
+        "nameSlug": "spencer-bivens-702352"
+      },
+      "toTeam": {
+        "id": 118,
+        "name": "Kansas City Royals",
+        "link": "/api/v1/teams/118"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "DES",
+      "typeDesc": "Designated for Assignment",
+      "description": "Kansas City Royals designated RHP Spencer Bivens for assignment."
     }
   ]
 }

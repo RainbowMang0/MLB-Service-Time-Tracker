@@ -1,7 +1,7 @@
 {
   "player_id": 642759,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:66c8057875e0865f6862b1c2e7c16c93cf2e679659d523935a3a2d43cec7dba9",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:9b0335d1a35f2e762565473f406eb4fd25b1fdb2fa6913f87401e6c08489ce19",
   "transactions": [
     {
       "id": 154828,
@@ -1451,6 +1451,46 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Julian Fernández assigned to Toros del Este."
+    },
+    {
+      "id": 951731,
+      "person": {
+        "id": 642759,
+        "fullName": "Julian Fernández",
+        "link": "/api/v1/people/642759",
+        "nameSlug": "julian-fernandez-642759"
+      },
+      "toTeam": {
+        "id": 116,
+        "name": "Detroit Tigers",
+        "link": "/api/v1/teams/116"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Detroit Tigers signed free agent RHP Julian Fernández to a minor league contract."
+    },
+    {
+      "id": 951732,
+      "person": {
+        "id": 642759,
+        "fullName": "Julian Fernández",
+        "link": "/api/v1/people/642759",
+        "nameSlug": "julian-fernandez-642759"
+      },
+      "toTeam": {
+        "id": 512,
+        "name": "Toledo Mud Hens",
+        "link": "/api/v1/teams/512"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Julian Fernández assigned to Toledo Mud Hens."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 600986,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:25c6e6adca429f4149859444d02614b1abc2a1b59f3f5be35962e4b122b26a30",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:f6f8e20141c77a74762428be2da6a2e7bdb6d49ff535269d97019717a0b4bff4",
   "transactions": [
     {
       "id": 77948,
@@ -1486,6 +1486,26 @@
       "typeCode": "TR",
       "typeDesc": "Trade",
       "description": "El Aguila de Veracruz traded RHP Thyago Vieira to Guerreros de Oaxaca."
+    },
+    {
+      "id": 951517,
+      "person": {
+        "id": 600986,
+        "fullName": "Thyago Vieira",
+        "link": "/api/v1/people/600986",
+        "nameSlug": "thyago-vieira-600986"
+      },
+      "toTeam": {
+        "id": 669,
+        "name": "Estrellas Orientales",
+        "link": "/api/v1/teams/669"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Thyago Vieira assigned to Estrellas Orientales."
     }
   ]
 }

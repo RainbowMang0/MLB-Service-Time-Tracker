@@ -1,7 +1,7 @@
 {
   "player_id": 671655,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:ff847b5f3f62e84fde1c0307f1dd1d46898905bb40442f9f87b53efa4990e056",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:7f6149d7c04d6a8a0ffb56020d3064f681cdb3be0f9093a8cca93148ca3417e5",
   "transactions": [
     {
       "id": 282680,
@@ -1673,6 +1673,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "LF George Valera elected free agency."
+    },
+    {
+      "id": 951689,
+      "person": {
+        "id": 671655,
+        "fullName": "George Valera",
+        "link": "/api/v1/people/671655",
+        "nameSlug": "george-valera-671655"
+      },
+      "toTeam": {
+        "id": 133,
+        "name": "Athletics",
+        "link": "/api/v1/teams/133"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Athletics signed free agent OF George Valera to a minor league contract."
+    },
+    {
+      "id": 951690,
+      "person": {
+        "id": 671655,
+        "fullName": "George Valera",
+        "link": "/api/v1/people/671655",
+        "nameSlug": "george-valera-671655"
+      },
+      "toTeam": {
+        "id": 400,
+        "name": "Las Vegas Aviators",
+        "link": "/api/v1/teams/400"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "OF George Valera assigned to Las Vegas Aviators."
     }
   ]
 }

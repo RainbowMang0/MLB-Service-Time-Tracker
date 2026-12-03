@@ -1,7 +1,7 @@
 {
   "player_id": 605170,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:120b0b76feacd1ff43c2f08190ba740d5d4c4c4da3fa11c03bf73b8591520a9d",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:13d9fcca62e5a03682b561d1104ec00993cb4c9ee075a4cff65883bcf2615f1a",
   "transactions": [
     {
       "id": 158667,
@@ -1361,6 +1361,26 @@
       "typeCode": "NUM",
       "typeDesc": "Number Change",
       "description": "C Victor Caratini changed number to 37."
+    },
+    {
+      "id": 951540,
+      "person": {
+        "id": 605170,
+        "fullName": "Victor Caratini",
+        "link": "/api/v1/people/605170",
+        "nameSlug": "victor-caratini-605170"
+      },
+      "toTeam": {
+        "id": 142,
+        "name": "Minnesota Twins",
+        "link": "/api/v1/teams/142"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Minnesota Twins activated C Victor Caratini."
     }
   ]
 }

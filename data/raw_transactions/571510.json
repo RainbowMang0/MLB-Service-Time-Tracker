@@ -1,7 +1,7 @@
 {
   "player_id": 571510,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:5fbce1634fc6d0a18afef86fd46a4d1e1cd6603009cf1e882c5c69eecb4781eb",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:f03d4b177d6a6d7199c6183d0089c0ed1d3923decd9c1ef8fad62562534315d6",
   "transactions": [
     {
       "id": 163859,
@@ -1815,6 +1815,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "LHP Matthew Boyd elected free agency."
+    },
+    {
+      "id": 951523,
+      "person": {
+        "id": 571510,
+        "fullName": "Matthew Boyd",
+        "link": "/api/v1/people/571510",
+        "nameSlug": "matthew-boyd-571510"
+      },
+      "toTeam": {
+        "id": 139,
+        "name": "Tampa Bay Rays",
+        "link": "/api/v1/teams/139"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Tampa Bay Rays signed free agent LHP Matthew Boyd."
     }
   ]
 }

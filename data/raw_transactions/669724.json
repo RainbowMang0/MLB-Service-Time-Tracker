@@ -1,7 +1,7 @@
 {
   "player_id": 669724,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:64e88718940cec4d4255fa139816a21351d920dc2c3d49af61bee8c834014727",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:672d701ff214250b39732818e783e98b949ec3dcef8ba3dfa4adaf38d2761d7d",
   "transactions": [
     {
       "id": 274971,
@@ -1249,6 +1249,26 @@
       "typeCode": "CU",
       "typeDesc": "Recalled",
       "description": "Detroit Tigers recalled RHP Brenan Hanifee from Toledo Mud Hens."
+    },
+    {
+      "id": 951636,
+      "person": {
+        "id": 669724,
+        "fullName": "Brenan Hanifee",
+        "link": "/api/v1/people/669724",
+        "nameSlug": "brenan-hanifee-669724"
+      },
+      "toTeam": {
+        "id": 116,
+        "name": "Detroit Tigers",
+        "link": "/api/v1/teams/116"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "DES",
+      "typeDesc": "Designated for Assignment",
+      "description": "Detroit Tigers designated RHP Brenan Hanifee for assignment."
     }
   ]
 }

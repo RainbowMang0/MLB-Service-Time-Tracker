@@ -1,7 +1,7 @@
 {
   "player_id": 686610,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:4283e30e4575fd4791ac1980cbde046c6ece7d5fc25f92d3c0b01ca875701cd9",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:d0938c53f4dc25805425da912146f978d434340373ceccaa91d3e31cd778fa33",
   "transactions": [
     {
       "id": 412092,
@@ -715,6 +715,46 @@
       "typeCode": "OUT",
       "typeDesc": "Outrighted",
       "description": "Washington Nationals sent LHP Ken Waldichuk outright to Rochester Red Wings."
+    },
+    {
+      "id": 951856,
+      "person": {
+        "id": 686610,
+        "fullName": "Ken Waldichuk",
+        "link": "/api/v1/people/686610",
+        "nameSlug": "ken-waldichuk-686610"
+      },
+      "toTeam": {
+        "id": 534,
+        "name": "Rochester Red Wings",
+        "link": "/api/v1/teams/534"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Ken Waldichuk assigned to Rochester Red Wings."
+    },
+    {
+      "id": 951855,
+      "person": {
+        "id": 686610,
+        "fullName": "Ken Waldichuk",
+        "link": "/api/v1/people/686610",
+        "nameSlug": "ken-waldichuk-686610"
+      },
+      "toTeam": {
+        "id": 120,
+        "name": "Washington Nationals",
+        "link": "/api/v1/teams/120"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Washington Nationals signed free agent LHP Ken Waldichuk to a minor league contract."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 664702,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:3ba998d38e6074195f9ee2710ca09fc63d8712d66fb918ebf0681ab3e80d6269",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:310f50aa51eed540602187c48bb62ce6f02c313dde53805e5bf0947e33e126a4",
   "transactions": [
     {
       "id": 232256,
@@ -1010,6 +1010,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "CF Myles Straw elected free agency."
+    },
+    {
+      "id": 951657,
+      "person": {
+        "id": 664702,
+        "fullName": "Myles Straw",
+        "link": "/api/v1/people/664702",
+        "nameSlug": "myles-straw-664702"
+      },
+      "toTeam": {
+        "id": 118,
+        "name": "Kansas City Royals",
+        "link": "/api/v1/teams/118"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Kansas City Royals activated CF Myles Straw."
+    },
+    {
+      "id": 951530,
+      "person": {
+        "id": 664702,
+        "fullName": "Myles Straw",
+        "link": "/api/v1/people/664702",
+        "nameSlug": "myles-straw-664702"
+      },
+      "toTeam": {
+        "id": 118,
+        "name": "Kansas City Royals",
+        "link": "/api/v1/teams/118"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Kansas City Royals signed free agent CF Myles Straw."
     }
   ]
 }

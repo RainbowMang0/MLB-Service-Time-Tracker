@@ -1,7 +1,7 @@
 {
   "player_id": 694358,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:a6e173c5065e975bdf3bd83d725626266e4e8806c3fceba468b1fe4dd1ea9f4c",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:8976d9c794d1c9ccdda33fc4538d077313ba13267411103703fb9eba0351e0c3",
   "transactions": [
     {
       "id": 445775,
@@ -774,6 +774,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "National League Fall Stars placed RHP Tekoah Roby on the reserve list."
+    },
+    {
+      "id": 951655,
+      "person": {
+        "id": 694358,
+        "fullName": "Tekoah Roby",
+        "link": "/api/v1/people/694358",
+        "nameSlug": "tekoah-roby-694358"
+      },
+      "toTeam": {
+        "id": 138,
+        "name": "St. Louis Cardinals",
+        "link": "/api/v1/teams/138"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "NUM",
+      "typeDesc": "Number Change",
+      "description": "RHP Tekoah Roby changed number to 54."
     }
   ]
 }

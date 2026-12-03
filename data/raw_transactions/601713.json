@@ -1,7 +1,7 @@
 {
   "player_id": 601713,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:5a8a012bee111382aa9a60af6c3b5f72c0deb16f2d5490cffabafbe19e20d91e",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:c1f51f1291be8f183512a0ee76b5e56378c237dabc0a297efcbfb56593e5f4e9",
   "transactions": [
     {
       "id": 78019,
@@ -1362,6 +1362,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Nick Pivetta elected free agency."
+    },
+    {
+      "id": 951614,
+      "person": {
+        "id": 601713,
+        "fullName": "Nick Pivetta",
+        "link": "/api/v1/people/601713",
+        "nameSlug": "nick-pivetta-601713"
+      },
+      "toTeam": {
+        "id": 120,
+        "name": "Washington Nationals",
+        "link": "/api/v1/teams/120"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Washington Nationals signed free agent RHP Nick Pivetta."
     }
   ]
 }

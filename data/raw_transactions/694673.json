@@ -1,7 +1,7 @@
 {
   "player_id": 694673,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:d34dc758ea019c3aaeec618d111847728ef5c37b94b1ba6b055c953db3c8dd00",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:27d713d316a7516416f4064ae856323bb61813d413c82147d63c2c1066e8ce7b",
   "transactions": [
     {
       "id": 508073,
@@ -662,6 +662,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "1B Abimelec Ortiz assigned to Gigantes de Carolina."
+    },
+    {
+      "id": 951646,
+      "person": {
+        "id": 694673,
+        "fullName": "Abimelec Ortiz",
+        "link": "/api/v1/people/694673",
+        "nameSlug": "abimelec-ortiz-694673"
+      },
+      "toTeam": {
+        "id": 120,
+        "name": "Washington Nationals",
+        "link": "/api/v1/teams/120"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "NUM",
+      "typeDesc": "Number Change",
+      "description": "1B Abimelec Ortiz changed number to 16."
     }
   ]
 }

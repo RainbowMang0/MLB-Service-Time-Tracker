@@ -1,7 +1,7 @@
 {
   "player_id": 650204,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:67628a890b2c31749b4be0e6f7ba1caf4e89d73a3b78acebe2c4ffcb7842886d",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:0ab5ec67d7636cd203abaeebb7fc087a96b86af0c7bc1465a2823f5b633d05c2",
   "transactions": [
     {
       "id": 178396,
@@ -1208,6 +1208,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Norge Ruiz assigned to Tomateros de Culiacan."
+    },
+    {
+      "id": 951879,
+      "person": {
+        "id": 650204,
+        "fullName": "Norge Ruiz",
+        "link": "/api/v1/people/650204",
+        "nameSlug": "norge-ruiz-650204"
+      },
+      "toTeam": {
+        "id": 678,
+        "name": "Tomateros de Culiacan",
+        "link": "/api/v1/teams/678"
+      },
+      "date": "2026-12-02",
+      "effectiveDate": "2026-12-02",
+      "resolutionDate": "2026-12-02",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Tomateros de Culiacan placed RHP Norge Ruiz on the reserve list."
     }
   ]
 }

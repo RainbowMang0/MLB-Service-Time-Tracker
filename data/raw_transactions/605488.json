@@ -1,7 +1,7 @@
 {
   "player_id": 605488,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:1c1c04f8ab44266e2ca60558ab151aa33777e58e45f2c45034114c9013a48634",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:d83db53d1ac55ad35521f30f2d2739a51ff32bc9492b1cb655c7f0f7835e5b75",
   "transactions": [
     {
       "id": 230688,
@@ -1543,6 +1543,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "LHP Jeffrey Springs elected free agency."
+    },
+    {
+      "id": 951524,
+      "person": {
+        "id": 605488,
+        "fullName": "Jeffrey Springs",
+        "link": "/api/v1/people/605488",
+        "nameSlug": "jeffrey-springs-605488"
+      },
+      "toTeam": {
+        "id": 139,
+        "name": "Tampa Bay Rays",
+        "link": "/api/v1/teams/139"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Tampa Bay Rays signed free agent LHP Jeffrey Springs."
+    },
+    {
+      "id": 951544,
+      "person": {
+        "id": 605488,
+        "fullName": "Jeffrey Springs",
+        "link": "/api/v1/people/605488",
+        "nameSlug": "jeffrey-springs-605488"
+      },
+      "toTeam": {
+        "id": 139,
+        "name": "Tampa Bay Rays",
+        "link": "/api/v1/teams/139"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Tampa Bay Rays activated LHP Jeffrey Springs."
     }
   ]
 }

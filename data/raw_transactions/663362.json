@@ -1,7 +1,7 @@
 {
   "player_id": 663362,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:28b98d91520709945bfc9cb840bae7eade46d068fcada0c82976ca238ce7ec06",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:8696c4ac1ace172ab217fa70cd101ea5977c9b77ea88f9a70e4dd5345d92733b",
   "transactions": [
     {
       "id": 408976,
@@ -1403,6 +1403,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Washington Nationals activated RHP Matt Waldron from the 60-day injured list."
+    },
+    {
+      "id": 951628,
+      "person": {
+        "id": 663362,
+        "fullName": "Matt Waldron",
+        "link": "/api/v1/people/663362",
+        "nameSlug": "matt-waldron-663362"
+      },
+      "toTeam": {
+        "id": 120,
+        "name": "Washington Nationals",
+        "link": "/api/v1/teams/120"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "DES",
+      "typeDesc": "Designated for Assignment",
+      "description": "Washington Nationals designated RHP Matt Waldron for assignment."
     }
   ]
 }

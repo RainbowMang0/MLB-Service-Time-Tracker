@@ -1,7 +1,7 @@
 {
   "player_id": 807727,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:3132e640b423312db5da48eb4365bf31e284962cb1cdb99eec33a06d5a0f2bca",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:57de6515970243a226e883bb46255c6a4e66e620fc2382548d262226b0d5690b",
   "transactions": [
     {
       "id": 703289,
@@ -490,6 +490,26 @@
       "typeCode": "CU",
       "typeDesc": "Recalled",
       "description": "Toronto Blue Jays recalled 2B Charles McAdoo from Buffalo Bisons."
+    },
+    {
+      "id": 951543,
+      "person": {
+        "id": 807727,
+        "fullName": "Charles McAdoo",
+        "link": "/api/v1/people/807727",
+        "nameSlug": "charles-mcadoo-807727"
+      },
+      "toTeam": {
+        "id": 141,
+        "name": "Toronto Blue Jays",
+        "link": "/api/v1/teams/141"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Toronto Blue Jays activated 2B Charles McAdoo."
     }
   ]
 }

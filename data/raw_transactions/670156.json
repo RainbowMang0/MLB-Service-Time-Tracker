@@ -1,7 +1,7 @@
 {
   "player_id": 670156,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:206b9216f8160455df16b9e521fdd016092f627786078905f1a0d4b94a071717",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:25a73806bcbf40ef28133acd96b0e27de842bf2a460a1ab855deda136bdcedae",
   "transactions": [
     {
       "id": 272772,
@@ -1794,6 +1794,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "3B Miles Mastrobuoni elected free agency."
+    },
+    {
+      "id": 951683,
+      "person": {
+        "id": 670156,
+        "fullName": "Miles Mastrobuoni",
+        "link": "/api/v1/people/670156",
+        "nameSlug": "miles-mastrobuoni-670156"
+      },
+      "toTeam": {
+        "id": 109,
+        "name": "Arizona Diamondbacks",
+        "link": "/api/v1/teams/109"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Arizona Diamondbacks signed free agent 3B Miles Mastrobuoni to a minor league contract."
+    },
+    {
+      "id": 951684,
+      "person": {
+        "id": 670156,
+        "fullName": "Miles Mastrobuoni",
+        "link": "/api/v1/people/670156",
+        "nameSlug": "miles-mastrobuoni-670156"
+      },
+      "toTeam": {
+        "id": 2310,
+        "name": "Reno Aces",
+        "link": "/api/v1/teams/2310"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "3B Miles Mastrobuoni assigned to Reno Aces."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 686678,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:b56785f860fd33cb45c39348c4eb58ba616875eb1920b785084337b3571d2eec",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:be82b8e171887071837da671e9e4ba6b942ce7373b10fe71abee95641067984f",
   "transactions": [
     {
       "id": 408882,
@@ -1075,6 +1075,26 @@
       "typeCode": "CU",
       "typeDesc": "Recalled",
       "description": "Cincinnati Reds recalled RHP Chase Solesky from Louisville Bats."
+    },
+    {
+      "id": 951626,
+      "person": {
+        "id": 686678,
+        "fullName": "Chase Solesky",
+        "link": "/api/v1/people/686678",
+        "nameSlug": "chase-solesky-686678"
+      },
+      "toTeam": {
+        "id": 113,
+        "name": "Cincinnati Reds",
+        "link": "/api/v1/teams/113"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "DES",
+      "typeDesc": "Designated for Assignment",
+      "description": "Cincinnati Reds designated RHP Chase Solesky for assignment."
     }
   ]
 }

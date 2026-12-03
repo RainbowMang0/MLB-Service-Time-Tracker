@@ -1,7 +1,7 @@
 {
   "player_id": 668831,
-  "fetched_at": "2026-11-23T00:11:12Z",
-  "checksum": "sha256:09cac63f2d536725b465cee226497fe59b9844d539189e49522229d67cf7392e",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:e2e62ccaa9cc7f85405eceaf41fc38df8fd79d3fea6b240019ce88130d8a16dc",
   "transactions": [
     {
       "id": 424282,
@@ -850,6 +850,50 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Milwaukee Brewers activated RHP Garrett Stallings."
+    },
+    {
+      "id": 951605,
+      "person": {
+        "id": 668831,
+        "fullName": "Garrett Stallings",
+        "link": "/api/v1/people/668831",
+        "nameSlug": "garrett-stallings-668831"
+      },
+      "toTeam": {
+        "id": 158,
+        "name": "Milwaukee Brewers",
+        "link": "/api/v1/teams/158"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "DES",
+      "typeDesc": "Designated for Assignment",
+      "description": "Milwaukee Brewers designated RHP Garrett Stallings for assignment."
+    },
+    {
+      "id": 951634,
+      "person": {
+        "id": 668831,
+        "fullName": "Garrett Stallings",
+        "link": "/api/v1/people/668831",
+        "nameSlug": "garrett-stallings-668831"
+      },
+      "fromTeam": {
+        "id": 158,
+        "name": "Milwaukee Brewers",
+        "link": "/api/v1/teams/158"
+      },
+      "toTeam": {
+        "id": 117,
+        "name": "Houston Astros",
+        "link": "/api/v1/teams/117"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "typeCode": "TR",
+      "typeDesc": "Trade",
+      "description": "Milwaukee Brewers traded RHP Garrett Stallings to Houston Astros for C Luis De Leon."
     }
   ]
 }

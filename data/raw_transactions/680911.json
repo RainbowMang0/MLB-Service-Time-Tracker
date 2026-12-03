@@ -1,7 +1,7 @@
 {
   "player_id": 680911,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:598b84e1c5ec0e57c2b0870447975258c67d87f7b61b7c6577e20d6d464b9fc7",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:47966618795d36ce435649f79c0ffd71b2f0a6bdac56eff6ceb58b6e9f463e34",
   "transactions": [
     {
       "id": 360232,
@@ -1658,6 +1658,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "2B Owen Miller elected free agency."
+    },
+    {
+      "id": 951716,
+      "person": {
+        "id": 680911,
+        "fullName": "Owen Miller",
+        "link": "/api/v1/people/680911",
+        "nameSlug": "owen-miller-680911"
+      },
+      "toTeam": {
+        "id": 451,
+        "name": "Iowa Cubs",
+        "link": "/api/v1/teams/451"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "2B Owen Miller assigned to Iowa Cubs."
+    },
+    {
+      "id": 951715,
+      "person": {
+        "id": 680911,
+        "fullName": "Owen Miller",
+        "link": "/api/v1/people/680911",
+        "nameSlug": "owen-miller-680911"
+      },
+      "toTeam": {
+        "id": 112,
+        "name": "Chicago Cubs",
+        "link": "/api/v1/teams/112"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Chicago Cubs signed free agent 2B Owen Miller to a minor league contract."
     }
   ]
 }

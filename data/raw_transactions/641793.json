@@ -1,7 +1,7 @@
 {
   "player_id": 641793,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:7832db8fad45e5264cc745fc4616dbbcceff81638a06131dbd97682ce79a2272",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:d2a80a6063855441d57738608d88458336d0c59162f50e6959926eec31331119",
   "transactions": [
     {
       "id": 159295,
@@ -2122,6 +2122,46 @@
       "typeCode": "REL",
       "typeDesc": "Released",
       "description": "Arizona Diamondbacks released RHP Zack Littell."
+    },
+    {
+      "id": 951839,
+      "person": {
+        "id": 641793,
+        "fullName": "Zack Littell",
+        "link": "/api/v1/people/641793",
+        "nameSlug": "zack-littell-641793"
+      },
+      "toTeam": {
+        "id": 139,
+        "name": "Tampa Bay Rays",
+        "link": "/api/v1/teams/139"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Tampa Bay Rays signed free agent RHP Zack Littell to a minor league contract."
+    },
+    {
+      "id": 951840,
+      "person": {
+        "id": 641793,
+        "fullName": "Zack Littell",
+        "link": "/api/v1/people/641793",
+        "nameSlug": "zack-littell-641793"
+      },
+      "toTeam": {
+        "id": 234,
+        "name": "Durham Bulls",
+        "link": "/api/v1/teams/234"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Zack Littell assigned to Durham Bulls."
     }
   ]
 }

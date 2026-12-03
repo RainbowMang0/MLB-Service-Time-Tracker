@@ -1,7 +1,7 @@
 {
   "player_id": 665487,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:ae75b30ffdc78c037c421b3f23359b3985ff21f6ee95614c9d4be76dd1052f4c",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:36e05135ec920f037b060554d71f772df851227f56a5cddfacda8433cc2000b8",
   "transactions": [
     {
       "id": 235871,
@@ -1072,6 +1072,46 @@
       "typeCode": "NUM",
       "typeDesc": "Number Change",
       "description": "RF Fernando Tatis Jr. changed number to 23."
+    },
+    {
+      "id": 951491,
+      "person": {
+        "id": 665487,
+        "fullName": "Fernando Tatis Jr.",
+        "link": "/api/v1/people/665487",
+        "nameSlug": "fernando-tatis-jr-665487"
+      },
+      "toTeam": {
+        "id": 669,
+        "name": "Estrellas Orientales",
+        "link": "/api/v1/teams/669"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Estrellas Orientales activated RF Fernando Tatis Jr.."
+    },
+    {
+      "id": 951490,
+      "person": {
+        "id": 665487,
+        "fullName": "Fernando Tatis Jr.",
+        "link": "/api/v1/people/665487",
+        "nameSlug": "fernando-tatis-jr-665487"
+      },
+      "toTeam": {
+        "id": 669,
+        "name": "Estrellas Orientales",
+        "link": "/api/v1/teams/669"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RF Fernando Tatis Jr. assigned to Estrellas Orientales."
     }
   ]
 }

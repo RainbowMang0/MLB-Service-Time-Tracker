@@ -1,7 +1,7 @@
 {
   "player_id": 670770,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:370dce4a818a3a17acf38c7dd6114e4319942d5d82f519afd5ac1e8a37985c2e",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:41af5f7e7bad4fb30fbb3304753fe65dcfaf4d09696d35ecd0c680b05ab3994f",
   "transactions": [
     {
       "id": 275854,
@@ -1565,6 +1565,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "CF TJ Friedl elected free agency."
+    },
+    {
+      "id": 951798,
+      "person": {
+        "id": 670770,
+        "fullName": "TJ Friedl",
+        "link": "/api/v1/people/670770",
+        "nameSlug": "tj-friedl-670770"
+      },
+      "toTeam": {
+        "id": 4904,
+        "name": "El Paso Chihuahuas",
+        "link": "/api/v1/teams/4904"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "CF TJ Friedl assigned to El Paso Chihuahuas."
+    },
+    {
+      "id": 951797,
+      "person": {
+        "id": 670770,
+        "fullName": "TJ Friedl",
+        "link": "/api/v1/people/670770",
+        "nameSlug": "tj-friedl-670770"
+      },
+      "toTeam": {
+        "id": 135,
+        "name": "San Diego Padres",
+        "link": "/api/v1/teams/135"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "San Diego Padres signed free agent CF TJ Friedl to a minor league contract."
     }
   ]
 }

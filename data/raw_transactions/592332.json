@@ -1,7 +1,7 @@
 {
   "player_id": 592332,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:53141efaa0fe329de8d92f62e320d13f63138ef5cc029632477e8384e569d3ca",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:ec07650177b6b1aac6bd29bd235508cfacd0a56e0933c69848d5a5b6f096288d",
   "transactions": [
     {
       "id": 129182,
@@ -1905,6 +1905,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Kevin Gausman elected free agency."
+    },
+    {
+      "id": 951470,
+      "person": {
+        "id": 592332,
+        "fullName": "Kevin Gausman",
+        "link": "/api/v1/people/592332",
+        "nameSlug": "kevin-gausman-592332"
+      },
+      "toTeam": {
+        "id": 116,
+        "name": "Detroit Tigers",
+        "link": "/api/v1/teams/116"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Detroit Tigers signed free agent RHP Kevin Gausman."
+    },
+    {
+      "id": 951471,
+      "person": {
+        "id": 592332,
+        "fullName": "Kevin Gausman",
+        "link": "/api/v1/people/592332",
+        "nameSlug": "kevin-gausman-592332"
+      },
+      "toTeam": {
+        "id": 116,
+        "name": "Detroit Tigers",
+        "link": "/api/v1/teams/116"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Detroit Tigers activated RHP Kevin Gausman."
     }
   ]
 }

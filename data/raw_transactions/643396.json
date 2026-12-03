@@ -1,7 +1,7 @@
 {
   "player_id": 643396,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:d8672526b9624179f7e1936e5e160c19434325f66d429b0ee7017d57c312efcc",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:a637cbe1b3ae3174ead48d75bb15454b0c2203f412522d542433cb937798115b",
   "transactions": [
     {
       "id": 156254,
@@ -1290,6 +1290,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "SS Isiah Kiner-Falefa elected free agency."
+    },
+    {
+      "id": 951570,
+      "person": {
+        "id": 643396,
+        "fullName": "Isiah Kiner-Falefa",
+        "link": "/api/v1/people/643396",
+        "nameSlug": "isiah-kiner-falefa-643396"
+      },
+      "toTeam": {
+        "id": 133,
+        "name": "Athletics",
+        "link": "/api/v1/teams/133"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Athletics signed free agent 2B Isiah Kiner-Falefa."
     }
   ]
 }

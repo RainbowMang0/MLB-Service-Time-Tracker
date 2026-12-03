@@ -1,7 +1,7 @@
 {
   "player_id": 681799,
-  "fetched_at": "2026-11-21T18:47:39Z",
-  "checksum": "sha256:65f740d50deed624f1173c082df42f590f5a760f28673c3170bd4f0bd8a0c0b3",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:4d43df88aef74af32f5bc9c85716ed057862c6435a5b7c3204d438adf9873cb9",
   "transactions": [
     {
       "id": 364759,
@@ -1520,6 +1520,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Ethan Roberts elected free agency."
+    },
+    {
+      "id": 951775,
+      "person": {
+        "id": 681799,
+        "fullName": "Ethan Roberts",
+        "link": "/api/v1/people/681799",
+        "nameSlug": "ethan-roberts-681799"
+      },
+      "toTeam": {
+        "id": 121,
+        "name": "New York Mets",
+        "link": "/api/v1/teams/121"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "New York Mets signed free agent RHP Ethan Roberts to a minor league contract."
+    },
+    {
+      "id": 951776,
+      "person": {
+        "id": 681799,
+        "fullName": "Ethan Roberts",
+        "link": "/api/v1/people/681799",
+        "nameSlug": "ethan-roberts-681799"
+      },
+      "toTeam": {
+        "id": 552,
+        "name": "Syracuse Mets",
+        "link": "/api/v1/teams/552"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Ethan Roberts assigned to Syracuse Mets."
     }
   ]
 }

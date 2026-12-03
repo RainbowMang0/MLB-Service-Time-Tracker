@@ -1,7 +1,7 @@
 {
   "player_id": 675455,
-  "fetched_at": "2026-11-19T20:04:15Z",
-  "checksum": "sha256:b6e8ef0b697f2faeb2204259a9bc0a285b915208584d0af211793f3159932fd6",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:29b92b94c071366f7bb0a8532f50385149170c411d7d190da6bd80e57a85863d",
   "transactions": [
     {
       "id": 308499,
@@ -541,6 +541,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "SS Milan Tolentino assigned to Naranjeros de Hermosillo."
+    },
+    {
+      "id": 951896,
+      "person": {
+        "id": 675455,
+        "fullName": "Milan Tolentino",
+        "link": "/api/v1/people/675455",
+        "nameSlug": "milan-tolentino-675455"
+      },
+      "toTeam": {
+        "id": 677,
+        "name": "Naranjeros de Hermosillo",
+        "link": "/api/v1/teams/677"
+      },
+      "date": "2026-12-02",
+      "effectiveDate": "2026-12-02",
+      "resolutionDate": "2026-12-02",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Naranjeros de Hermosillo placed SS Milan Tolentino on the reserve list."
     }
   ]
 }

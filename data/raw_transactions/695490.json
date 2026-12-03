@@ -1,7 +1,7 @@
 {
   "player_id": 695490,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:d3fb8740c5136538f9927df7bcab428b928f62f0ecde44fbd470c47e52d5337c",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:6a047adcd93b8fe83fe4fcc2fed27c456b974fccfc24f05ec358f81dbd04b177",
   "transactions": [
     {
       "id": 445185,
@@ -933,6 +933,26 @@
       "typeCode": "CU",
       "typeDesc": "Recalled",
       "description": "Cincinnati Reds recalled 2B Edwin Arroyo from Louisville Bats."
+    },
+    {
+      "id": 951486,
+      "person": {
+        "id": 695490,
+        "fullName": "Edwin Arroyo",
+        "link": "/api/v1/people/695490",
+        "nameSlug": "edwin-arroyo-695490"
+      },
+      "toTeam": {
+        "id": 685,
+        "name": "Cangrejeros de Santurce",
+        "link": "/api/v1/teams/685"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "2B Edwin Arroyo assigned to Cangrejeros de Santurce."
     }
   ]
 }

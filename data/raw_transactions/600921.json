@@ -1,7 +1,7 @@
 {
   "player_id": 600921,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:25a7aa68b8ada6be1cc00b86b7a8e633e9de79cc9351d9e969de23b14c44b812",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:673b674611a45103f57dde7cad758fac422c9572c4426d74029f5071b050b405",
   "transactions": [
     {
       "id": 77741,
@@ -1547,6 +1547,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Venezuela activated RHP Andrés Machado."
+    },
+    {
+      "id": 951472,
+      "person": {
+        "id": 600921,
+        "fullName": "Andrés Machado",
+        "link": "/api/v1/people/600921",
+        "nameSlug": "andres-machado-600921"
+      },
+      "toTeam": {
+        "id": 694,
+        "name": "Caribes de Anzoategui",
+        "link": "/api/v1/teams/694"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Andrés Machado assigned to Caribes de Anzoategui."
     }
   ]
 }

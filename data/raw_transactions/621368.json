@@ -1,7 +1,7 @@
 {
   "player_id": 621368,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:fd3674f4a0a84843ea1ed702d2e34a5c8654fc7c4965b168fd50a328fdba0f03",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:07d0dac1910bd08445dc0c5f5e84c333b0d7d145f06eb39b2431652c3c47dbad",
   "transactions": [
     {
       "id": 234589,
@@ -1155,6 +1155,26 @@
       "typeCode": "OUT",
       "typeDesc": "Outrighted",
       "description": "Kansas City Royals sent LHP Taylor Hearn outright to Omaha Storm Chasers."
+    },
+    {
+      "id": 951627,
+      "person": {
+        "id": 621368,
+        "fullName": "Taylor Hearn",
+        "link": "/api/v1/people/621368",
+        "nameSlug": "taylor-hearn-621368"
+      },
+      "toTeam": {
+        "id": 120,
+        "name": "Washington Nationals",
+        "link": "/api/v1/teams/120"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Washington Nationals signed free agent LHP Taylor Hearn."
     }
   ]
 }

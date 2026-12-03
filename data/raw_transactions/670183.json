@@ -1,7 +1,7 @@
 {
   "player_id": 670183,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:1cabf36eb9d8482e5963174304a5fe078bd7f2580e42f89568b96faf46243284",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:1dbe1d5c0ac5c378945082dd42b288da13a461e9dacfa34e5f3ff97b30510573",
   "transactions": [
     {
       "id": 446179,
@@ -1107,6 +1107,26 @@
       "typeCode": "CU",
       "typeDesc": "Recalled",
       "description": "Minnesota Twins recalled RHP Garrett Acton from St. Paul Saints."
+    },
+    {
+      "id": 951637,
+      "person": {
+        "id": 670183,
+        "fullName": "Garrett Acton",
+        "link": "/api/v1/people/670183",
+        "nameSlug": "garrett-acton-670183"
+      },
+      "toTeam": {
+        "id": 142,
+        "name": "Minnesota Twins",
+        "link": "/api/v1/teams/142"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "DFA",
+      "typeDesc": "Declared Free Agency",
+      "description": "RHP Garrett Acton elected free agency."
     }
   ]
 }

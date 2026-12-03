@@ -1,7 +1,7 @@
 {
   "player_id": 687394,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:87747239fdfd94b141c7860a2c6300438e23492317b2acca8d77dd27d4983962",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:71f6027baddfb49f7e1226dece0ab3749ac707d7e3e94aca1fc1ad16143045de",
   "transactions": [
     {
       "id": 616736,
@@ -1098,6 +1098,30 @@
       "typeCode": "CU",
       "typeDesc": "Recalled",
       "description": "Pittsburgh Pirates recalled SS Jack Brannigan from Indianapolis Indians."
+    },
+    {
+      "id": 951525,
+      "person": {
+        "id": 687394,
+        "fullName": "Jack Brannigan",
+        "link": "/api/v1/people/687394",
+        "nameSlug": "jack-brannigan-687394"
+      },
+      "fromTeam": {
+        "id": 134,
+        "name": "Pittsburgh Pirates",
+        "link": "/api/v1/teams/134"
+      },
+      "toTeam": {
+        "id": 118,
+        "name": "Kansas City Royals",
+        "link": "/api/v1/teams/118"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "typeCode": "TR",
+      "typeDesc": "Trade",
+      "description": "Pittsburgh Pirates traded SS Jack Brannigan to Kansas City Royals for RHP Nolan Hoffman."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 660853,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:ec8cb9b0a40ea19dad530c103115a2ab6ae601ea167c823b7fdc1dc535737151",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:bf6b58d343524c0db886db2150b8b356696983088fda7ebac76745fc804df66e",
   "transactions": [
     {
       "id": 370707,
@@ -2375,6 +2375,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Enyel De Los Santos elected free agency."
+    },
+    {
+      "id": 951618,
+      "person": {
+        "id": 660853,
+        "fullName": "Enyel De Los Santos",
+        "link": "/api/v1/people/660853",
+        "nameSlug": "enyel-de-los-santos-660853"
+      },
+      "toTeam": {
+        "id": 113,
+        "name": "Cincinnati Reds",
+        "link": "/api/v1/teams/113"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Cincinnati Reds signed free agent RHP Enyel De Los Santos."
     }
   ]
 }

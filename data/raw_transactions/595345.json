@@ -1,7 +1,7 @@
 {
   "player_id": 595345,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:4401c726c3a1bbee0ddd7bf97563879691e59ab17419093537298ccdc1baaad1",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:f5516ecd6b04c9302eac92e85d7964dbca6e245bbbe3335ae50ee03df6a9a156",
   "transactions": [
     {
       "id": 127640,
@@ -1592,6 +1592,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "LHP Steven Okert elected free agency."
+    },
+    {
+      "id": 951531,
+      "person": {
+        "id": 595345,
+        "fullName": "Steven Okert",
+        "link": "/api/v1/people/595345",
+        "nameSlug": "steven-okert-595345"
+      },
+      "toTeam": {
+        "id": 142,
+        "name": "Minnesota Twins",
+        "link": "/api/v1/teams/142"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Minnesota Twins signed free agent LHP Steven Okert."
     }
   ]
 }

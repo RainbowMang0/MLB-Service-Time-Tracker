@@ -1,7 +1,7 @@
 {
   "player_id": 666158,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:ca4a1115ef883ccbf899f3a75ff3de4e93195155894e02a1fff53e83433054ac",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:e388ba25bc409dc444e63b997bb40ad91c58547ffaf7a03fedb8f581564f1f00",
   "transactions": [
     {
       "id": 272441,
@@ -1003,6 +1003,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "LF Gavin Lux elected free agency."
+    },
+    {
+      "id": 951624,
+      "person": {
+        "id": 666158,
+        "fullName": "Gavin Lux",
+        "link": "/api/v1/people/666158",
+        "nameSlug": "gavin-lux-666158"
+      },
+      "toTeam": {
+        "id": 416,
+        "name": "Louisville Bats",
+        "link": "/api/v1/teams/416"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LF Gavin Lux assigned to Louisville Bats."
+    },
+    {
+      "id": 951623,
+      "person": {
+        "id": 666158,
+        "fullName": "Gavin Lux",
+        "link": "/api/v1/people/666158",
+        "nameSlug": "gavin-lux-666158"
+      },
+      "toTeam": {
+        "id": 113,
+        "name": "Cincinnati Reds",
+        "link": "/api/v1/teams/113"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Cincinnati Reds signed free agent LF Gavin Lux to a minor league contract."
     }
   ]
 }

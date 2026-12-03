@@ -1,7 +1,7 @@
 {
   "player_id": 680604,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:33240e3c34c0dcf7fa06e0b63bac1bac6f808394cf30b1225dc8a2744709c7f4",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:aa1c6333b86bfe5adaa53590e0f5f19c0d52a3ad53fcc960c4646aa6df139f3f",
   "transactions": [
     {
       "id": 359011,
@@ -1215,6 +1215,26 @@
       "typeCode": "CU",
       "typeDesc": "Recalled",
       "description": "Colorado Rockies recalled RHP Blas Castaño from Albuquerque Isotopes."
+    },
+    {
+      "id": 951538,
+      "person": {
+        "id": 680604,
+        "fullName": "Blas Castaño",
+        "link": "/api/v1/people/680604",
+        "nameSlug": "blas-castano-680604"
+      },
+      "toTeam": {
+        "id": 115,
+        "name": "Colorado Rockies",
+        "link": "/api/v1/teams/115"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "DES",
+      "typeDesc": "Designated for Assignment",
+      "description": "Colorado Rockies designated RHP Blas Castaño for assignment."
     }
   ]
 }

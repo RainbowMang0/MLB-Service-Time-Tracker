@@ -1,7 +1,7 @@
 {
   "player_id": 545121,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:8482bfa24acad77dbe85cc06b3478b91d62ec5b03dc9035501933a3de2fae0b8",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:0a8e5a3e08e42f04959c2e945ebb73fa5db508b81135a91f94445117125697cd",
   "transactions": [
     {
       "id": 371074,
@@ -2885,6 +2885,46 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "2B Ildemaro Vargas assigned to Cardenales de Lara."
+    },
+    {
+      "id": 951566,
+      "person": {
+        "id": 545121,
+        "fullName": "Ildemaro Vargas",
+        "link": "/api/v1/people/545121",
+        "nameSlug": "ildemaro-vargas-545121"
+      },
+      "toTeam": {
+        "id": 146,
+        "name": "Miami Marlins",
+        "link": "/api/v1/teams/146"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Miami Marlins signed free agent 1B Ildemaro Vargas."
+    },
+    {
+      "id": 951641,
+      "person": {
+        "id": 545121,
+        "fullName": "Ildemaro Vargas",
+        "link": "/api/v1/people/545121",
+        "nameSlug": "ildemaro-vargas-545121"
+      },
+      "toTeam": {
+        "id": 693,
+        "name": "Cardenales de Lara",
+        "link": "/api/v1/teams/693"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Cardenales de Lara activated 1B Ildemaro Vargas."
     }
   ]
 }

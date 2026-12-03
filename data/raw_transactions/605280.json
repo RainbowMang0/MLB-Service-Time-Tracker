@@ -1,7 +1,7 @@
 {
   "player_id": 605280,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:cb680cddc07ce4ada531897ceaf53eff05307856412f7287e1c19433545eb065",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:32bfd9a3eca5bc3079ecd5dfc089ebf63e8e5a5473c2d2cea3d36319eccd7bdc",
   "transactions": [
     {
       "id": 100540,
@@ -1821,6 +1821,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Clay Holmes elected free agency."
+    },
+    {
+      "id": 951564,
+      "person": {
+        "id": 605280,
+        "fullName": "Clay Holmes",
+        "link": "/api/v1/people/605280",
+        "nameSlug": "clay-holmes-605280"
+      },
+      "toTeam": {
+        "id": 119,
+        "name": "Los Angeles Dodgers",
+        "link": "/api/v1/teams/119"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Los Angeles Dodgers signed free agent RHP Clay Holmes."
+    },
+    {
+      "id": 951565,
+      "person": {
+        "id": 605280,
+        "fullName": "Clay Holmes",
+        "link": "/api/v1/people/605280",
+        "nameSlug": "clay-holmes-605280"
+      },
+      "toTeam": {
+        "id": 119,
+        "name": "Los Angeles Dodgers",
+        "link": "/api/v1/teams/119"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Los Angeles Dodgers activated RHP Clay Holmes."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 593423,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:6d1a2d5e6e09c001ec8ffb7e77a97e12f8615c79ddd8c450a3cff43bdb46141c",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:bfe9ba6c13b8dc056b1723992406b9dec8b9fa33ac2314fa59d597a3cd063720",
   "transactions": [
     {
       "id": 166335,
@@ -1840,6 +1840,26 @@
       "typeCode": "REL",
       "typeDesc": "Released",
       "description": "New York Mets released RHP Frankie Montas."
+    },
+    {
+      "id": 951617,
+      "person": {
+        "id": 593423,
+        "fullName": "Frankie Montas",
+        "link": "/api/v1/people/593423",
+        "nameSlug": "frankie-montas-593423"
+      },
+      "toTeam": {
+        "id": 113,
+        "name": "Cincinnati Reds",
+        "link": "/api/v1/teams/113"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Cincinnati Reds signed free agent RHP Frankie Montas."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 694350,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:f590f56b85df5b50123b3a57f992b963c4df7af551f7896625c787080e7c53b2",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:d2e48e024b96c3eb43c1587726736e027ab2fcb6897c55af854a0c7835d8d1a5",
   "transactions": [
     {
       "id": 446220,
@@ -1352,6 +1352,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Zach Brzykcy elected free agency."
+    },
+    {
+      "id": 951622,
+      "person": {
+        "id": 694350,
+        "fullName": "Zach Brzykcy",
+        "link": "/api/v1/people/694350",
+        "nameSlug": "zach-brzykcy-694350"
+      },
+      "toTeam": {
+        "id": 416,
+        "name": "Louisville Bats",
+        "link": "/api/v1/teams/416"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Zach Brzykcy assigned to Louisville Bats."
+    },
+    {
+      "id": 951621,
+      "person": {
+        "id": 694350,
+        "fullName": "Zach Brzykcy",
+        "link": "/api/v1/people/694350",
+        "nameSlug": "zach-brzykcy-694350"
+      },
+      "toTeam": {
+        "id": 113,
+        "name": "Cincinnati Reds",
+        "link": "/api/v1/teams/113"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Cincinnati Reds signed free agent RHP Zach Brzykcy to a minor league contract."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 670090,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:4504c0e9c55332d57385b6521349fa9dfc3cd56d49840868f68231097c87b28f",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:9babbe2859a23c4984ba09f9ee80192492208a2c683e40c48f86b0744d1ba853",
   "transactions": [
     {
       "id": 316543,
@@ -1523,6 +1523,46 @@
       "typeCode": "REL",
       "typeDesc": "Released",
       "description": "Washington Nationals released RHP Wyatt Mills."
+    },
+    {
+      "id": 951682,
+      "person": {
+        "id": 670090,
+        "fullName": "Wyatt Mills",
+        "link": "/api/v1/people/670090",
+        "nameSlug": "wyatt-mills-670090"
+      },
+      "toTeam": {
+        "id": 2310,
+        "name": "Reno Aces",
+        "link": "/api/v1/teams/2310"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Wyatt Mills assigned to Reno Aces."
+    },
+    {
+      "id": 951681,
+      "person": {
+        "id": 670090,
+        "fullName": "Wyatt Mills",
+        "link": "/api/v1/people/670090",
+        "nameSlug": "wyatt-mills-670090"
+      },
+      "toTeam": {
+        "id": 109,
+        "name": "Arizona Diamondbacks",
+        "link": "/api/v1/teams/109"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Arizona Diamondbacks signed free agent RHP Wyatt Mills to a minor league contract."
     }
   ]
 }

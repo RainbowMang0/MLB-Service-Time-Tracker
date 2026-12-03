@@ -1,7 +1,7 @@
 {
   "player_id": 676510,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:1653467436c9352f23889492c3c855f336f1dfe79514cadf15d094930fc8fad2",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:451e6dbe94a05202b77071872cd3427f412772971deb309282b34a43f3ed5270",
   "transactions": [
     {
       "id": 359563,
@@ -1412,6 +1412,30 @@
       "typeCode": "CU",
       "typeDesc": "Recalled",
       "description": "Kansas City Royals recalled RHP Nolan Hoffman from Omaha Storm Chasers."
+    },
+    {
+      "id": 951525,
+      "person": {
+        "id": 676510,
+        "fullName": "Nolan Hoffman",
+        "link": "/api/v1/people/676510",
+        "nameSlug": "nolan-hoffman-676510"
+      },
+      "fromTeam": {
+        "id": 118,
+        "name": "Kansas City Royals",
+        "link": "/api/v1/teams/118"
+      },
+      "toTeam": {
+        "id": 134,
+        "name": "Pittsburgh Pirates",
+        "link": "/api/v1/teams/134"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "typeCode": "TR",
+      "typeDesc": "Trade",
+      "description": "Pittsburgh Pirates traded SS Jack Brannigan to Kansas City Royals for RHP Nolan Hoffman."
     }
   ]
 }

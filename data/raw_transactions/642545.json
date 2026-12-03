@@ -1,7 +1,7 @@
 {
   "player_id": 642545,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:49d3a00d08ec3a2839e185c8fa1f8cf1cb486e96689d1e2cbe8a1979b0b0a09b",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:8aceca1fa60e8558212e31fe46656d5d5164759785a5b2295352332b8b4eb26c",
   "transactions": [
     {
       "id": 369514,
@@ -1854,6 +1854,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Jaime Barria assigned to Estrellas Orientales."
+    },
+    {
+      "id": 951521,
+      "person": {
+        "id": 642545,
+        "fullName": "Jaime Barria",
+        "link": "/api/v1/people/642545",
+        "nameSlug": "jaime-barria-642545"
+      },
+      "toTeam": {
+        "id": 668,
+        "name": "Toros del Este",
+        "link": "/api/v1/teams/668"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Jaime Barria assigned to Toros del Este."
     }
   ]
 }

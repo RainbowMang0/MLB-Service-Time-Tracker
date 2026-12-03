@@ -1,7 +1,7 @@
 {
   "player_id": 455369,
-  "fetched_at": "2026-11-25T21:12:42Z",
-  "checksum": "sha256:7f6062a27622dead6f9b6460997c0d154e7382cedfb80675207862f5734177e3",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:9d01a2c0b35d18909e832d91d979882634391df8145424a41b650743fe46712c",
   "transactions": [
     {
       "id": 14622,
@@ -1859,6 +1859,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Tomateros de Culiacan placed 3B Ramiro Pena on the reserve list."
+    },
+    {
+      "id": 951881,
+      "person": {
+        "id": 455369,
+        "fullName": "Ramiro Pena",
+        "link": "/api/v1/people/455369",
+        "nameSlug": "ramiro-pena-455369"
+      },
+      "toTeam": {
+        "id": 678,
+        "name": "Tomateros de Culiacan",
+        "link": "/api/v1/teams/678"
+      },
+      "date": "2026-12-02",
+      "effectiveDate": "2026-12-02",
+      "resolutionDate": "2026-12-02",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Tomateros de Culiacan activated 3B Ramiro Pena from the reserve list."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 683679,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:1132cf9150e6ceaca6d398bdd21e3c96aebf7e6902603a64247fb319b5547cde",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:ed3836090d5a03d366b07647f361ee2b7ca191722b01877156e05d5db9a1944f",
   "transactions": [
     {
       "id": 379582,
@@ -928,6 +928,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "San Francisco Giants activated C Jesus Rodriguez."
+    },
+    {
+      "id": 951650,
+      "person": {
+        "id": 683679,
+        "fullName": "Jesus Rodriguez",
+        "link": "/api/v1/people/683679",
+        "nameSlug": "jesus-rodriguez-683679"
+      },
+      "toTeam": {
+        "id": 137,
+        "name": "San Francisco Giants",
+        "link": "/api/v1/teams/137"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "NUM",
+      "typeDesc": "Number Change",
+      "description": "C Jesus Rodriguez changed number to 13."
     }
   ]
 }

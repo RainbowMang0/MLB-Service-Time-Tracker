@@ -1,7 +1,7 @@
 {
   "player_id": 694192,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:12becb9fda38c7bb48dc07861cd5b4b628398dbee9d0a4aa7ac6f9c846d7bd3a",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:8fa1f08b11245a50eb7f5ae928ac2fca90981ee2e891f5c9e7da512912feb53a",
   "transactions": [
     {
       "id": 459984,
@@ -825,6 +825,26 @@
       "typeCode": "NUM",
       "typeDesc": "Number Change",
       "description": "LF Jackson Chourio changed number to 11."
+    },
+    {
+      "id": 951860,
+      "person": {
+        "id": 694192,
+        "fullName": "Jackson Chourio",
+        "link": "/api/v1/people/694192",
+        "nameSlug": "jackson-chourio-694192"
+      },
+      "toTeam": {
+        "id": 692,
+        "name": "Aguilas del Zulia",
+        "link": "/api/v1/teams/692"
+      },
+      "date": "2026-12-02",
+      "effectiveDate": "2026-12-02",
+      "resolutionDate": "2026-12-02",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LF Jackson Chourio assigned to Aguilas del Zulia."
     }
   ]
 }

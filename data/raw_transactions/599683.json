@@ -1,7 +1,7 @@
 {
   "player_id": 599683,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:e12a151c15834ed5a5287b9cc40cbfb63c97d4525f79a0732c62291c1a085533",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:b0ca1ef09a969544122a66bebe9bdc67151661dc708a00017f1af43f049b7f6b",
   "transactions": [
     {
       "id": 72790,
@@ -1437,6 +1437,46 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Australia activated RHP Warwick Saupold."
+    },
+    {
+      "id": 951551,
+      "person": {
+        "id": 599683,
+        "fullName": "Warwick Saupold",
+        "link": "/api/v1/people/599683",
+        "nameSlug": "warwick-saupold-599683"
+      },
+      "toTeam": {
+        "id": 4064,
+        "name": "Adelaide Giants",
+        "link": "/api/v1/teams/4064"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Warwick Saupold assigned to Adelaide Giants."
+    },
+    {
+      "id": 951877,
+      "person": {
+        "id": 599683,
+        "fullName": "Warwick Saupold",
+        "link": "/api/v1/people/599683",
+        "nameSlug": "warwick-saupold-599683"
+      },
+      "toTeam": {
+        "id": 4065,
+        "name": "Brisbane Bandits",
+        "link": "/api/v1/teams/4065"
+      },
+      "date": "2026-12-02",
+      "effectiveDate": "2026-12-02",
+      "resolutionDate": "2026-12-02",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Warwick Saupold assigned to Brisbane Bandits."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 813841,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:1cc7d143dc8ef6edfc2d174a7f7744b8829897ffdc24cbdb7e9a2d4b12c21974",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:b3be9954286e2f7c091d7ead51a3ca9a4b100fb6be6f99289476aa636d1879bb",
   "transactions": [
     {
       "id": 707974,
@@ -483,6 +483,26 @@
       "typeCode": "CU",
       "typeDesc": "Recalled",
       "description": "San Francisco Giants recalled CF Jonah Cox from Sacramento River Cats."
+    },
+    {
+      "id": 951649,
+      "person": {
+        "id": 813841,
+        "fullName": "Jonah Cox",
+        "link": "/api/v1/people/813841",
+        "nameSlug": "jonah-cox-813841"
+      },
+      "toTeam": {
+        "id": 137,
+        "name": "San Francisco Giants",
+        "link": "/api/v1/teams/137"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "NUM",
+      "typeDesc": "Number Change",
+      "description": "CF Jonah Cox changed number to 5."
     }
   ]
 }

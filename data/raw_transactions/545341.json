@@ -1,7 +1,7 @@
 {
   "player_id": 545341,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:e30acb9e50902e86097ccd06d8fef75df7ee728586dea3e71bd9ef28e4e05d8f",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:4691052eba5dbcd0858bb4ab50e89b386e5306fa350159a2c7ddee61bb73dfbb",
   "transactions": [
     {
       "id": 11459,
@@ -1740,6 +1740,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RF Randal Grichuk elected free agency."
+    },
+    {
+      "id": 951562,
+      "person": {
+        "id": 545341,
+        "fullName": "Randal Grichuk",
+        "link": "/api/v1/people/545341",
+        "nameSlug": "randal-grichuk-545341"
+      },
+      "toTeam": {
+        "id": 146,
+        "name": "Miami Marlins",
+        "link": "/api/v1/teams/146"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Miami Marlins signed free agent DH Randal Grichuk."
     }
   ]
 }

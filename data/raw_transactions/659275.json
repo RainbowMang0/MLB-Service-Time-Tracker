@@ -1,7 +1,7 @@
 {
   "player_id": 659275,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:a368fb4c2057fe8d817398caf37daa67e0e4407a6e5ad5e95427f83b93a9057e",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:8fb88c1928933cf5283f97ded416a135a92ceea4002f019b519fa6695dbd3984",
   "transactions": [
     {
       "id": 205645,
@@ -1572,6 +1572,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Dinelson Lamet assigned to Leones del Escogido."
+    },
+    {
+      "id": 951485,
+      "person": {
+        "id": 659275,
+        "fullName": "Dinelson Lamet",
+        "link": "/api/v1/people/659275",
+        "nameSlug": "dinelson-lamet-659275"
+      },
+      "toTeam": {
+        "id": 670,
+        "name": "Gigantes del Cibao",
+        "link": "/api/v1/teams/670"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Dinelson Lamet assigned to Gigantes del Cibao."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 687287,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:785f2bb5167dfdfc0af9ec39e988dec727fdbe12a804ac146ac64d5977416547",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:f1c6b2bc99b053f73e3582fae22e42edeea91ec76bac62478b64d77e6df751b6",
   "transactions": [
     {
       "id": 500027,
@@ -726,6 +726,46 @@
       "typeCode": "OUT",
       "typeDesc": "Outrighted",
       "description": "Miami Marlins sent LHP Patrick Monteverde outright to Jacksonville Jumbo Shrimp."
+    },
+    {
+      "id": 951787,
+      "person": {
+        "id": 687287,
+        "fullName": "Patrick Monteverde",
+        "link": "/api/v1/people/687287",
+        "nameSlug": "patrick-monteverde-687287"
+      },
+      "toTeam": {
+        "id": 134,
+        "name": "Pittsburgh Pirates",
+        "link": "/api/v1/teams/134"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Pittsburgh Pirates signed free agent LHP Patrick Monteverde to a minor league contract."
+    },
+    {
+      "id": 951788,
+      "person": {
+        "id": 687287,
+        "fullName": "Patrick Monteverde",
+        "link": "/api/v1/people/687287",
+        "nameSlug": "patrick-monteverde-687287"
+      },
+      "toTeam": {
+        "id": 484,
+        "name": "Indianapolis Indians",
+        "link": "/api/v1/teams/484"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Patrick Monteverde assigned to Indianapolis Indians."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 615699,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:f29053e189b21a834e96d70701db60b13328531126025074dc7704620cec31eb",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:0b44a2b815797f5b6ac4bc8af301aa5e88f6b9e8fbc305f41c6b7a688e54b8dc",
   "transactions": [
     {
       "id": 109914,
@@ -1005,6 +1005,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "OF Jacob Robson assigned to Charros de Jalisco."
+    },
+    {
+      "id": 951576,
+      "person": {
+        "id": 615699,
+        "fullName": "Jacob Robson",
+        "link": "/api/v1/people/615699",
+        "nameSlug": "jacob-robson-615699"
+      },
+      "toTeam": {
+        "id": 674,
+        "name": "Charros de Jalisco",
+        "link": "/api/v1/teams/674"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Charros de Jalisco placed OF Jacob Robson on the reserve list."
     }
   ]
 }

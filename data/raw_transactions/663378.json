@@ -1,7 +1,7 @@
 {
   "player_id": 663378,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:8ee7b988e2a71093d0073a9838d60f3d56ab6722a397e56f1104bfada5a66999",
+  "fetched_at": "2026-12-03T14:38:22Z",
+  "checksum": "sha256:fc70cbf202011b7873339f95f885a8578b9f2a7c59a8306e223eb708798670cd",
   "transactions": [
     {
       "id": 235278,
@@ -1344,6 +1344,26 @@
       "typeCode": "REL",
       "typeDesc": "Released",
       "description": "Toledo Mud Hens released LHP Thomas Szapucki."
+    },
+    {
+      "id": 951489,
+      "person": {
+        "id": 663378,
+        "fullName": "Thomas Szapucki",
+        "link": "/api/v1/people/663378",
+        "nameSlug": "thomas-szapucki-663378"
+      },
+      "toTeam": {
+        "id": 667,
+        "name": "Aguilas Cibaenas",
+        "link": "/api/v1/teams/667"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Thomas Szapucki assigned to Aguilas Cibaenas."
     }
   ]
 }
