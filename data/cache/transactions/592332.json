@@ -670,5 +670,44 @@
     "team_id": null,
     "from_team_id": null,
     "to_team_id": 112
+  },
+  {
+    "date": "2026-10-29",
+    "description": "RHP Kevin Gausman elected free agency.",
+    "team": "Chicago Cubs",
+    "team_id": null,
+    "from_team_id": null,
+    "to_team_id": 112,
+    "typeCode": "DFA",
+    "typeDesc": "Declared Free Agency",
+    "effectiveDate": "2026-10-29",
+    "resolutionDate": "2026-10-29",
+    "id": 947397
+  },
+  {
+    "date": "2026-12-01",
+    "description": "Detroit Tigers signed free agent RHP Kevin Gausman.",
+    "team": "Detroit Tigers",
+    "team_id": null,
+    "from_team_id": null,
+    "to_team_id": 116,
+    "typeCode": "SFA",
+    "typeDesc": "Signed as Free Agent",
+    "effectiveDate": "2026-12-01",
+    "resolutionDate": "2026-12-01",
+    "id": 951470
+  },
+  {
+    "date": "2026-12-01",
+    "description": "Detroit Tigers activated RHP Kevin Gausman.",
+    "team": "Detroit Tigers",
+    "team_id": null,
+    "from_team_id": null,
+    "to_team_id": 116,
+    "typeCode": "SC",
+    "typeDesc": "Status Change",
+    "effectiveDate": "2026-12-01",
+    "resolutionDate": "2026-12-01",
+    "id": 951471
   }
 ]

@@ -214,5 +214,31 @@
     "team_id": null,
     "from_team_id": null,
     "to_team_id": 145
+  },
+  {
+    "date": "2026-11-30",
+    "description": "Chicago White Sox designated RF Rikuu Nishida for assignment.",
+    "team": "Chicago White Sox",
+    "team_id": null,
+    "from_team_id": null,
+    "to_team_id": 145,
+    "typeCode": "DES",
+    "typeDesc": "Designated for Assignment",
+    "effectiveDate": "2026-11-30",
+    "resolutionDate": "2026-11-30",
+    "id": 951435
+  },
+  {
+    "date": "2026-12-01",
+    "description": "Colorado Rockies traded LHP Garrett Brewer to Chicago White Sox for RF Rikuu Nishida.",
+    "team": "Colorado Rockies",
+    "team_id": null,
+    "from_team_id": 145,
+    "to_team_id": 115,
+    "typeCode": "TR",
+    "typeDesc": "Trade",
+    "effectiveDate": "2026-12-01",
+    "resolutionDate": null,
+    "id": 951537
   }
 ]

@@ -358,5 +358,44 @@
     "team_id": null,
     "from_team_id": null,
     "to_team_id": 141
+  },
+  {
+    "date": "2026-11-02",
+    "description": "CF Myles Straw elected free agency.",
+    "team": "Toronto Blue Jays",
+    "team_id": null,
+    "from_team_id": null,
+    "to_team_id": 141,
+    "typeCode": "DFA",
+    "typeDesc": "Declared Free Agency",
+    "effectiveDate": "2026-11-02",
+    "resolutionDate": "2026-11-02",
+    "id": 947714
+  },
+  {
+    "date": "2026-12-01",
+    "description": "Kansas City Royals activated CF Myles Straw.",
+    "team": "Kansas City Royals",
+    "team_id": null,
+    "from_team_id": null,
+    "to_team_id": 118,
+    "typeCode": "SC",
+    "typeDesc": "Status Change",
+    "effectiveDate": "2026-12-01",
+    "resolutionDate": "2026-12-01",
+    "id": 951657
+  },
+  {
+    "date": "2026-12-01",
+    "description": "Kansas City Royals signed free agent CF Myles Straw.",
+    "team": "Kansas City Royals",
+    "team_id": null,
+    "from_team_id": null,
+    "to_team_id": 118,
+    "typeCode": "SFA",
+    "typeDesc": "Signed as Free Agent",
+    "effectiveDate": "2026-12-01",
+    "resolutionDate": "2026-12-01",
+    "id": 951530
   }
 ]

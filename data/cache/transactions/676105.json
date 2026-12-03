@@ -334,5 +334,31 @@
     "team_id": null,
     "from_team_id": 342,
     "to_team_id": 115
+  },
+  {
+    "date": "2026-11-29",
+    "description": "Colorado Rockies designated RHP Jeff Criswell for assignment.",
+    "team": "Colorado Rockies",
+    "team_id": null,
+    "from_team_id": null,
+    "to_team_id": 115,
+    "typeCode": "DES",
+    "typeDesc": "Designated for Assignment",
+    "effectiveDate": "2026-11-29",
+    "resolutionDate": "2026-11-29",
+    "id": 951460
+  },
+  {
+    "date": "2026-12-01",
+    "description": "Colorado Rockies traded RHP Jeff Criswell to Houston Astros.",
+    "team": "Houston Astros",
+    "team_id": null,
+    "from_team_id": 115,
+    "to_team_id": 117,
+    "typeCode": "TR",
+    "typeDesc": "Trade",
+    "effectiveDate": "2026-12-01",
+    "resolutionDate": null,
+    "id": 951611
   }
 ]

@@ -622,5 +622,44 @@
     "team_id": null,
     "from_team_id": null,
     "to_team_id": 112
+  },
+  {
+    "date": "2026-11-02",
+    "description": "RHP Clay Holmes elected free agency.",
+    "team": "Chicago Cubs",
+    "team_id": null,
+    "from_team_id": null,
+    "to_team_id": 112,
+    "typeCode": "DFA",
+    "typeDesc": "Declared Free Agency",
+    "effectiveDate": "2026-11-02",
+    "resolutionDate": "2026-11-02",
+    "id": 947816
+  },
+  {
+    "date": "2026-12-01",
+    "description": "Los Angeles Dodgers signed free agent RHP Clay Holmes.",
+    "team": "Los Angeles Dodgers",
+    "team_id": null,
+    "from_team_id": null,
+    "to_team_id": 119,
+    "typeCode": "SFA",
+    "typeDesc": "Signed as Free Agent",
+    "effectiveDate": "2026-12-01",
+    "resolutionDate": "2026-12-01",
+    "id": 951564
+  },
+  {
+    "date": "2026-12-01",
+    "description": "Los Angeles Dodgers activated RHP Clay Holmes.",
+    "team": "Los Angeles Dodgers",
+    "team_id": null,
+    "from_team_id": null,
+    "to_team_id": 119,
+    "typeCode": "SC",
+    "typeDesc": "Status Change",
+    "effectiveDate": "2026-12-01",
+    "resolutionDate": "2026-12-01",
+    "id": 951565
   }
 ]

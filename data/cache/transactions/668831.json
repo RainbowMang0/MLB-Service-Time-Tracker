@@ -286,5 +286,44 @@
     "team_id": null,
     "from_team_id": null,
     "to_team_id": 158
+  },
+  {
+    "date": "2026-10-29",
+    "description": "Milwaukee Brewers activated RHP Garrett Stallings.",
+    "team": "Milwaukee Brewers",
+    "team_id": null,
+    "from_team_id": null,
+    "to_team_id": 158,
+    "typeCode": "SC",
+    "typeDesc": "Status Change",
+    "effectiveDate": "2026-10-29",
+    "resolutionDate": "2026-10-29",
+    "id": 950675
+  },
+  {
+    "date": "2026-12-01",
+    "description": "Milwaukee Brewers designated RHP Garrett Stallings for assignment.",
+    "team": "Milwaukee Brewers",
+    "team_id": null,
+    "from_team_id": null,
+    "to_team_id": 158,
+    "typeCode": "DES",
+    "typeDesc": "Designated for Assignment",
+    "effectiveDate": "2026-12-01",
+    "resolutionDate": "2026-12-01",
+    "id": 951605
+  },
+  {
+    "date": "2026-12-01",
+    "description": "Milwaukee Brewers traded RHP Garrett Stallings to Houston Astros.",
+    "team": "Houston Astros",
+    "team_id": null,
+    "from_team_id": 158,
+    "to_team_id": 117,
+    "typeCode": "TR",
+    "typeDesc": "Trade",
+    "effectiveDate": "2026-12-01",
+    "resolutionDate": null,
+    "id": 951634
   }
 ]
