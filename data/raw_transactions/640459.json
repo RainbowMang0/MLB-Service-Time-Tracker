@@ -1,7 +1,7 @@
 {
   "player_id": 640459,
-  "fetched_at": "2026-11-22T23:56:03Z",
-  "checksum": "sha256:dacf5f369d509c6b14a1a456b29d9efa7a8e4013b6a72ff65d71b3b4041d01c6",
+  "fetched_at": "2026-12-04T20:25:43Z",
+  "checksum": "sha256:3f677c204f2f070a204bca59f6811ec7b0abc9261ecbfed70a3f6e88b631c7bb",
   "transactions": [
     {
       "id": 159255,
@@ -2299,6 +2299,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "C Brian Navarreto assigned to Lehigh Valley IronPigs."
+    },
+    {
+      "id": 951962,
+      "person": {
+        "id": 640459,
+        "fullName": "Brian Navarreto",
+        "link": "/api/v1/people/640459",
+        "nameSlug": "brian-navarreto-640459"
+      },
+      "toTeam": {
+        "id": 4089,
+        "name": "LBPRC All-Stars",
+        "link": "/api/v1/teams/4089"
+      },
+      "date": "2026-12-04",
+      "effectiveDate": "2026-12-04",
+      "resolutionDate": "2026-12-04",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "C Brian Navarreto assigned to LBPRC All-Stars."
     }
   ]
 }

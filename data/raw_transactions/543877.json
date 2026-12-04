@@ -1,7 +1,7 @@
 {
   "player_id": 543877,
-  "fetched_at": "2026-12-03T14:38:22Z",
-  "checksum": "sha256:9c536d161e8038c2d48e8a35c4a02780d14abf9424494485749f8d95d4027299",
+  "fetched_at": "2026-12-04T20:25:43Z",
+  "checksum": "sha256:90edf5767e4d6f82743e8d7510a37ad7d08105a59130f223547e1660a8b64356",
   "transactions": [
     {
       "id": 15473,
@@ -1662,6 +1662,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "C Christian Vázquez assigned to Cangrejeros de Santurce."
+    },
+    {
+      "id": 951963,
+      "person": {
+        "id": 543877,
+        "fullName": "Christian Vázquez",
+        "link": "/api/v1/people/543877",
+        "nameSlug": "christian-vazquez-543877"
+      },
+      "toTeam": {
+        "id": 4089,
+        "name": "LBPRC All-Stars",
+        "link": "/api/v1/teams/4089"
+      },
+      "date": "2026-12-04",
+      "effectiveDate": "2026-12-04",
+      "resolutionDate": "2026-12-04",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "C Christian Vázquez assigned to LBPRC All-Stars."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 691182,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:26b43a63aeb87a4946e6b31938a26ae885e72b43c4a936cdea8e67e95df2a8a5",
+  "fetched_at": "2026-12-04T20:25:43Z",
+  "checksum": "sha256:d081622d292d8afb22e30505d1112c662ca69080e6f1dd9b0a4ac4959a1140f5",
   "transactions": [
     {
       "id": 414842,
@@ -1208,6 +1208,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "2B Adael Amador assigned to Aguilas Cibaenas."
+    },
+    {
+      "id": 951944,
+      "person": {
+        "id": 691182,
+        "fullName": "Adael Amador",
+        "link": "/api/v1/people/691182",
+        "nameSlug": "adael-amador-691182"
+      },
+      "toTeam": {
+        "id": 4088,
+        "name": "LIDOM All-Stars",
+        "link": "/api/v1/teams/4088"
+      },
+      "date": "2026-12-04",
+      "effectiveDate": "2026-12-04",
+      "resolutionDate": "2026-12-04",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "2B Adael Amador assigned to LIDOM All-Stars."
     }
   ]
 }

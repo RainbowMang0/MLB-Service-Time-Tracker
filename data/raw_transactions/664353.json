@@ -1,7 +1,7 @@
 {
   "player_id": 664353,
-  "fetched_at": "2026-11-20T19:41:30Z",
-  "checksum": "sha256:59f77e7b214aae10776a8239850bea29bbb6bd7ab21875656a4d36ed1aad0e56",
+  "fetched_at": "2026-12-04T20:25:43Z",
+  "checksum": "sha256:e78a32bd5890875a700125dba596e07d018ab84844cfeaa954ad07dd534bf5c1",
   "transactions": [
     {
       "id": 369004,
@@ -1817,6 +1817,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP José Urquidy assigned to Venados de Mazatlan."
+    },
+    {
+      "id": 951909,
+      "person": {
+        "id": 664353,
+        "fullName": "José Urquidy",
+        "link": "/api/v1/people/664353",
+        "nameSlug": "jose-urquidy-664353"
+      },
+      "toTeam": {
+        "id": 679,
+        "name": "Venados de Mazatlan",
+        "link": "/api/v1/teams/679"
+      },
+      "date": "2026-12-03",
+      "effectiveDate": "2026-12-03",
+      "resolutionDate": "2026-12-03",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Venados de Mazatlan placed RHP José Urquidy on the reserve list."
     }
   ]
 }

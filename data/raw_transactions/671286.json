@@ -1,7 +1,7 @@
 {
   "player_id": 671286,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:8ace7f536eeb7e86a9d3e257126c1083ca3b3ae1652c4bc91c52bfe30a61022c",
+  "fetched_at": "2026-12-04T20:25:43Z",
+  "checksum": "sha256:b9a5d63f4e9be28b2f77b887b80bc87c15469dfe2489ed9eec4d37d2065085a5",
   "transactions": [
     {
       "id": 281049,
@@ -1482,6 +1482,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RF Johnathan Rodríguez assigned to Gigantes de Carolina."
+    },
+    {
+      "id": 951973,
+      "person": {
+        "id": 671286,
+        "fullName": "Johnathan Rodríguez",
+        "link": "/api/v1/people/671286",
+        "nameSlug": "johnathan-rodriguez-671286"
+      },
+      "toTeam": {
+        "id": 4089,
+        "name": "LBPRC All-Stars",
+        "link": "/api/v1/teams/4089"
+      },
+      "date": "2026-12-04",
+      "effectiveDate": "2026-12-04",
+      "resolutionDate": "2026-12-04",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RF Johnathan Rodríguez assigned to LBPRC All-Stars."
     }
   ]
 }

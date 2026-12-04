@@ -1,7 +1,7 @@
 {
   "player_id": 606115,
-  "fetched_at": "2026-11-10T19:25:05Z",
-  "checksum": "sha256:2b5ab504f73654496c372f8eaa130a1cc2b2377e566dfcf8ece141df4b2e10ea",
+  "fetched_at": "2026-12-04T20:25:43Z",
+  "checksum": "sha256:c7578974cd8a962516976e01f8bf712652ec0fa7d8ee734fd7643df828588f9e",
   "transactions": [
     {
       "id": 370842,
@@ -1514,6 +1514,46 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Caribes de Anzoategui signed free agent SS Orlando Arcia."
+    },
+    {
+      "id": 951984,
+      "person": {
+        "id": 606115,
+        "fullName": "Orlando Arcia",
+        "link": "/api/v1/people/606115",
+        "nameSlug": "orlando-arcia-606115"
+      },
+      "toTeam": {
+        "id": 113,
+        "name": "Cincinnati Reds",
+        "link": "/api/v1/teams/113"
+      },
+      "date": "2026-12-03",
+      "effectiveDate": "2026-12-03",
+      "resolutionDate": "2026-12-03",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Cincinnati Reds signed free agent SS Orlando Arcia to a minor league contract."
+    },
+    {
+      "id": 951985,
+      "person": {
+        "id": 606115,
+        "fullName": "Orlando Arcia",
+        "link": "/api/v1/people/606115",
+        "nameSlug": "orlando-arcia-606115"
+      },
+      "toTeam": {
+        "id": 416,
+        "name": "Louisville Bats",
+        "link": "/api/v1/teams/416"
+      },
+      "date": "2026-12-03",
+      "effectiveDate": "2026-12-03",
+      "resolutionDate": "2026-12-03",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS Orlando Arcia assigned to Louisville Bats."
     }
   ]
 }

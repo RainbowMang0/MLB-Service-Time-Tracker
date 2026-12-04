@@ -1,7 +1,7 @@
 {
   "player_id": 593679,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:a43f3b0381ed66bdd594a2c5b2463ecdeece75a250f6f6e3530ca2ae0080af08",
+  "fetched_at": "2026-12-04T20:25:43Z",
+  "checksum": "sha256:b23a9530aaab8749cf9f0a0ba91eac82851df9d9e7305f1bc36cf1584927d40f",
   "transactions": [
     {
       "id": 370439,
@@ -1242,6 +1242,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "El Aguila de Veracruz signed free agent RHP Gabriel Ynoa."
+    },
+    {
+      "id": 951901,
+      "person": {
+        "id": 593679,
+        "fullName": "Gabriel Ynoa",
+        "link": "/api/v1/people/593679",
+        "nameSlug": "gabriel-ynoa-593679"
+      },
+      "toTeam": {
+        "id": 696,
+        "name": "Navegantes del Magallanes",
+        "link": "/api/v1/teams/696"
+      },
+      "date": "2026-12-03",
+      "effectiveDate": "2026-12-03",
+      "resolutionDate": "2026-12-03",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Gabriel Ynoa assigned to Navegantes del Magallanes."
     }
   ]
 }

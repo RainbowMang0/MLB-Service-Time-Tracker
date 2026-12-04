@@ -1,7 +1,7 @@
 {
   "player_id": 642584,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:a9d093b04a0238361b9037ed437b224f4e7f2aa30639cc644087afd2fe78ef23",
+  "fetched_at": "2026-12-04T20:25:43Z",
+  "checksum": "sha256:5f21b684f1ce93449064175c23ded2e09a81ee064ec9c082b7cdad3733c3b2c6",
   "transactions": [
     {
       "id": 370529,
@@ -1260,6 +1260,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Tecos de los Dos Laredos activated RHP Franklyn Kilome."
+    },
+    {
+      "id": 951900,
+      "person": {
+        "id": 642584,
+        "fullName": "Franklyn Kilome",
+        "link": "/api/v1/people/642584",
+        "nameSlug": "franklyn-kilome-642584"
+      },
+      "toTeam": {
+        "id": 696,
+        "name": "Navegantes del Magallanes",
+        "link": "/api/v1/teams/696"
+      },
+      "date": "2026-12-03",
+      "effectiveDate": "2026-12-03",
+      "resolutionDate": "2026-12-03",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Franklyn Kilome assigned to Navegantes del Magallanes."
     }
   ]
 }

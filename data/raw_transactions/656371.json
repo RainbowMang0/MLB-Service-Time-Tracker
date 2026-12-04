@@ -1,7 +1,7 @@
 {
   "player_id": 656371,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:5e523c0e886632fba957dac89f6e3ddcbaee427d288d0f791b1ed772198d3a8c",
+  "fetched_at": "2026-12-04T20:25:43Z",
+  "checksum": "sha256:0983ceae41243bf0595a544cd63972808d6709f0a8da3135e317df269fc32c9a",
   "transactions": [
     {
       "id": 194496,
@@ -2006,6 +2006,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "2B Isan Díaz assigned to Indios de Mayaguez."
+    },
+    {
+      "id": 951968,
+      "person": {
+        "id": 656371,
+        "fullName": "Isan Díaz",
+        "link": "/api/v1/people/656371",
+        "nameSlug": "isan-diaz-656371"
+      },
+      "toTeam": {
+        "id": 4089,
+        "name": "LBPRC All-Stars",
+        "link": "/api/v1/teams/4089"
+      },
+      "date": "2026-12-04",
+      "effectiveDate": "2026-12-04",
+      "resolutionDate": "2026-12-04",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "2B Isan Díaz assigned to LBPRC All-Stars."
     }
   ]
 }

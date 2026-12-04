@@ -1,7 +1,7 @@
 {
   "player_id": 605446,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:dd44738ce17e5857dedf2006db14a2fc9833888ce78d7cd4a4bb19acb0f50c58",
+  "fetched_at": "2026-12-04T20:25:43Z",
+  "checksum": "sha256:8de1c9a98d3cf41575fc00e574efbf4ed41665836163218891ed3bad34a1461f",
   "transactions": [
     {
       "id": 94444,
@@ -2524,6 +2524,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Dereck Rodríguez assigned to Cangrejeros de Santurce."
+    },
+    {
+      "id": 951959,
+      "person": {
+        "id": 605446,
+        "fullName": "Dereck Rodríguez",
+        "link": "/api/v1/people/605446",
+        "nameSlug": "dereck-rodriguez-605446"
+      },
+      "toTeam": {
+        "id": 4089,
+        "name": "LBPRC All-Stars",
+        "link": "/api/v1/teams/4089"
+      },
+      "date": "2026-12-04",
+      "effectiveDate": "2026-12-04",
+      "resolutionDate": "2026-12-04",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Dereck Rodríguez assigned to LBPRC All-Stars."
     }
   ]
 }

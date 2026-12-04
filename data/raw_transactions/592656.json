@@ -1,7 +1,7 @@
 {
   "player_id": 592656,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:8d3e38de23d47036ae3dc192e355d7ca5f4b9610b21a2b5014d2b65e565dfd8b",
+  "fetched_at": "2026-12-04T20:25:43Z",
+  "checksum": "sha256:92e854b0c5470a44d282ec87254c6fdc99d41e68b5208b61aded857310f41775",
   "transactions": [
     {
       "id": 55548,
@@ -2165,6 +2165,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RF Henry Ramos assigned to Cangrejeros de Santurce."
+    },
+    {
+      "id": 951972,
+      "person": {
+        "id": 592656,
+        "fullName": "Henry Ramos",
+        "link": "/api/v1/people/592656",
+        "nameSlug": "henry-ramos-592656"
+      },
+      "toTeam": {
+        "id": 4089,
+        "name": "LBPRC All-Stars",
+        "link": "/api/v1/teams/4089"
+      },
+      "date": "2026-12-04",
+      "effectiveDate": "2026-12-04",
+      "resolutionDate": "2026-12-04",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RF Henry Ramos assigned to LBPRC All-Stars."
     }
   ]
 }

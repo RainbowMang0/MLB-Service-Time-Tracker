@@ -1,7 +1,7 @@
 {
   "player_id": 570481,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:5310254afe295424e1f57afd718d78e5a0b5ed6ca1dc5821c8da7754e5a36990",
+  "fetched_at": "2026-12-04T20:25:43Z",
+  "checksum": "sha256:22ee9d3014bd1a9b8bc3022246f91fd758e4398cd4bc75b05ffdc6387c8c8010",
   "transactions": [
     {
       "id": 7119,
@@ -1851,6 +1851,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "2B Erik González assigned to Leones del Escogido."
+    },
+    {
+      "id": 951940,
+      "person": {
+        "id": 570481,
+        "fullName": "Erik González",
+        "link": "/api/v1/people/570481",
+        "nameSlug": "erik-gonzalez-570481"
+      },
+      "toTeam": {
+        "id": 4088,
+        "name": "LIDOM All-Stars",
+        "link": "/api/v1/teams/4088"
+      },
+      "date": "2026-12-04",
+      "effectiveDate": "2026-12-04",
+      "resolutionDate": "2026-12-04",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "2B Erik González assigned to LIDOM All-Stars."
     }
   ]
 }

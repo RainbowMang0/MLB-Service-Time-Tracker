@@ -1,7 +1,7 @@
 {
   "player_id": 516809,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:e25f192bf138693300e57b807c5d030756ed04628cf024b848d2cf9e5236f10e",
+  "fetched_at": "2026-12-04T20:25:43Z",
+  "checksum": "sha256:495197f0f55b542b25799eaa082fc6d5de29d3c18efb395926bab1407301101e",
   "transactions": [
     {
       "id": 26564,
@@ -1932,6 +1932,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "LF Junior Lake assigned to Leones del Escogido."
+    },
+    {
+      "id": 951947,
+      "person": {
+        "id": 516809,
+        "fullName": "Junior Lake",
+        "link": "/api/v1/people/516809",
+        "nameSlug": "junior-lake-516809"
+      },
+      "toTeam": {
+        "id": 4088,
+        "name": "LIDOM All-Stars",
+        "link": "/api/v1/teams/4088"
+      },
+      "date": "2026-12-04",
+      "effectiveDate": "2026-12-04",
+      "resolutionDate": "2026-12-04",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LF Junior Lake assigned to LIDOM All-Stars."
     }
   ]
 }

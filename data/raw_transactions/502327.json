@@ -1,7 +1,7 @@
 {
   "player_id": 502327,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:14e5ae0768c243e478aa7bc35351320721c60bb1593f3a5ecfaf6b8d8051e09c",
+  "fetched_at": "2026-12-04T20:25:43Z",
+  "checksum": "sha256:fadb400983e90884c6faf65a68db2a80fef6b387e31c2629dc5f1d87b39b5d48",
   "transactions": [
     {
       "id": 28015,
@@ -1531,6 +1531,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "LHP Héctor Santiago assigned to Criollos de Caguas."
+    },
+    {
+      "id": 951951,
+      "person": {
+        "id": 502327,
+        "fullName": "Héctor Santiago",
+        "link": "/api/v1/people/502327",
+        "nameSlug": "hector-santiago-502327"
+      },
+      "toTeam": {
+        "id": 4089,
+        "name": "LBPRC All-Stars",
+        "link": "/api/v1/teams/4089"
+      },
+      "date": "2026-12-04",
+      "effectiveDate": "2026-12-04",
+      "resolutionDate": "2026-12-04",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Héctor Santiago assigned to LBPRC All-Stars."
     }
   ]
 }

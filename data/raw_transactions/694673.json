@@ -1,7 +1,7 @@
 {
   "player_id": 694673,
-  "fetched_at": "2026-12-03T14:38:22Z",
-  "checksum": "sha256:27d713d316a7516416f4064ae856323bb61813d413c82147d63c2c1066e8ce7b",
+  "fetched_at": "2026-12-04T20:25:43Z",
+  "checksum": "sha256:8df9fa7bdd945e30b82d2714e265e22ee9755b80525d7f9be8703ddf6185ebc5",
   "transactions": [
     {
       "id": 508073,
@@ -682,6 +682,26 @@
       "typeCode": "NUM",
       "typeDesc": "Number Change",
       "description": "1B Abimelec Ortiz changed number to 16."
+    },
+    {
+      "id": 951969,
+      "person": {
+        "id": 694673,
+        "fullName": "Abimelec Ortiz",
+        "link": "/api/v1/people/694673",
+        "nameSlug": "abimelec-ortiz-694673"
+      },
+      "toTeam": {
+        "id": 4089,
+        "name": "LBPRC All-Stars",
+        "link": "/api/v1/teams/4089"
+      },
+      "date": "2026-12-04",
+      "effectiveDate": "2026-12-04",
+      "resolutionDate": "2026-12-04",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "1B Abimelec Ortiz assigned to LBPRC All-Stars."
     }
   ]
 }

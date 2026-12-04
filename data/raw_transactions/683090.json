@@ -1,7 +1,7 @@
 {
   "player_id": 683090,
-  "fetched_at": "2026-11-14T17:44:12Z",
-  "checksum": "sha256:56dd011bffe200c716bbf3fb2bca45173aa80f83beb69b39802c426b05122b03",
+  "fetched_at": "2026-12-04T20:25:43Z",
+  "checksum": "sha256:8ade5e0ba9bb265a3d8a9aff33a2175f8ced2e9aedc9ca690ceaf34f83ff3691",
   "transactions": [
     {
       "id": 373795,
@@ -1153,6 +1153,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "LF Matthew Lugo assigned to Indios de Mayaguez."
+    },
+    {
+      "id": 951971,
+      "person": {
+        "id": 683090,
+        "fullName": "Matthew Lugo",
+        "link": "/api/v1/people/683090",
+        "nameSlug": "matthew-lugo-683090"
+      },
+      "toTeam": {
+        "id": 4089,
+        "name": "LBPRC All-Stars",
+        "link": "/api/v1/teams/4089"
+      },
+      "date": "2026-12-04",
+      "effectiveDate": "2026-12-04",
+      "resolutionDate": "2026-12-04",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LF Matthew Lugo assigned to LBPRC All-Stars."
     }
   ]
 }

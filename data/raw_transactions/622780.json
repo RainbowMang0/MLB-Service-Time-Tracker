@@ -1,7 +1,7 @@
 {
   "player_id": 622780,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:86c5cfec4c1ea7c75ef3ea08f8bb0259d8bf09a33a86b384e0fa14d8ba44d97a",
+  "fetched_at": "2026-12-04T20:25:43Z",
+  "checksum": "sha256:6cef1dc42f5d1e9f335ca0ecc8fc7368758174bcbbb1f365b0723a78d8766dd8",
   "transactions": [
     {
       "id": 121168,
@@ -1980,6 +1980,46 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "LHP Angel Perdomo assigned to Aguilas de Mexicali."
+    },
+    {
+      "id": 951980,
+      "person": {
+        "id": 622780,
+        "fullName": "Angel Perdomo",
+        "link": "/api/v1/people/622780",
+        "nameSlug": "angel-perdomo-622780"
+      },
+      "toTeam": {
+        "id": 110,
+        "name": "Baltimore Orioles",
+        "link": "/api/v1/teams/110"
+      },
+      "date": "2026-12-02",
+      "effectiveDate": "2026-12-02",
+      "resolutionDate": "2026-12-02",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Baltimore Orioles signed free agent LHP Angel Perdomo to a minor league contract."
+    },
+    {
+      "id": 951981,
+      "person": {
+        "id": 622780,
+        "fullName": "Angel Perdomo",
+        "link": "/api/v1/people/622780",
+        "nameSlug": "angel-perdomo-622780"
+      },
+      "toTeam": {
+        "id": 568,
+        "name": "Norfolk Tides",
+        "link": "/api/v1/teams/568"
+      },
+      "date": "2026-12-02",
+      "effectiveDate": "2026-12-02",
+      "resolutionDate": "2026-12-02",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Angel Perdomo assigned to Norfolk Tides."
     }
   ]
 }

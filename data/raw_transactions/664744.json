@@ -1,7 +1,7 @@
 {
   "player_id": 664744,
-  "fetched_at": "2026-11-23T00:11:12Z",
-  "checksum": "sha256:76a6affa6300610f7fe594b70f343a4c5731812c24e7ebf0543416da0f370663",
+  "fetched_at": "2026-12-04T20:25:43Z",
+  "checksum": "sha256:ab73d85e77cf43c1a80ae0c3ea21702888fa395743047519e986b029c1344f4e",
   "transactions": [
     {
       "id": 230584,
@@ -1761,6 +1761,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Jose Espada assigned to St. Paul Saints."
+    },
+    {
+      "id": 951961,
+      "person": {
+        "id": 664744,
+        "fullName": "Jose Espada",
+        "link": "/api/v1/people/664744",
+        "nameSlug": "jose-espada-664744"
+      },
+      "toTeam": {
+        "id": 4089,
+        "name": "LBPRC All-Stars",
+        "link": "/api/v1/teams/4089"
+      },
+      "date": "2026-12-04",
+      "effectiveDate": "2026-12-04",
+      "resolutionDate": "2026-12-04",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Jose Espada assigned to LBPRC All-Stars."
     }
   ]
 }

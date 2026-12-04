@@ -1,7 +1,7 @@
 {
   "player_id": 608167,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:1b80154cb826802b3514c2e4bdc19449441ae4d42fdef54fd394c82fe4170622",
+  "fetched_at": "2026-12-04T20:25:43Z",
+  "checksum": "sha256:d955fe2fbd59fe0ca2acee9b0e49f9f5f4d2e0e5cd3b3e5bdfa4f0760e4a8eae",
   "transactions": [
     {
       "id": 370848,
@@ -2236,6 +2236,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Jonathan Aro assigned to Aguilas Cibaenas."
+    },
+    {
+      "id": 951922,
+      "person": {
+        "id": 608167,
+        "fullName": "Jonathan Aro",
+        "link": "/api/v1/people/608167",
+        "nameSlug": "jonathan-aro-608167"
+      },
+      "toTeam": {
+        "id": 4088,
+        "name": "LIDOM All-Stars",
+        "link": "/api/v1/teams/4088"
+      },
+      "date": "2026-12-04",
+      "effectiveDate": "2026-12-04",
+      "resolutionDate": "2026-12-04",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Jonathan Aro assigned to LIDOM All-Stars."
     }
   ]
 }

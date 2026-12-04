@@ -1,7 +1,7 @@
 {
   "player_id": 595943,
-  "fetched_at": "2026-11-14T17:44:12Z",
-  "checksum": "sha256:b0a1037808eeee3e242bf44e31f8207991cd72847e77d6eb933545754c619b12",
+  "fetched_at": "2026-12-04T20:25:43Z",
+  "checksum": "sha256:9ca3eb0dd9a17ee74eddb4e4293d3e7a212acb25f48c2db746f13cfea8efe159",
   "transactions": [
     {
       "id": 100578,
@@ -2230,6 +2230,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Aguilas de Mexicali placed 3B Phillip Evans on the reserve list."
+    },
+    {
+      "id": 951904,
+      "person": {
+        "id": 595943,
+        "fullName": "Phillip Evans",
+        "link": "/api/v1/people/595943",
+        "nameSlug": "phillip-evans-595943"
+      },
+      "toTeam": {
+        "id": 673,
+        "name": "Aguilas de Mexicali",
+        "link": "/api/v1/teams/673"
+      },
+      "date": "2026-12-03",
+      "effectiveDate": "2026-12-03",
+      "resolutionDate": "2026-12-03",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Aguilas de Mexicali activated 3B Phillip Evans from the reserve list."
     }
   ]
 }

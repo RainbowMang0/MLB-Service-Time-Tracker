@@ -1,7 +1,7 @@
 {
   "player_id": 657053,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:fac35097fd8453e170d0d9ba2907a4633c6649b0ac02fba9e7f465b2f7e3049e",
+  "fetched_at": "2026-12-04T20:25:43Z",
+  "checksum": "sha256:7fc83bd445742c29f456e0ffa209f22a4cb865a0a67684fd68eaedbf58411b72",
   "transactions": [
     {
       "id": 196523,
@@ -1999,6 +1999,26 @@
       "typeCode": "REL",
       "typeDesc": "Released",
       "description": "Leones del Caracas released RHP Touki Toussaint."
+    },
+    {
+      "id": 951905,
+      "person": {
+        "id": 657053,
+        "fullName": "Touki Toussaint",
+        "link": "/api/v1/people/657053",
+        "nameSlug": "touki-toussaint-657053"
+      },
+      "toTeam": {
+        "id": 673,
+        "name": "Aguilas de Mexicali",
+        "link": "/api/v1/teams/673"
+      },
+      "date": "2026-12-03",
+      "effectiveDate": "2026-12-03",
+      "resolutionDate": "2026-12-03",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Touki Toussaint assigned to Aguilas de Mexicali."
     }
   ]
 }

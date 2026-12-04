@@ -1,7 +1,7 @@
 {
   "player_id": 676679,
-  "fetched_at": "2026-12-01T01:18:39Z",
-  "checksum": "sha256:75a5b359df1ef9dba5318fcadb911459469424517013e1cc64552bd85a149296",
+  "fetched_at": "2026-12-04T20:25:43Z",
+  "checksum": "sha256:b5f877dc0637c945d7f1fba4ff6fb7acc81d83f31e9db8560d609bfbc49db565",
   "transactions": [
     {
       "id": 323148,
@@ -1972,6 +1972,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Baltimore Orioles signed free agent SS Luis Vázquez to a minor league contract."
+    },
+    {
+      "id": 951967,
+      "person": {
+        "id": 676679,
+        "fullName": "Luis Vázquez",
+        "link": "/api/v1/people/676679",
+        "nameSlug": "luis-vazquez-676679"
+      },
+      "toTeam": {
+        "id": 4089,
+        "name": "LBPRC All-Stars",
+        "link": "/api/v1/teams/4089"
+      },
+      "date": "2026-12-04",
+      "effectiveDate": "2026-12-04",
+      "resolutionDate": "2026-12-04",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS Luis Vázquez assigned to LBPRC All-Stars."
     }
   ]
 }

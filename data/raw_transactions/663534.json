@@ -1,7 +1,7 @@
 {
   "player_id": 663534,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:c300fba0958ad2069aead6b6925f16dd57801061051c1b526a1e2ef8ca4078cf",
+  "fetched_at": "2026-12-04T20:25:43Z",
+  "checksum": "sha256:9bb743c99e913747ad12782dd4ab0e60fb0085264859da800c2aeef4b22377a2",
   "transactions": [
     {
       "id": 230501,
@@ -1116,6 +1116,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Nash Walters elected free agency."
+    },
+    {
+      "id": 951982,
+      "person": {
+        "id": 663534,
+        "fullName": "Nash Walters",
+        "link": "/api/v1/people/663534",
+        "nameSlug": "nash-walters-663534"
+      },
+      "toTeam": {
+        "id": 111,
+        "name": "Boston Red Sox",
+        "link": "/api/v1/teams/111"
+      },
+      "date": "2026-12-03",
+      "effectiveDate": "2026-12-03",
+      "resolutionDate": "2026-12-03",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Boston Red Sox signed free agent RHP Nash Walters to a minor league contract."
+    },
+    {
+      "id": 951983,
+      "person": {
+        "id": 663534,
+        "fullName": "Nash Walters",
+        "link": "/api/v1/people/663534",
+        "nameSlug": "nash-walters-663534"
+      },
+      "toTeam": {
+        "id": 533,
+        "name": "Worcester Red Sox",
+        "link": "/api/v1/teams/533"
+      },
+      "date": "2026-12-03",
+      "effectiveDate": "2026-12-03",
+      "resolutionDate": "2026-12-03",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Nash Walters assigned to Worcester Red Sox."
     }
   ]
 }

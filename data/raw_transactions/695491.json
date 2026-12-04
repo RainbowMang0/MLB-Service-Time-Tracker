@@ -1,7 +1,7 @@
 {
   "player_id": 695491,
-  "fetched_at": "2026-11-15T23:54:38Z",
-  "checksum": "sha256:0da415ae6680ade7c8a16f80e7bb4dc3f4532e3272c944f4acfed7095c9963cf",
+  "fetched_at": "2026-12-04T20:25:43Z",
+  "checksum": "sha256:7dc33859b21b95aa59ff11f81d07b59292131f0c325bc60295c391ba6536f16c",
   "transactions": [
     {
       "id": 498203,
@@ -823,6 +823,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "LF Joshua Báez assigned to Leones del Escogido."
+    },
+    {
+      "id": 951949,
+      "person": {
+        "id": 695491,
+        "fullName": "Joshua Báez",
+        "link": "/api/v1/people/695491",
+        "nameSlug": "joshua-baez-695491"
+      },
+      "toTeam": {
+        "id": 4088,
+        "name": "LIDOM All-Stars",
+        "link": "/api/v1/teams/4088"
+      },
+      "date": "2026-12-04",
+      "effectiveDate": "2026-12-04",
+      "resolutionDate": "2026-12-04",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LF Joshua Báez assigned to LIDOM All-Stars."
     }
   ]
 }

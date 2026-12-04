@@ -1,7 +1,7 @@
 {
   "player_id": 593590,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:290b4e7d70d1dea7bd42ad1cd494537b908fa358cc6e48b4e8c27d2c17c4269e",
+  "fetched_at": "2026-12-04T20:25:43Z",
+  "checksum": "sha256:ea32be1e3136f279e8dbe16fa2c04f9c099f4b27dedc67cd0defc75d217e12f0",
   "transactions": [
     {
       "id": 47355,
@@ -1854,6 +1854,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "1B Webster Rivas assigned to Aguilas Cibaenas."
+    },
+    {
+      "id": 951929,
+      "person": {
+        "id": 593590,
+        "fullName": "Webster Rivas",
+        "link": "/api/v1/people/593590",
+        "nameSlug": "webster-rivas-593590"
+      },
+      "toTeam": {
+        "id": 4088,
+        "name": "LIDOM All-Stars",
+        "link": "/api/v1/teams/4088"
+      },
+      "date": "2026-12-04",
+      "effectiveDate": "2026-12-04",
+      "resolutionDate": "2026-12-04",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "1B Webster Rivas assigned to LIDOM All-Stars."
     }
   ]
 }

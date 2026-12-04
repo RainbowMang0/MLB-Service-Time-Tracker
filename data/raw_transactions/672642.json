@@ -1,7 +1,7 @@
 {
   "player_id": 672642,
-  "fetched_at": "2026-11-30T00:56:54Z",
-  "checksum": "sha256:bf038665c25a4e12064725e03fe1a6b240c6d68a746eee0dcd8ef668add3b538",
+  "fetched_at": "2026-12-04T20:25:43Z",
+  "checksum": "sha256:0badb829f92e9e858b54f042d1fd4b8c51457b545c7222eab7058d55d943e087",
   "transactions": [
     {
       "id": 290417,
@@ -1670,6 +1670,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RF Steward Berroa elected free agency."
+    },
+    {
+      "id": 951945,
+      "person": {
+        "id": 672642,
+        "fullName": "Steward Berroa",
+        "link": "/api/v1/people/672642",
+        "nameSlug": "steward-berroa-672642"
+      },
+      "toTeam": {
+        "id": 4088,
+        "name": "LIDOM All-Stars",
+        "link": "/api/v1/teams/4088"
+      },
+      "date": "2026-12-04",
+      "effectiveDate": "2026-12-04",
+      "resolutionDate": "2026-12-04",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "OF Steward Berroa assigned to LIDOM All-Stars."
     }
   ]
 }

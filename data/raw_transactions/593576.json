@@ -1,7 +1,7 @@
 {
   "player_id": 593576,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:3aaebd8fa81efccc80052314b13fe20551ffec2fc0582a4892b1468a7bd88509",
+  "fetched_at": "2026-12-04T20:25:43Z",
+  "checksum": "sha256:c2716d516ea637faf4eb08ca7f9ccac33ae0f36b2e95a3a57f16efa1b0f49702",
   "transactions": [
     {
       "id": 47332,
@@ -1671,6 +1671,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Héctor Neris assigned to Leones del Escogido."
+    },
+    {
+      "id": 951924,
+      "person": {
+        "id": 593576,
+        "fullName": "Héctor Neris",
+        "link": "/api/v1/people/593576",
+        "nameSlug": "hector-neris-593576"
+      },
+      "toTeam": {
+        "id": 4088,
+        "name": "LIDOM All-Stars",
+        "link": "/api/v1/teams/4088"
+      },
+      "date": "2026-12-04",
+      "effectiveDate": "2026-12-04",
+      "resolutionDate": "2026-12-04",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Héctor Neris assigned to LIDOM All-Stars."
     }
   ]
 }

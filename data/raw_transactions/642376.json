@@ -1,7 +1,7 @@
 {
   "player_id": 642376,
-  "fetched_at": "2026-12-03T14:38:22Z",
-  "checksum": "sha256:ceee907e2579632dd7e313960dc15436fbc0e2dcb1ba70d688a9907ab5a73779",
+  "fetched_at": "2026-12-04T20:25:43Z",
+  "checksum": "sha256:fb79ce095ba4d851f8279babfa1610973f3941c66f9e221e55c354a7b7a2cf66",
   "transactions": [
     {
       "id": 176006,
@@ -1090,6 +1090,26 @@
       "typeCode": "NUM",
       "typeDesc": "Number Change",
       "description": "LHP Jefry Yan changed number to 99."
+    },
+    {
+      "id": 951950,
+      "person": {
+        "id": 642376,
+        "fullName": "Jefry Yan",
+        "link": "/api/v1/people/642376",
+        "nameSlug": "jefry-yan-642376"
+      },
+      "toTeam": {
+        "id": 4088,
+        "name": "LIDOM All-Stars",
+        "link": "/api/v1/teams/4088"
+      },
+      "date": "2026-12-04",
+      "effectiveDate": "2026-12-04",
+      "resolutionDate": "2026-12-04",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Jefry Yan assigned to LIDOM All-Stars."
     }
   ]
 }

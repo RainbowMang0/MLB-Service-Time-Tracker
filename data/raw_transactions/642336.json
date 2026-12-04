@@ -1,7 +1,7 @@
 {
   "player_id": 642336,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:f95a813f20b1ecb3b3d4c91d697146b4f00b6215b929c9f7ea9d3a5231c588a1",
+  "fetched_at": "2026-12-04T20:25:43Z",
+  "checksum": "sha256:104b17a2673f500daacbab8e4f02974c64da57227560d7085de564a9a7ca4f03",
   "transactions": [
     {
       "id": 370851,
@@ -2002,6 +2002,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "C Francisco Mejía assigned to Tigres del Licey."
+    },
+    {
+      "id": 951927,
+      "person": {
+        "id": 642336,
+        "fullName": "Francisco Mejía",
+        "link": "/api/v1/people/642336",
+        "nameSlug": "francisco-mejia-642336"
+      },
+      "toTeam": {
+        "id": 4088,
+        "name": "LIDOM All-Stars",
+        "link": "/api/v1/teams/4088"
+      },
+      "date": "2026-12-04",
+      "effectiveDate": "2026-12-04",
+      "resolutionDate": "2026-12-04",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "C Francisco Mejía assigned to LIDOM All-Stars."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 605347,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:25e827ecb41d02ca146fbfa7a41a22f50d3a1a6932f6cbbc9d4603a4b1cf7efb",
+  "fetched_at": "2026-12-04T20:25:43Z",
+  "checksum": "sha256:294e47b1b0c4ac1c7ee0f0f55395f3a886d3e08b6ef071c5cdac07693327c658",
   "transactions": [
     {
       "id": 100391,
@@ -2279,6 +2279,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Jorge López assigned to Indios de Mayaguez."
+    },
+    {
+      "id": 951953,
+      "person": {
+        "id": 605347,
+        "fullName": "Jorge López",
+        "link": "/api/v1/people/605347",
+        "nameSlug": "jorge-lopez-605347"
+      },
+      "toTeam": {
+        "id": 4089,
+        "name": "LBPRC All-Stars",
+        "link": "/api/v1/teams/4089"
+      },
+      "date": "2026-12-04",
+      "effectiveDate": "2026-12-04",
+      "resolutionDate": "2026-12-04",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Jorge López assigned to LBPRC All-Stars."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 429664,
-  "fetched_at": "2026-11-17T20:33:14Z",
-  "checksum": "sha256:29b07e3130f683325e396c25b5c877d68959d4993ba6df8dea6ef65c114682fe",
+  "fetched_at": "2026-12-04T20:25:43Z",
+  "checksum": "sha256:4426a7d11a0d3373c1b16b8a7d9ba9f971723841e7bdb41b218fbffde9f4beea",
   "transactions": [
     {
       "id": 176256,
@@ -1281,6 +1281,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "2B Robinson Canó assigned to Estrellas Orientales."
+    },
+    {
+      "id": 951938,
+      "person": {
+        "id": 429664,
+        "fullName": "Robinson Canó",
+        "link": "/api/v1/people/429664",
+        "nameSlug": "robinson-cano-429664"
+      },
+      "toTeam": {
+        "id": 4088,
+        "name": "LIDOM All-Stars",
+        "link": "/api/v1/teams/4088"
+      },
+      "date": "2026-12-04",
+      "effectiveDate": "2026-12-04",
+      "resolutionDate": "2026-12-04",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "2B Robinson Canó assigned to LIDOM All-Stars."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 660644,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:70a4b0915fd164984b07713400cab54271fcfdb3a816a06e99c4981d056224c7",
+  "fetched_at": "2026-12-04T20:25:43Z",
+  "checksum": "sha256:89061de6932a4392a6c045b7fe610ba2973965e2dc8bef793c4cfe8e7c57f96c",
   "transactions": [
     {
       "id": 369036,
@@ -2299,6 +2299,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "SS Vidal Bruján assigned to Gwinnett Stripers."
+    },
+    {
+      "id": 951946,
+      "person": {
+        "id": 660644,
+        "fullName": "Vidal Bruján",
+        "link": "/api/v1/people/660644",
+        "nameSlug": "vidal-brujan-660644"
+      },
+      "toTeam": {
+        "id": 4088,
+        "name": "LIDOM All-Stars",
+        "link": "/api/v1/teams/4088"
+      },
+      "date": "2026-12-04",
+      "effectiveDate": "2026-12-04",
+      "resolutionDate": "2026-12-04",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS Vidal Bruján assigned to LIDOM All-Stars."
     }
   ]
 }

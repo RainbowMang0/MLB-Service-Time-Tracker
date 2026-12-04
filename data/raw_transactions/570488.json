@@ -1,7 +1,7 @@
 {
   "player_id": 570488,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:99aff9285772281eb7ea5c09f4821efb07cc67ba2f71d1c2b16e9a7ea7e471ba",
+  "fetched_at": "2026-12-04T20:25:43Z",
+  "checksum": "sha256:d33ace8d785372989ea17f2e3cda20db6e1c4828e6e07153f3fcf3cf2f11e5de",
   "transactions": [
     {
       "id": 7130,
@@ -2204,6 +2204,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Phillips Valdez assigned to Toros del Este."
+    },
+    {
+      "id": 951926,
+      "person": {
+        "id": 570488,
+        "fullName": "Phillips Valdez",
+        "link": "/api/v1/people/570488",
+        "nameSlug": "phillips-valdez-570488"
+      },
+      "toTeam": {
+        "id": 4088,
+        "name": "LIDOM All-Stars",
+        "link": "/api/v1/teams/4088"
+      },
+      "date": "2026-12-04",
+      "effectiveDate": "2026-12-04",
+      "resolutionDate": "2026-12-04",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Phillips Valdez assigned to LIDOM All-Stars."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 592254,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:c944ea949752b62fa3e754b65e718bf2419942c11a68dfdba07ab71fb3bd45e8",
+  "fetched_at": "2026-12-04T20:25:43Z",
+  "checksum": "sha256:4415e60d913055ed0294f9c2f96f1517e454e4c15a2ddb1d20d05286c47da99e",
   "transactions": [
     {
       "id": 160913,
@@ -2819,6 +2819,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP José De León assigned to Criollos de Caguas."
+    },
+    {
+      "id": 951952,
+      "person": {
+        "id": 592254,
+        "fullName": "José De León",
+        "link": "/api/v1/people/592254",
+        "nameSlug": "jose-de-leon-592254"
+      },
+      "toTeam": {
+        "id": 4089,
+        "name": "LBPRC All-Stars",
+        "link": "/api/v1/teams/4089"
+      },
+      "date": "2026-12-04",
+      "effectiveDate": "2026-12-04",
+      "resolutionDate": "2026-12-04",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP José De León assigned to LBPRC All-Stars."
     }
   ]
 }

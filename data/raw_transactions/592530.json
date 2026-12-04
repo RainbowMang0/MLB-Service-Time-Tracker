@@ -1,7 +1,7 @@
 {
   "player_id": 592530,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:24e0f80246b0f20fdc11874a7309f99f710cda49be94e0278b28048bdc5fac7c",
+  "fetched_at": "2026-12-04T20:25:43Z",
+  "checksum": "sha256:458ab4b1b983a100badbf650f5c3568dc39bde28497856455ec4eb6a12b36636",
   "transactions": [
     {
       "id": 370813,
@@ -1295,6 +1295,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "1B José Marmolejos assigned to Dominican Republic."
+    },
+    {
+      "id": 951941,
+      "person": {
+        "id": 592530,
+        "fullName": "José Marmolejos",
+        "link": "/api/v1/people/592530",
+        "nameSlug": "jose-marmolejos-592530"
+      },
+      "toTeam": {
+        "id": 4088,
+        "name": "LIDOM All-Stars",
+        "link": "/api/v1/teams/4088"
+      },
+      "date": "2026-12-04",
+      "effectiveDate": "2026-12-04",
+      "resolutionDate": "2026-12-04",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "1B José Marmolejos assigned to LIDOM All-Stars."
     }
   ]
 }
