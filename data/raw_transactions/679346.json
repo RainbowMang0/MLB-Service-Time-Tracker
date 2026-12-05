@@ -1,7 +1,7 @@
 {
   "player_id": 679346,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:0528363952803f8170c61329ac2c72b9ab2512fb7fd46953e3b271e6f8853881",
+  "fetched_at": "2026-12-05T19:58:37Z",
+  "checksum": "sha256:f2edcdcad798a1344c82d458e63fa3495be3a0b2e63ab6a574562aafa1a04434",
   "transactions": [
     {
       "id": 356691,
@@ -665,6 +665,30 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Edgar Navarro assigned to Cardenales de Lara."
+    },
+    {
+      "id": 952007,
+      "person": {
+        "id": 679346,
+        "fullName": "Edgar Navarro",
+        "link": "/api/v1/people/679346",
+        "nameSlug": "edgar-navarro-679346"
+      },
+      "fromTeam": {
+        "id": 693,
+        "name": "Cardenales de Lara",
+        "link": "/api/v1/teams/693"
+      },
+      "toTeam": {
+        "id": 694,
+        "name": "Caribes de Anzoategui",
+        "link": "/api/v1/teams/694"
+      },
+      "date": "2026-12-05",
+      "effectiveDate": "2026-12-05",
+      "typeCode": "TR",
+      "typeDesc": "Trade",
+      "description": "Caribes de Anzoategui traded LHP Liarvis Breto to Cardenales de Lara for RHP Edgar Navarro."
     }
   ]
 }
