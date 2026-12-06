@@ -1,7 +1,7 @@
 {
   "player_id": 672442,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:93b5d0f3077a00ebb7f50e1f307c9a36f846003da801349ed6c0293fa2f25e81",
+  "fetched_at": "2026-12-06T19:58:01Z",
+  "checksum": "sha256:ec0466e8deacfccccbf035d7d026eff1297093c5541862e5f4bb7ed46900b56e",
   "transactions": [
     {
       "id": 289766,
@@ -1279,6 +1279,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Yovanny Cruz assigned to Gigantes del Cibao."
+    },
+    {
+      "id": 952040,
+      "person": {
+        "id": 672442,
+        "fullName": "Yovanny Cruz",
+        "link": "/api/v1/people/672442",
+        "nameSlug": "yovanny-cruz-672442"
+      },
+      "toTeam": {
+        "id": 4088,
+        "name": "LIDOM All-Stars",
+        "link": "/api/v1/teams/4088"
+      },
+      "date": "2026-12-05",
+      "effectiveDate": "2026-12-05",
+      "resolutionDate": "2026-12-05",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Yovanny Cruz assigned to LIDOM All-Stars."
     }
   ]
 }

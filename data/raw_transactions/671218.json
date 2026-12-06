@@ -1,7 +1,7 @@
 {
   "player_id": 671218,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:7516df767a01c6c46e60d2ab0a5b81c4405a60272b59243e4f4041bc855b5b0e",
+  "fetched_at": "2026-12-06T19:58:01Z",
+  "checksum": "sha256:12e3a7c42c26ec1f06be085bc9eb44b85455eac9c1483cf427f541da775708c0",
   "transactions": [
     {
       "id": 280000,
@@ -1812,6 +1812,46 @@
       "typeCode": "NUM",
       "typeDesc": "Number Change",
       "description": "LF Heliot Ramos changed number to 34."
+    },
+    {
+      "id": 952025,
+      "person": {
+        "id": 671218,
+        "fullName": "Heliot Ramos",
+        "link": "/api/v1/people/671218",
+        "nameSlug": "heliot-ramos-671218"
+      },
+      "toTeam": {
+        "id": 4089,
+        "name": "LBPRC All-Stars",
+        "link": "/api/v1/teams/4089"
+      },
+      "date": "2026-12-05",
+      "effectiveDate": "2026-12-05",
+      "resolutionDate": "2026-12-05",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LF Heliot Ramos assigned to LBPRC All-Stars."
+    },
+    {
+      "id": 952026,
+      "person": {
+        "id": 671218,
+        "fullName": "Heliot Ramos",
+        "link": "/api/v1/people/671218",
+        "nameSlug": "heliot-ramos-671218"
+      },
+      "toTeam": {
+        "id": 4089,
+        "name": "LBPRC All-Stars",
+        "link": "/api/v1/teams/4089"
+      },
+      "date": "2026-12-05",
+      "effectiveDate": "2026-12-05",
+      "resolutionDate": "2026-12-05",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "LBPRC All-Stars activated LF Heliot Ramos."
     }
   ]
 }

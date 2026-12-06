@@ -1,7 +1,7 @@
 {
   "player_id": 621242,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:52637ddc202b2e63fead3be06147b7bab859d29b184ac1511903af6ecf6c0533",
+  "fetched_at": "2026-12-06T19:58:01Z",
+  "checksum": "sha256:d8976f21f894d640c7e13cb60b194880a50d09a14742b4cc138a953d290c893d",
   "transactions": [
     {
       "id": 123455,
@@ -1171,6 +1171,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Los Angeles Dodgers activated RHP Edwin Díaz from the 15-day injured list."
+    },
+    {
+      "id": 952045,
+      "person": {
+        "id": 621242,
+        "fullName": "Edwin Díaz",
+        "link": "/api/v1/people/621242",
+        "nameSlug": "edwin-diaz-621242"
+      },
+      "toTeam": {
+        "id": 4089,
+        "name": "LBPRC All-Stars",
+        "link": "/api/v1/teams/4089"
+      },
+      "date": "2026-12-05",
+      "effectiveDate": "2026-12-05",
+      "resolutionDate": "2026-12-05",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Edwin Díaz assigned to LBPRC All-Stars."
     }
   ]
 }

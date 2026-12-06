@@ -1,7 +1,7 @@
 {
   "player_id": 596019,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:e52f0cb0c87ee9507c22249f229abd4725c8c301f9aa6689bbf85318e79f6d7e",
+  "fetched_at": "2026-12-06T19:58:01Z",
+  "checksum": "sha256:e7d4d0deba5bed741503d93d79b5ceb9aa251cda6274293a887183ff97a3e6a1",
   "transactions": [
     {
       "id": 100541,
@@ -868,6 +868,26 @@
       "typeCode": "NUM",
       "typeDesc": "Number Change",
       "description": "SS Francisco Lindor changed number to 12."
+    },
+    {
+      "id": 952009,
+      "person": {
+        "id": 596019,
+        "fullName": "Francisco Lindor",
+        "link": "/api/v1/people/596019",
+        "nameSlug": "francisco-lindor-596019"
+      },
+      "toTeam": {
+        "id": 4089,
+        "name": "LBPRC All-Stars",
+        "link": "/api/v1/teams/4089"
+      },
+      "date": "2026-12-05",
+      "effectiveDate": "2026-12-05",
+      "resolutionDate": "2026-12-05",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS Francisco Lindor assigned to LBPRC All-Stars."
     }
   ]
 }

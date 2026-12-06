@@ -1,7 +1,7 @@
 {
   "player_id": 672715,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:3d0c86c335cb620fbc0fc11e2e6c8de9ac6b314ad8f140c9edaccec12bd68aad",
+  "fetched_at": "2026-12-06T19:58:01Z",
+  "checksum": "sha256:e8158e0bbcb4f4bba00ebace5d2696113658b3995477395399153c675dad477e",
   "transactions": [
     {
       "id": 290538,
@@ -1937,6 +1937,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Luis Patiño assigned to Tiburones de La Guaira."
+    },
+    {
+      "id": 952028,
+      "person": {
+        "id": 672715,
+        "fullName": "Luis Patiño",
+        "link": "/api/v1/people/672715",
+        "nameSlug": "luis-patino-672715"
+      },
+      "toTeam": {
+        "id": 678,
+        "name": "Tomateros de Culiacan",
+        "link": "/api/v1/teams/678"
+      },
+      "date": "2026-12-05",
+      "effectiveDate": "2026-12-05",
+      "resolutionDate": "2026-12-05",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Luis Patiño assigned to Tomateros de Culiacan."
     }
   ]
 }

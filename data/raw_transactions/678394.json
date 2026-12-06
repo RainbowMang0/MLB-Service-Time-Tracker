@@ -1,7 +1,7 @@
 {
   "player_id": 678394,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:a7d315f4242c9479c4464530b4e01d19ae1c6928be0d472266d6125dd7da4c9d",
+  "fetched_at": "2026-12-06T19:58:01Z",
+  "checksum": "sha256:8a2d1cd08fc69244031ee091a3f66f62d0bb1ffe1b87eac46c2c4ae5186063a5",
   "transactions": [
     {
       "id": 335526,
@@ -1054,6 +1054,26 @@
       "typeCode": "CU",
       "typeDesc": "Recalled",
       "description": "Boston Red Sox recalled RHP Brayan Bello from Worcester Red Sox."
+    },
+    {
+      "id": 952042,
+      "person": {
+        "id": 678394,
+        "fullName": "Brayan Bello",
+        "link": "/api/v1/people/678394",
+        "nameSlug": "brayan-bello-678394"
+      },
+      "toTeam": {
+        "id": 4088,
+        "name": "LIDOM All-Stars",
+        "link": "/api/v1/teams/4088"
+      },
+      "date": "2026-12-05",
+      "effectiveDate": "2026-12-05",
+      "resolutionDate": "2026-12-05",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Brayan Bello assigned to LIDOM All-Stars."
     }
   ]
 }

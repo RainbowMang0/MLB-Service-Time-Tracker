@@ -1,6 +1,6 @@
 {
   "player_id": 668952,
-  "fetched_at": "2026-12-05T19:58:37Z",
+  "fetched_at": "2026-12-06T19:58:01Z",
   "checksum": "sha256:81da9706feb2e3d200923db37e5f4974cd5c212ae4b65e493fdfae8e379f7f46",
   "transactions": [
     {
@@ -84,7 +84,7 @@
       "description": "Detroit Tigers signed 3B Ryan Kreidler."
     },
     {
-      "id": 411983,
+      "id": 463827,
       "person": {
         "id": 668952,
         "fullName": "Ryan Kreidler",
@@ -104,7 +104,7 @@
       "description": "3B Ryan Kreidler assigned to Connecticut Tigers."
     },
     {
-      "id": 463827,
+      "id": 411983,
       "person": {
         "id": 668952,
         "fullName": "Ryan Kreidler",
@@ -184,6 +184,26 @@
       "description": "3B Ryan Kreidler assigned to Tigers Organization."
     },
     {
+      "id": 473279,
+      "person": {
+        "id": 668952,
+        "fullName": "Ryan Kreidler",
+        "link": "/api/v1/people/668952",
+        "nameSlug": "ryan-kreidler-668952"
+      },
+      "toTeam": {
+        "id": 116,
+        "name": "Detroit Tigers",
+        "link": "/api/v1/teams/116"
+      },
+      "date": "2021-03-10",
+      "effectiveDate": "2021-03-10",
+      "resolutionDate": "2021-03-10",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS Ryan Kreidler assigned to Detroit Tigers ."
+    },
+    {
       "id": 475125,
       "person": {
         "id": 668952,
@@ -204,7 +224,7 @@
       "description": "SS Ryan Kreidler assigned to Detroit Tigers ."
     },
     {
-      "id": 473279,
+      "id": 489518,
       "person": {
         "id": 668952,
         "fullName": "Ryan Kreidler",
@@ -212,16 +232,16 @@
         "nameSlug": "ryan-kreidler-668952"
       },
       "toTeam": {
-        "id": 116,
-        "name": "Detroit Tigers",
-        "link": "/api/v1/teams/116"
+        "id": 106,
+        "name": "Erie SeaWolves",
+        "link": "/api/v1/teams/106"
       },
-      "date": "2021-03-10",
-      "effectiveDate": "2021-03-10",
-      "resolutionDate": "2021-03-10",
+      "date": "2021-04-29",
+      "effectiveDate": "2021-04-29",
+      "resolutionDate": "2021-04-29",
       "typeCode": "ASG",
       "typeDesc": "Assigned",
-      "description": "SS Ryan Kreidler assigned to Detroit Tigers ."
+      "description": "SS Ryan Kreidler assigned to Erie SeaWolves."
     },
     {
       "id": 488679,
@@ -268,26 +288,6 @@
       "description": "SS Ryan Kreidler assigned to Erie SeaWolves from Tigers Alternate Training Site."
     },
     {
-      "id": 489518,
-      "person": {
-        "id": 668952,
-        "fullName": "Ryan Kreidler",
-        "link": "/api/v1/people/668952",
-        "nameSlug": "ryan-kreidler-668952"
-      },
-      "toTeam": {
-        "id": 106,
-        "name": "Erie SeaWolves",
-        "link": "/api/v1/teams/106"
-      },
-      "date": "2021-04-29",
-      "effectiveDate": "2021-04-29",
-      "resolutionDate": "2021-04-29",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "SS Ryan Kreidler assigned to Erie SeaWolves."
-    },
-    {
       "id": 512045,
       "person": {
         "id": 668952,
@@ -332,26 +332,6 @@
       "description": "Salt River Rafters activated SS Ryan Kreidler."
     },
     {
-      "id": 605805,
-      "person": {
-        "id": 668952,
-        "fullName": "Ryan Kreidler",
-        "link": "/api/v1/people/668952",
-        "nameSlug": "ryan-kreidler-668952"
-      },
-      "toTeam": {
-        "id": 116,
-        "name": "Detroit Tigers",
-        "link": "/api/v1/teams/116"
-      },
-      "date": "2022-03-13",
-      "effectiveDate": "2022-03-13",
-      "resolutionDate": "2022-03-13",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "Detroit Tigers invited non-roster SS Ryan Kreidler to spring training."
-    },
-    {
       "id": 612337,
       "person": {
         "id": 668952,
@@ -370,6 +350,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "SS Ryan Kreidler roster status changed by Detroit Tigers."
+    },
+    {
+      "id": 605805,
+      "person": {
+        "id": 668952,
+        "fullName": "Ryan Kreidler",
+        "link": "/api/v1/people/668952",
+        "nameSlug": "ryan-kreidler-668952"
+      },
+      "toTeam": {
+        "id": 116,
+        "name": "Detroit Tigers",
+        "link": "/api/v1/teams/116"
+      },
+      "date": "2022-03-13",
+      "effectiveDate": "2022-03-13",
+      "resolutionDate": "2022-03-13",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "Detroit Tigers invited non-roster SS Ryan Kreidler to spring training."
     },
     {
       "id": 617747,
@@ -1433,7 +1433,7 @@
       "description": "St. Paul Saints activated CF Ryan Kreidler."
     },
     {
-      "id": 892960,
+      "id": 893150,
       "person": {
         "id": 668952,
         "fullName": "Ryan Kreidler",
@@ -1457,7 +1457,7 @@
       "description": "Minnesota Twins optioned CF Ryan Kreidler to St. Paul Saints."
     },
     {
-      "id": 893150,
+      "id": 892960,
       "person": {
         "id": 668952,
         "fullName": "Ryan Kreidler",

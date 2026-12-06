@@ -1,7 +1,7 @@
 {
   "player_id": 666971,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:e1d54b15d805e6a474e1437d40aff37f88803db4b0b81d14678fce5d0e849aa3",
+  "fetched_at": "2026-12-06T19:58:01Z",
+  "checksum": "sha256:6db9b9595b70140b4daf5cda21a59bd0e635262230731cd68f10e7f2d912de47",
   "transactions": [
     {
       "id": 253755,
@@ -1367,6 +1367,26 @@
       "typeCode": "REL",
       "typeDesc": "Released",
       "description": "Arizona Diamondbacks released LF Lourdes Gurriel Jr.."
+    },
+    {
+      "id": 952008,
+      "person": {
+        "id": 666971,
+        "fullName": "Lourdes Gurriel Jr.",
+        "link": "/api/v1/people/666971",
+        "nameSlug": "lourdes-gurriel-jr-666971"
+      },
+      "toTeam": {
+        "id": 672,
+        "name": "Tigres del Licey",
+        "link": "/api/v1/teams/672"
+      },
+      "date": "2026-12-05",
+      "effectiveDate": "2026-12-05",
+      "resolutionDate": "2026-12-05",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LF Lourdes Gurriel Jr. assigned to Tigres del Licey."
     }
   ]
 }

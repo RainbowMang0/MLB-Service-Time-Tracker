@@ -1,7 +1,7 @@
 {
   "player_id": 592696,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:dc3c513bad6240409449dec6b14aecf5203934a9147059dcbb31276f5d7eee3e",
+  "fetched_at": "2026-12-06T19:58:01Z",
+  "checksum": "sha256:1fc219f540e07b00ec749aacdb75fbd70f625c861cc8e03a52ecd6da9b7200da",
   "transactions": [
     {
       "id": 55041,
@@ -1891,6 +1891,46 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Puerto Rico activated OF Eddie Rosario."
+    },
+    {
+      "id": 952015,
+      "person": {
+        "id": 592696,
+        "fullName": "Eddie Rosario",
+        "link": "/api/v1/people/592696",
+        "nameSlug": "eddie-rosario-592696"
+      },
+      "toTeam": {
+        "id": 4089,
+        "name": "LBPRC All-Stars",
+        "link": "/api/v1/teams/4089"
+      },
+      "date": "2026-12-05",
+      "effectiveDate": "2026-12-05",
+      "resolutionDate": "2026-12-05",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "OF Eddie Rosario assigned to LBPRC All-Stars."
+    },
+    {
+      "id": 952016,
+      "person": {
+        "id": 592696,
+        "fullName": "Eddie Rosario",
+        "link": "/api/v1/people/592696",
+        "nameSlug": "eddie-rosario-592696"
+      },
+      "toTeam": {
+        "id": 4089,
+        "name": "LBPRC All-Stars",
+        "link": "/api/v1/teams/4089"
+      },
+      "date": "2026-12-05",
+      "effectiveDate": "2026-12-05",
+      "resolutionDate": "2026-12-05",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "LBPRC All-Stars activated OF Eddie Rosario."
     }
   ]
 }

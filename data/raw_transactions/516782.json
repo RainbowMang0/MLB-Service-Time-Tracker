@@ -1,7 +1,7 @@
 {
   "player_id": 516782,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:7710dee89f954c17a70adae792b4b8fa164b1f20e228dcfa59384bb1be52ec8e",
+  "fetched_at": "2026-12-06T19:58:01Z",
+  "checksum": "sha256:49ac82fd08a0773034bea8d2de7312234f38cb404204ef1cb7b18ba7ed1e974b",
   "transactions": [
     {
       "id": 6930,
@@ -1913,6 +1913,46 @@
       "typeCode": "REL",
       "typeDesc": "Released",
       "description": "Kansas City Royals released RF Starling Marte."
+    },
+    {
+      "id": 952014,
+      "person": {
+        "id": 516782,
+        "fullName": "Starling Marte",
+        "link": "/api/v1/people/516782",
+        "nameSlug": "starling-marte-516782"
+      },
+      "toTeam": {
+        "id": 4088,
+        "name": "LIDOM All-Stars",
+        "link": "/api/v1/teams/4088"
+      },
+      "date": "2026-12-05",
+      "effectiveDate": "2026-12-05",
+      "resolutionDate": "2026-12-05",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "LIDOM All-Stars activated RF Starling Marte."
+    },
+    {
+      "id": 952013,
+      "person": {
+        "id": 516782,
+        "fullName": "Starling Marte",
+        "link": "/api/v1/people/516782",
+        "nameSlug": "starling-marte-516782"
+      },
+      "toTeam": {
+        "id": 4088,
+        "name": "LIDOM All-Stars",
+        "link": "/api/v1/teams/4088"
+      },
+      "date": "2026-12-05",
+      "effectiveDate": "2026-12-05",
+      "resolutionDate": "2026-12-05",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RF Starling Marte assigned to LIDOM All-Stars."
     }
   ]
 }

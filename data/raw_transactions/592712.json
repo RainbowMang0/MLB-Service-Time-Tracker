@@ -1,7 +1,7 @@
 {
   "player_id": 592712,
-  "fetched_at": "2026-11-27T20:47:01Z",
-  "checksum": "sha256:2344013a4c2718665ef0ec32f232ccdfd044b2a1cd2045961d2cd16677cd292e",
+  "fetched_at": "2026-12-06T19:58:01Z",
+  "checksum": "sha256:a362202f61b15a0806567a08e93515eb81330ca3c4e2ae3848d2b5b0548dc723",
   "transactions": [
     {
       "id": 122963,
@@ -1507,6 +1507,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Connor Sadzeck assigned to Yaquis de Obregon."
+    },
+    {
+      "id": 952057,
+      "person": {
+        "id": 592712,
+        "fullName": "Connor Sadzeck",
+        "link": "/api/v1/people/592712",
+        "nameSlug": "connor-sadzeck-592712"
+      },
+      "toTeam": {
+        "id": 680,
+        "name": "Yaquis de Obregon",
+        "link": "/api/v1/teams/680"
+      },
+      "date": "2026-12-05",
+      "effectiveDate": "2026-12-05",
+      "resolutionDate": "2026-12-05",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Yaquis de Obregon placed RHP Connor Sadzeck on the reserve list."
     }
   ]
 }

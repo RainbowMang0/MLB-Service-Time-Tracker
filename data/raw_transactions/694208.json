@@ -1,7 +1,7 @@
 {
   "player_id": 694208,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:fe53d4174de12200ee1ed834a7b2ec6a7f84543a98c6f1e56f60192a9ba9bbb8",
+  "fetched_at": "2026-12-06T19:58:01Z",
+  "checksum": "sha256:3bf06ef4cdc7e725225ed042f14956799f6bf2590a5521963def82a0733da5b5",
   "transactions": [
     {
       "id": 460479,
@@ -826,6 +826,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Los Angeles Angels activated DH Moisés Ballesteros."
+    },
+    {
+      "id": 952067,
+      "person": {
+        "id": 694208,
+        "fullName": "Moisés Ballesteros",
+        "link": "/api/v1/people/694208",
+        "nameSlug": "moises-ballesteros-694208"
+      },
+      "toTeam": {
+        "id": 695,
+        "name": "Leones del Caracas",
+        "link": "/api/v1/teams/695"
+      },
+      "date": "2026-12-06",
+      "effectiveDate": "2026-12-06",
+      "resolutionDate": "2026-12-06",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "DH Moisés Ballesteros assigned to Leones del Caracas."
     }
   ]
 }

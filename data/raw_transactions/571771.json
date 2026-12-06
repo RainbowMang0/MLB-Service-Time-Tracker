@@ -1,7 +1,7 @@
 {
   "player_id": 571771,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:f975a379fa352c71b84cfb6f17f9b508d503c41f4282c08cded07d63938f6b24",
+  "fetched_at": "2026-12-06T19:58:01Z",
+  "checksum": "sha256:ae968e51622b78bca23fa747bd75e88263caaca552c4081400d5fc69b2ac957c",
   "transactions": [
     {
       "id": 13076,
@@ -1962,6 +1962,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "CF Enrique Hernández elected free agency."
+    },
+    {
+      "id": 952011,
+      "person": {
+        "id": 571771,
+        "fullName": "Enrique Hernández",
+        "link": "/api/v1/people/571771",
+        "nameSlug": "enrique-hernandez-571771"
+      },
+      "toTeam": {
+        "id": 4089,
+        "name": "LBPRC All-Stars",
+        "link": "/api/v1/teams/4089"
+      },
+      "date": "2026-12-05",
+      "effectiveDate": "2026-12-05",
+      "resolutionDate": "2026-12-05",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "3B Enrique Hernández assigned to LBPRC All-Stars."
+    },
+    {
+      "id": 952012,
+      "person": {
+        "id": 571771,
+        "fullName": "Enrique Hernández",
+        "link": "/api/v1/people/571771",
+        "nameSlug": "enrique-hernandez-571771"
+      },
+      "toTeam": {
+        "id": 4089,
+        "name": "LBPRC All-Stars",
+        "link": "/api/v1/teams/4089"
+      },
+      "date": "2026-12-05",
+      "effectiveDate": "2026-12-05",
+      "resolutionDate": "2026-12-05",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "LBPRC All-Stars activated 3B Enrique Hernández."
     }
   ]
 }
