@@ -1,7 +1,7 @@
 {
   "player_id": 467793,
-  "fetched_at": "2026-11-14T17:44:12Z",
-  "checksum": "sha256:475874cf4c103f1a21122d711c5c041d93b5fccdc27c1c34df36d0c828b26db9",
+  "fetched_at": "2026-12-07T00:07:52Z",
+  "checksum": "sha256:6e65f23ff7773b5bbab0ee995e6462368395b82db310c44389b89e333300c090",
   "transactions": [
     {
       "id": 16036,
@@ -710,7 +710,7 @@
       "description": "Seattle Mariners placed 1B Carlos Santana on the restricted list."
     },
     {
-      "id": 637852,
+      "id": 655649,
       "person": {
         "id": 467793,
         "fullName": "Carlos Santana",
@@ -730,7 +730,7 @@
       "description": "Seattle Mariners activated 1B Carlos Santana from the restricted list."
     },
     {
-      "id": 655649,
+      "id": 637852,
       "person": {
         "id": 467793,
         "fullName": "Carlos Santana",
@@ -770,26 +770,6 @@
       "description": "1B Carlos Santana elected free agency."
     },
     {
-      "id": 661906,
-      "person": {
-        "id": 467793,
-        "fullName": "Carlos Santana",
-        "link": "/api/v1/people/467793",
-        "nameSlug": "carlos-santana-467793"
-      },
-      "toTeam": {
-        "id": 134,
-        "name": "Pittsburgh Pirates",
-        "link": "/api/v1/teams/134"
-      },
-      "date": "2022-11-29",
-      "effectiveDate": "2022-11-29",
-      "resolutionDate": "2022-11-29",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Pittsburgh Pirates signed free agent 1B Carlos Santana."
-    },
-    {
       "id": 662832,
       "person": {
         "id": 467793,
@@ -808,6 +788,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Pittsburgh Pirates activated 1B Carlos Santana."
+    },
+    {
+      "id": 661906,
+      "person": {
+        "id": 467793,
+        "fullName": "Carlos Santana",
+        "link": "/api/v1/people/467793",
+        "nameSlug": "carlos-santana-467793"
+      },
+      "toTeam": {
+        "id": 134,
+        "name": "Pittsburgh Pirates",
+        "link": "/api/v1/teams/134"
+      },
+      "date": "2022-11-29",
+      "effectiveDate": "2022-11-29",
+      "resolutionDate": "2022-11-29",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Pittsburgh Pirates signed free agent 1B Carlos Santana."
     },
     {
       "id": 715038,
@@ -1297,7 +1297,7 @@
       "description": "Arizona Diamondbacks sent 1B Carlos Santana on a rehab assignment to ACL D-backs."
     },
     {
-      "id": 917360,
+      "id": 918907,
       "person": {
         "id": 467793,
         "fullName": "Carlos Santana",
@@ -1322,7 +1322,7 @@
       "description": "Arizona Diamondbacks sent 1B Carlos Santana on a rehab assignment to Reno Aces."
     },
     {
-      "id": 918907,
+      "id": 917360,
       "person": {
         "id": 467793,
         "fullName": "Carlos Santana",
@@ -1561,6 +1561,26 @@
       "description": "1B Carlos Santana assigned to Estrellas Orientales."
     },
     {
+      "id": 951813,
+      "person": {
+        "id": 467793,
+        "fullName": "Carlos Santana",
+        "link": "/api/v1/people/467793",
+        "nameSlug": "carlos-santana-467793"
+      },
+      "toTeam": {
+        "id": 671,
+        "name": "Leones del Escogido",
+        "link": "/api/v1/teams/671"
+      },
+      "date": "2026-11-13",
+      "effectiveDate": "2026-11-13",
+      "resolutionDate": "2026-11-13",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Leones del Escogido activated 1B Carlos Santana."
+    },
+    {
       "id": 950129,
       "person": {
         "id": 467793,
@@ -1579,6 +1599,46 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "1B Carlos Santana assigned to Leones del Escogido."
+    },
+    {
+      "id": 951814,
+      "person": {
+        "id": 467793,
+        "fullName": "Carlos Santana",
+        "link": "/api/v1/people/467793",
+        "nameSlug": "carlos-santana-467793"
+      },
+      "toTeam": {
+        "id": 136,
+        "name": "Seattle Mariners",
+        "link": "/api/v1/teams/136"
+      },
+      "date": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "resolutionDate": "2026-11-30",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Seattle Mariners signed free agent 1B Carlos Santana to a minor league contract."
+    },
+    {
+      "id": 951815,
+      "person": {
+        "id": 467793,
+        "fullName": "Carlos Santana",
+        "link": "/api/v1/people/467793",
+        "nameSlug": "carlos-santana-467793"
+      },
+      "toTeam": {
+        "id": 529,
+        "name": "Tacoma Rainiers",
+        "link": "/api/v1/teams/529"
+      },
+      "date": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "resolutionDate": "2026-11-30",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "1B Carlos Santana assigned to Tacoma Rainiers."
     }
   ]
 }
