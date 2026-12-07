@@ -1,7 +1,7 @@
 {
   "player_id": 628451,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:0599e87618fa191697053e77d3913fe4831a0cc9f5974154f5d116ca0d0394c5",
+  "fetched_at": "2026-12-07T00:47:22Z",
+  "checksum": "sha256:936d8d4fd47ab767f38e11eb0fa0653a5b4448c307feefe87fca3c373204730b",
   "transactions": [
     {
       "id": 239907,
@@ -444,6 +444,26 @@
       "description": "3B Andy Ibanez assigned to Rangers Alternate Training Site from Nashville Sounds."
     },
     {
+      "id": 464499,
+      "person": {
+        "id": 628451,
+        "fullName": "Andy Ibáñez",
+        "link": "/api/v1/people/628451",
+        "nameSlug": "andy-ibanez-628451"
+      },
+      "toTeam": {
+        "id": 556,
+        "name": "Nashville Sounds",
+        "link": "/api/v1/teams/556"
+      },
+      "date": "2020-10-06",
+      "effectiveDate": "2020-10-06",
+      "resolutionDate": "2020-10-06",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "3B Andy Ibanez assigned to Nashville Sounds."
+    },
+    {
       "id": 453079,
       "person": {
         "id": 628451,
@@ -466,26 +486,6 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "3B Andy Ibanez assigned to Nashville Sounds from Rangers Alternate Training Site."
-    },
-    {
-      "id": 464499,
-      "person": {
-        "id": 628451,
-        "fullName": "Andy Ibáñez",
-        "link": "/api/v1/people/628451",
-        "nameSlug": "andy-ibanez-628451"
-      },
-      "toTeam": {
-        "id": 556,
-        "name": "Nashville Sounds",
-        "link": "/api/v1/teams/556"
-      },
-      "date": "2020-10-06",
-      "effectiveDate": "2020-10-06",
-      "resolutionDate": "2020-10-06",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "3B Andy Ibanez assigned to Nashville Sounds."
     },
     {
       "id": 461660,
@@ -528,26 +528,6 @@
       "description": "2B Andy Ibanez assigned to Texas Rangers ."
     },
     {
-      "id": 469110,
-      "person": {
-        "id": 628451,
-        "fullName": "Andy Ibáñez",
-        "link": "/api/v1/people/628451",
-        "nameSlug": "andy-ibanez-628451"
-      },
-      "toTeam": {
-        "id": 102,
-        "name": "Round Rock Express",
-        "link": "/api/v1/teams/102"
-      },
-      "date": "2021-02-12",
-      "effectiveDate": "2021-02-12",
-      "resolutionDate": "2021-02-12",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "3B Andy Ibanez assigned to Round Rock Express."
-    },
-    {
       "id": 466846,
       "person": {
         "id": 628451,
@@ -568,28 +548,24 @@
       "description": "3B Andy Ibanez assigned to Round Rock Express."
     },
     {
-      "id": 484850,
+      "id": 469110,
       "person": {
         "id": 628451,
         "fullName": "Andy Ibáñez",
         "link": "/api/v1/people/628451",
         "nameSlug": "andy-ibanez-628451"
       },
-      "fromTeam": {
-        "id": 3290,
-        "name": "Rangers Alternate Training Site",
-        "link": "/api/v1/teams/3290"
-      },
       "toTeam": {
         "id": 102,
         "name": "Round Rock Express",
         "link": "/api/v1/teams/102"
       },
-      "date": "2021-05-04",
-      "effectiveDate": "2021-05-04",
+      "date": "2021-02-12",
+      "effectiveDate": "2021-02-12",
+      "resolutionDate": "2021-02-12",
       "typeCode": "ASG",
       "typeDesc": "Assigned",
-      "description": "2B Andy Ibanez assigned to Round Rock Express from Rangers Alternate Training Site."
+      "description": "3B Andy Ibanez assigned to Round Rock Express."
     },
     {
       "id": 484975,
@@ -614,6 +590,30 @@
       "typeCode": "SE",
       "typeDesc": "Selected",
       "description": "Texas Rangers selected the contract of 2B Andy Ibanez from Round Rock Express."
+    },
+    {
+      "id": 484850,
+      "person": {
+        "id": 628451,
+        "fullName": "Andy Ibáñez",
+        "link": "/api/v1/people/628451",
+        "nameSlug": "andy-ibanez-628451"
+      },
+      "fromTeam": {
+        "id": 3290,
+        "name": "Rangers Alternate Training Site",
+        "link": "/api/v1/teams/3290"
+      },
+      "toTeam": {
+        "id": 102,
+        "name": "Round Rock Express",
+        "link": "/api/v1/teams/102"
+      },
+      "date": "2021-05-04",
+      "effectiveDate": "2021-05-04",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "2B Andy Ibanez assigned to Round Rock Express from Rangers Alternate Training Site."
     },
     {
       "id": 488219,
@@ -1491,7 +1491,7 @@
       "description": "Syracuse Mets sent 2B Andy Ibáñez on a rehab assignment to St. Lucie Mets."
     },
     {
-      "id": 934719,
+      "id": 931327,
       "person": {
         "id": 628451,
         "fullName": "Andy Ibáñez",
@@ -1516,7 +1516,7 @@
       "description": "Syracuse Mets sent 2B Andy Ibáñez on a rehab assignment to Brooklyn Cyclones."
     },
     {
-      "id": 931327,
+      "id": 934719,
       "person": {
         "id": 628451,
         "fullName": "Andy Ibáñez",
@@ -1621,26 +1621,6 @@
       "description": "2B Andy Ibáñez assigned to Tacoma Rainiers."
     },
     {
-      "id": 949450,
-      "person": {
-        "id": 628451,
-        "fullName": "Andy Ibáñez",
-        "link": "/api/v1/people/628451",
-        "nameSlug": "andy-ibanez-628451"
-      },
-      "toTeam": {
-        "id": 671,
-        "name": "Leones del Escogido",
-        "link": "/api/v1/teams/671"
-      },
-      "date": "2026-10-16",
-      "effectiveDate": "2026-10-16",
-      "resolutionDate": "2026-10-16",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Leones del Escogido activated 2B Andy Ibáñez."
-    },
-    {
       "id": 946352,
       "person": {
         "id": 628451,
@@ -1661,6 +1641,26 @@
       "description": "2B Andy Ibáñez assigned to Leones del Escogido."
     },
     {
+      "id": 949450,
+      "person": {
+        "id": 628451,
+        "fullName": "Andy Ibáñez",
+        "link": "/api/v1/people/628451",
+        "nameSlug": "andy-ibanez-628451"
+      },
+      "toTeam": {
+        "id": 671,
+        "name": "Leones del Escogido",
+        "link": "/api/v1/teams/671"
+      },
+      "date": "2026-10-16",
+      "effectiveDate": "2026-10-16",
+      "resolutionDate": "2026-10-16",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Leones del Escogido activated 2B Andy Ibáñez."
+    },
+    {
       "id": 949139,
       "person": {
         "id": 628451,
@@ -1679,6 +1679,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "2B Andy Ibáñez elected free agency."
+    },
+    {
+      "id": 951691,
+      "person": {
+        "id": 628451,
+        "fullName": "Andy Ibáñez",
+        "link": "/api/v1/people/628451",
+        "nameSlug": "andy-ibanez-628451"
+      },
+      "toTeam": {
+        "id": 144,
+        "name": "Atlanta Braves",
+        "link": "/api/v1/teams/144"
+      },
+      "date": "2026-11-28",
+      "effectiveDate": "2026-11-28",
+      "resolutionDate": "2026-11-28",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Atlanta Braves signed free agent 2B Andy Ibáñez to a minor league contract."
+    },
+    {
+      "id": 951692,
+      "person": {
+        "id": 628451,
+        "fullName": "Andy Ibáñez",
+        "link": "/api/v1/people/628451",
+        "nameSlug": "andy-ibanez-628451"
+      },
+      "toTeam": {
+        "id": 431,
+        "name": "Gwinnett Stripers",
+        "link": "/api/v1/teams/431"
+      },
+      "date": "2026-11-28",
+      "effectiveDate": "2026-11-28",
+      "resolutionDate": "2026-11-28",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "2B Andy Ibáñez assigned to Gwinnett Stripers."
     }
   ]
 }

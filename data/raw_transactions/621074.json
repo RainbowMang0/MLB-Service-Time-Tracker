@@ -1,7 +1,7 @@
 {
   "player_id": 621074,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:cb5488f046ed1ed7803a9d1b26e4529ca599b9adc9372fd9361fb6dbdf7de05c",
+  "fetched_at": "2026-12-07T00:47:22Z",
+  "checksum": "sha256:9188d6851f42c06a90edc258079e164caef777f4c912710bcf4fbae67d5a194a",
   "transactions": [
     {
       "id": 278872,
@@ -388,26 +388,6 @@
       "description": "RHP Michael Rucker assigned to Iowa Cubs from Cubs Alternate Training Site."
     },
     {
-      "id": 469185,
-      "person": {
-        "id": 621074,
-        "fullName": "Michael Rucker",
-        "link": "/api/v1/people/621074",
-        "nameSlug": "michael-rucker-621074"
-      },
-      "toTeam": {
-        "id": 112,
-        "name": "Chicago Cubs",
-        "link": "/api/v1/teams/112"
-      },
-      "date": "2021-02-12",
-      "effectiveDate": "2021-02-12",
-      "resolutionDate": "2021-02-12",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "Chicago Cubs invited non-roster RHP Michael Rucker to spring training."
-    },
-    {
       "id": 475274,
       "person": {
         "id": 621074,
@@ -426,6 +406,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "P Michael Rucker assigned to Chicago Cubs ."
+    },
+    {
+      "id": 469185,
+      "person": {
+        "id": 621074,
+        "fullName": "Michael Rucker",
+        "link": "/api/v1/people/621074",
+        "nameSlug": "michael-rucker-621074"
+      },
+      "toTeam": {
+        "id": 112,
+        "name": "Chicago Cubs",
+        "link": "/api/v1/teams/112"
+      },
+      "date": "2021-02-12",
+      "effectiveDate": "2021-02-12",
+      "resolutionDate": "2021-02-12",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "Chicago Cubs invited non-roster RHP Michael Rucker to spring training."
     },
     {
       "id": 470132,
@@ -991,31 +991,6 @@
       "description": "Philadelphia Phillies transferred RHP Michael Rucker from the 15-day injured list to the 60-day injured list. Right hand arterial vasospasm."
     },
     {
-      "id": 778631,
-      "person": {
-        "id": 621074,
-        "fullName": "Michael Rucker",
-        "link": "/api/v1/people/621074",
-        "nameSlug": "michael-rucker-621074"
-      },
-      "fromTeam": {
-        "id": 143,
-        "name": "Philadelphia Phillies",
-        "link": "/api/v1/teams/143"
-      },
-      "toTeam": {
-        "id": 566,
-        "name": "Clearwater Threshers",
-        "link": "/api/v1/teams/566"
-      },
-      "date": "2024-06-07",
-      "effectiveDate": "2024-06-07",
-      "resolutionDate": "2024-06-07",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "Philadelphia Phillies sent RHP Michael Rucker on a rehab assignment to Clearwater Threshers."
-    },
-    {
       "id": 778634,
       "person": {
         "id": 621074,
@@ -1041,7 +1016,32 @@
       "description": "Philadelphia Phillies sent RHP Michael Rucker on a rehab assignment to Clearwater Threshers."
     },
     {
-      "id": 782029,
+      "id": 778631,
+      "person": {
+        "id": 621074,
+        "fullName": "Michael Rucker",
+        "link": "/api/v1/people/621074",
+        "nameSlug": "michael-rucker-621074"
+      },
+      "fromTeam": {
+        "id": 143,
+        "name": "Philadelphia Phillies",
+        "link": "/api/v1/teams/143"
+      },
+      "toTeam": {
+        "id": 566,
+        "name": "Clearwater Threshers",
+        "link": "/api/v1/teams/566"
+      },
+      "date": "2024-06-07",
+      "effectiveDate": "2024-06-07",
+      "resolutionDate": "2024-06-07",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "Philadelphia Phillies sent RHP Michael Rucker on a rehab assignment to Clearwater Threshers."
+    },
+    {
+      "id": 779348,
       "person": {
         "id": 621074,
         "fullName": "Michael Rucker",
@@ -1066,7 +1066,7 @@
       "description": "Philadelphia Phillies sent RHP Michael Rucker on a rehab assignment to Reading Fightin Phils."
     },
     {
-      "id": 779348,
+      "id": 782029,
       "person": {
         "id": 621074,
         "fullName": "Michael Rucker",
@@ -1319,26 +1319,6 @@
       "description": "RHP Michael Rucker roster status changed by Philadelphia Phillies."
     },
     {
-      "id": 798018,
-      "person": {
-        "id": 621074,
-        "fullName": "Michael Rucker",
-        "link": "/api/v1/people/621074",
-        "nameSlug": "michael-rucker-621074"
-      },
-      "toTeam": {
-        "id": 120,
-        "name": "Washington Nationals",
-        "link": "/api/v1/teams/120"
-      },
-      "date": "2024-09-06",
-      "effectiveDate": "2024-09-06",
-      "resolutionDate": "2024-09-06",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Washington Nationals reassigned RHP Michael Rucker to the minor leagues."
-    },
-    {
       "id": 798020,
       "person": {
         "id": 621074,
@@ -1357,6 +1337,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Rochester Red Wings activated RHP Michael Rucker."
+    },
+    {
+      "id": 798018,
+      "person": {
+        "id": 621074,
+        "fullName": "Michael Rucker",
+        "link": "/api/v1/people/621074",
+        "nameSlug": "michael-rucker-621074"
+      },
+      "toTeam": {
+        "id": 120,
+        "name": "Washington Nationals",
+        "link": "/api/v1/teams/120"
+      },
+      "date": "2024-09-06",
+      "effectiveDate": "2024-09-06",
+      "resolutionDate": "2024-09-06",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Washington Nationals reassigned RHP Michael Rucker to the minor leagues."
     },
     {
       "id": 798016,
@@ -1475,26 +1475,6 @@
       "description": "Washington Nationals sent RHP Michael Rucker outright to Rochester Red Wings."
     },
     {
-      "id": 883431,
-      "person": {
-        "id": 621074,
-        "fullName": "Michael Rucker",
-        "link": "/api/v1/people/621074",
-        "nameSlug": "michael-rucker-621074"
-      },
-      "toTeam": {
-        "id": 136,
-        "name": "Seattle Mariners",
-        "link": "/api/v1/teams/136"
-      },
-      "date": "2026-01-08",
-      "effectiveDate": "2026-01-08",
-      "resolutionDate": "2026-01-08",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "RHP Michael Rucker roster status changed by Seattle Mariners."
-    },
-    {
       "id": 881055,
       "person": {
         "id": 621074,
@@ -1535,6 +1515,26 @@
       "description": "RHP Michael Rucker assigned to Tacoma Rainiers."
     },
     {
+      "id": 883431,
+      "person": {
+        "id": 621074,
+        "fullName": "Michael Rucker",
+        "link": "/api/v1/people/621074",
+        "nameSlug": "michael-rucker-621074"
+      },
+      "toTeam": {
+        "id": 136,
+        "name": "Seattle Mariners",
+        "link": "/api/v1/teams/136"
+      },
+      "date": "2026-01-08",
+      "effectiveDate": "2026-01-08",
+      "resolutionDate": "2026-01-08",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "RHP Michael Rucker roster status changed by Seattle Mariners."
+    },
+    {
       "id": 917469,
       "person": {
         "id": 621074,
@@ -1557,6 +1557,30 @@
       "typeCode": "SE",
       "typeDesc": "Selected",
       "description": "Seattle Mariners selected the contract of RHP Michael Rucker from Tacoma Rainiers."
+    },
+    {
+      "id": 951468,
+      "person": {
+        "id": 621074,
+        "fullName": "Michael Rucker",
+        "link": "/api/v1/people/621074",
+        "nameSlug": "michael-rucker-621074"
+      },
+      "fromTeam": {
+        "id": 136,
+        "name": "Seattle Mariners",
+        "link": "/api/v1/teams/136"
+      },
+      "toTeam": {
+        "id": 147,
+        "name": "New York Yankees",
+        "link": "/api/v1/teams/147"
+      },
+      "date": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "typeCode": "TR",
+      "typeDesc": "Trade",
+      "description": "New York Yankees traded SS José Caballero to Seattle Mariners for RHP Michael Rucker."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 641729,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:5a515fe3a0240fd329d13e2c691da554cc8247561f1ac2dc93839196d5e0ebbc",
+  "fetched_at": "2026-12-07T00:47:22Z",
+  "checksum": "sha256:523ec9de10f37511ba82647411a3660245bf5ef8e46c64d9fe9b8787c69809d9",
   "transactions": [
     {
       "id": 161306,
@@ -44,26 +44,6 @@
       "description": "RHP Joe Jimenez assigned to GCL Tigers."
     },
     {
-      "id": 174048,
-      "person": {
-        "id": 641729,
-        "fullName": "Joe Jiménez",
-        "link": "/api/v1/people/641729",
-        "nameSlug": "joe-jimenez-641729"
-      },
-      "toTeam": {
-        "id": 687,
-        "name": "Gigantes de Carolina",
-        "link": "/api/v1/teams/687"
-      },
-      "date": "2013-11-02",
-      "effectiveDate": "2013-11-02",
-      "resolutionDate": "2013-11-02",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Joe Jimenez assigned to Gigantes de Carolina."
-    },
-    {
       "id": 210252,
       "person": {
         "id": 641729,
@@ -82,6 +62,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Gigantes de Carolina activated RHP Joe Jimenez."
+    },
+    {
+      "id": 174048,
+      "person": {
+        "id": 641729,
+        "fullName": "Joe Jiménez",
+        "link": "/api/v1/people/641729",
+        "nameSlug": "joe-jimenez-641729"
+      },
+      "toTeam": {
+        "id": 687,
+        "name": "Gigantes de Carolina",
+        "link": "/api/v1/teams/687"
+      },
+      "date": "2013-11-02",
+      "effectiveDate": "2013-11-02",
+      "resolutionDate": "2013-11-02",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Joe Jimenez assigned to Gigantes de Carolina."
     },
     {
       "id": 290390,
@@ -916,7 +916,7 @@
       "description": "Detroit Tigers activated RHP Joe Jimenez from the 15-day injured list."
     },
     {
-      "id": 684790,
+      "id": 685059,
       "person": {
         "id": 641729,
         "fullName": "Joe Jiménez",
@@ -936,7 +936,7 @@
       "description": "Atlanta Braves activated RHP Joe Jiménez."
     },
     {
-      "id": 685059,
+      "id": 684790,
       "person": {
         "id": 641729,
         "fullName": "Joe Jiménez",
@@ -1188,6 +1188,46 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Joe Jiménez assigned to Gigantes de Carolina."
+    },
+    {
+      "id": 951843,
+      "person": {
+        "id": 641729,
+        "fullName": "Joe Jiménez",
+        "link": "/api/v1/people/641729",
+        "nameSlug": "joe-jimenez-641729"
+      },
+      "toTeam": {
+        "id": 140,
+        "name": "Texas Rangers",
+        "link": "/api/v1/teams/140"
+      },
+      "date": "2026-11-27",
+      "effectiveDate": "2026-11-27",
+      "resolutionDate": "2026-11-27",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Texas Rangers signed free agent RHP Joe Jiménez to a minor league contract."
+    },
+    {
+      "id": 951844,
+      "person": {
+        "id": 641729,
+        "fullName": "Joe Jiménez",
+        "link": "/api/v1/people/641729",
+        "nameSlug": "joe-jimenez-641729"
+      },
+      "toTeam": {
+        "id": 102,
+        "name": "Round Rock Express",
+        "link": "/api/v1/teams/102"
+      },
+      "date": "2026-11-27",
+      "effectiveDate": "2026-11-27",
+      "resolutionDate": "2026-11-27",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Joe Jiménez assigned to Round Rock Express."
     }
   ]
 }
