@@ -1,7 +1,7 @@
 {
   "player_id": 664977,
-  "fetched_at": "2026-11-25T21:12:42Z",
-  "checksum": "sha256:cea46228fd1af3b963feacf44549dd894c7295c22a5ef9e457e14095f151fc3e",
+  "fetched_at": "2026-12-07T01:03:21Z",
+  "checksum": "sha256:51da0241456b68fd19d9bca10a449977c63fc7c71f498d97aec53140ed8fc878",
   "transactions": [
     {
       "id": 271164,
@@ -396,26 +396,6 @@
       "description": "Blake Cederlind changed number to 49."
     },
     {
-      "id": 517456,
-      "person": {
-        "id": 664977,
-        "fullName": "Blake Cederlind",
-        "link": "/api/v1/people/664977",
-        "nameSlug": "blake-cederlind-664977"
-      },
-      "toTeam": {
-        "id": 134,
-        "name": "Pittsburgh Pirates",
-        "link": "/api/v1/teams/134"
-      },
-      "date": "2021-03-12",
-      "effectiveDate": "2021-03-12",
-      "resolutionDate": "2021-03-12",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Pittsburgh Pirates placed RHP Blake Cederlind on the 60-day injured list. Right UCL strain."
-    },
-    {
       "id": 473347,
       "person": {
         "id": 664977,
@@ -437,6 +417,26 @@
     },
     {
       "id": 517747,
+      "person": {
+        "id": 664977,
+        "fullName": "Blake Cederlind",
+        "link": "/api/v1/people/664977",
+        "nameSlug": "blake-cederlind-664977"
+      },
+      "toTeam": {
+        "id": 134,
+        "name": "Pittsburgh Pirates",
+        "link": "/api/v1/teams/134"
+      },
+      "date": "2021-03-12",
+      "effectiveDate": "2021-03-12",
+      "resolutionDate": "2021-03-12",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Pittsburgh Pirates placed RHP Blake Cederlind on the 60-day injured list. Right UCL strain."
+    },
+    {
+      "id": 517456,
       "person": {
         "id": 664977,
         "fullName": "Blake Cederlind",
@@ -560,7 +560,7 @@
       "description": "Indianapolis Indians placed RHP Blake Cederlind on the 7-day injured list."
     },
     {
-      "id": 687467,
+      "id": 691053,
       "person": {
         "id": 664977,
         "fullName": "Blake Cederlind",
@@ -580,7 +580,7 @@
       "description": "Pirates Organization activated RHP Blake Cederlind from the 7-day injured list."
     },
     {
-      "id": 691053,
+      "id": 687467,
       "person": {
         "id": 664977,
         "fullName": "Blake Cederlind",
@@ -871,6 +871,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Blake Cederlind assigned to Naranjeros de Hermosillo."
+    },
+    {
+      "id": 952088,
+      "person": {
+        "id": 664977,
+        "fullName": "Blake Cederlind",
+        "link": "/api/v1/people/664977",
+        "nameSlug": "blake-cederlind-664977"
+      },
+      "toTeam": {
+        "id": 677,
+        "name": "Naranjeros de Hermosillo",
+        "link": "/api/v1/teams/677"
+      },
+      "date": "2026-12-06",
+      "effectiveDate": "2026-12-06",
+      "resolutionDate": "2026-12-06",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Naranjeros de Hermosillo placed RHP Blake Cederlind on the reserve list."
     }
   ]
 }

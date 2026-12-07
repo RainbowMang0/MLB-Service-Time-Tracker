@@ -1,7 +1,7 @@
 {
   "player_id": 666181,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:8231ed93719929c77f1a436ea9f1a226bd264f66b8585022dee838bcc1073e47",
+  "fetched_at": "2026-12-07T01:03:21Z",
+  "checksum": "sha256:f306260a18da05bee2991a89df7d86b531239bf2554e13c977aa4851a5d5fa48",
   "transactions": [
     {
       "id": 241847,
@@ -260,6 +260,26 @@
       "description": "RF Will Benson assigned to Columbus Clippers from Lynchburg Hillcats."
     },
     {
+      "id": 469479,
+      "person": {
+        "id": 666181,
+        "fullName": "Will Benson",
+        "link": "/api/v1/people/666181",
+        "nameSlug": "will-benson-666181"
+      },
+      "toTeam": {
+        "id": 114,
+        "name": "Cleveland Guardians",
+        "link": "/api/v1/teams/114"
+      },
+      "date": "2021-02-13",
+      "effectiveDate": "2021-02-13",
+      "resolutionDate": "2021-02-13",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "OF Will Benson assigned to Cleveland Indians."
+    },
+    {
       "id": 475185,
       "person": {
         "id": 666181,
@@ -281,26 +301,6 @@
     },
     {
       "id": 470076,
-      "person": {
-        "id": 666181,
-        "fullName": "Will Benson",
-        "link": "/api/v1/people/666181",
-        "nameSlug": "will-benson-666181"
-      },
-      "toTeam": {
-        "id": 114,
-        "name": "Cleveland Guardians",
-        "link": "/api/v1/teams/114"
-      },
-      "date": "2021-02-13",
-      "effectiveDate": "2021-02-13",
-      "resolutionDate": "2021-02-13",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "OF Will Benson assigned to Cleveland Indians."
-    },
-    {
-      "id": 469479,
       "person": {
         "id": 666181,
         "fullName": "Will Benson",
@@ -368,26 +368,6 @@
       "description": "RF Will Benson assigned to Columbus Clippers from Akron RubberDucks."
     },
     {
-      "id": 612441,
-      "person": {
-        "id": 666181,
-        "fullName": "Will Benson",
-        "link": "/api/v1/people/666181",
-        "nameSlug": "will-benson-666181"
-      },
-      "toTeam": {
-        "id": 114,
-        "name": "Cleveland Guardians",
-        "link": "/api/v1/teams/114"
-      },
-      "date": "2022-03-11",
-      "effectiveDate": "2022-03-11",
-      "resolutionDate": "2022-03-11",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "RF Will Benson roster status changed by Cleveland Guardians."
-    },
-    {
       "id": 605744,
       "person": {
         "id": 666181,
@@ -408,7 +388,27 @@
       "description": "Cleveland Guardians invited non-roster RF Will Benson to spring training."
     },
     {
-      "id": 641888,
+      "id": 612441,
+      "person": {
+        "id": 666181,
+        "fullName": "Will Benson",
+        "link": "/api/v1/people/666181",
+        "nameSlug": "will-benson-666181"
+      },
+      "toTeam": {
+        "id": 114,
+        "name": "Cleveland Guardians",
+        "link": "/api/v1/teams/114"
+      },
+      "date": "2022-03-11",
+      "effectiveDate": "2022-03-11",
+      "resolutionDate": "2022-03-11",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "RF Will Benson roster status changed by Cleveland Guardians."
+    },
+    {
+      "id": 650906,
       "person": {
         "id": 666181,
         "fullName": "Will Benson",
@@ -428,7 +428,7 @@
       "description": "Cleveland Guardians activated RF Will Benson."
     },
     {
-      "id": 650906,
+      "id": 641888,
       "person": {
         "id": 666181,
         "fullName": "Will Benson",
@@ -982,6 +982,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RF Will Benson elected free agency."
+    },
+    {
+      "id": 951756,
+      "person": {
+        "id": 666181,
+        "fullName": "Will Benson",
+        "link": "/api/v1/people/666181",
+        "nameSlug": "will-benson-666181"
+      },
+      "toTeam": {
+        "id": 561,
+        "name": "Salt Lake Bees",
+        "link": "/api/v1/teams/561"
+      },
+      "date": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "resolutionDate": "2026-11-30",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RF Will Benson assigned to Salt Lake Bees."
+    },
+    {
+      "id": 951755,
+      "person": {
+        "id": 666181,
+        "fullName": "Will Benson",
+        "link": "/api/v1/people/666181",
+        "nameSlug": "will-benson-666181"
+      },
+      "toTeam": {
+        "id": 108,
+        "name": "Los Angeles Angels",
+        "link": "/api/v1/teams/108"
+      },
+      "date": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "resolutionDate": "2026-11-30",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Los Angeles Angels signed free agent RF Will Benson to a minor league contract."
     }
   ]
 }

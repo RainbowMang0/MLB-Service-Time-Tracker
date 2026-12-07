@@ -1,7 +1,7 @@
 {
   "player_id": 664875,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:63ac3cadbcbfe4fd50a2d96588f2f2cf07d952e4261b4ff383f2881db13055e0",
+  "fetched_at": "2026-12-07T01:03:21Z",
+  "checksum": "sha256:f452a45d5e0d330833794c4d757c20134135fbf95fc3a9ce193da3a1481bf852",
   "transactions": [
     {
       "id": 231168,
@@ -1570,6 +1570,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Justin Lawrence elected free agency."
+    },
+    {
+      "id": 951711,
+      "person": {
+        "id": 664875,
+        "fullName": "Justin Lawrence",
+        "link": "/api/v1/people/664875",
+        "nameSlug": "justin-lawrence-664875"
+      },
+      "toTeam": {
+        "id": 112,
+        "name": "Chicago Cubs",
+        "link": "/api/v1/teams/112"
+      },
+      "date": "2026-11-23",
+      "effectiveDate": "2026-11-23",
+      "resolutionDate": "2026-11-23",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Chicago Cubs signed free agent RHP Justin Lawrence to a minor league contract."
+    },
+    {
+      "id": 951712,
+      "person": {
+        "id": 664875,
+        "fullName": "Justin Lawrence",
+        "link": "/api/v1/people/664875",
+        "nameSlug": "justin-lawrence-664875"
+      },
+      "toTeam": {
+        "id": 451,
+        "name": "Iowa Cubs",
+        "link": "/api/v1/teams/451"
+      },
+      "date": "2026-11-23",
+      "effectiveDate": "2026-11-23",
+      "resolutionDate": "2026-11-23",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Justin Lawrence assigned to Iowa Cubs."
     }
   ]
 }

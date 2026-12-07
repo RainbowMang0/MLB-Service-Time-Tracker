@@ -1,7 +1,7 @@
 {
   "player_id": 666619,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:708166fe736a628df4e74137a392dd4e8fa97dbe9c7f4ad3c7f53c3aa0a884f1",
+  "fetched_at": "2026-12-07T01:03:21Z",
+  "checksum": "sha256:988b226d6e9885d8b7255ede22150ee40c66c64066422b604d479e137118fb73",
   "transactions": [
     {
       "id": 248168,
@@ -450,6 +450,26 @@
       "description": "San Francisco Giants placed RHP Gregory Santos on the restricted list."
     },
     {
+      "id": 520711,
+      "person": {
+        "id": 666619,
+        "fullName": "Gregory Santos",
+        "link": "/api/v1/people/666619",
+        "nameSlug": "gregory-santos-666619"
+      },
+      "toTeam": {
+        "id": 544,
+        "name": "Scottsdale Scorpions",
+        "link": "/api/v1/teams/544"
+      },
+      "date": "2021-10-04",
+      "effectiveDate": "2021-10-04",
+      "resolutionDate": "2021-10-04",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Scottsdale Scorpions activated RHP Gregory Santos from the restricted list."
+    },
+    {
       "id": 521852,
       "person": {
         "id": 666619,
@@ -472,26 +492,6 @@
       "typeCode": "CU",
       "typeDesc": "Recalled",
       "description": "San Francisco Giants recalled RHP Gregory Santos from Sacramento River Cats."
-    },
-    {
-      "id": 520711,
-      "person": {
-        "id": 666619,
-        "fullName": "Gregory Santos",
-        "link": "/api/v1/people/666619",
-        "nameSlug": "gregory-santos-666619"
-      },
-      "toTeam": {
-        "id": 544,
-        "name": "Scottsdale Scorpions",
-        "link": "/api/v1/teams/544"
-      },
-      "date": "2021-10-04",
-      "effectiveDate": "2021-10-04",
-      "resolutionDate": "2021-10-04",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Scottsdale Scorpions activated RHP Gregory Santos from the restricted list."
     },
     {
       "id": 521849,
@@ -799,7 +799,7 @@
       "description": "San Francisco Giants transferred RHP Gregory Santos from the 7-day injured list to the 60-day injured list."
     },
     {
-      "id": 665126,
+      "id": 656246,
       "person": {
         "id": 666619,
         "fullName": "Gregory Santos",
@@ -814,9 +814,9 @@
       "date": "2022-10-15",
       "effectiveDate": "2022-10-15",
       "resolutionDate": "2022-10-15",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Estrellas Orientales activated RHP Gregory Santos from the 60-day injured list."
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Gregory Santos assigned to Estrellas Orientales."
     },
     {
       "id": 663619,
@@ -839,7 +839,7 @@
       "description": "Estrellas Orientales activated RHP Gregory Santos from the 60-day injured list."
     },
     {
-      "id": 656246,
+      "id": 665126,
       "person": {
         "id": 666619,
         "fullName": "Gregory Santos",
@@ -854,9 +854,9 @@
       "date": "2022-10-15",
       "effectiveDate": "2022-10-15",
       "resolutionDate": "2022-10-15",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Gregory Santos assigned to Estrellas Orientales."
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Estrellas Orientales activated RHP Gregory Santos from the 60-day injured list."
     },
     {
       "id": 670921,
@@ -1352,26 +1352,6 @@
       "description": "RHP Gregory Santos changed number to 42."
     },
     {
-      "id": 831276,
-      "person": {
-        "id": 666619,
-        "fullName": "Gregory Santos",
-        "link": "/api/v1/people/666619",
-        "nameSlug": "gregory-santos-666619"
-      },
-      "toTeam": {
-        "id": 529,
-        "name": "Tacoma Rainiers",
-        "link": "/api/v1/teams/529"
-      },
-      "date": "2025-04-16",
-      "effectiveDate": "2025-04-16",
-      "resolutionDate": "2025-04-16",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Tacoma Rainiers placed RHP Gregory Santos on the temporarily inactive list."
-    },
-    {
       "id": 829540,
       "person": {
         "id": 666619,
@@ -1390,6 +1370,26 @@
       "typeCode": "NUM",
       "typeDesc": "Number Change",
       "description": "RHP Gregory Santos changed number to 48."
+    },
+    {
+      "id": 831276,
+      "person": {
+        "id": 666619,
+        "fullName": "Gregory Santos",
+        "link": "/api/v1/people/666619",
+        "nameSlug": "gregory-santos-666619"
+      },
+      "toTeam": {
+        "id": 529,
+        "name": "Tacoma Rainiers",
+        "link": "/api/v1/teams/529"
+      },
+      "date": "2025-04-16",
+      "effectiveDate": "2025-04-16",
+      "resolutionDate": "2025-04-16",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Tacoma Rainiers placed RHP Gregory Santos on the temporarily inactive list."
     },
     {
       "id": 830063,
@@ -1436,7 +1436,7 @@
       "description": "Seattle Mariners placed RHP Gregory Santos on the 60-day injured list."
     },
     {
-      "id": 868116,
+      "id": 868071,
       "person": {
         "id": 666619,
         "fullName": "Gregory Santos",
@@ -1461,7 +1461,7 @@
       "description": "Seattle Mariners sent RHP Gregory Santos on a rehab assignment to Tacoma Rainiers."
     },
     {
-      "id": 868071,
+      "id": 868116,
       "person": {
         "id": 666619,
         "fullName": "Gregory Santos",
@@ -1566,26 +1566,6 @@
       "description": "RHP Gregory Santos roster status changed by San Francisco Giants."
     },
     {
-      "id": 880217,
-      "person": {
-        "id": 666619,
-        "fullName": "Gregory Santos",
-        "link": "/api/v1/people/666619",
-        "nameSlug": "gregory-santos-666619"
-      },
-      "toTeam": {
-        "id": 137,
-        "name": "San Francisco Giants",
-        "link": "/api/v1/teams/137"
-      },
-      "date": "2025-12-19",
-      "effectiveDate": "2025-12-19",
-      "resolutionDate": "2025-12-19",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "San Francisco Giants signed free agent RHP Gregory Santos to a minor league contract."
-    },
-    {
       "id": 894434,
       "person": {
         "id": 666619,
@@ -1644,6 +1624,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Gregory Santos assigned to Sacramento River Cats."
+    },
+    {
+      "id": 880217,
+      "person": {
+        "id": 666619,
+        "fullName": "Gregory Santos",
+        "link": "/api/v1/people/666619",
+        "nameSlug": "gregory-santos-666619"
+      },
+      "toTeam": {
+        "id": 137,
+        "name": "San Francisco Giants",
+        "link": "/api/v1/teams/137"
+      },
+      "date": "2025-12-19",
+      "effectiveDate": "2025-12-19",
+      "resolutionDate": "2025-12-19",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "San Francisco Giants signed free agent RHP Gregory Santos to a minor league contract."
     },
     {
       "id": 904137,
@@ -1739,7 +1739,7 @@
       "description": "Sacramento River Cats sent RHP Gregory Santos on a rehab assignment to ACL Giants."
     },
     {
-      "id": 920322,
+      "id": 922105,
       "person": {
         "id": 666619,
         "fullName": "Gregory Santos",
@@ -1764,7 +1764,7 @@
       "description": "Sacramento River Cats sent RHP Gregory Santos on a rehab assignment to ACL Giants."
     },
     {
-      "id": 922105,
+      "id": 920322,
       "person": {
         "id": 666619,
         "fullName": "Gregory Santos",
@@ -1871,6 +1871,46 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Gregory Santos assigned to Estrellas Orientales."
+    },
+    {
+      "id": 951735,
+      "person": {
+        "id": 666619,
+        "fullName": "Gregory Santos",
+        "link": "/api/v1/people/666619",
+        "nameSlug": "gregory-santos-666619"
+      },
+      "toTeam": {
+        "id": 116,
+        "name": "Detroit Tigers",
+        "link": "/api/v1/teams/116"
+      },
+      "date": "2026-11-28",
+      "effectiveDate": "2026-11-28",
+      "resolutionDate": "2026-11-28",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Detroit Tigers signed free agent RHP Gregory Santos to a minor league contract."
+    },
+    {
+      "id": 951736,
+      "person": {
+        "id": 666619,
+        "fullName": "Gregory Santos",
+        "link": "/api/v1/people/666619",
+        "nameSlug": "gregory-santos-666619"
+      },
+      "toTeam": {
+        "id": 512,
+        "name": "Toledo Mud Hens",
+        "link": "/api/v1/teams/512"
+      },
+      "date": "2026-11-28",
+      "effectiveDate": "2026-11-28",
+      "resolutionDate": "2026-11-28",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Gregory Santos assigned to Toledo Mud Hens."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 668752,
-  "fetched_at": "2026-11-13T19:19:09Z",
-  "checksum": "sha256:42c31c7d5febbfdf41c5f40e0823cdc8acfc8114248348983cbf697d7970a114",
+  "fetched_at": "2026-12-07T01:03:21Z",
+  "checksum": "sha256:1dadee92c81cee758d9bd2e009e9390c1272d96dd8a02a110df01149bc1d163e",
   "transactions": [
     {
       "id": 439557,
@@ -500,30 +500,6 @@
       "description": "Binghamton Rumble Ponies activated OF Duke Ellis."
     },
     {
-      "id": 782075,
-      "person": {
-        "id": 668752,
-        "fullName": "Duke Ellis",
-        "link": "/api/v1/people/668752",
-        "nameSlug": "duke-ellis-668752"
-      },
-      "fromTeam": {
-        "id": 145,
-        "name": "Chicago White Sox",
-        "link": "/api/v1/teams/145"
-      },
-      "toTeam": {
-        "id": 121,
-        "name": "New York Mets",
-        "link": "/api/v1/teams/121"
-      },
-      "date": "2024-06-21",
-      "effectiveDate": "2024-06-21",
-      "typeCode": "CLW",
-      "typeDesc": "Claimed Off Waivers",
-      "description": "New York Mets claimed OF Duke Ellis off waivers from Chicago White Sox."
-    },
-    {
       "id": 782076,
       "person": {
         "id": 668752,
@@ -546,6 +522,30 @@
       "typeCode": "OPT",
       "typeDesc": "Optioned",
       "description": "New York Mets optioned OF Duke Ellis to Binghamton Rumble Ponies."
+    },
+    {
+      "id": 782075,
+      "person": {
+        "id": 668752,
+        "fullName": "Duke Ellis",
+        "link": "/api/v1/people/668752",
+        "nameSlug": "duke-ellis-668752"
+      },
+      "fromTeam": {
+        "id": 145,
+        "name": "Chicago White Sox",
+        "link": "/api/v1/teams/145"
+      },
+      "toTeam": {
+        "id": 121,
+        "name": "New York Mets",
+        "link": "/api/v1/teams/121"
+      },
+      "date": "2024-06-21",
+      "effectiveDate": "2024-06-21",
+      "typeCode": "CLW",
+      "typeDesc": "Claimed Off Waivers",
+      "description": "New York Mets claimed OF Duke Ellis off waivers from Chicago White Sox."
     },
     {
       "id": 783737,
@@ -852,26 +852,6 @@
       "description": "CF Duke Ellis roster status changed by New York Yankees."
     },
     {
-      "id": 822814,
-      "person": {
-        "id": 668752,
-        "fullName": "Duke Ellis",
-        "link": "/api/v1/people/668752",
-        "nameSlug": "duke-ellis-668752"
-      },
-      "toTeam": {
-        "id": 531,
-        "name": "Scranton/Wilkes-Barre Highlanders",
-        "link": "/api/v1/teams/531"
-      },
-      "date": "2024-11-04",
-      "effectiveDate": "2024-11-04",
-      "resolutionDate": "2024-11-04",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Scranton/Wilkes-Barre RailRiders activated CF Duke Ellis."
-    },
-    {
       "id": 831012,
       "person": {
         "id": 668752,
@@ -893,6 +873,26 @@
     },
     {
       "id": 822851,
+      "person": {
+        "id": 668752,
+        "fullName": "Duke Ellis",
+        "link": "/api/v1/people/668752",
+        "nameSlug": "duke-ellis-668752"
+      },
+      "toTeam": {
+        "id": 531,
+        "name": "Scranton/Wilkes-Barre Highlanders",
+        "link": "/api/v1/teams/531"
+      },
+      "date": "2024-11-04",
+      "effectiveDate": "2024-11-04",
+      "resolutionDate": "2024-11-04",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Scranton/Wilkes-Barre RailRiders activated CF Duke Ellis."
+    },
+    {
+      "id": 822814,
       "person": {
         "id": 668752,
         "fullName": "Duke Ellis",
@@ -956,7 +956,7 @@
       "description": "New York Yankees invited non-roster CF Duke Ellis to spring training."
     },
     {
-      "id": 845205,
+      "id": 847125,
       "person": {
         "id": 668752,
         "fullName": "Duke Ellis",
@@ -981,7 +981,7 @@
       "description": "Scranton/Wilkes-Barre RailRiders sent CF Duke Ellis on a rehab assignment to FCL Yankees."
     },
     {
-      "id": 847125,
+      "id": 845205,
       "person": {
         "id": 668752,
         "fullName": "Duke Ellis",
@@ -1051,7 +1051,7 @@
       "description": "Scranton/Wilkes-Barre RailRiders activated CF Duke Ellis from the 7-day injured list."
     },
     {
-      "id": 850168,
+      "id": 893809,
       "person": {
         "id": 668752,
         "fullName": "Duke Ellis",
@@ -1091,7 +1091,7 @@
       "description": "Scranton/Wilkes-Barre RailRiders activated CF Duke Ellis from the 7-day injured list."
     },
     {
-      "id": 893809,
+      "id": 850168,
       "person": {
         "id": 668752,
         "fullName": "Duke Ellis",
@@ -1169,6 +1169,46 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "CF Duke Ellis assigned to Toros del Este."
+    },
+    {
+      "id": 951705,
+      "person": {
+        "id": 668752,
+        "fullName": "Duke Ellis",
+        "link": "/api/v1/people/668752",
+        "nameSlug": "duke-ellis-668752"
+      },
+      "toTeam": {
+        "id": 111,
+        "name": "Boston Red Sox",
+        "link": "/api/v1/teams/111"
+      },
+      "date": "2026-11-28",
+      "effectiveDate": "2026-11-28",
+      "resolutionDate": "2026-11-28",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Boston Red Sox signed free agent OF Duke Ellis to a minor league contract."
+    },
+    {
+      "id": 951706,
+      "person": {
+        "id": 668752,
+        "fullName": "Duke Ellis",
+        "link": "/api/v1/people/668752",
+        "nameSlug": "duke-ellis-668752"
+      },
+      "toTeam": {
+        "id": 533,
+        "name": "Worcester Red Sox",
+        "link": "/api/v1/teams/533"
+      },
+      "date": "2026-11-28",
+      "effectiveDate": "2026-11-28",
+      "resolutionDate": "2026-11-28",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "OF Duke Ellis assigned to Worcester Red Sox."
     }
   ]
 }

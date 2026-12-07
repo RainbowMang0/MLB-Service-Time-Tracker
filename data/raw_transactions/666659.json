@@ -1,7 +1,7 @@
 {
   "player_id": 666659,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:8dfe23f9ec9d1fff9684c1eba63ed6ccf28d5ead91f87d0c87ffefd8ef042f13",
+  "fetched_at": "2026-12-07T01:03:21Z",
+  "checksum": "sha256:630a0702b6ceecbbc40d8fa144fae7ec20d7818193fced7482f09944ed651ed8",
   "transactions": [
     {
       "id": 248294,
@@ -207,7 +207,7 @@
       "description": "1B Sauryn Lao assigned to Great Lakes Loons from ACL Dodgers."
     },
     {
-      "id": 638960,
+      "id": 648682,
       "person": {
         "id": 666659,
         "fullName": "Sauryn Lao",
@@ -227,7 +227,7 @@
       "description": "Great Lakes Loons transferred 1B Sauryn Lao to the Development List."
     },
     {
-      "id": 648682,
+      "id": 638960,
       "person": {
         "id": 666659,
         "fullName": "Sauryn Lao",
@@ -675,7 +675,7 @@
       "description": "Seattle Mariners selected the contract of RHP Sauryn Lao from Tacoma Rainiers."
     },
     {
-      "id": 867239,
+      "id": 866903,
       "person": {
         "id": 666659,
         "fullName": "Sauryn Lao",
@@ -695,7 +695,7 @@
       "description": "Tacoma Rainiers activated RHP Sauryn Lao."
     },
     {
-      "id": 866903,
+      "id": 867239,
       "person": {
         "id": 666659,
         "fullName": "Sauryn Lao",
@@ -869,6 +869,46 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Sauryn Lao assigned to Leones del Escogido."
+    },
+    {
+      "id": 951801,
+      "person": {
+        "id": 666659,
+        "fullName": "Sauryn Lao",
+        "link": "/api/v1/people/666659",
+        "nameSlug": "sauryn-lao-666659"
+      },
+      "toTeam": {
+        "id": 4904,
+        "name": "El Paso Chihuahuas",
+        "link": "/api/v1/teams/4904"
+      },
+      "date": "2026-11-25",
+      "effectiveDate": "2026-11-25",
+      "resolutionDate": "2026-11-25",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Sauryn Lao assigned to El Paso Chihuahuas."
+    },
+    {
+      "id": 951800,
+      "person": {
+        "id": 666659,
+        "fullName": "Sauryn Lao",
+        "link": "/api/v1/people/666659",
+        "nameSlug": "sauryn-lao-666659"
+      },
+      "toTeam": {
+        "id": 135,
+        "name": "San Diego Padres",
+        "link": "/api/v1/teams/135"
+      },
+      "date": "2026-11-25",
+      "effectiveDate": "2026-11-25",
+      "resolutionDate": "2026-11-25",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "San Diego Padres signed free agent RHP Sauryn Lao to a minor league contract."
     }
   ]
 }

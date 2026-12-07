@@ -1,7 +1,7 @@
 {
   "player_id": 668665,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:2420b88fa4a968f10734c68dfd1bbfd16bc9a4690bacc48b901d4567a4af93f4",
+  "fetched_at": "2026-12-07T01:03:21Z",
+  "checksum": "sha256:6b5e1641044d0176e82c8549d2ea797182db9a4fdcbb57d1d84bcf4863ebd9f7",
   "transactions": [
     {
       "id": 272695,
@@ -654,6 +654,26 @@
       "description": "RHP Stephen Nogosek elected free agency."
     },
     {
+      "id": 607162,
+      "person": {
+        "id": 668665,
+        "fullName": "Stephen Nogosek",
+        "link": "/api/v1/people/668665",
+        "nameSlug": "stephen-nogosek-668665"
+      },
+      "toTeam": {
+        "id": 121,
+        "name": "New York Mets",
+        "link": "/api/v1/teams/121"
+      },
+      "date": "2021-12-01",
+      "effectiveDate": "2021-12-01",
+      "resolutionDate": "2021-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "New York Mets signed free agent RHP Stephen Nogosek to a minor league contract."
+    },
+    {
       "id": 607165,
       "person": {
         "id": 668665,
@@ -694,7 +714,7 @@
       "description": "Mets Organization activated RHP Stephen Nogosek."
     },
     {
-      "id": 607162,
+      "id": 612000,
       "person": {
         "id": 668665,
         "fullName": "Stephen Nogosek",
@@ -706,12 +726,12 @@
         "name": "New York Mets",
         "link": "/api/v1/teams/121"
       },
-      "date": "2021-12-01",
-      "effectiveDate": "2021-12-01",
-      "resolutionDate": "2021-12-01",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "New York Mets signed free agent RHP Stephen Nogosek to a minor league contract."
+      "date": "2022-03-19",
+      "effectiveDate": "2022-03-19",
+      "resolutionDate": "2022-03-19",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "RHP Stephen Nogosek roster status changed by New York Mets."
     },
     {
       "id": 607167,
@@ -732,26 +752,6 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Stephen Nogosek assigned to New York Mets."
-    },
-    {
-      "id": 612000,
-      "person": {
-        "id": 668665,
-        "fullName": "Stephen Nogosek",
-        "link": "/api/v1/people/668665",
-        "nameSlug": "stephen-nogosek-668665"
-      },
-      "toTeam": {
-        "id": 121,
-        "name": "New York Mets",
-        "link": "/api/v1/teams/121"
-      },
-      "date": "2022-03-19",
-      "effectiveDate": "2022-03-19",
-      "resolutionDate": "2022-03-19",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "RHP Stephen Nogosek roster status changed by New York Mets."
     },
     {
       "id": 610843,
@@ -1169,26 +1169,6 @@
       "description": "New York Mets reassigned RHP Stephen Nogosek to the minor leagues."
     },
     {
-      "id": 657443,
-      "person": {
-        "id": 668665,
-        "fullName": "Stephen Nogosek",
-        "link": "/api/v1/people/668665",
-        "nameSlug": "stephen-nogosek-668665"
-      },
-      "toTeam": {
-        "id": 121,
-        "name": "New York Mets",
-        "link": "/api/v1/teams/121"
-      },
-      "date": "2022-10-10",
-      "effectiveDate": "2022-10-10",
-      "resolutionDate": "2022-10-10",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "New York Mets activated RHP Stephen Nogosek."
-    },
-    {
       "id": 684895,
       "person": {
         "id": 668665,
@@ -1207,6 +1187,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "New York Mets placed RHP Stephen Nogosek on the 15-day injured list. Left elbow bone bruise."
+    },
+    {
+      "id": 657443,
+      "person": {
+        "id": 668665,
+        "fullName": "Stephen Nogosek",
+        "link": "/api/v1/people/668665",
+        "nameSlug": "stephen-nogosek-668665"
+      },
+      "toTeam": {
+        "id": 121,
+        "name": "New York Mets",
+        "link": "/api/v1/teams/121"
+      },
+      "date": "2022-10-10",
+      "effectiveDate": "2022-10-10",
+      "resolutionDate": "2022-10-10",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "New York Mets activated RHP Stephen Nogosek."
     },
     {
       "id": 684907,
@@ -1363,6 +1363,26 @@
       "description": "RHP Stephen Nogosek elected free agency."
     },
     {
+      "id": 705386,
+      "person": {
+        "id": 668665,
+        "fullName": "Stephen Nogosek",
+        "link": "/api/v1/people/668665",
+        "nameSlug": "stephen-nogosek-668665"
+      },
+      "toTeam": {
+        "id": 109,
+        "name": "Arizona Diamondbacks",
+        "link": "/api/v1/teams/109"
+      },
+      "date": "2023-06-20",
+      "effectiveDate": "2023-06-20",
+      "resolutionDate": "2023-06-20",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Arizona Diamondbacks signed free agent RHP Stephen Nogosek to a minor league contract."
+    },
+    {
       "id": 705391,
       "person": {
         "id": 668665,
@@ -1403,26 +1423,6 @@
       "description": "RHP Stephen Nogosek assigned to Reno Aces."
     },
     {
-      "id": 705386,
-      "person": {
-        "id": 668665,
-        "fullName": "Stephen Nogosek",
-        "link": "/api/v1/people/668665",
-        "nameSlug": "stephen-nogosek-668665"
-      },
-      "toTeam": {
-        "id": 109,
-        "name": "Arizona Diamondbacks",
-        "link": "/api/v1/teams/109"
-      },
-      "date": "2023-06-20",
-      "effectiveDate": "2023-06-20",
-      "resolutionDate": "2023-06-20",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Arizona Diamondbacks signed free agent RHP Stephen Nogosek to a minor league contract."
-    },
-    {
       "id": 731578,
       "person": {
         "id": 668665,
@@ -1443,26 +1443,6 @@
       "description": "RHP Stephen Nogosek elected free agency."
     },
     {
-      "id": 741407,
-      "person": {
-        "id": 668665,
-        "fullName": "Stephen Nogosek",
-        "link": "/api/v1/people/668665",
-        "nameSlug": "stephen-nogosek-668665"
-      },
-      "toTeam": {
-        "id": 120,
-        "name": "Washington Nationals",
-        "link": "/api/v1/teams/120"
-      },
-      "date": "2024-02-06",
-      "effectiveDate": "2024-02-06",
-      "resolutionDate": "2024-02-06",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Washington Nationals signed free agent RHP Stephen Nogosek to a minor league contract."
-    },
-    {
       "id": 741406,
       "person": {
         "id": 668665,
@@ -1481,6 +1461,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Stephen Nogosek assigned to Rochester Red Wings."
+    },
+    {
+      "id": 741407,
+      "person": {
+        "id": 668665,
+        "fullName": "Stephen Nogosek",
+        "link": "/api/v1/people/668665",
+        "nameSlug": "stephen-nogosek-668665"
+      },
+      "toTeam": {
+        "id": 120,
+        "name": "Washington Nationals",
+        "link": "/api/v1/teams/120"
+      },
+      "date": "2024-02-06",
+      "effectiveDate": "2024-02-06",
+      "resolutionDate": "2024-02-06",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Washington Nationals signed free agent RHP Stephen Nogosek to a minor league contract."
     },
     {
       "id": 754410,
@@ -1623,26 +1623,6 @@
       "description": "Diablos Rojos del Mexico released RHP Stephen Nogosek."
     },
     {
-      "id": 860940,
-      "person": {
-        "id": 668665,
-        "fullName": "Stephen Nogosek",
-        "link": "/api/v1/people/668665",
-        "nameSlug": "stephen-nogosek-668665"
-      },
-      "toTeam": {
-        "id": 541,
-        "name": "Omaha Storm Chasers",
-        "link": "/api/v1/teams/541"
-      },
-      "date": "2025-05-07",
-      "effectiveDate": "2025-05-07",
-      "resolutionDate": "2025-05-07",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Omaha Storm Chasers activated RHP Stephen Nogosek."
-    },
-    {
       "id": 835556,
       "person": {
         "id": 668665,
@@ -1664,6 +1644,26 @@
     },
     {
       "id": 861389,
+      "person": {
+        "id": 668665,
+        "fullName": "Stephen Nogosek",
+        "link": "/api/v1/people/668665",
+        "nameSlug": "stephen-nogosek-668665"
+      },
+      "toTeam": {
+        "id": 541,
+        "name": "Omaha Storm Chasers",
+        "link": "/api/v1/teams/541"
+      },
+      "date": "2025-05-07",
+      "effectiveDate": "2025-05-07",
+      "resolutionDate": "2025-05-07",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Omaha Storm Chasers activated RHP Stephen Nogosek."
+    },
+    {
+      "id": 860940,
       "person": {
         "id": 668665,
         "fullName": "Stephen Nogosek",
@@ -1761,6 +1761,46 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Stephen Nogosek assigned to Diablos Rojos del Mexico."
+    },
+    {
+      "id": 951811,
+      "person": {
+        "id": 668665,
+        "fullName": "Stephen Nogosek",
+        "link": "/api/v1/people/668665",
+        "nameSlug": "stephen-nogosek-668665"
+      },
+      "toTeam": {
+        "id": 136,
+        "name": "Seattle Mariners",
+        "link": "/api/v1/teams/136"
+      },
+      "date": "2026-11-29",
+      "effectiveDate": "2026-11-29",
+      "resolutionDate": "2026-11-29",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Seattle Mariners signed free agent RHP Stephen Nogosek to a minor league contract."
+    },
+    {
+      "id": 951812,
+      "person": {
+        "id": 668665,
+        "fullName": "Stephen Nogosek",
+        "link": "/api/v1/people/668665",
+        "nameSlug": "stephen-nogosek-668665"
+      },
+      "toTeam": {
+        "id": 529,
+        "name": "Tacoma Rainiers",
+        "link": "/api/v1/teams/529"
+      },
+      "date": "2026-11-29",
+      "effectiveDate": "2026-11-29",
+      "resolutionDate": "2026-11-29",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Stephen Nogosek assigned to Tacoma Rainiers."
     }
   ]
 }

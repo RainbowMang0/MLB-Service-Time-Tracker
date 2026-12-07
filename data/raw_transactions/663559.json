@@ -1,7 +1,7 @@
 {
   "player_id": 663559,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:5f4cca1b4e084bff618d4d8ac62b21b1e87fd982b75a361253c6c4ba9ad76b97",
+  "fetched_at": "2026-12-07T01:03:21Z",
+  "checksum": "sha256:c497f86efa6ca799cc861eb8ca079aaa6478f0cf341f17aed27d638b1308ef9f",
   "transactions": [
     {
       "id": 231563,
@@ -646,6 +646,26 @@
       "description": "Philadelphia Phillies selected the contract of LHP Bailey Falter from Lehigh Valley IronPigs."
     },
     {
+      "id": 473456,
+      "person": {
+        "id": 663559,
+        "fullName": "Bailey Falter",
+        "link": "/api/v1/people/663559",
+        "nameSlug": "bailey-falter-663559"
+      },
+      "toTeam": {
+        "id": 3286,
+        "name": "Phillies Alternate Training Site",
+        "link": "/api/v1/teams/3286"
+      },
+      "date": "2021-03-13",
+      "effectiveDate": "2021-03-13",
+      "resolutionDate": "2021-03-13",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Phillies Alternate Training Site activated P Bailey Falter."
+    },
+    {
       "id": 473443,
       "person": {
         "id": 663559,
@@ -668,26 +688,6 @@
       "typeCode": "OPT",
       "typeDesc": "Optioned",
       "description": "Philadelphia Phillies optioned P Bailey Falter to Phillies Alternate Training Site."
-    },
-    {
-      "id": 473456,
-      "person": {
-        "id": 663559,
-        "fullName": "Bailey Falter",
-        "link": "/api/v1/people/663559",
-        "nameSlug": "bailey-falter-663559"
-      },
-      "toTeam": {
-        "id": 3286,
-        "name": "Phillies Alternate Training Site",
-        "link": "/api/v1/teams/3286"
-      },
-      "date": "2021-03-13",
-      "effectiveDate": "2021-03-13",
-      "resolutionDate": "2021-03-13",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Phillies Alternate Training Site activated P Bailey Falter."
     },
     {
       "id": 478971,
@@ -2101,6 +2101,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "LHP Bailey Falter elected free agency."
+    },
+    {
+      "id": 951757,
+      "person": {
+        "id": 663559,
+        "fullName": "Bailey Falter",
+        "link": "/api/v1/people/663559",
+        "nameSlug": "bailey-falter-663559"
+      },
+      "toTeam": {
+        "id": 108,
+        "name": "Los Angeles Angels",
+        "link": "/api/v1/teams/108"
+      },
+      "date": "2026-11-28",
+      "effectiveDate": "2026-11-28",
+      "resolutionDate": "2026-11-28",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Los Angeles Angels signed free agent LHP Bailey Falter to a minor league contract."
+    },
+    {
+      "id": 951758,
+      "person": {
+        "id": 663559,
+        "fullName": "Bailey Falter",
+        "link": "/api/v1/people/663559",
+        "nameSlug": "bailey-falter-663559"
+      },
+      "toTeam": {
+        "id": 561,
+        "name": "Salt Lake Bees",
+        "link": "/api/v1/teams/561"
+      },
+      "date": "2026-11-28",
+      "effectiveDate": "2026-11-28",
+      "resolutionDate": "2026-11-28",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Bailey Falter assigned to Salt Lake Bees."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 663743,
-  "fetched_at": "2026-11-30T00:48:59Z",
-  "checksum": "sha256:0fb131bc30cbaba92aaafd58b8817cc48cababb52b6a936e5bd4b60fbd21fc1c",
+  "fetched_at": "2026-12-07T01:03:21Z",
+  "checksum": "sha256:bc76f6262bc5f2599632c210e6a6ce9b5b8b2e10f7424b58c02cb4e267fd8ef0",
   "transactions": [
     {
       "id": 299165,
@@ -884,6 +884,26 @@
       "typeCode": "NUM",
       "typeDesc": "Number Change",
       "description": "C Nick Fortes changed number to 40."
+    },
+    {
+      "id": 951421,
+      "person": {
+        "id": 663743,
+        "fullName": "Nick Fortes",
+        "link": "/api/v1/people/663743",
+        "nameSlug": "nick-fortes-663743"
+      },
+      "toTeam": {
+        "id": 111,
+        "name": "Boston Red Sox",
+        "link": "/api/v1/teams/111"
+      },
+      "date": "2026-11-18",
+      "effectiveDate": "2026-11-18",
+      "resolutionDate": "2026-11-18",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Boston Red Sox activated C Nick Fortes."
     },
     {
       "id": 950612,

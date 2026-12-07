@@ -1,7 +1,7 @@
 {
   "player_id": 668831,
-  "fetched_at": "2026-12-03T14:38:22Z",
-  "checksum": "sha256:e2e62ccaa9cc7f85405eceaf41fc38df8fd79d3fea6b240019ce88130d8a16dc",
+  "fetched_at": "2026-12-07T01:03:21Z",
+  "checksum": "sha256:0ae2380ca3736f39ad019f9917693b469701f8f05038088c238f4bd678b3970f",
   "transactions": [
     {
       "id": 424282,
@@ -108,26 +108,6 @@
       "description": "RHP Garrett Stallings assigned to Angels Alternate Training Site from AZL Angels."
     },
     {
-      "id": 457453,
-      "person": {
-        "id": 668831,
-        "fullName": "Garrett Stallings",
-        "link": "/api/v1/people/668831",
-        "nameSlug": "garrett-stallings-668831"
-      },
-      "toTeam": {
-        "id": 599,
-        "name": "FCL Orioles",
-        "link": "/api/v1/teams/599"
-      },
-      "date": "2020-12-02",
-      "effectiveDate": "2020-12-02",
-      "resolutionDate": "2020-12-02",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Garrett Stallings assigned to GCL Orioles."
-    },
-    {
       "id": 457449,
       "person": {
         "id": 668831,
@@ -150,6 +130,26 @@
       "typeCode": "TR",
       "typeDesc": "Trade",
       "description": "Baltimore Orioles traded SS Jose Iglesias to Los Angeles Angels for RHP Garrett Stallings and RHP Jean Pinto."
+    },
+    {
+      "id": 457453,
+      "person": {
+        "id": 668831,
+        "fullName": "Garrett Stallings",
+        "link": "/api/v1/people/668831",
+        "nameSlug": "garrett-stallings-668831"
+      },
+      "toTeam": {
+        "id": 599,
+        "name": "FCL Orioles",
+        "link": "/api/v1/teams/599"
+      },
+      "date": "2020-12-02",
+      "effectiveDate": "2020-12-02",
+      "resolutionDate": "2020-12-02",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Garrett Stallings assigned to GCL Orioles."
     },
     {
       "id": 484666,
@@ -220,7 +220,7 @@
       "description": "RHP Garrett Stallings roster status changed by Baltimore Orioles."
     },
     {
-      "id": 773978,
+      "id": 707460,
       "person": {
         "id": 668831,
         "fullName": "Garrett Stallings",
@@ -240,7 +240,7 @@
       "description": "Norfolk Tides activated RHP Garrett Stallings."
     },
     {
-      "id": 707460,
+      "id": 773978,
       "person": {
         "id": 668831,
         "fullName": "Garrett Stallings",
@@ -893,7 +893,7 @@
       "effectiveDate": "2026-12-01",
       "typeCode": "TR",
       "typeDesc": "Trade",
-      "description": "Milwaukee Brewers traded RHP Garrett Stallings to Houston Astros for C Luis De Leon."
+      "description": "Milwaukee Brewers traded RHP Garrett Stallings to Houston Astros."
     }
   ]
 }

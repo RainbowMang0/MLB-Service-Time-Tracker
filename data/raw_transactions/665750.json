@@ -1,7 +1,7 @@
 {
   "player_id": 665750,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:0eac184f66e067087d7f79b13f4a4b74fbe97a04074b3f7eaed8bc066328d5fd",
+  "fetched_at": "2026-12-07T01:03:21Z",
+  "checksum": "sha256:f75940299bac6d74d00bb09fa2252bd38632388c16a2a9240bb8ddb2799f98f0",
   "transactions": [
     {
       "id": 239716,
@@ -196,7 +196,7 @@
       "description": "CF Leody Taveras assigned to Hickory Crawdads from Spokane Indians."
     },
     {
-      "id": 332870,
+      "id": 470762,
       "person": {
         "id": 665750,
         "fullName": "Leody Taveras",
@@ -216,7 +216,7 @@
       "description": "LF Leody Taveras assigned to Texas Rangers Futures."
     },
     {
-      "id": 470762,
+      "id": 332870,
       "person": {
         "id": 665750,
         "fullName": "Leody Taveras",
@@ -628,26 +628,6 @@
       "description": "Texas Rangers recalled CF Leody Taveras from Rangers Alternate Training Site."
     },
     {
-      "id": 458346,
-      "person": {
-        "id": 665750,
-        "fullName": "Leody Taveras",
-        "link": "/api/v1/people/665750",
-        "nameSlug": "leody-taveras-665750"
-      },
-      "toTeam": {
-        "id": 140,
-        "name": "Texas Rangers",
-        "link": "/api/v1/teams/140"
-      },
-      "date": "2020-12-16",
-      "effectiveDate": "2020-12-16",
-      "resolutionDate": "2020-12-16",
-      "typeCode": "NUM",
-      "typeDesc": "Number Change",
-      "description": "Leody Taveras changed number to 3."
-    },
-    {
       "id": 477062,
       "person": {
         "id": 665750,
@@ -666,6 +646,26 @@
       "typeCode": "NUM",
       "typeDesc": "Number Change",
       "description": "CF Leody Taveras changed number to 42."
+    },
+    {
+      "id": 458346,
+      "person": {
+        "id": 665750,
+        "fullName": "Leody Taveras",
+        "link": "/api/v1/people/665750",
+        "nameSlug": "leody-taveras-665750"
+      },
+      "toTeam": {
+        "id": 140,
+        "name": "Texas Rangers",
+        "link": "/api/v1/teams/140"
+      },
+      "date": "2020-12-16",
+      "effectiveDate": "2020-12-16",
+      "resolutionDate": "2020-12-16",
+      "typeCode": "NUM",
+      "typeDesc": "Number Change",
+      "description": "Leody Taveras changed number to 3."
     },
     {
       "id": 477975,
@@ -827,7 +827,7 @@
       "description": "Texas Rangers placed CF Leody Taveras on the 10-day injured list retroactive to March 27, 2023. Left oblique strain."
     },
     {
-      "id": 682760,
+      "id": 684111,
       "person": {
         "id": 665750,
         "fullName": "Leody Taveras",
@@ -852,7 +852,7 @@
       "description": "Texas Rangers sent CF Leody Taveras on a rehab assignment to Frisco RoughRiders."
     },
     {
-      "id": 684111,
+      "id": 682760,
       "person": {
         "id": 665750,
         "fullName": "Leody Taveras",
@@ -1237,6 +1237,46 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "CF Leody Taveras assigned to Aguilas Cibaenas."
+    },
+    {
+      "id": 951778,
+      "person": {
+        "id": 665750,
+        "fullName": "Leody Taveras",
+        "link": "/api/v1/people/665750",
+        "nameSlug": "leody-taveras-665750"
+      },
+      "toTeam": {
+        "id": 552,
+        "name": "Syracuse Mets",
+        "link": "/api/v1/teams/552"
+      },
+      "date": "2026-11-29",
+      "effectiveDate": "2026-11-29",
+      "resolutionDate": "2026-11-29",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "OF Leody Taveras assigned to Syracuse Mets."
+    },
+    {
+      "id": 951777,
+      "person": {
+        "id": 665750,
+        "fullName": "Leody Taveras",
+        "link": "/api/v1/people/665750",
+        "nameSlug": "leody-taveras-665750"
+      },
+      "toTeam": {
+        "id": 121,
+        "name": "New York Mets",
+        "link": "/api/v1/teams/121"
+      },
+      "date": "2026-11-29",
+      "effectiveDate": "2026-11-29",
+      "resolutionDate": "2026-11-29",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "New York Mets signed free agent OF Leody Taveras to a minor league contract."
     }
   ]
 }

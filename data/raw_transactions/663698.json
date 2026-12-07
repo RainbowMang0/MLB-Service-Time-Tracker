@@ -1,7 +1,7 @@
 {
   "player_id": 663698,
-  "fetched_at": "2026-11-21T18:47:39Z",
-  "checksum": "sha256:dc54575530c7fa2e619d7bb88f712480514ae25c8d0788567baeba79f87cfc6f",
+  "fetched_at": "2026-12-07T01:03:21Z",
+  "checksum": "sha256:10b278fa31063d24bd4ec0c4cdd0498e84c8796ffe44e3938a9cc54c9bdaab0f",
   "transactions": [
     {
       "id": 265809,
@@ -822,7 +822,7 @@
       "description": "San Francisco Giants placed C Joey Bart on the 10-day injured list retroactive to March 31, 2023. Mid-back strain."
     },
     {
-      "id": 683998,
+      "id": 683611,
       "person": {
         "id": 663698,
         "fullName": "Joey Bart",
@@ -847,7 +847,7 @@
       "description": "San Francisco Giants sent C Joey Bart on a rehab assignment to Sacramento River Cats."
     },
     {
-      "id": 683611,
+      "id": 683998,
       "person": {
         "id": 663698,
         "fullName": "Joey Bart",
@@ -1525,6 +1525,26 @@
       "description": "Pittsburgh Pirates sent C Joey Bart on a rehab assignment to Bradenton Marauders."
     },
     {
+      "id": 920144,
+      "person": {
+        "id": 663698,
+        "fullName": "Joey Bart",
+        "link": "/api/v1/people/663698",
+        "nameSlug": "joey-bart-663698"
+      },
+      "toTeam": {
+        "id": 484,
+        "name": "Indianapolis Indians",
+        "link": "/api/v1/teams/484"
+      },
+      "date": "2026-06-12",
+      "effectiveDate": "2026-06-12",
+      "resolutionDate": "2026-06-12",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "sent C Joey Bart on a rehab assignment to Indianapolis Indians."
+    },
+    {
       "id": 917721,
       "person": {
         "id": 663698,
@@ -1548,26 +1568,6 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "Pittsburgh Pirates sent C Joey Bart on a rehab assignment to Indianapolis Indians."
-    },
-    {
-      "id": 920144,
-      "person": {
-        "id": 663698,
-        "fullName": "Joey Bart",
-        "link": "/api/v1/people/663698",
-        "nameSlug": "joey-bart-663698"
-      },
-      "toTeam": {
-        "id": 484,
-        "name": "Indianapolis Indians",
-        "link": "/api/v1/teams/484"
-      },
-      "date": "2026-06-12",
-      "effectiveDate": "2026-06-12",
-      "resolutionDate": "2026-06-12",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "sent C Joey Bart on a rehab assignment to Indianapolis Indians."
     },
     {
       "id": 920107,
@@ -1776,6 +1776,26 @@
       "typeCode": "DES",
       "typeDesc": "Designated for Assignment",
       "description": "Chicago White Sox designated C Joey Bart for assignment."
+    },
+    {
+      "id": 951422,
+      "person": {
+        "id": 663698,
+        "fullName": "Joey Bart",
+        "link": "/api/v1/people/663698",
+        "nameSlug": "joey-bart-663698"
+      },
+      "toTeam": {
+        "id": 112,
+        "name": "Chicago Cubs",
+        "link": "/api/v1/teams/112"
+      },
+      "date": "2026-11-20",
+      "effectiveDate": "2026-11-20",
+      "resolutionDate": "2026-11-20",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Chicago Cubs activated C Joey Bart."
     },
     {
       "id": 950816,
