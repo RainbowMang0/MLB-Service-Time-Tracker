@@ -1,7 +1,7 @@
 {
   "player_id": 606303,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:3b52221f65c107cf997a1c47f69a33b2b61f0f95d4ba79f1a6ad1fca8c6099ea",
+  "fetched_at": "2026-12-07T00:39:27Z",
+  "checksum": "sha256:84d0785e359c87a813830a2d93b6bc22318286185d2c3a8a9ecafa1381f6cfa8",
   "transactions": [
     {
       "id": 87623,
@@ -1136,26 +1136,6 @@
       "description": "Toronto Blue Jays claimed RHP Joel Payamps off waivers from Boston Red Sox."
     },
     {
-      "id": 472732,
-      "person": {
-        "id": 606303,
-        "fullName": "Joel Payamps",
-        "link": "/api/v1/people/606303",
-        "nameSlug": "joel-payamps-606303"
-      },
-      "toTeam": {
-        "id": 111,
-        "name": "Boston Red Sox",
-        "link": "/api/v1/teams/111"
-      },
-      "date": "2021-02-22",
-      "effectiveDate": "2021-02-22",
-      "resolutionDate": "2021-02-22",
-      "typeCode": "CLW",
-      "typeDesc": "Claimed Off Waivers",
-      "description": "Boston Red Sox claimed RHP Joel Payamps off waivers from ."
-    },
-    {
       "id": 472676,
       "person": {
         "id": 606303,
@@ -1178,6 +1158,26 @@
       "typeCode": "CLW",
       "typeDesc": "Claimed Off Waivers",
       "description": "Boston Red Sox claimed RHP Joel Payamps off waivers from Toronto Blue Jays."
+    },
+    {
+      "id": 472732,
+      "person": {
+        "id": 606303,
+        "fullName": "Joel Payamps",
+        "link": "/api/v1/people/606303",
+        "nameSlug": "joel-payamps-606303"
+      },
+      "toTeam": {
+        "id": 111,
+        "name": "Boston Red Sox",
+        "link": "/api/v1/teams/111"
+      },
+      "date": "2021-02-22",
+      "effectiveDate": "2021-02-22",
+      "resolutionDate": "2021-02-22",
+      "typeCode": "CLW",
+      "typeDesc": "Claimed Off Waivers",
+      "description": "Boston Red Sox claimed RHP Joel Payamps off waivers from ."
     },
     {
       "id": 473192,
@@ -2342,6 +2342,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Joel Payamps elected free agency."
+    },
+    {
+      "id": 951774,
+      "person": {
+        "id": 606303,
+        "fullName": "Joel Payamps",
+        "link": "/api/v1/people/606303",
+        "nameSlug": "joel-payamps-606303"
+      },
+      "toTeam": {
+        "id": 552,
+        "name": "Syracuse Mets",
+        "link": "/api/v1/teams/552"
+      },
+      "date": "2026-11-29",
+      "effectiveDate": "2026-11-29",
+      "resolutionDate": "2026-11-29",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Joel Payamps assigned to Syracuse Mets."
+    },
+    {
+      "id": 951773,
+      "person": {
+        "id": 606303,
+        "fullName": "Joel Payamps",
+        "link": "/api/v1/people/606303",
+        "nameSlug": "joel-payamps-606303"
+      },
+      "toTeam": {
+        "id": 121,
+        "name": "New York Mets",
+        "link": "/api/v1/teams/121"
+      },
+      "date": "2026-11-29",
+      "effectiveDate": "2026-11-29",
+      "resolutionDate": "2026-11-29",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "New York Mets signed free agent RHP Joel Payamps to a minor league contract."
     }
   ]
 }

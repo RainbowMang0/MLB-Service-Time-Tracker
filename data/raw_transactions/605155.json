@@ -1,7 +1,7 @@
 {
   "player_id": 605155,
-  "fetched_at": "2026-11-28T19:38:40Z",
-  "checksum": "sha256:566d781e82c65c2299506955a0506e42c892fb1d5e10fd2f2cf3e00267960b40",
+  "fetched_at": "2026-12-07T00:39:27Z",
+  "checksum": "sha256:2d9fe00a62385a0ea291d523ac225baf4081be1e9a1dcdb60b5a3cda4e26a13a",
   "transactions": [
     {
       "id": 96473,
@@ -1398,26 +1398,6 @@
       "description": "Boston Red Sox recalled RHP Colten Brewer from Worcester Red Sox."
     },
     {
-      "id": 492245,
-      "person": {
-        "id": 605155,
-        "fullName": "Colten Brewer",
-        "link": "/api/v1/people/605155",
-        "nameSlug": "colten-brewer-605155"
-      },
-      "toTeam": {
-        "id": 111,
-        "name": "Boston Red Sox",
-        "link": "/api/v1/teams/111"
-      },
-      "date": "2021-06-03",
-      "effectiveDate": "2021-06-03",
-      "resolutionDate": "2021-06-03",
-      "typeCode": "DES",
-      "typeDesc": "Designated for Assignment",
-      "description": "Boston Red Sox designated RHP Colten Brewer for assignment."
-    },
-    {
       "id": 492244,
       "person": {
         "id": 605155,
@@ -1440,6 +1420,26 @@
       "typeCode": "OPT",
       "typeDesc": "Optioned",
       "description": "Boston Red Sox optioned RHP Colten Brewer to Worcester Red Sox."
+    },
+    {
+      "id": 492245,
+      "person": {
+        "id": 605155,
+        "fullName": "Colten Brewer",
+        "link": "/api/v1/people/605155",
+        "nameSlug": "colten-brewer-605155"
+      },
+      "toTeam": {
+        "id": 111,
+        "name": "Boston Red Sox",
+        "link": "/api/v1/teams/111"
+      },
+      "date": "2021-06-03",
+      "effectiveDate": "2021-06-03",
+      "resolutionDate": "2021-06-03",
+      "typeCode": "DES",
+      "typeDesc": "Designated for Assignment",
+      "description": "Boston Red Sox designated RHP Colten Brewer for assignment."
     },
     {
       "id": 493094,
@@ -1591,26 +1591,6 @@
       "description": "RHP Colten Brewer assigned to Northwest Arkansas Naturals."
     },
     {
-      "id": 605864,
-      "person": {
-        "id": 605155,
-        "fullName": "Colten Brewer",
-        "link": "/api/v1/people/605155",
-        "nameSlug": "colten-brewer-605155"
-      },
-      "toTeam": {
-        "id": 118,
-        "name": "Kansas City Royals",
-        "link": "/api/v1/teams/118"
-      },
-      "date": "2022-03-13",
-      "effectiveDate": "2022-03-13",
-      "resolutionDate": "2022-03-13",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "Kansas City Royals invited non-roster RHP Colten Brewer to spring training."
-    },
-    {
       "id": 605865,
       "person": {
         "id": 605155,
@@ -1629,6 +1609,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "RHP Colten Brewer roster status changed by Kansas City Royals."
+    },
+    {
+      "id": 605864,
+      "person": {
+        "id": 605155,
+        "fullName": "Colten Brewer",
+        "link": "/api/v1/people/605155",
+        "nameSlug": "colten-brewer-605155"
+      },
+      "toTeam": {
+        "id": 118,
+        "name": "Kansas City Royals",
+        "link": "/api/v1/teams/118"
+      },
+      "date": "2022-03-13",
+      "effectiveDate": "2022-03-13",
+      "resolutionDate": "2022-03-13",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "Kansas City Royals invited non-roster RHP Colten Brewer to spring training."
     },
     {
       "id": 610936,
@@ -1714,26 +1714,6 @@
       "description": "RHP Colten Brewer assigned to Durham Bulls."
     },
     {
-      "id": 671561,
-      "person": {
-        "id": 605155,
-        "fullName": "Colten Brewer",
-        "link": "/api/v1/people/605155",
-        "nameSlug": "colten-brewer-605155"
-      },
-      "toTeam": {
-        "id": 139,
-        "name": "Tampa Bay Rays",
-        "link": "/api/v1/teams/139"
-      },
-      "date": "2023-01-19",
-      "effectiveDate": "2023-01-19",
-      "resolutionDate": "2023-01-19",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "RHP Colten Brewer roster status changed by Tampa Bay Rays."
-    },
-    {
       "id": 666207,
       "person": {
         "id": 605155,
@@ -1752,6 +1732,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "Tampa Bay Rays invited non-roster RHP Colten Brewer to spring training."
+    },
+    {
+      "id": 671561,
+      "person": {
+        "id": 605155,
+        "fullName": "Colten Brewer",
+        "link": "/api/v1/people/605155",
+        "nameSlug": "colten-brewer-605155"
+      },
+      "toTeam": {
+        "id": 139,
+        "name": "Tampa Bay Rays",
+        "link": "/api/v1/teams/139"
+      },
+      "date": "2023-01-19",
+      "effectiveDate": "2023-01-19",
+      "resolutionDate": "2023-01-19",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "RHP Colten Brewer roster status changed by Tampa Bay Rays."
     },
     {
       "id": 679832,
@@ -1774,7 +1774,7 @@
       "description": "RHP Colten Brewer and  assigned to Scranton/Wilkes-Barre RailRiders."
     },
     {
-      "id": 679831,
+      "id": 679830,
       "person": {
         "id": 605155,
         "fullName": "Colten Brewer",
@@ -1798,7 +1798,7 @@
       "description": "Tampa Bay Rays traded RHP Colten Brewer to New York Yankees for cash."
     },
     {
-      "id": 679830,
+      "id": 679831,
       "person": {
         "id": 605155,
         "fullName": "Colten Brewer",
@@ -2030,26 +2030,6 @@
       "description": "RHP Colten Brewer assigned to Iowa Cubs."
     },
     {
-      "id": 740033,
-      "person": {
-        "id": 605155,
-        "fullName": "Colten Brewer",
-        "link": "/api/v1/people/605155",
-        "nameSlug": "colten-brewer-605155"
-      },
-      "toTeam": {
-        "id": 112,
-        "name": "Chicago Cubs",
-        "link": "/api/v1/teams/112"
-      },
-      "date": "2023-12-23",
-      "effectiveDate": "2023-12-23",
-      "resolutionDate": "2023-12-23",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "RHP Colten Brewer roster status changed by Chicago Cubs."
-    },
-    {
       "id": 736344,
       "person": {
         "id": 605155,
@@ -2068,6 +2048,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Chicago Cubs signed free agent RHP Colten Brewer to a minor league contract."
+    },
+    {
+      "id": 740033,
+      "person": {
+        "id": 605155,
+        "fullName": "Colten Brewer",
+        "link": "/api/v1/people/605155",
+        "nameSlug": "colten-brewer-605155"
+      },
+      "toTeam": {
+        "id": 112,
+        "name": "Chicago Cubs",
+        "link": "/api/v1/teams/112"
+      },
+      "date": "2023-12-23",
+      "effectiveDate": "2023-12-23",
+      "resolutionDate": "2023-12-23",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "RHP Colten Brewer roster status changed by Chicago Cubs."
     },
     {
       "id": 763845,
@@ -2293,6 +2293,26 @@
       "description": "Chicago Cubs sent RHP Colten Brewer outright to Iowa Cubs."
     },
     {
+      "id": 808965,
+      "person": {
+        "id": 605155,
+        "fullName": "Colten Brewer",
+        "link": "/api/v1/people/605155",
+        "nameSlug": "colten-brewer-605155"
+      },
+      "toTeam": {
+        "id": 531,
+        "name": "Scranton/Wilkes-Barre Highlanders",
+        "link": "/api/v1/teams/531"
+      },
+      "date": "2024-12-14",
+      "effectiveDate": "2024-12-14",
+      "resolutionDate": "2024-12-14",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Colten Brewer assigned to Scranton/Wilkes-Barre RailRiders."
+    },
+    {
       "id": 808964,
       "person": {
         "id": 605155,
@@ -2331,26 +2351,6 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Scranton/Wilkes-Barre RailRiders activated RHP Colten Brewer."
-    },
-    {
-      "id": 808965,
-      "person": {
-        "id": 605155,
-        "fullName": "Colten Brewer",
-        "link": "/api/v1/people/605155",
-        "nameSlug": "colten-brewer-605155"
-      },
-      "toTeam": {
-        "id": 531,
-        "name": "Scranton/Wilkes-Barre Highlanders",
-        "link": "/api/v1/teams/531"
-      },
-      "date": "2024-12-14",
-      "effectiveDate": "2024-12-14",
-      "resolutionDate": "2024-12-14",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Colten Brewer assigned to Scranton/Wilkes-Barre RailRiders."
     },
     {
       "id": 850167,
@@ -2531,6 +2531,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Naranjeros de Hermosillo placed RHP Colten Brewer on the reserve list."
+    },
+    {
+      "id": 952093,
+      "person": {
+        "id": 605155,
+        "fullName": "Colten Brewer",
+        "link": "/api/v1/people/605155",
+        "nameSlug": "colten-brewer-605155"
+      },
+      "toTeam": {
+        "id": 677,
+        "name": "Naranjeros de Hermosillo",
+        "link": "/api/v1/teams/677"
+      },
+      "date": "2026-12-06",
+      "effectiveDate": "2026-12-06",
+      "resolutionDate": "2026-12-06",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Naranjeros de Hermosillo activated RHP Colten Brewer from the reserve list."
     }
   ]
 }
