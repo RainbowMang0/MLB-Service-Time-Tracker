@@ -1,7 +1,7 @@
 {
   "player_id": 592858,
-  "fetched_at": "2026-11-21T18:47:39Z",
-  "checksum": "sha256:1f72bed554a26e9bd33be88ccdd5f922ed062a5affab72609e19e965e921d273",
+  "fetched_at": "2026-12-07T00:31:20Z",
+  "checksum": "sha256:3410096f735029b52cf7655c97a9b557fbc060b128e659f99d4e398933e8d30c",
   "transactions": [
     {
       "id": 122072,
@@ -1191,26 +1191,6 @@
       "description": "Iowa Cubs released RHP Rowan Wick."
     },
     {
-      "id": 715034,
-      "person": {
-        "id": 592858,
-        "fullName": "Rowan Wick",
-        "link": "/api/v1/people/592858",
-        "nameSlug": "rowan-wick-592858"
-      },
-      "toTeam": {
-        "id": 144,
-        "name": "Atlanta Braves",
-        "link": "/api/v1/teams/144"
-      },
-      "date": "2023-07-27",
-      "effectiveDate": "2023-07-27",
-      "resolutionDate": "2023-07-27",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Atlanta Braves signed free agent RHP Rowan Wick to a minor league contract."
-    },
-    {
       "id": 715035,
       "person": {
         "id": 592858,
@@ -1229,6 +1209,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Rowan Wick assigned to Gwinnett Stripers."
+    },
+    {
+      "id": 715034,
+      "person": {
+        "id": 592858,
+        "fullName": "Rowan Wick",
+        "link": "/api/v1/people/592858",
+        "nameSlug": "rowan-wick-592858"
+      },
+      "toTeam": {
+        "id": 144,
+        "name": "Atlanta Braves",
+        "link": "/api/v1/teams/144"
+      },
+      "date": "2023-07-27",
+      "effectiveDate": "2023-07-27",
+      "resolutionDate": "2023-07-27",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Atlanta Braves signed free agent RHP Rowan Wick to a minor league contract."
     },
     {
       "id": 716190,
@@ -1409,6 +1409,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Rowan Wick elected free agency."
+    },
+    {
+      "id": 951833,
+      "person": {
+        "id": 592858,
+        "fullName": "Rowan Wick",
+        "link": "/api/v1/people/592858",
+        "nameSlug": "rowan-wick-592858"
+      },
+      "toTeam": {
+        "id": 137,
+        "name": "San Francisco Giants",
+        "link": "/api/v1/teams/137"
+      },
+      "date": "2026-11-29",
+      "effectiveDate": "2026-11-29",
+      "resolutionDate": "2026-11-29",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "San Francisco Giants signed free agent RHP Rowan Wick to a minor league contract."
+    },
+    {
+      "id": 951834,
+      "person": {
+        "id": 592858,
+        "fullName": "Rowan Wick",
+        "link": "/api/v1/people/592858",
+        "nameSlug": "rowan-wick-592858"
+      },
+      "toTeam": {
+        "id": 105,
+        "name": "Sacramento River Cats",
+        "link": "/api/v1/teams/105"
+      },
+      "date": "2026-11-29",
+      "effectiveDate": "2026-11-29",
+      "resolutionDate": "2026-11-29",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Rowan Wick assigned to Sacramento River Cats."
     }
   ]
 }

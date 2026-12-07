@@ -1,7 +1,7 @@
 {
   "player_id": 547184,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:e34d7cf69b2ceb8e94cc2ae3e08c040e520c8ec83da529ed9c464d35b3cf3553",
+  "fetched_at": "2026-12-07T00:31:20Z",
+  "checksum": "sha256:1073dfba1158b79376569fe7703a207cbf52477dbf118515b3aceeb8b968e04a",
   "transactions": [
     {
       "id": 100571,
@@ -810,26 +810,6 @@
       "description": "RHP Michael Kelly elected free agency."
     },
     {
-      "id": 600773,
-      "person": {
-        "id": 547184,
-        "fullName": "Michael Kelly",
-        "link": "/api/v1/people/547184",
-        "nameSlug": "michael-kelly-547184"
-      },
-      "toTeam": {
-        "id": 143,
-        "name": "Philadelphia Phillies",
-        "link": "/api/v1/teams/143"
-      },
-      "date": "2021-11-28",
-      "effectiveDate": "2021-11-28",
-      "resolutionDate": "2021-11-28",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Philadelphia Phillies signed free agent RHP Michael Kelly to a minor league contract."
-    },
-    {
       "id": 611865,
       "person": {
         "id": 547184,
@@ -848,6 +828,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "RHP Michael Kelly roster status changed by Philadelphia Phillies."
+    },
+    {
+      "id": 600773,
+      "person": {
+        "id": 547184,
+        "fullName": "Michael Kelly",
+        "link": "/api/v1/people/547184",
+        "nameSlug": "michael-kelly-547184"
+      },
+      "toTeam": {
+        "id": 143,
+        "name": "Philadelphia Phillies",
+        "link": "/api/v1/teams/143"
+      },
+      "date": "2021-11-28",
+      "effectiveDate": "2021-11-28",
+      "resolutionDate": "2021-11-28",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Philadelphia Phillies signed free agent RHP Michael Kelly to a minor league contract."
     },
     {
       "id": 600774,
@@ -1049,26 +1049,6 @@
       "description": "RHP Michael Kelly elected free agency."
     },
     {
-      "id": 664450,
-      "person": {
-        "id": 547184,
-        "fullName": "Michael Kelly",
-        "link": "/api/v1/people/547184",
-        "nameSlug": "michael-kelly-547184"
-      },
-      "toTeam": {
-        "id": 114,
-        "name": "Cleveland Guardians",
-        "link": "/api/v1/teams/114"
-      },
-      "date": "2023-01-04",
-      "effectiveDate": "2023-01-04",
-      "resolutionDate": "2023-01-04",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Cleveland Guardians signed free agent RHP Michael Kelly to a minor league contract and invited him to spring training."
-    },
-    {
       "id": 664585,
       "person": {
         "id": 547184,
@@ -1107,6 +1087,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "RHP Michael Kelly roster status changed by Cleveland Guardians."
+    },
+    {
+      "id": 664450,
+      "person": {
+        "id": 547184,
+        "fullName": "Michael Kelly",
+        "link": "/api/v1/people/547184",
+        "nameSlug": "michael-kelly-547184"
+      },
+      "toTeam": {
+        "id": 114,
+        "name": "Cleveland Guardians",
+        "link": "/api/v1/teams/114"
+      },
+      "date": "2023-01-04",
+      "effectiveDate": "2023-01-04",
+      "resolutionDate": "2023-01-04",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Cleveland Guardians signed free agent RHP Michael Kelly to a minor league contract and invited him to spring training."
     },
     {
       "id": 698458,
@@ -1674,6 +1674,46 @@
       "typeCode": "REL",
       "typeDesc": "Released",
       "description": "Athletics released RHP Michael Kelly."
+    },
+    {
+      "id": 951708,
+      "person": {
+        "id": 547184,
+        "fullName": "Michael Kelly",
+        "link": "/api/v1/people/547184",
+        "nameSlug": "michael-kelly-547184"
+      },
+      "toTeam": {
+        "id": 451,
+        "name": "Iowa Cubs",
+        "link": "/api/v1/teams/451"
+      },
+      "date": "2026-11-24",
+      "effectiveDate": "2026-11-24",
+      "resolutionDate": "2026-11-24",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Michael Kelly assigned to Iowa Cubs."
+    },
+    {
+      "id": 951707,
+      "person": {
+        "id": 547184,
+        "fullName": "Michael Kelly",
+        "link": "/api/v1/people/547184",
+        "nameSlug": "michael-kelly-547184"
+      },
+      "toTeam": {
+        "id": 112,
+        "name": "Chicago Cubs",
+        "link": "/api/v1/teams/112"
+      },
+      "date": "2026-11-24",
+      "effectiveDate": "2026-11-24",
+      "resolutionDate": "2026-11-24",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Chicago Cubs signed free agent RHP Michael Kelly to a minor league contract."
     }
   ]
 }
