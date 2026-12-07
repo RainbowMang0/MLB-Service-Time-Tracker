@@ -1,7 +1,7 @@
 {
   "player_id": 676604,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:0184f942aaf025fdc18a5b6d2a404dc00395b5beb45fce234e1679bbe550c583",
+  "fetched_at": "2026-12-07T01:11:10Z",
+  "checksum": "sha256:13456f139334aaa20b85357bc7df39c16c950503c1d2cae2551a6e356f20f1a0",
   "transactions": [
     {
       "id": 317380,
@@ -340,7 +340,7 @@
       "description": "P Tyler Zuber assigned to Royals Alternate Training Site from Omaha Storm Chasers."
     },
     {
-      "id": 478089,
+      "id": 477357,
       "person": {
         "id": 676604,
         "fullName": "Tyler Zuber",
@@ -384,7 +384,7 @@
       "description": "Kansas City Royals recalled P Tyler Zuber from Royals Alternate Training Site."
     },
     {
-      "id": 477357,
+      "id": 478089,
       "person": {
         "id": 676604,
         "fullName": "Tyler Zuber",
@@ -1614,6 +1614,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Tyler Zuber elected free agency."
+    },
+    {
+      "id": 951703,
+      "person": {
+        "id": 676604,
+        "fullName": "Tyler Zuber",
+        "link": "/api/v1/people/676604",
+        "nameSlug": "tyler-zuber-676604"
+      },
+      "toTeam": {
+        "id": 144,
+        "name": "Atlanta Braves",
+        "link": "/api/v1/teams/144"
+      },
+      "date": "2026-11-27",
+      "effectiveDate": "2026-11-27",
+      "resolutionDate": "2026-11-27",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Atlanta Braves signed free agent RHP Tyler Zuber to a minor league contract."
+    },
+    {
+      "id": 951704,
+      "person": {
+        "id": 676604,
+        "fullName": "Tyler Zuber",
+        "link": "/api/v1/people/676604",
+        "nameSlug": "tyler-zuber-676604"
+      },
+      "toTeam": {
+        "id": 431,
+        "name": "Gwinnett Stripers",
+        "link": "/api/v1/teams/431"
+      },
+      "date": "2026-11-27",
+      "effectiveDate": "2026-11-27",
+      "resolutionDate": "2026-11-27",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Tyler Zuber assigned to Gwinnett Stripers."
     }
   ]
 }

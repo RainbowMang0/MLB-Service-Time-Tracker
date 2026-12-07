@@ -1,7 +1,7 @@
 {
   "player_id": 677161,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:97f7cee234c36b458f12220cbf657b40e249c6402870468fe26888a1759f3f24",
+  "fetched_at": "2026-12-07T01:11:10Z",
+  "checksum": "sha256:0daeda80c44af0d86f605f8f147a63a4b0267bfb0f33c9687d0beff6265501da",
   "transactions": [
     {
       "id": 317480,
@@ -968,26 +968,6 @@
       "description": "RHP Zack Kelly assigned to Worcester Red Sox from Portland Sea Dogs."
     },
     {
-      "id": 601972,
-      "person": {
-        "id": 677161,
-        "fullName": "Zack Kelly",
-        "link": "/api/v1/people/677161",
-        "nameSlug": "zack-kelly-677161"
-      },
-      "toTeam": {
-        "id": 111,
-        "name": "Boston Red Sox",
-        "link": "/api/v1/teams/111"
-      },
-      "date": "2021-12-21",
-      "effectiveDate": "2021-12-21",
-      "resolutionDate": "2021-12-21",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "Boston Red Sox invited non-roster RHP Zack Kelly to spring training."
-    },
-    {
       "id": 612589,
       "person": {
         "id": 677161,
@@ -1006,6 +986,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "RHP Zack Kelly roster status changed by Boston Red Sox."
+    },
+    {
+      "id": 601972,
+      "person": {
+        "id": 677161,
+        "fullName": "Zack Kelly",
+        "link": "/api/v1/people/677161",
+        "nameSlug": "zack-kelly-677161"
+      },
+      "toTeam": {
+        "id": 111,
+        "name": "Boston Red Sox",
+        "link": "/api/v1/teams/111"
+      },
+      "date": "2021-12-21",
+      "effectiveDate": "2021-12-21",
+      "resolutionDate": "2021-12-21",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "Boston Red Sox invited non-roster RHP Zack Kelly to spring training."
     },
     {
       "id": 649370,
@@ -1924,6 +1924,46 @@
       "typeCode": "REL",
       "typeDesc": "Released",
       "description": "Boston Red Sox released RHP Zack Kelly."
+    },
+    {
+      "id": 951751,
+      "person": {
+        "id": 677161,
+        "fullName": "Zack Kelly",
+        "link": "/api/v1/people/677161",
+        "nameSlug": "zack-kelly-677161"
+      },
+      "toTeam": {
+        "id": 119,
+        "name": "Los Angeles Dodgers",
+        "link": "/api/v1/teams/119"
+      },
+      "date": "2026-11-29",
+      "effectiveDate": "2026-11-29",
+      "resolutionDate": "2026-11-29",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Los Angeles Dodgers signed free agent RHP Zack Kelly to a minor league contract."
+    },
+    {
+      "id": 951752,
+      "person": {
+        "id": 677161,
+        "fullName": "Zack Kelly",
+        "link": "/api/v1/people/677161",
+        "nameSlug": "zack-kelly-677161"
+      },
+      "toTeam": {
+        "id": 238,
+        "name": "Oklahoma City Comets",
+        "link": "/api/v1/teams/238"
+      },
+      "date": "2026-11-29",
+      "effectiveDate": "2026-11-29",
+      "resolutionDate": "2026-11-29",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Zack Kelly assigned to Oklahoma City Comets."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 676070,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:c4fb12dfdd447d1becb6f1deeb5ee6a69ec7954fb79a994b2648bb3b5ab8b048",
+  "fetched_at": "2026-12-07T01:11:10Z",
+  "checksum": "sha256:46a5fae259b41d3a9893629f5e910c129ce87af64556f7ab2690d716bed33607",
   "transactions": [
     {
       "id": 323109,
@@ -260,26 +260,6 @@
       "description": "Los Angeles Dodgers invited non-roster SS Jacob Amaya to spring training."
     },
     {
-      "id": 474986,
-      "person": {
-        "id": 676070,
-        "fullName": "Jacob Amaya",
-        "link": "/api/v1/people/676070",
-        "nameSlug": "jacob-amaya-676070"
-      },
-      "toTeam": {
-        "id": 119,
-        "name": "Los Angeles Dodgers",
-        "link": "/api/v1/teams/119"
-      },
-      "date": "2021-02-16",
-      "effectiveDate": "2021-02-16",
-      "resolutionDate": "2021-02-16",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "SS Jacob Amaya assigned to Los Angeles Dodgers ."
-    },
-    {
       "id": 469920,
       "person": {
         "id": 676070,
@@ -298,6 +278,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "Los Angeles Dodgers invited non-roster SS Jacob Amaya to spring training."
+    },
+    {
+      "id": 474986,
+      "person": {
+        "id": 676070,
+        "fullName": "Jacob Amaya",
+        "link": "/api/v1/people/676070",
+        "nameSlug": "jacob-amaya-676070"
+      },
+      "toTeam": {
+        "id": 119,
+        "name": "Los Angeles Dodgers",
+        "link": "/api/v1/teams/119"
+      },
+      "date": "2021-02-16",
+      "effectiveDate": "2021-02-16",
+      "resolutionDate": "2021-02-16",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS Jacob Amaya assigned to Los Angeles Dodgers ."
     },
     {
       "id": 520851,
@@ -1274,26 +1274,6 @@
       "description": "Jaguares de Nayarit placed SS Jacob Amaya on the reserve list."
     },
     {
-      "id": 878358,
-      "person": {
-        "id": 676070,
-        "fullName": "Jacob Amaya",
-        "link": "/api/v1/people/676070",
-        "nameSlug": "jacob-amaya-676070"
-      },
-      "toTeam": {
-        "id": 109,
-        "name": "Arizona Diamondbacks",
-        "link": "/api/v1/teams/109"
-      },
-      "date": "2025-12-04",
-      "effectiveDate": "2025-12-04",
-      "resolutionDate": "2025-12-04",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Arizona Diamondbacks signed free agent SS Jacob Amaya to a minor league contract."
-    },
-    {
       "id": 878359,
       "person": {
         "id": 676070,
@@ -1332,6 +1312,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "SS Jacob Amaya roster status changed by Arizona Diamondbacks."
+    },
+    {
+      "id": 878358,
+      "person": {
+        "id": 676070,
+        "fullName": "Jacob Amaya",
+        "link": "/api/v1/people/676070",
+        "nameSlug": "jacob-amaya-676070"
+      },
+      "toTeam": {
+        "id": 109,
+        "name": "Arizona Diamondbacks",
+        "link": "/api/v1/teams/109"
+      },
+      "date": "2025-12-04",
+      "effectiveDate": "2025-12-04",
+      "resolutionDate": "2025-12-04",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Arizona Diamondbacks signed free agent SS Jacob Amaya to a minor league contract."
     },
     {
       "id": 898405,
@@ -1432,6 +1432,46 @@
       "typeCode": "REL",
       "typeDesc": "Released",
       "description": "Reno Aces released SS Jacob Amaya."
+    },
+    {
+      "id": 951845,
+      "person": {
+        "id": 676070,
+        "fullName": "Jacob Amaya",
+        "link": "/api/v1/people/676070",
+        "nameSlug": "jacob-amaya-676070"
+      },
+      "toTeam": {
+        "id": 141,
+        "name": "Toronto Blue Jays",
+        "link": "/api/v1/teams/141"
+      },
+      "date": "2026-11-25",
+      "effectiveDate": "2026-11-25",
+      "resolutionDate": "2026-11-25",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Toronto Blue Jays signed free agent SS Jacob Amaya to a minor league contract."
+    },
+    {
+      "id": 951846,
+      "person": {
+        "id": 676070,
+        "fullName": "Jacob Amaya",
+        "link": "/api/v1/people/676070",
+        "nameSlug": "jacob-amaya-676070"
+      },
+      "toTeam": {
+        "id": 422,
+        "name": "Buffalo Bisons",
+        "link": "/api/v1/teams/422"
+      },
+      "date": "2026-11-25",
+      "effectiveDate": "2026-11-25",
+      "resolutionDate": "2026-11-25",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS Jacob Amaya assigned to Buffalo Bisons."
     }
   ]
 }

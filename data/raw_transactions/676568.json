@@ -1,28 +1,8 @@
 {
   "player_id": 676568,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:648501a03da0e91d0710c9a6a8f355f29ab4a66b674e0e6dd09097807829eb26",
+  "fetched_at": "2026-12-07T01:11:10Z",
+  "checksum": "sha256:98047850c638eb217de3b78bb01ead1be6ee1b4a67bbce1ab9e56e92563f31da",
   "transactions": [
-    {
-      "id": 322763,
-      "person": {
-        "id": 676568,
-        "fullName": "Ricky Vanasco",
-        "link": "/api/v1/people/676568",
-        "nameSlug": "ricky-vanasco-676568"
-      },
-      "toTeam": {
-        "id": 140,
-        "name": "Texas Rangers",
-        "link": "/api/v1/teams/140"
-      },
-      "date": "2017-07-06",
-      "effectiveDate": "2017-07-06",
-      "resolutionDate": "2017-07-06",
-      "typeCode": "SGN",
-      "typeDesc": "Signed",
-      "description": "Texas Rangers signed RHP Ricky Vanasco."
-    },
     {
       "id": 322764,
       "person": {
@@ -44,7 +24,27 @@
       "description": "RHP Ricky Vanasco assigned to AZL Rangers."
     },
     {
-      "id": 332841,
+      "id": 322763,
+      "person": {
+        "id": 676568,
+        "fullName": "Ricky Vanasco",
+        "link": "/api/v1/people/676568",
+        "nameSlug": "ricky-vanasco-676568"
+      },
+      "toTeam": {
+        "id": 140,
+        "name": "Texas Rangers",
+        "link": "/api/v1/teams/140"
+      },
+      "date": "2017-07-06",
+      "effectiveDate": "2017-07-06",
+      "resolutionDate": "2017-07-06",
+      "typeCode": "SGN",
+      "typeDesc": "Signed",
+      "description": "Texas Rangers signed RHP Ricky Vanasco."
+    },
+    {
+      "id": 470543,
       "person": {
         "id": 676568,
         "fullName": "Ricky Vanasco",
@@ -64,7 +64,7 @@
       "description": "RHP Ricky Vanasco assigned to Texas Rangers Futures."
     },
     {
-      "id": 470543,
+      "id": 332841,
       "person": {
         "id": 676568,
         "fullName": "Ricky Vanasco",
@@ -132,7 +132,7 @@
       "description": "RHP Ricky Vanasco assigned to Hickory Crawdads from Spokane Indians."
     },
     {
-      "id": 470542,
+      "id": 428787,
       "person": {
         "id": 676568,
         "fullName": "Ricky Vanasco",
@@ -152,7 +152,7 @@
       "description": "RHP Ricky Vanasco assigned to Texas Rangers Futures."
     },
     {
-      "id": 428787,
+      "id": 470542,
       "person": {
         "id": 676568,
         "fullName": "Ricky Vanasco",
@@ -714,7 +714,7 @@
       "description": "Los Angeles Dodgers sent RHP Ricky Vanasco outright to Oklahoma City Dodgers."
     },
     {
-      "id": 724732,
+      "id": 724733,
       "person": {
         "id": 676568,
         "fullName": "Ricky Vanasco",
@@ -734,7 +734,7 @@
       "description": "Oklahoma City Dodgers activated RHP Ricky Vanasco."
     },
     {
-      "id": 724733,
+      "id": 724732,
       "person": {
         "id": 676568,
         "fullName": "Ricky Vanasco",
@@ -1351,7 +1351,7 @@
       "description": "Toledo Mud Hens activated RHP Ricky Vanasco from the 7-day injured list."
     },
     {
-      "id": 849496,
+      "id": 853845,
       "person": {
         "id": 676568,
         "fullName": "Ricky Vanasco",
@@ -1371,7 +1371,7 @@
       "description": "Toledo Mud Hens placed RHP Ricky Vanasco on the 7-day injured list."
     },
     {
-      "id": 853845,
+      "id": 849496,
       "person": {
         "id": 676568,
         "fullName": "Ricky Vanasco",
@@ -1411,26 +1411,6 @@
       "description": "Toledo Mud Hens released RHP Ricky Vanasco."
     },
     {
-      "id": 854758,
-      "person": {
-        "id": 676568,
-        "fullName": "Ricky Vanasco",
-        "link": "/api/v1/people/676568",
-        "nameSlug": "ricky-vanasco-676568"
-      },
-      "toTeam": {
-        "id": 512,
-        "name": "Toledo Mud Hens",
-        "link": "/api/v1/teams/512"
-      },
-      "date": "2025-07-10",
-      "effectiveDate": "2025-07-10",
-      "resolutionDate": "2025-07-10",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Ricky Vanasco assigned to Toledo Mud Hens."
-    },
-    {
       "id": 854757,
       "person": {
         "id": 676568,
@@ -1449,6 +1429,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Detroit Tigers signed free agent RHP Ricky Vanasco to a minor league contract."
+    },
+    {
+      "id": 854758,
+      "person": {
+        "id": 676568,
+        "fullName": "Ricky Vanasco",
+        "link": "/api/v1/people/676568",
+        "nameSlug": "ricky-vanasco-676568"
+      },
+      "toTeam": {
+        "id": 512,
+        "name": "Toledo Mud Hens",
+        "link": "/api/v1/teams/512"
+      },
+      "date": "2025-07-10",
+      "effectiveDate": "2025-07-10",
+      "resolutionDate": "2025-07-10",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Ricky Vanasco assigned to Toledo Mud Hens."
     },
     {
       "id": 855575,
@@ -1471,7 +1471,7 @@
       "description": "Toledo Mud Hens transferred RHP Ricky Vanasco from the 7-day injured list to the 60-day injured list."
     },
     {
-      "id": 875080,
+      "id": 894392,
       "person": {
         "id": 676568,
         "fullName": "Ricky Vanasco",
@@ -1491,7 +1491,7 @@
       "description": "Toledo Mud Hens activated RHP Ricky Vanasco from the 60-day injured list."
     },
     {
-      "id": 894392,
+      "id": 875080,
       "person": {
         "id": 676568,
         "fullName": "Ricky Vanasco",
@@ -1667,30 +1667,6 @@
       "description": "RHP Ricky Vanasco roster status changed by Detroit Tigers."
     },
     {
-      "id": 939506,
-      "person": {
-        "id": 676568,
-        "fullName": "Ricky Vanasco",
-        "link": "/api/v1/people/676568",
-        "nameSlug": "ricky-vanasco-676568"
-      },
-      "fromTeam": {
-        "id": 116,
-        "name": "Detroit Tigers",
-        "link": "/api/v1/teams/116"
-      },
-      "toTeam": {
-        "id": 144,
-        "name": "Atlanta Braves",
-        "link": "/api/v1/teams/144"
-      },
-      "date": "2026-08-26",
-      "effectiveDate": "2026-08-26",
-      "typeCode": "CLW",
-      "typeDesc": "Claimed Off Waivers",
-      "description": "Atlanta Braves claimed RHP Ricky Vanasco off waivers from Detroit Tigers."
-    },
-    {
       "id": 939507,
       "person": {
         "id": 676568,
@@ -1713,6 +1689,30 @@
       "typeCode": "OPT",
       "typeDesc": "Optioned",
       "description": "Atlanta Braves optioned RHP Ricky Vanasco to Gwinnett Stripers."
+    },
+    {
+      "id": 939506,
+      "person": {
+        "id": 676568,
+        "fullName": "Ricky Vanasco",
+        "link": "/api/v1/people/676568",
+        "nameSlug": "ricky-vanasco-676568"
+      },
+      "fromTeam": {
+        "id": 116,
+        "name": "Detroit Tigers",
+        "link": "/api/v1/teams/116"
+      },
+      "toTeam": {
+        "id": 144,
+        "name": "Atlanta Braves",
+        "link": "/api/v1/teams/144"
+      },
+      "date": "2026-08-26",
+      "effectiveDate": "2026-08-26",
+      "typeCode": "CLW",
+      "typeDesc": "Claimed Off Waivers",
+      "description": "Atlanta Braves claimed RHP Ricky Vanasco off waivers from Detroit Tigers."
     },
     {
       "id": 939842,
@@ -1797,6 +1797,46 @@
       "typeCode": "OUT",
       "typeDesc": "Outrighted",
       "description": "Atlanta Braves sent RHP Ricky Vanasco outright to Gwinnett Stripers."
+    },
+    {
+      "id": 951765,
+      "person": {
+        "id": 676568,
+        "fullName": "Ricky Vanasco",
+        "link": "/api/v1/people/676568",
+        "nameSlug": "ricky-vanasco-676568"
+      },
+      "toTeam": {
+        "id": 142,
+        "name": "Minnesota Twins",
+        "link": "/api/v1/teams/142"
+      },
+      "date": "2026-11-29",
+      "effectiveDate": "2026-11-29",
+      "resolutionDate": "2026-11-29",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Minnesota Twins signed free agent RHP Ricky Vanasco to a minor league contract."
+    },
+    {
+      "id": 951766,
+      "person": {
+        "id": 676568,
+        "fullName": "Ricky Vanasco",
+        "link": "/api/v1/people/676568",
+        "nameSlug": "ricky-vanasco-676568"
+      },
+      "toTeam": {
+        "id": 1960,
+        "name": "St. Paul Saints",
+        "link": "/api/v1/teams/1960"
+      },
+      "date": "2026-11-29",
+      "effectiveDate": "2026-11-29",
+      "resolutionDate": "2026-11-29",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Ricky Vanasco assigned to St. Paul Saints."
     }
   ]
 }

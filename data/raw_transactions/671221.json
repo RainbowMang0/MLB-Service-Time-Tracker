@@ -1,7 +1,7 @@
 {
   "player_id": 671221,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:47f750b9d1d84e1986445566dfe755dc218d709dcad5ff1067210b41006158ee",
+  "fetched_at": "2026-12-07T01:11:10Z",
+  "checksum": "sha256:9ade308dc1b87cdeb9d731aeb35238b638f93af4e621fbc0506c98e8eaaec8f9",
   "transactions": [
     {
       "id": 280010,
@@ -617,30 +617,6 @@
       "description": "Gwinnett Stripers activated OF Drew Waters."
     },
     {
-      "id": 636557,
-      "person": {
-        "id": 671221,
-        "fullName": "Drew Waters",
-        "link": "/api/v1/people/671221",
-        "nameSlug": "drew-waters-671221"
-      },
-      "fromTeam": {
-        "id": 144,
-        "name": "Atlanta Braves",
-        "link": "/api/v1/teams/144"
-      },
-      "toTeam": {
-        "id": 118,
-        "name": "Kansas City Royals",
-        "link": "/api/v1/teams/118"
-      },
-      "date": "2022-07-11",
-      "effectiveDate": "2022-07-11",
-      "typeCode": "TR",
-      "typeDesc": "Trade",
-      "description": "Atlanta Braves traded OF Drew Waters, RHP Andrew Hoffmann and 3B CJ Alexander to Kansas City Royals for Draft Pick. CBA Pick # 35."
-    },
-    {
       "id": 636558,
       "person": {
         "id": 671221,
@@ -663,6 +639,30 @@
       "typeCode": "OPT",
       "typeDesc": "Optioned",
       "description": "Kansas City Royals optioned OF Drew Waters to Omaha Storm Chasers."
+    },
+    {
+      "id": 636557,
+      "person": {
+        "id": 671221,
+        "fullName": "Drew Waters",
+        "link": "/api/v1/people/671221",
+        "nameSlug": "drew-waters-671221"
+      },
+      "fromTeam": {
+        "id": 144,
+        "name": "Atlanta Braves",
+        "link": "/api/v1/teams/144"
+      },
+      "toTeam": {
+        "id": 118,
+        "name": "Kansas City Royals",
+        "link": "/api/v1/teams/118"
+      },
+      "date": "2022-07-11",
+      "effectiveDate": "2022-07-11",
+      "typeCode": "TR",
+      "typeDesc": "Trade",
+      "description": "Atlanta Braves traded OF Drew Waters, RHP Andrew Hoffmann and 3B CJ Alexander to Kansas City Royals for Draft Pick. CBA Pick # 35."
     },
     {
       "id": 650901,
@@ -1332,6 +1332,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "LF Drew Waters elected free agency."
+    },
+    {
+      "id": 951769,
+      "person": {
+        "id": 671221,
+        "fullName": "Drew Waters",
+        "link": "/api/v1/people/671221",
+        "nameSlug": "drew-waters-671221"
+      },
+      "toTeam": {
+        "id": 142,
+        "name": "Minnesota Twins",
+        "link": "/api/v1/teams/142"
+      },
+      "date": "2026-11-29",
+      "effectiveDate": "2026-11-29",
+      "resolutionDate": "2026-11-29",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Minnesota Twins signed free agent LF Drew Waters to a minor league contract."
+    },
+    {
+      "id": 951770,
+      "person": {
+        "id": 671221,
+        "fullName": "Drew Waters",
+        "link": "/api/v1/people/671221",
+        "nameSlug": "drew-waters-671221"
+      },
+      "toTeam": {
+        "id": 1960,
+        "name": "St. Paul Saints",
+        "link": "/api/v1/teams/1960"
+      },
+      "date": "2026-11-29",
+      "effectiveDate": "2026-11-29",
+      "resolutionDate": "2026-11-29",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LF Drew Waters assigned to St. Paul Saints."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 669310,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:14b75331e393d4b97ac0b22a3eab44f6e52b7a91ab6917e1179285700d9af068",
+  "fetched_at": "2026-12-07T01:11:10Z",
+  "checksum": "sha256:373785bfd1ac67cdeedc7abbbcceff494748f1abd297a2842f9cfab3787b3018",
   "transactions": [
     {
       "id": 287404,
@@ -318,31 +318,6 @@
       "description": "Vancouver Canadians sent RHP CJ Van Eyk on a rehab assignment to Dunedin Blue Jays."
     },
     {
-      "id": 715593,
-      "person": {
-        "id": 669310,
-        "fullName": "CJ Van Eyk",
-        "link": "/api/v1/people/669310",
-        "nameSlug": "cj-van-eyk-669310"
-      },
-      "fromTeam": {
-        "id": 435,
-        "name": "Vancouver Canadians",
-        "link": "/api/v1/teams/435"
-      },
-      "toTeam": {
-        "id": 1390,
-        "name": "FCL Blue Jays",
-        "link": "/api/v1/teams/1390"
-      },
-      "date": "2023-07-29",
-      "effectiveDate": "2023-07-29",
-      "resolutionDate": "2023-07-29",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "Vancouver Canadians sent RHP CJ Van Eyk on a rehab assignment to FCL Blue Jays."
-    },
-    {
       "id": 719220,
       "person": {
         "id": 669310,
@@ -368,7 +343,32 @@
       "description": "Vancouver Canadians sent RHP CJ Van Eyk on a rehab assignment to FCL Blue Jays."
     },
     {
-      "id": 722294,
+      "id": 715593,
+      "person": {
+        "id": 669310,
+        "fullName": "CJ Van Eyk",
+        "link": "/api/v1/people/669310",
+        "nameSlug": "cj-van-eyk-669310"
+      },
+      "fromTeam": {
+        "id": 435,
+        "name": "Vancouver Canadians",
+        "link": "/api/v1/teams/435"
+      },
+      "toTeam": {
+        "id": 1390,
+        "name": "FCL Blue Jays",
+        "link": "/api/v1/teams/1390"
+      },
+      "date": "2023-07-29",
+      "effectiveDate": "2023-07-29",
+      "resolutionDate": "2023-07-29",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "Vancouver Canadians sent RHP CJ Van Eyk on a rehab assignment to FCL Blue Jays."
+    },
+    {
+      "id": 719315,
       "person": {
         "id": 669310,
         "fullName": "CJ Van Eyk",
@@ -393,7 +393,7 @@
       "description": "Vancouver Canadians sent RHP CJ Van Eyk on a rehab assignment to Dunedin Blue Jays."
     },
     {
-      "id": 719315,
+      "id": 722294,
       "person": {
         "id": 669310,
         "fullName": "CJ Van Eyk",
@@ -964,6 +964,46 @@
       "typeCode": "OUT",
       "typeDesc": "Outrighted",
       "description": "Toronto Blue Jays sent RHP CJ Van Eyk outright to Buffalo Bisons."
+    },
+    {
+      "id": 951724,
+      "person": {
+        "id": 669310,
+        "fullName": "CJ Van Eyk",
+        "link": "/api/v1/people/669310",
+        "nameSlug": "cj-van-eyk-669310"
+      },
+      "toTeam": {
+        "id": 416,
+        "name": "Louisville Bats",
+        "link": "/api/v1/teams/416"
+      },
+      "date": "2026-11-26",
+      "effectiveDate": "2026-11-26",
+      "resolutionDate": "2026-11-26",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP CJ Van Eyk assigned to Louisville Bats."
+    },
+    {
+      "id": 951723,
+      "person": {
+        "id": 669310,
+        "fullName": "CJ Van Eyk",
+        "link": "/api/v1/people/669310",
+        "nameSlug": "cj-van-eyk-669310"
+      },
+      "toTeam": {
+        "id": 113,
+        "name": "Cincinnati Reds",
+        "link": "/api/v1/teams/113"
+      },
+      "date": "2026-11-26",
+      "effectiveDate": "2026-11-26",
+      "resolutionDate": "2026-11-26",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Cincinnati Reds signed free agent RHP CJ Van Eyk to a minor league contract."
     }
   ]
 }

@@ -1,28 +1,8 @@
 {
   "player_id": 676680,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:d994a8cf915405251bf584d598c2b82bd49518782177b0cdbc8e9374ca60e43f",
+  "fetched_at": "2026-12-07T01:11:10Z",
+  "checksum": "sha256:44db299effac3dc02a30b7ea699ebdaa231dc40a91796d228ad41c6c5cbdb709",
   "transactions": [
-    {
-      "id": 319307,
-      "person": {
-        "id": 676680,
-        "fullName": "Tom Cosgrove",
-        "link": "/api/v1/people/676680",
-        "nameSlug": "tom-cosgrove-676680"
-      },
-      "toTeam": {
-        "id": 410,
-        "name": "ACL Padres",
-        "link": "/api/v1/teams/410"
-      },
-      "date": "2017-06-24",
-      "effectiveDate": "2017-06-24",
-      "resolutionDate": "2017-06-24",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "LHP Thomas Cosgrove assigned to AZL Padres."
-    },
     {
       "id": 319306,
       "person": {
@@ -42,6 +22,26 @@
       "typeCode": "SGN",
       "typeDesc": "Signed",
       "description": "San Diego Padres signed LHP Thomas Cosgrove."
+    },
+    {
+      "id": 319307,
+      "person": {
+        "id": 676680,
+        "fullName": "Tom Cosgrove",
+        "link": "/api/v1/people/676680",
+        "nameSlug": "tom-cosgrove-676680"
+      },
+      "toTeam": {
+        "id": 410,
+        "name": "ACL Padres",
+        "link": "/api/v1/teams/410"
+      },
+      "date": "2017-06-24",
+      "effectiveDate": "2017-06-24",
+      "resolutionDate": "2017-06-24",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Thomas Cosgrove assigned to AZL Padres."
     },
     {
       "id": 321863,
@@ -186,7 +186,7 @@
       "description": "Lake Elsinore Storm sent LHP Tom Cosgrove on a rehab assignment to AZL Padres 1."
     },
     {
-      "id": 463300,
+      "id": 429577,
       "person": {
         "id": 676680,
         "fullName": "Tom Cosgrove",
@@ -206,7 +206,7 @@
       "description": "Lake Elsinore Storm activated LHP Tom Cosgrove from the 7-day injured list."
     },
     {
-      "id": 429577,
+      "id": 463300,
       "person": {
         "id": 676680,
         "fullName": "Tom Cosgrove",
@@ -350,26 +350,6 @@
       "description": "Peoria Javelinas activated LHP Tom Cosgrove."
     },
     {
-      "id": 611825,
-      "person": {
-        "id": 676680,
-        "fullName": "Tom Cosgrove",
-        "link": "/api/v1/people/676680",
-        "nameSlug": "tom-cosgrove-676680"
-      },
-      "toTeam": {
-        "id": 135,
-        "name": "San Diego Padres",
-        "link": "/api/v1/teams/135"
-      },
-      "date": "2022-03-19",
-      "effectiveDate": "2022-03-19",
-      "resolutionDate": "2022-03-19",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "LHP Tom Cosgrove roster status changed by San Diego Padres."
-    },
-    {
       "id": 607204,
       "person": {
         "id": 676680,
@@ -388,6 +368,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "LHP Tom Cosgrove assigned to San Diego Padres."
+    },
+    {
+      "id": 611825,
+      "person": {
+        "id": 676680,
+        "fullName": "Tom Cosgrove",
+        "link": "/api/v1/people/676680",
+        "nameSlug": "tom-cosgrove-676680"
+      },
+      "toTeam": {
+        "id": 135,
+        "name": "San Diego Padres",
+        "link": "/api/v1/teams/135"
+      },
+      "date": "2022-03-19",
+      "effectiveDate": "2022-03-19",
+      "resolutionDate": "2022-03-19",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "LHP Tom Cosgrove roster status changed by San Diego Padres."
     },
     {
       "id": 633580,
@@ -525,6 +525,31 @@
       "description": "San Diego Padres placed LHP Tom Cosgrove on the 15-day injured list. Left hamstring strain."
     },
     {
+      "id": 707532,
+      "person": {
+        "id": 676680,
+        "fullName": "Tom Cosgrove",
+        "link": "/api/v1/people/676680",
+        "nameSlug": "tom-cosgrove-676680"
+      },
+      "fromTeam": {
+        "id": 135,
+        "name": "San Diego Padres",
+        "link": "/api/v1/teams/135"
+      },
+      "toTeam": {
+        "id": 410,
+        "name": "ACL Padres",
+        "link": "/api/v1/teams/410"
+      },
+      "date": "2023-06-26",
+      "effectiveDate": "2023-06-26",
+      "resolutionDate": "2023-06-26",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "San Diego Padres sent LHP Tom Cosgrove on a rehab assignment to ACL Padres."
+    },
+    {
       "id": 706931,
       "person": {
         "id": 676680,
@@ -551,31 +576,6 @@
     },
     {
       "id": 706937,
-      "person": {
-        "id": 676680,
-        "fullName": "Tom Cosgrove",
-        "link": "/api/v1/people/676680",
-        "nameSlug": "tom-cosgrove-676680"
-      },
-      "fromTeam": {
-        "id": 135,
-        "name": "San Diego Padres",
-        "link": "/api/v1/teams/135"
-      },
-      "toTeam": {
-        "id": 410,
-        "name": "ACL Padres",
-        "link": "/api/v1/teams/410"
-      },
-      "date": "2023-06-26",
-      "effectiveDate": "2023-06-26",
-      "resolutionDate": "2023-06-26",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "San Diego Padres sent LHP Tom Cosgrove on a rehab assignment to ACL Padres."
-    },
-    {
-      "id": 707532,
       "person": {
         "id": 676680,
         "fullName": "Tom Cosgrove",
@@ -1568,6 +1568,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "LHP Tom Cosgrove elected free agency."
+    },
+    {
+      "id": 951851,
+      "person": {
+        "id": 676680,
+        "fullName": "Tom Cosgrove",
+        "link": "/api/v1/people/676680",
+        "nameSlug": "tom-cosgrove-676680"
+      },
+      "toTeam": {
+        "id": 120,
+        "name": "Washington Nationals",
+        "link": "/api/v1/teams/120"
+      },
+      "date": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "resolutionDate": "2026-11-30",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Washington Nationals signed free agent LHP Tom Cosgrove to a minor league contract."
+    },
+    {
+      "id": 951852,
+      "person": {
+        "id": 676680,
+        "fullName": "Tom Cosgrove",
+        "link": "/api/v1/people/676680",
+        "nameSlug": "tom-cosgrove-676680"
+      },
+      "toTeam": {
+        "id": 534,
+        "name": "Rochester Red Wings",
+        "link": "/api/v1/teams/534"
+      },
+      "date": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "resolutionDate": "2026-11-30",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Tom Cosgrove assigned to Rochester Red Wings."
     }
   ]
 }

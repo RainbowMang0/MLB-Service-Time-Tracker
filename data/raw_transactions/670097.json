@@ -1,7 +1,7 @@
 {
   "player_id": 670097,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:7d30e9f75944579fcb1957555401ce0a95e27e3911015096ac636c0e00a02783",
+  "fetched_at": "2026-12-07T01:11:10Z",
+  "checksum": "sha256:2e1433d5dfc9676d295868865906d4debec2b17ab5bfde8b21d9f258521ff7e4",
   "transactions": [
     {
       "id": 275826,
@@ -313,26 +313,6 @@
       "description": "SS Zack Short assigned to Tennessee Smokies from Iowa Cubs."
     },
     {
-      "id": 414159,
-      "person": {
-        "id": 670097,
-        "fullName": "Zack Short",
-        "link": "/api/v1/people/670097",
-        "nameSlug": "zack-short-670097"
-      },
-      "toTeam": {
-        "id": 553,
-        "name": "Knoxville Smokies",
-        "link": "/api/v1/teams/553"
-      },
-      "date": "2019-06-29",
-      "effectiveDate": "2019-06-28",
-      "resolutionDate": "2019-06-28",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Tennessee Smokies placed SS Zack Short on the 7-day injured list retroactive to June 28, 2019."
-    },
-    {
       "id": 414165,
       "person": {
         "id": 670097,
@@ -356,6 +336,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "Tennessee Smokies sent SS Zack Short on a rehab assignment to AZL Cubs 1."
+    },
+    {
+      "id": 414159,
+      "person": {
+        "id": 670097,
+        "fullName": "Zack Short",
+        "link": "/api/v1/people/670097",
+        "nameSlug": "zack-short-670097"
+      },
+      "toTeam": {
+        "id": 553,
+        "name": "Knoxville Smokies",
+        "link": "/api/v1/teams/553"
+      },
+      "date": "2019-06-29",
+      "effectiveDate": "2019-06-28",
+      "resolutionDate": "2019-06-28",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Tennessee Smokies placed SS Zack Short on the 7-day injured list retroactive to June 28, 2019."
     },
     {
       "id": 414299,
@@ -606,6 +606,26 @@
       "description": "Chicago Cubs optioned SS Zack Short to Iowa Cubs."
     },
     {
+      "id": 450434,
+      "person": {
+        "id": 670097,
+        "fullName": "Zack Short",
+        "link": "/api/v1/people/670097",
+        "nameSlug": "zack-short-670097"
+      },
+      "toTeam": {
+        "id": 3302,
+        "name": "Tigers Alternate Training Site",
+        "link": "/api/v1/teams/3302"
+      },
+      "date": "2020-08-31",
+      "effectiveDate": "2020-08-31",
+      "resolutionDate": "2020-08-31",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS Zack Short assigned to Tigers Alternate Training Site."
+    },
+    {
       "id": 450429,
       "person": {
         "id": 670097,
@@ -628,26 +648,6 @@
       "typeCode": "TR",
       "typeDesc": "Trade",
       "description": "Detroit Tigers traded LF Cameron Maybin to Chicago Cubs for SS Zack Short."
-    },
-    {
-      "id": 450434,
-      "person": {
-        "id": 670097,
-        "fullName": "Zack Short",
-        "link": "/api/v1/people/670097",
-        "nameSlug": "zack-short-670097"
-      },
-      "toTeam": {
-        "id": 3302,
-        "name": "Tigers Alternate Training Site",
-        "link": "/api/v1/teams/3302"
-      },
-      "date": "2020-08-31",
-      "effectiveDate": "2020-08-31",
-      "resolutionDate": "2020-08-31",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "SS Zack Short assigned to Tigers Alternate Training Site."
     },
     {
       "id": 450585,
@@ -1681,7 +1681,7 @@
       "description": "3B Zack Short elected free agency."
     },
     {
-      "id": 879156,
+      "id": 879155,
       "person": {
         "id": 670097,
         "fullName": "Zack Short",
@@ -1689,16 +1689,16 @@
         "nameSlug": "zack-short-670097"
       },
       "toTeam": {
-        "id": 531,
-        "name": "Scranton/Wilkes-Barre Highlanders",
-        "link": "/api/v1/teams/531"
+        "id": 147,
+        "name": "New York Yankees",
+        "link": "/api/v1/teams/147"
       },
       "date": "2025-12-12",
       "effectiveDate": "2025-12-12",
       "resolutionDate": "2025-12-12",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "3B Zack Short assigned to Scranton/Wilkes-Barre RailRiders."
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "New York Yankees signed free agent 3B Zack Short to a minor league contract."
     },
     {
       "id": 893337,
@@ -1721,7 +1721,7 @@
       "description": "Scranton/Wilkes-Barre RailRiders activated 3B Zack Short."
     },
     {
-      "id": 879155,
+      "id": 879156,
       "person": {
         "id": 670097,
         "fullName": "Zack Short",
@@ -1729,36 +1729,16 @@
         "nameSlug": "zack-short-670097"
       },
       "toTeam": {
-        "id": 147,
-        "name": "New York Yankees",
-        "link": "/api/v1/teams/147"
+        "id": 531,
+        "name": "Scranton/Wilkes-Barre Highlanders",
+        "link": "/api/v1/teams/531"
       },
       "date": "2025-12-12",
       "effectiveDate": "2025-12-12",
       "resolutionDate": "2025-12-12",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "New York Yankees signed free agent 3B Zack Short to a minor league contract."
-    },
-    {
-      "id": 894292,
-      "person": {
-        "id": 670097,
-        "fullName": "Zack Short",
-        "link": "/api/v1/people/670097",
-        "nameSlug": "zack-short-670097"
-      },
-      "toTeam": {
-        "id": 534,
-        "name": "Rochester Red Wings",
-        "link": "/api/v1/teams/534"
-      },
-      "date": "2026-03-24",
-      "effectiveDate": "2026-03-24",
-      "resolutionDate": "2026-03-24",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Rochester Red Wings activated SS Zack Short."
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "3B Zack Short assigned to Scranton/Wilkes-Barre RailRiders."
     },
     {
       "id": 893339,
@@ -1779,6 +1759,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "SS Zack Short assigned to Rochester Red Wings."
+    },
+    {
+      "id": 894292,
+      "person": {
+        "id": 670097,
+        "fullName": "Zack Short",
+        "link": "/api/v1/people/670097",
+        "nameSlug": "zack-short-670097"
+      },
+      "toTeam": {
+        "id": 534,
+        "name": "Rochester Red Wings",
+        "link": "/api/v1/teams/534"
+      },
+      "date": "2026-03-24",
+      "effectiveDate": "2026-03-24",
+      "resolutionDate": "2026-03-24",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Rochester Red Wings activated SS Zack Short."
     },
     {
       "id": 893338,
@@ -2235,6 +2235,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "SS Zack Short elected free agency."
+    },
+    {
+      "id": 951759,
+      "person": {
+        "id": 670097,
+        "fullName": "Zack Short",
+        "link": "/api/v1/people/670097",
+        "nameSlug": "zack-short-670097"
+      },
+      "toTeam": {
+        "id": 108,
+        "name": "Los Angeles Angels",
+        "link": "/api/v1/teams/108"
+      },
+      "date": "2026-11-23",
+      "effectiveDate": "2026-11-23",
+      "resolutionDate": "2026-11-23",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Los Angeles Angels signed free agent SS Zack Short to a minor league contract."
+    },
+    {
+      "id": 951760,
+      "person": {
+        "id": 670097,
+        "fullName": "Zack Short",
+        "link": "/api/v1/people/670097",
+        "nameSlug": "zack-short-670097"
+      },
+      "toTeam": {
+        "id": 561,
+        "name": "Salt Lake Bees",
+        "link": "/api/v1/teams/561"
+      },
+      "date": "2026-11-23",
+      "effectiveDate": "2026-11-23",
+      "resolutionDate": "2026-11-23",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS Zack Short assigned to Salt Lake Bees."
     }
   ]
 }

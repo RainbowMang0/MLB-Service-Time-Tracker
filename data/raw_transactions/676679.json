@@ -1,7 +1,7 @@
 {
   "player_id": 676679,
-  "fetched_at": "2026-12-04T20:25:43Z",
-  "checksum": "sha256:b5f877dc0637c945d7f1fba4ff6fb7acc81d83f31e9db8560d609bfbc49db565",
+  "fetched_at": "2026-12-07T01:11:10Z",
+  "checksum": "sha256:a31274da6f3d762f0bde383fe967bff8b8c20e67954b0aef2f489e18995da52d",
   "transactions": [
     {
       "id": 323148,
@@ -248,6 +248,26 @@
       "description": "SS Luis Vazquez assigned to South Bend Cubs from Eugene Emeralds."
     },
     {
+      "id": 463298,
+      "person": {
+        "id": 676679,
+        "fullName": "Luis Vázquez",
+        "link": "/api/v1/people/676679",
+        "nameSlug": "luis-vazquez-676679"
+      },
+      "toTeam": {
+        "id": 461,
+        "name": "Eugene Emeralds",
+        "link": "/api/v1/teams/461"
+      },
+      "date": "2019-08-16",
+      "effectiveDate": "2019-08-16",
+      "resolutionDate": "2019-08-16",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS Luis Vazquez assigned to Eugene Emeralds."
+    },
+    {
       "id": 424091,
       "person": {
         "id": 676679,
@@ -270,26 +290,6 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "SS Luis Vazquez assigned to Eugene Emeralds from South Bend Cubs."
-    },
-    {
-      "id": 463298,
-      "person": {
-        "id": 676679,
-        "fullName": "Luis Vázquez",
-        "link": "/api/v1/people/676679",
-        "nameSlug": "luis-vazquez-676679"
-      },
-      "toTeam": {
-        "id": 461,
-        "name": "Eugene Emeralds",
-        "link": "/api/v1/teams/461"
-      },
-      "date": "2019-08-16",
-      "effectiveDate": "2019-08-16",
-      "resolutionDate": "2019-08-16",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "SS Luis Vazquez assigned to Eugene Emeralds."
     },
     {
       "id": 472172,
@@ -713,26 +713,6 @@
       "description": "SS Luis Vazquez assigned to Tennessee Smokies from Iowa Cubs."
     },
     {
-      "id": 670770,
-      "person": {
-        "id": 676679,
-        "fullName": "Luis Vázquez",
-        "link": "/api/v1/people/676679",
-        "nameSlug": "luis-vazquez-676679"
-      },
-      "toTeam": {
-        "id": 686,
-        "name": "Criollos de Caguas",
-        "link": "/api/v1/teams/686"
-      },
-      "date": "2022-12-20",
-      "effectiveDate": "2022-12-20",
-      "resolutionDate": "2022-12-20",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Criollos de Caguas activated SS Luis Vazquez."
-    },
-    {
       "id": 663732,
       "person": {
         "id": 676679,
@@ -753,7 +733,7 @@
       "description": "SS Luis Vazquez assigned to Criollos de Caguas."
     },
     {
-      "id": 673872,
+      "id": 670770,
       "person": {
         "id": 676679,
         "fullName": "Luis Vázquez",
@@ -761,16 +741,16 @@
         "nameSlug": "luis-vazquez-676679"
       },
       "toTeam": {
-        "id": 112,
-        "name": "Chicago Cubs",
-        "link": "/api/v1/teams/112"
+        "id": 686,
+        "name": "Criollos de Caguas",
+        "link": "/api/v1/teams/686"
       },
-      "date": "2023-02-27",
-      "effectiveDate": "2023-02-27",
-      "resolutionDate": "2023-02-27",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "SS Luis Vazquez assigned to Chicago Cubs."
+      "date": "2022-12-20",
+      "effectiveDate": "2022-12-20",
+      "resolutionDate": "2022-12-20",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Criollos de Caguas activated SS Luis Vazquez."
     },
     {
       "id": 677527,
@@ -791,6 +771,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "SS Luis Vazquez roster status changed by Chicago Cubs."
+    },
+    {
+      "id": 673872,
+      "person": {
+        "id": 676679,
+        "fullName": "Luis Vázquez",
+        "link": "/api/v1/people/676679",
+        "nameSlug": "luis-vazquez-676679"
+      },
+      "toTeam": {
+        "id": 112,
+        "name": "Chicago Cubs",
+        "link": "/api/v1/teams/112"
+      },
+      "date": "2023-02-27",
+      "effectiveDate": "2023-02-27",
+      "resolutionDate": "2023-02-27",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS Luis Vazquez assigned to Chicago Cubs."
     },
     {
       "id": 707399,
@@ -1934,6 +1934,26 @@
       "description": "SS Luis Vázquez elected free agency."
     },
     {
+      "id": 951466,
+      "person": {
+        "id": 676679,
+        "fullName": "Luis Vázquez",
+        "link": "/api/v1/people/676679",
+        "nameSlug": "luis-vazquez-676679"
+      },
+      "toTeam": {
+        "id": 686,
+        "name": "Criollos de Caguas",
+        "link": "/api/v1/teams/686"
+      },
+      "date": "2026-11-04",
+      "effectiveDate": "2026-11-04",
+      "resolutionDate": "2026-11-04",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Criollos de Caguas activated SS Luis Vázquez."
+    },
+    {
       "id": 949242,
       "person": {
         "id": 676679,
@@ -1952,6 +1972,46 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "SS Luis Vázquez assigned to Criollos de Caguas."
+    },
+    {
+      "id": 951431,
+      "person": {
+        "id": 676679,
+        "fullName": "Luis Vázquez",
+        "link": "/api/v1/people/676679",
+        "nameSlug": "luis-vazquez-676679"
+      },
+      "toTeam": {
+        "id": 686,
+        "name": "Criollos de Caguas",
+        "link": "/api/v1/teams/686"
+      },
+      "date": "2026-11-04",
+      "effectiveDate": "2026-11-04",
+      "resolutionDate": "2026-11-04",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Criollos de Caguas activated SS Luis Vázquez."
+    },
+    {
+      "id": 951465,
+      "person": {
+        "id": 676679,
+        "fullName": "Luis Vázquez",
+        "link": "/api/v1/people/676679",
+        "nameSlug": "luis-vazquez-676679"
+      },
+      "toTeam": {
+        "id": 568,
+        "name": "Norfolk Tides",
+        "link": "/api/v1/teams/568"
+      },
+      "date": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "resolutionDate": "2026-11-30",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS Luis Vázquez assigned to Norfolk Tides."
     },
     {
       "id": 951430,

@@ -1,7 +1,7 @@
 {
   "player_id": 677060,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:11a2ca4d879bacf131d24a5d101b6e57eb5d54fc74396949beb2815aef6aa0fc",
+  "fetched_at": "2026-12-07T01:11:10Z",
+  "checksum": "sha256:fcdd68f84bd62efad6f03b8fe1d0d73c136bf6e6549f4633d9ce5b9fbf5234f3",
   "transactions": [
     {
       "id": 508820,
@@ -351,26 +351,6 @@
       "description": "Corpus Christi Hooks released SS Chad Stevens."
     },
     {
-      "id": 774140,
-      "person": {
-        "id": 677060,
-        "fullName": "Chad Stevens",
-        "link": "/api/v1/people/677060",
-        "nameSlug": "chad-stevens-677060"
-      },
-      "toTeam": {
-        "id": 108,
-        "name": "Los Angeles Angels",
-        "link": "/api/v1/teams/108"
-      },
-      "date": "2024-05-27",
-      "effectiveDate": "2024-05-27",
-      "resolutionDate": "2024-05-27",
-      "typeCode": "SGN",
-      "typeDesc": "Signed",
-      "description": "Los Angeles Angels signed SS Chad Stevens."
-    },
-    {
       "id": 774141,
       "person": {
         "id": 677060,
@@ -389,6 +369,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "SS Chad Stevens assigned to ACL Angels."
+    },
+    {
+      "id": 774140,
+      "person": {
+        "id": 677060,
+        "fullName": "Chad Stevens",
+        "link": "/api/v1/people/677060",
+        "nameSlug": "chad-stevens-677060"
+      },
+      "toTeam": {
+        "id": 108,
+        "name": "Los Angeles Angels",
+        "link": "/api/v1/teams/108"
+      },
+      "date": "2024-05-27",
+      "effectiveDate": "2024-05-27",
+      "resolutionDate": "2024-05-27",
+      "typeCode": "SGN",
+      "typeDesc": "Signed",
+      "description": "Los Angeles Angels signed SS Chad Stevens."
     },
     {
       "id": 775266,
@@ -855,6 +855,26 @@
       "description": "Colorado Rockies recalled 2B Chad Stevens from Albuquerque Isotopes."
     },
     {
+      "id": 951830,
+      "person": {
+        "id": 677060,
+        "fullName": "Chad Stevens",
+        "link": "/api/v1/people/677060",
+        "nameSlug": "chad-stevens-677060"
+      },
+      "toTeam": {
+        "id": 342,
+        "name": "Albuquerque Isotopes",
+        "link": "/api/v1/teams/342"
+      },
+      "date": "2026-11-02",
+      "effectiveDate": "2026-11-02",
+      "resolutionDate": "2026-11-02",
+      "typeCode": "DFA",
+      "typeDesc": "Declared Free Agency",
+      "description": "2B Chad Stevens elected free agency."
+    },
+    {
       "id": 947830,
       "person": {
         "id": 677060,
@@ -877,6 +897,46 @@
       "typeCode": "OUT",
       "typeDesc": "Outrighted",
       "description": "Colorado Rockies sent 2B Chad Stevens outright to Albuquerque Isotopes."
+    },
+    {
+      "id": 951831,
+      "person": {
+        "id": 677060,
+        "fullName": "Chad Stevens",
+        "link": "/api/v1/people/677060",
+        "nameSlug": "chad-stevens-677060"
+      },
+      "toTeam": {
+        "id": 137,
+        "name": "San Francisco Giants",
+        "link": "/api/v1/teams/137"
+      },
+      "date": "2026-11-28",
+      "effectiveDate": "2026-11-28",
+      "resolutionDate": "2026-11-28",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "San Francisco Giants signed free agent 2B Chad Stevens to a minor league contract."
+    },
+    {
+      "id": 951832,
+      "person": {
+        "id": 677060,
+        "fullName": "Chad Stevens",
+        "link": "/api/v1/people/677060",
+        "nameSlug": "chad-stevens-677060"
+      },
+      "toTeam": {
+        "id": 105,
+        "name": "Sacramento River Cats",
+        "link": "/api/v1/teams/105"
+      },
+      "date": "2026-11-28",
+      "effectiveDate": "2026-11-28",
+      "resolutionDate": "2026-11-28",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "2B Chad Stevens assigned to Sacramento River Cats."
     }
   ]
 }
