@@ -1,7 +1,7 @@
 {
   "player_id": 544365,
-  "fetched_at": "2026-11-12T19:38:31Z",
-  "checksum": "sha256:4bc2300070c5817f8ec22693c820ef53fe2b2220b0da85130df22fb1c3a7edb5",
+  "fetched_at": "2026-12-07T00:23:32Z",
+  "checksum": "sha256:3600fab2857d018b22a770cbaafaf929311448a64dfd8867b47198de096604c5",
   "transactions": [
     {
       "id": 371042,
@@ -493,6 +493,26 @@
       "description": "New York Yankees selected the contract of Manny Banuelos from Scranton/Wilkes-Barre Yankees."
     },
     {
+      "id": 150599,
+      "person": {
+        "id": 544365,
+        "fullName": "Manny Banuelos",
+        "link": "/api/v1/people/544365",
+        "nameSlug": "manny-banuelos-544365"
+      },
+      "toTeam": {
+        "id": 531,
+        "name": "Scranton/Wilkes-Barre Highlanders",
+        "link": "/api/v1/teams/531"
+      },
+      "date": "2013-03-11",
+      "effectiveDate": "2013-03-11",
+      "resolutionDate": "2013-03-11",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Scranton/Wilkes-Barre RailRiders activated LHP Manny Banuelos."
+    },
+    {
       "id": 144701,
       "person": {
         "id": 544365,
@@ -515,26 +535,6 @@
       "typeCode": "OPT",
       "typeDesc": "Optioned",
       "description": "New York Yankees optioned Manny Banuelos to Trenton Thunder."
-    },
-    {
-      "id": 150599,
-      "person": {
-        "id": 544365,
-        "fullName": "Manny Banuelos",
-        "link": "/api/v1/people/544365",
-        "nameSlug": "manny-banuelos-544365"
-      },
-      "toTeam": {
-        "id": 531,
-        "name": "Scranton/Wilkes-Barre Highlanders",
-        "link": "/api/v1/teams/531"
-      },
-      "date": "2013-03-11",
-      "effectiveDate": "2013-03-11",
-      "resolutionDate": "2013-03-11",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Scranton/Wilkes-Barre RailRiders activated LHP Manny Banuelos."
     },
     {
       "id": 150600,
@@ -1754,26 +1754,6 @@
       "description": "LHP Manny Banuelos,  and  assigned to Tomateros de Culiacan."
     },
     {
-      "id": 611927,
-      "person": {
-        "id": 544365,
-        "fullName": "Manny Banuelos",
-        "link": "/api/v1/people/544365",
-        "nameSlug": "manny-banuelos-544365"
-      },
-      "toTeam": {
-        "id": 147,
-        "name": "New York Yankees",
-        "link": "/api/v1/teams/147"
-      },
-      "date": "2022-03-13",
-      "effectiveDate": "2022-03-13",
-      "resolutionDate": "2022-03-13",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "LHP Manny Banuelos roster status changed by New York Yankees."
-    },
-    {
       "id": 605823,
       "person": {
         "id": 544365,
@@ -1792,6 +1772,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "New York Yankees signed free agent LHP Manny Banuelos to a minor league contract and invited him to spring training."
+    },
+    {
+      "id": 611927,
+      "person": {
+        "id": 544365,
+        "fullName": "Manny Banuelos",
+        "link": "/api/v1/people/544365",
+        "nameSlug": "manny-banuelos-544365"
+      },
+      "toTeam": {
+        "id": 147,
+        "name": "New York Yankees",
+        "link": "/api/v1/teams/147"
+      },
+      "date": "2022-03-13",
+      "effectiveDate": "2022-03-13",
+      "resolutionDate": "2022-03-13",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "LHP Manny Banuelos roster status changed by New York Yankees."
     },
     {
       "id": 610923,
@@ -2040,7 +2040,7 @@
       "description": "Tomateros de Culiacan activated LHP Manny Bañuelos from the reserve list."
     },
     {
-      "id": 802823,
+      "id": 736431,
       "person": {
         "id": 544365,
         "fullName": "Manny Banuelos",
@@ -2060,7 +2060,7 @@
       "description": "Tomateros de Culiacan placed LHP Manny Bañuelos on the reserve list."
     },
     {
-      "id": 736431,
+      "id": 802823,
       "person": {
         "id": 544365,
         "fullName": "Manny Banuelos",
@@ -2164,26 +2164,6 @@
       "description": "LHP Manny Bañuelos assigned to Mexico."
     },
     {
-      "id": 820777,
-      "person": {
-        "id": 544365,
-        "fullName": "Manny Banuelos",
-        "link": "/api/v1/people/544365",
-        "nameSlug": "manny-banuelos-544365"
-      },
-      "toTeam": {
-        "id": 562,
-        "name": "Sultanes de Monterrey",
-        "link": "/api/v1/teams/562"
-      },
-      "date": "2025-03-19",
-      "effectiveDate": "2025-03-19",
-      "resolutionDate": "2025-03-19",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "LHP Manny Bañuelos assigned to Sultanes de Monterrey."
-    },
-    {
       "id": 830480,
       "person": {
         "id": 544365,
@@ -2202,6 +2182,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Sultanes de Monterrey activated LHP Manny Bañuelos."
+    },
+    {
+      "id": 820777,
+      "person": {
+        "id": 544365,
+        "fullName": "Manny Banuelos",
+        "link": "/api/v1/people/544365",
+        "nameSlug": "manny-banuelos-544365"
+      },
+      "toTeam": {
+        "id": 562,
+        "name": "Sultanes de Monterrey",
+        "link": "/api/v1/teams/562"
+      },
+      "date": "2025-03-19",
+      "effectiveDate": "2025-03-19",
+      "resolutionDate": "2025-03-19",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Manny Bañuelos assigned to Sultanes de Monterrey."
     },
     {
       "id": 831405,
@@ -2402,6 +2402,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "LHP Manny Banuelos assigned to Charros de Jalisco."
+    },
+    {
+      "id": 952084,
+      "person": {
+        "id": 544365,
+        "fullName": "Manny Banuelos",
+        "link": "/api/v1/people/544365",
+        "nameSlug": "manny-banuelos-544365"
+      },
+      "toTeam": {
+        "id": 674,
+        "name": "Charros de Jalisco",
+        "link": "/api/v1/teams/674"
+      },
+      "date": "2026-12-06",
+      "effectiveDate": "2026-12-06",
+      "resolutionDate": "2026-12-06",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Charros de Jalisco placed LHP Manny Banuelos on the reserve list."
     }
   ]
 }
