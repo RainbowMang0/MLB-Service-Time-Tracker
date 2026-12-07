@@ -1,28 +1,8 @@
 {
   "player_id": 657265,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:574b1069866d5ea70dedc941bb93c97932edabc7b77220717edfe489f38e3268",
+  "fetched_at": "2026-12-07T00:55:10Z",
+  "checksum": "sha256:f38a144e2063cd8fb1460e76e4577f318a1a45f6e50e67fdb4ea31c5d98b619d",
   "transactions": [
-    {
-      "id": 361306,
-      "person": {
-        "id": 657265,
-        "fullName": "Peter Strzelecki",
-        "link": "/api/v1/people/657265",
-        "nameSlug": "peter-strzelecki-657265"
-      },
-      "toTeam": {
-        "id": 158,
-        "name": "Milwaukee Brewers",
-        "link": "/api/v1/teams/158"
-      },
-      "date": "2018-06-17",
-      "effectiveDate": "2018-06-17",
-      "resolutionDate": "2018-06-17",
-      "typeCode": "SGN",
-      "typeDesc": "Signed",
-      "description": "Milwaukee Brewers signed RHP Peter Strzelecki."
-    },
     {
       "id": 361307,
       "person": {
@@ -42,6 +22,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Peter Strzelecki assigned to AZL Brewers."
+    },
+    {
+      "id": 361306,
+      "person": {
+        "id": 657265,
+        "fullName": "Peter Strzelecki",
+        "link": "/api/v1/people/657265",
+        "nameSlug": "peter-strzelecki-657265"
+      },
+      "toTeam": {
+        "id": 158,
+        "name": "Milwaukee Brewers",
+        "link": "/api/v1/teams/158"
+      },
+      "date": "2018-06-17",
+      "effectiveDate": "2018-06-17",
+      "resolutionDate": "2018-06-17",
+      "typeCode": "SGN",
+      "typeDesc": "Signed",
+      "description": "Milwaukee Brewers signed RHP Peter Strzelecki."
     },
     {
       "id": 364007,
@@ -188,26 +188,6 @@
       "description": "RHP Peter Strzelecki assigned to AZL Brewers Gold from Carolina Mudcats."
     },
     {
-      "id": 464356,
-      "person": {
-        "id": 657265,
-        "fullName": "Peter Strzelecki",
-        "link": "/api/v1/people/657265",
-        "nameSlug": "peter-strzelecki-657265"
-      },
-      "toTeam": {
-        "id": 572,
-        "name": "Wisconsin Timber Rattlers",
-        "link": "/api/v1/teams/572"
-      },
-      "date": "2019-09-06",
-      "effectiveDate": "2019-09-06",
-      "resolutionDate": "2019-09-06",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Peter Strzelecki assigned to Wisconsin Timber Rattlers."
-    },
-    {
       "id": 442939,
       "person": {
         "id": 657265,
@@ -232,7 +212,27 @@
       "description": "RHP Peter Strzelecki assigned to Wisconsin Timber Rattlers from AZL Brewers Gold."
     },
     {
-      "id": 468917,
+      "id": 464356,
+      "person": {
+        "id": 657265,
+        "fullName": "Peter Strzelecki",
+        "link": "/api/v1/people/657265",
+        "nameSlug": "peter-strzelecki-657265"
+      },
+      "toTeam": {
+        "id": 572,
+        "name": "Wisconsin Timber Rattlers",
+        "link": "/api/v1/teams/572"
+      },
+      "date": "2019-09-06",
+      "effectiveDate": "2019-09-06",
+      "resolutionDate": "2019-09-06",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Peter Strzelecki assigned to Wisconsin Timber Rattlers."
+    },
+    {
+      "id": 466699,
       "person": {
         "id": 657265,
         "fullName": "Peter Strzelecki",
@@ -252,7 +252,7 @@
       "description": "RHP Peter Strzelecki assigned to Carolina Mudcats."
     },
     {
-      "id": 466699,
+      "id": 468917,
       "person": {
         "id": 657265,
         "fullName": "Peter Strzelecki",
@@ -506,7 +506,7 @@
       "description": "Milwaukee Brewers recalled RHP Peter Strzelecki,  and  from Nashville Sounds."
     },
     {
-      "id": 707961,
+      "id": 708090,
       "person": {
         "id": 657265,
         "fullName": "Peter Strzelecki",
@@ -526,7 +526,7 @@
       "description": "Nashville Sounds activated RHP Peter Strzelecki."
     },
     {
-      "id": 708090,
+      "id": 707961,
       "person": {
         "id": 657265,
         "fullName": "Peter Strzelecki",
@@ -594,6 +594,26 @@
       "description": "Milwaukee Brewers recalled RHP Peter Strzelecki from Nashville Sounds."
     },
     {
+      "id": 717390,
+      "person": {
+        "id": 657265,
+        "fullName": "Peter Strzelecki",
+        "link": "/api/v1/people/657265",
+        "nameSlug": "peter-strzelecki-657265"
+      },
+      "toTeam": {
+        "id": 2310,
+        "name": "Reno Aces",
+        "link": "/api/v1/teams/2310"
+      },
+      "date": "2023-08-01",
+      "effectiveDate": "2023-08-01",
+      "resolutionDate": "2023-08-01",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Reno Aces activated RHP Peter Strzelecki."
+    },
+    {
       "id": 716671,
       "person": {
         "id": 657265,
@@ -615,26 +635,6 @@
     },
     {
       "id": 719597,
-      "person": {
-        "id": 657265,
-        "fullName": "Peter Strzelecki",
-        "link": "/api/v1/people/657265",
-        "nameSlug": "peter-strzelecki-657265"
-      },
-      "toTeam": {
-        "id": 2310,
-        "name": "Reno Aces",
-        "link": "/api/v1/teams/2310"
-      },
-      "date": "2023-08-01",
-      "effectiveDate": "2023-08-01",
-      "resolutionDate": "2023-08-01",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Reno Aces activated RHP Peter Strzelecki."
-    },
-    {
-      "id": 717390,
       "person": {
         "id": 657265,
         "fullName": "Peter Strzelecki",
@@ -1494,7 +1494,7 @@
       "description": "Indianapolis Indians released RHP Peter Strzelecki."
     },
     {
-      "id": 856539,
+      "id": 853931,
       "person": {
         "id": 657265,
         "fullName": "Peter Strzelecki",
@@ -1507,11 +1507,11 @@
         "link": "/api/v1/teams/234"
       },
       "date": "2025-07-08",
-      "effectiveDate": "2025-07-19",
-      "resolutionDate": "2025-07-19",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Durham Bulls placed RHP Peter Strzelecki on the 7-day injured list."
+      "effectiveDate": "2025-07-08",
+      "resolutionDate": "2025-07-08",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Peter Strzelecki assigned to Durham Bulls."
     },
     {
       "id": 853930,
@@ -1534,7 +1534,7 @@
       "description": "Tampa Bay Rays signed free agent RHP Peter Strzelecki to a minor league contract."
     },
     {
-      "id": 853931,
+      "id": 856539,
       "person": {
         "id": 657265,
         "fullName": "Peter Strzelecki",
@@ -1547,11 +1547,11 @@
         "link": "/api/v1/teams/234"
       },
       "date": "2025-07-08",
-      "effectiveDate": "2025-07-08",
-      "resolutionDate": "2025-07-08",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Peter Strzelecki assigned to Durham Bulls."
+      "effectiveDate": "2025-07-19",
+      "resolutionDate": "2025-07-19",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Durham Bulls placed RHP Peter Strzelecki on the 7-day injured list."
     },
     {
       "id": 867724,
@@ -1574,26 +1574,6 @@
       "description": "Durham Bulls released RHP Peter Strzelecki."
     },
     {
-      "id": 885803,
-      "person": {
-        "id": 657265,
-        "fullName": "Peter Strzelecki",
-        "link": "/api/v1/people/657265",
-        "nameSlug": "peter-strzelecki-657265"
-      },
-      "toTeam": {
-        "id": 158,
-        "name": "Milwaukee Brewers",
-        "link": "/api/v1/teams/158"
-      },
-      "date": "2026-02-09",
-      "effectiveDate": "2026-02-09",
-      "resolutionDate": "2026-02-09",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Milwaukee Brewers signed free agent RHP Peter Strzelecki to a minor league contract and invited him to spring training."
-    },
-    {
       "id": 885866,
       "person": {
         "id": 657265,
@@ -1612,6 +1592,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Peter Strzelecki assigned to Nashville Sounds."
+    },
+    {
+      "id": 885803,
+      "person": {
+        "id": 657265,
+        "fullName": "Peter Strzelecki",
+        "link": "/api/v1/people/657265",
+        "nameSlug": "peter-strzelecki-657265"
+      },
+      "toTeam": {
+        "id": 158,
+        "name": "Milwaukee Brewers",
+        "link": "/api/v1/teams/158"
+      },
+      "date": "2026-02-09",
+      "effectiveDate": "2026-02-09",
+      "resolutionDate": "2026-02-09",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Milwaukee Brewers signed free agent RHP Peter Strzelecki to a minor league contract and invited him to spring training."
     },
     {
       "id": 909522,
@@ -1822,26 +1822,6 @@
       "description": "Nashville Sounds released RHP Peter Strzelecki."
     },
     {
-      "id": 931262,
-      "person": {
-        "id": 657265,
-        "fullName": "Peter Strzelecki",
-        "link": "/api/v1/people/657265",
-        "nameSlug": "peter-strzelecki-657265"
-      },
-      "toTeam": {
-        "id": 138,
-        "name": "St. Louis Cardinals",
-        "link": "/api/v1/teams/138"
-      },
-      "date": "2026-07-25",
-      "effectiveDate": "2026-07-25",
-      "resolutionDate": "2026-07-25",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "St. Louis Cardinals signed free agent RHP Peter Strzelecki to a minor league contract."
-    },
-    {
       "id": 931263,
       "person": {
         "id": 657265,
@@ -1860,6 +1840,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Peter Strzelecki assigned to Palm Beach Cardinals."
+    },
+    {
+      "id": 931262,
+      "person": {
+        "id": 657265,
+        "fullName": "Peter Strzelecki",
+        "link": "/api/v1/people/657265",
+        "nameSlug": "peter-strzelecki-657265"
+      },
+      "toTeam": {
+        "id": 138,
+        "name": "St. Louis Cardinals",
+        "link": "/api/v1/teams/138"
+      },
+      "date": "2026-07-25",
+      "effectiveDate": "2026-07-25",
+      "resolutionDate": "2026-07-25",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "St. Louis Cardinals signed free agent RHP Peter Strzelecki to a minor league contract."
     },
     {
       "id": 931364,
@@ -2032,6 +2032,46 @@
       "typeCode": "OUT",
       "typeDesc": "Outrighted",
       "description": "St. Louis Cardinals sent RHP Peter Strzelecki outright to Memphis Redbirds."
+    },
+    {
+      "id": 951700,
+      "person": {
+        "id": 657265,
+        "fullName": "Peter Strzelecki",
+        "link": "/api/v1/people/657265",
+        "nameSlug": "peter-strzelecki-657265"
+      },
+      "toTeam": {
+        "id": 431,
+        "name": "Gwinnett Stripers",
+        "link": "/api/v1/teams/431"
+      },
+      "date": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "resolutionDate": "2026-11-30",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Peter Strzelecki assigned to Gwinnett Stripers."
+    },
+    {
+      "id": 951699,
+      "person": {
+        "id": 657265,
+        "fullName": "Peter Strzelecki",
+        "link": "/api/v1/people/657265",
+        "nameSlug": "peter-strzelecki-657265"
+      },
+      "toTeam": {
+        "id": 144,
+        "name": "Atlanta Braves",
+        "link": "/api/v1/teams/144"
+      },
+      "date": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "resolutionDate": "2026-11-30",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Atlanta Braves signed free agent RHP Peter Strzelecki to a minor league contract."
     }
   ]
 }

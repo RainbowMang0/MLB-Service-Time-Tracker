@@ -1,7 +1,7 @@
 {
   "player_id": 642546,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:6e76421f4c316861837f8fa0185df2bab2719fb4851a2f01fe0d59756be939b7",
+  "fetched_at": "2026-12-07T00:55:10Z",
+  "checksum": "sha256:6ede2c80fead5811e5277e6c9148664db22f5c4e47f7d5dff885ecb34d0c82fc",
   "transactions": [
     {
       "id": 370549,
@@ -1047,26 +1047,6 @@
       "description": "RHP Jonathan Hernández assigned to Aguilas Cibaenas."
     },
     {
-      "id": 812749,
-      "person": {
-        "id": 642546,
-        "fullName": "Jonathan Hernández",
-        "link": "/api/v1/people/642546",
-        "nameSlug": "jonathan-hernandez-642546"
-      },
-      "toTeam": {
-        "id": 234,
-        "name": "Durham Bulls",
-        "link": "/api/v1/teams/234"
-      },
-      "date": "2025-01-30",
-      "effectiveDate": "2025-01-30",
-      "resolutionDate": "2025-01-30",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Jonathan Hernández assigned to Durham Bulls."
-    },
-    {
       "id": 812748,
       "person": {
         "id": 642546,
@@ -1085,6 +1065,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Tampa Bay Rays signed free agent RHP Jonathan Hernández to a minor league contract and invited him to spring training."
+    },
+    {
+      "id": 812749,
+      "person": {
+        "id": 642546,
+        "fullName": "Jonathan Hernández",
+        "link": "/api/v1/people/642546",
+        "nameSlug": "jonathan-hernandez-642546"
+      },
+      "toTeam": {
+        "id": 234,
+        "name": "Durham Bulls",
+        "link": "/api/v1/teams/234"
+      },
+      "date": "2025-01-30",
+      "effectiveDate": "2025-01-30",
+      "resolutionDate": "2025-01-30",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Jonathan Hernández assigned to Durham Bulls."
     },
     {
       "id": 826686,
@@ -1107,7 +1107,7 @@
       "description": "Durham Bulls placed RHP Jonathan Hernández on the 7-day injured list."
     },
     {
-      "id": 831436,
+      "id": 854623,
       "person": {
         "id": 642546,
         "fullName": "Jonathan Hernández",
@@ -1127,7 +1127,7 @@
       "description": "Durham Bulls transferred RHP Jonathan Hernández from the 7-day injured list to the 60-day injured list."
     },
     {
-      "id": 854623,
+      "id": 831436,
       "person": {
         "id": 642546,
         "fullName": "Jonathan Hernández",
@@ -1207,7 +1207,7 @@
       "description": "RHP Jonathan Hernández elected free agency."
     },
     {
-      "id": 880208,
+      "id": 893828,
       "person": {
         "id": 642546,
         "fullName": "Jonathan Hernández",
@@ -1222,9 +1222,9 @@
       "date": "2025-12-16",
       "effectiveDate": "2025-12-16",
       "resolutionDate": "2025-12-16",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Jonathan Hernández assigned to Lehigh Valley IronPigs."
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Lehigh Valley IronPigs activated RHP Jonathan Hernández."
     },
     {
       "id": 880207,
@@ -1247,7 +1247,7 @@
       "description": "Philadelphia Phillies signed free agent RHP Jonathan Hernández to a minor league contract."
     },
     {
-      "id": 893828,
+      "id": 880208,
       "person": {
         "id": 642546,
         "fullName": "Jonathan Hernández",
@@ -1262,9 +1262,9 @@
       "date": "2025-12-16",
       "effectiveDate": "2025-12-16",
       "resolutionDate": "2025-12-16",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Lehigh Valley IronPigs activated RHP Jonathan Hernández."
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Jonathan Hernández assigned to Lehigh Valley IronPigs."
     },
     {
       "id": 882518,
@@ -1581,6 +1581,46 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Jonathan Hernández assigned to Aguilas Cibaenas."
+    },
+    {
+      "id": 951677,
+      "person": {
+        "id": 642546,
+        "fullName": "Jonathan Hernández",
+        "link": "/api/v1/people/642546",
+        "nameSlug": "jonathan-hernandez-642546"
+      },
+      "toTeam": {
+        "id": 109,
+        "name": "Arizona Diamondbacks",
+        "link": "/api/v1/teams/109"
+      },
+      "date": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "resolutionDate": "2026-11-30",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Arizona Diamondbacks signed free agent RHP Jonathan Hernández to a minor league contract."
+    },
+    {
+      "id": 951678,
+      "person": {
+        "id": 642546,
+        "fullName": "Jonathan Hernández",
+        "link": "/api/v1/people/642546",
+        "nameSlug": "jonathan-hernandez-642546"
+      },
+      "toTeam": {
+        "id": 2310,
+        "name": "Reno Aces",
+        "link": "/api/v1/teams/2310"
+      },
+      "date": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "resolutionDate": "2026-11-30",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Jonathan Hernández assigned to Reno Aces."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 660604,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:b37c81ba09dd1341e004976f13319747476fa76bbd599f020060e6c3381fb6dd",
+  "fetched_at": "2026-12-07T00:55:10Z",
+  "checksum": "sha256:42b71f21741a6704d3cb1aa23bbb36d07c0baa07a976c90bbf3b92bfe53cfeb7",
   "transactions": [
     {
       "id": 369450,
@@ -92,30 +92,6 @@
       "description": "RHP Alan Rangel assigned to Florida Fire Frogs from Rome Braves."
     },
     {
-      "id": 318089,
-      "person": {
-        "id": 660604,
-        "fullName": "Alan Rangel",
-        "link": "/api/v1/people/660604",
-        "nameSlug": "alan-rangel-660604"
-      },
-      "fromTeam": {
-        "id": 429,
-        "name": "Danville Otterbots",
-        "link": "/api/v1/teams/429"
-      },
-      "toTeam": {
-        "id": 432,
-        "name": "Rome Emperors",
-        "link": "/api/v1/teams/432"
-      },
-      "date": "2017-06-21",
-      "effectiveDate": "2017-06-21",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Alan Rangel assigned to Rome Braves from Danville Braves."
-    },
-    {
       "id": 317772,
       "person": {
         "id": 660604,
@@ -138,6 +114,30 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Alan Rangel assigned to Danville Braves from Florida Fire Frogs."
+    },
+    {
+      "id": 318089,
+      "person": {
+        "id": 660604,
+        "fullName": "Alan Rangel",
+        "link": "/api/v1/people/660604",
+        "nameSlug": "alan-rangel-660604"
+      },
+      "fromTeam": {
+        "id": 429,
+        "name": "Danville Otterbots",
+        "link": "/api/v1/teams/429"
+      },
+      "toTeam": {
+        "id": 432,
+        "name": "Rome Emperors",
+        "link": "/api/v1/teams/432"
+      },
+      "date": "2017-06-21",
+      "effectiveDate": "2017-06-21",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Alan Rangel assigned to Rome Braves from Danville Braves."
     },
     {
       "id": 348954,
@@ -916,26 +916,6 @@
       "description": "RHP Alan Rangel elected free agency."
     },
     {
-      "id": 661253,
-      "person": {
-        "id": 660604,
-        "fullName": "Alan Rangel",
-        "link": "/api/v1/people/660604",
-        "nameSlug": "alan-rangel-660604"
-      },
-      "toTeam": {
-        "id": 677,
-        "name": "Naranjeros de Hermosillo",
-        "link": "/api/v1/teams/677"
-      },
-      "date": "2022-11-19",
-      "effectiveDate": "2022-11-19",
-      "resolutionDate": "2022-11-19",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Alan Rangel assigned to Naranjeros de Hermosillo."
-    },
-    {
       "id": 670363,
       "person": {
         "id": 660604,
@@ -954,6 +934,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Naranjeros de Hermosillo activated RHP Alan Rangel."
+    },
+    {
+      "id": 661253,
+      "person": {
+        "id": 660604,
+        "fullName": "Alan Rangel",
+        "link": "/api/v1/people/660604",
+        "nameSlug": "alan-rangel-660604"
+      },
+      "toTeam": {
+        "id": 677,
+        "name": "Naranjeros de Hermosillo",
+        "link": "/api/v1/teams/677"
+      },
+      "date": "2022-11-19",
+      "effectiveDate": "2022-11-19",
+      "resolutionDate": "2022-11-19",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Alan Rangel assigned to Naranjeros de Hermosillo."
     },
     {
       "id": 661847,
@@ -1786,26 +1786,6 @@
       "description": "Philadelphia Phillies recalled RHP Alan Rangel from Lehigh Valley IronPigs."
     },
     {
-      "id": 864450,
-      "person": {
-        "id": 660604,
-        "fullName": "Alan Rangel",
-        "link": "/api/v1/people/660604",
-        "nameSlug": "alan-rangel-660604"
-      },
-      "toTeam": {
-        "id": 1410,
-        "name": "Lehigh Valley IronPigs",
-        "link": "/api/v1/teams/1410"
-      },
-      "date": "2025-08-10",
-      "effectiveDate": "2025-08-10",
-      "resolutionDate": "2025-08-10",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Lehigh Valley IronPigs activated RHP Alan Rangel."
-    },
-    {
       "id": 864521,
       "person": {
         "id": 660604,
@@ -1827,6 +1807,26 @@
     },
     {
       "id": 864028,
+      "person": {
+        "id": 660604,
+        "fullName": "Alan Rangel",
+        "link": "/api/v1/people/660604",
+        "nameSlug": "alan-rangel-660604"
+      },
+      "toTeam": {
+        "id": 1410,
+        "name": "Lehigh Valley IronPigs",
+        "link": "/api/v1/teams/1410"
+      },
+      "date": "2025-08-10",
+      "effectiveDate": "2025-08-10",
+      "resolutionDate": "2025-08-10",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Lehigh Valley IronPigs activated RHP Alan Rangel."
+    },
+    {
+      "id": 864450,
       "person": {
         "id": 660604,
         "fullName": "Alan Rangel",
@@ -2252,6 +2252,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Philadelphia Phillies activated RHP Alan Rangel."
+    },
+    {
+      "id": 952094,
+      "person": {
+        "id": 660604,
+        "fullName": "Alan Rangel",
+        "link": "/api/v1/people/660604",
+        "nameSlug": "alan-rangel-660604"
+      },
+      "toTeam": {
+        "id": 677,
+        "name": "Naranjeros de Hermosillo",
+        "link": "/api/v1/teams/677"
+      },
+      "date": "2026-12-06",
+      "effectiveDate": "2026-12-06",
+      "resolutionDate": "2026-12-06",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Alan Rangel assigned to Naranjeros de Hermosillo."
     }
   ]
 }
