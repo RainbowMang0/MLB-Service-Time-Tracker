@@ -1,7 +1,7 @@
 {
   "player_id": 691008,
-  "fetched_at": "2026-11-21T18:47:39Z",
-  "checksum": "sha256:0c8213b25b387af32664d1c4048403bce5df67d57674bdb92b75c4e4ac39a60e",
+  "fetched_at": "2026-12-07T01:26:47Z",
+  "checksum": "sha256:9455a071170db69a7bdfddf2c96b7843ea2c2bc375c43d3fd1f3a426c0d7df0c",
   "transactions": [
     {
       "id": 418683,
@@ -494,6 +494,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Max Rajcic elected free agency."
+    },
+    {
+      "id": 951835,
+      "person": {
+        "id": 691008,
+        "fullName": "Max Rajcic",
+        "link": "/api/v1/people/691008",
+        "nameSlug": "max-rajcic-691008"
+      },
+      "toTeam": {
+        "id": 138,
+        "name": "St. Louis Cardinals",
+        "link": "/api/v1/teams/138"
+      },
+      "date": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "resolutionDate": "2026-11-30",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "St. Louis Cardinals signed free agent RHP Max Rajcic to a minor league contract."
+    },
+    {
+      "id": 951836,
+      "person": {
+        "id": 691008,
+        "fullName": "Max Rajcic",
+        "link": "/api/v1/people/691008",
+        "nameSlug": "max-rajcic-691008"
+      },
+      "toTeam": {
+        "id": 235,
+        "name": "Memphis Redbirds",
+        "link": "/api/v1/teams/235"
+      },
+      "date": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "resolutionDate": "2026-11-30",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Max Rajcic assigned to Memphis Redbirds."
     }
   ]
 }

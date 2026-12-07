@@ -1,7 +1,7 @@
 {
   "player_id": 694377,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:b9346b5c0a324ad641a19e56c0945db67849161fb4ed1b72c21d85ff18527a62",
+  "fetched_at": "2026-12-07T01:26:47Z",
+  "checksum": "sha256:4c59252597354ba66c5c5dcac4b3d5619fe387dcb8f48fb4fa593355a34e125d",
   "transactions": [
     {
       "id": 446492,
@@ -236,26 +236,6 @@
       "description": "2B Nick Yorke roster status changed by Boston Red Sox."
     },
     {
-      "id": 629302,
-      "person": {
-        "id": 694377,
-        "fullName": "Nick Yorke",
-        "link": "/api/v1/people/694377",
-        "nameSlug": "nick-yorke-694377"
-      },
-      "toTeam": {
-        "id": 428,
-        "name": "Greenville Drive",
-        "link": "/api/v1/teams/428"
-      },
-      "date": "2022-06-07",
-      "effectiveDate": "2022-06-07",
-      "resolutionDate": "2022-06-07",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Greenville Drive activated 2B Nick Yorke."
-    },
-    {
       "id": 682450,
       "person": {
         "id": 694377,
@@ -276,7 +256,27 @@
       "description": "Greenville Drive activated 2B Nick Yorke."
     },
     {
-      "id": 670209,
+      "id": 629302,
+      "person": {
+        "id": 694377,
+        "fullName": "Nick Yorke",
+        "link": "/api/v1/people/694377",
+        "nameSlug": "nick-yorke-694377"
+      },
+      "toTeam": {
+        "id": 428,
+        "name": "Greenville Drive",
+        "link": "/api/v1/teams/428"
+      },
+      "date": "2022-06-07",
+      "effectiveDate": "2022-06-07",
+      "resolutionDate": "2022-06-07",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Greenville Drive activated 2B Nick Yorke."
+    },
+    {
+      "id": 652520,
       "person": {
         "id": 694377,
         "fullName": "Nick Yorke",
@@ -296,7 +296,7 @@
       "description": "Scottsdale Scorpions activated 2B Nick Yorke."
     },
     {
-      "id": 652520,
+      "id": 670209,
       "person": {
         "id": 694377,
         "fullName": "Nick Yorke",
@@ -504,26 +504,6 @@
       "description": "2B Nick Yorke assigned to Worcester Red Sox from Portland Sea Dogs."
     },
     {
-      "id": 790765,
-      "person": {
-        "id": 694377,
-        "fullName": "Nick Yorke",
-        "link": "/api/v1/people/694377",
-        "nameSlug": "nick-yorke-694377"
-      },
-      "toTeam": {
-        "id": 134,
-        "name": "Pittsburgh Pirates",
-        "link": "/api/v1/teams/134"
-      },
-      "date": "2024-07-29",
-      "effectiveDate": "2024-07-29",
-      "resolutionDate": "2024-07-29",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "2B Nick Yorke roster status changed by Pittsburgh Pirates."
-    },
-    {
       "id": 790744,
       "person": {
         "id": 694377,
@@ -542,6 +522,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "2B Nick Yorke assigned to Indianapolis Indians."
+    },
+    {
+      "id": 790765,
+      "person": {
+        "id": 694377,
+        "fullName": "Nick Yorke",
+        "link": "/api/v1/people/694377",
+        "nameSlug": "nick-yorke-694377"
+      },
+      "toTeam": {
+        "id": 134,
+        "name": "Pittsburgh Pirates",
+        "link": "/api/v1/teams/134"
+      },
+      "date": "2024-07-29",
+      "effectiveDate": "2024-07-29",
+      "resolutionDate": "2024-07-29",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "2B Nick Yorke roster status changed by Pittsburgh Pirates."
     },
     {
       "id": 790742,
@@ -1003,6 +1003,26 @@
       "typeCode": "OPT",
       "typeDesc": "Optioned",
       "description": "Pittsburgh Pirates optioned 3B Nick Yorke to Indianapolis Indians."
+    },
+    {
+      "id": 951571,
+      "person": {
+        "id": 694377,
+        "fullName": "Nick Yorke",
+        "link": "/api/v1/people/694377",
+        "nameSlug": "nick-yorke-694377"
+      },
+      "toTeam": {
+        "id": 134,
+        "name": "Pittsburgh Pirates",
+        "link": "/api/v1/teams/134"
+      },
+      "date": "2026-09-28",
+      "effectiveDate": "2026-09-28",
+      "resolutionDate": "2026-09-28",
+      "typeCode": "NUM",
+      "typeDesc": "Number Change",
+      "description": "3B Nick Yorke changed number to 32."
     },
     {
       "id": 944514,

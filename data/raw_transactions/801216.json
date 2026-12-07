@@ -1,7 +1,7 @@
 {
   "player_id": 801216,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:aadc2efd597a55cc6693c2e8b8ffcd0574fe7cd6d6a30e3393bc7c6799ba5755",
+  "fetched_at": "2026-12-07T01:26:47Z",
+  "checksum": "sha256:10a1d56c120190fbb12b94d66fd7d78d67470418ee36be5417976b6f96e75383",
   "transactions": [
     {
       "id": 604861,
@@ -599,26 +599,6 @@
       "description": "Arizona Diamondbacks reassigned RHP Christian Montes De Oca to the minor leagues."
     },
     {
-      "id": 845832,
-      "person": {
-        "id": 801216,
-        "fullName": "Christian Montes De Oca",
-        "link": "/api/v1/people/801216",
-        "nameSlug": "christian-montes-de-oca-801216"
-      },
-      "toTeam": {
-        "id": 109,
-        "name": "Arizona Diamondbacks",
-        "link": "/api/v1/teams/109"
-      },
-      "date": "2025-06-08",
-      "effectiveDate": "2025-06-08",
-      "resolutionDate": "2025-06-08",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Arizona Diamondbacks reassigned RHP Christian Montes De Oca to the minor leagues."
-    },
-    {
       "id": 845833,
       "person": {
         "id": 801216,
@@ -637,6 +617,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Reno Aces activated RHP Christian Montes De Oca."
+    },
+    {
+      "id": 845832,
+      "person": {
+        "id": 801216,
+        "fullName": "Christian Montes De Oca",
+        "link": "/api/v1/people/801216",
+        "nameSlug": "christian-montes-de-oca-801216"
+      },
+      "toTeam": {
+        "id": 109,
+        "name": "Arizona Diamondbacks",
+        "link": "/api/v1/teams/109"
+      },
+      "date": "2025-06-08",
+      "effectiveDate": "2025-06-08",
+      "resolutionDate": "2025-06-08",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Arizona Diamondbacks reassigned RHP Christian Montes De Oca to the minor leagues."
     },
     {
       "id": 845709,
@@ -809,6 +809,46 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Christian Montes De Oca assigned to Gigantes del Cibao."
+    },
+    {
+      "id": 951762,
+      "person": {
+        "id": 801216,
+        "fullName": "Christian Montes De Oca",
+        "link": "/api/v1/people/801216",
+        "nameSlug": "christian-montes-de-oca-801216"
+      },
+      "toTeam": {
+        "id": 556,
+        "name": "Nashville Sounds",
+        "link": "/api/v1/teams/556"
+      },
+      "date": "2026-11-18",
+      "effectiveDate": "2026-11-18",
+      "resolutionDate": "2026-11-18",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Christian Montes De Oca assigned to Nashville Sounds."
+    },
+    {
+      "id": 951761,
+      "person": {
+        "id": 801216,
+        "fullName": "Christian Montes De Oca",
+        "link": "/api/v1/people/801216",
+        "nameSlug": "christian-montes-de-oca-801216"
+      },
+      "toTeam": {
+        "id": 158,
+        "name": "Milwaukee Brewers",
+        "link": "/api/v1/teams/158"
+      },
+      "date": "2026-11-18",
+      "effectiveDate": "2026-11-18",
+      "resolutionDate": "2026-11-18",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Milwaukee Brewers signed free agent RHP Christian Montes De Oca to a minor league contract and invited him to spring training."
     }
   ]
 }
