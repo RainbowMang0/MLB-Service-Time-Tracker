@@ -1,7 +1,7 @@
 {
   "player_id": 686554,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:8baac13eafc1a45a90c90f893aa9e2b127b8e47b97375618c6e350294c4245a6",
+  "fetched_at": "2026-12-07T01:18:58Z",
+  "checksum": "sha256:33364f5b72f225830cebbce96277a9d5b502ffc0a983ea97278ebeeffb025e0a",
   "transactions": [
     {
       "id": 412082,
@@ -1300,6 +1300,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "3B Oliver Dunn elected free agency."
+    },
+    {
+      "id": 951729,
+      "person": {
+        "id": 686554,
+        "fullName": "Oliver Dunn",
+        "link": "/api/v1/people/686554",
+        "nameSlug": "oliver-dunn-686554"
+      },
+      "toTeam": {
+        "id": 145,
+        "name": "Chicago White Sox",
+        "link": "/api/v1/teams/145"
+      },
+      "date": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "resolutionDate": "2026-11-30",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Chicago White Sox signed free agent 3B Oliver Dunn to a minor league contract."
+    },
+    {
+      "id": 951730,
+      "person": {
+        "id": 686554,
+        "fullName": "Oliver Dunn",
+        "link": "/api/v1/people/686554",
+        "nameSlug": "oliver-dunn-686554"
+      },
+      "toTeam": {
+        "id": 494,
+        "name": "Charlotte Knights",
+        "link": "/api/v1/teams/494"
+      },
+      "date": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "resolutionDate": "2026-11-30",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "3B Oliver Dunn assigned to Charlotte Knights."
     }
   ]
 }

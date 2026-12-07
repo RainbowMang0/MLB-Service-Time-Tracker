@@ -1,7 +1,7 @@
 {
   "player_id": 687287,
-  "fetched_at": "2026-12-03T14:38:22Z",
-  "checksum": "sha256:f1c6b2bc99b053f73e3582fae22e42edeea91ec76bac62478b64d77e6df751b6",
+  "fetched_at": "2026-12-07T01:18:58Z",
+  "checksum": "sha256:34c5ff4c22205423bcc96733740ecfc70c4455684ad163c5beb0e4f3d64c3292",
   "transactions": [
     {
       "id": 500027,
@@ -572,26 +572,6 @@
       "description": "Jacksonville Jumbo Shrimp transferred LHP Patrick Monteverde to the Development List."
     },
     {
-      "id": 939500,
-      "person": {
-        "id": 687287,
-        "fullName": "Patrick Monteverde",
-        "link": "/api/v1/people/687287",
-        "nameSlug": "patrick-monteverde-687287"
-      },
-      "toTeam": {
-        "id": 564,
-        "name": "Jacksonville Jumbo Shrimp",
-        "link": "/api/v1/teams/564"
-      },
-      "date": "2025-05-30",
-      "effectiveDate": "2025-05-30",
-      "resolutionDate": "2025-05-30",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Jacksonville Jumbo Shrimp activated LHP Patrick Monteverde from the Development List."
-    },
-    {
       "id": 842085,
       "person": {
         "id": 687287,
@@ -610,6 +590,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Jacksonville Jumbo Shrimp activated LHP Patrick Monteverde."
+    },
+    {
+      "id": 939500,
+      "person": {
+        "id": 687287,
+        "fullName": "Patrick Monteverde",
+        "link": "/api/v1/people/687287",
+        "nameSlug": "patrick-monteverde-687287"
+      },
+      "toTeam": {
+        "id": 564,
+        "name": "Jacksonville Jumbo Shrimp",
+        "link": "/api/v1/teams/564"
+      },
+      "date": "2025-05-30",
+      "effectiveDate": "2025-05-30",
+      "resolutionDate": "2025-05-30",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Jacksonville Jumbo Shrimp activated LHP Patrick Monteverde from the Development List."
     },
     {
       "id": 883190,
@@ -702,6 +702,46 @@
       "typeCode": "CU",
       "typeDesc": "Recalled",
       "description": "Miami Marlins recalled LHP Patrick Monteverde from Jacksonville Jumbo Shrimp."
+    },
+    {
+      "id": 951785,
+      "person": {
+        "id": 687287,
+        "fullName": "Patrick Monteverde",
+        "link": "/api/v1/people/687287",
+        "nameSlug": "patrick-monteverde-687287"
+      },
+      "toTeam": {
+        "id": 564,
+        "name": "Jacksonville Jumbo Shrimp",
+        "link": "/api/v1/teams/564"
+      },
+      "date": "2026-11-02",
+      "effectiveDate": "2026-11-02",
+      "resolutionDate": "2026-11-02",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Jacksonville Jumbo Shrimp activated LHP Patrick Monteverde."
+    },
+    {
+      "id": 951786,
+      "person": {
+        "id": 687287,
+        "fullName": "Patrick Monteverde",
+        "link": "/api/v1/people/687287",
+        "nameSlug": "patrick-monteverde-687287"
+      },
+      "toTeam": {
+        "id": 564,
+        "name": "Jacksonville Jumbo Shrimp",
+        "link": "/api/v1/teams/564"
+      },
+      "date": "2026-11-02",
+      "effectiveDate": "2026-11-02",
+      "resolutionDate": "2026-11-02",
+      "typeCode": "DFA",
+      "typeDesc": "Declared Free Agency",
+      "description": "LHP Patrick Monteverde elected free agency."
     },
     {
       "id": 947840,

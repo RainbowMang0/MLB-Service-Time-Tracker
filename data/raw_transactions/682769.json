@@ -1,7 +1,7 @@
 {
   "player_id": 682769,
-  "fetched_at": "2026-11-10T19:25:05Z",
-  "checksum": "sha256:ae73137c05cbb3efe0ea946b03e0a150bee22c1c017d6aaaed5e1ad989261014",
+  "fetched_at": "2026-12-07T01:18:58Z",
+  "checksum": "sha256:15bf7dddad79a1df303ee5999245474b9bedf21e087b452d98646cc7c0f6804a",
   "transactions": [
     {
       "id": 366147,
@@ -467,26 +467,6 @@
       "description": "Minnesota Twins purchased contract of RHP Eiberson Castellano from Philadelphia Phillies in the Rule 5 Draft."
     },
     {
-      "id": 822042,
-      "person": {
-        "id": 682769,
-        "fullName": "Eiberson Castellano",
-        "link": "/api/v1/people/682769",
-        "nameSlug": "eiberson-castellano-682769"
-      },
-      "toTeam": {
-        "id": 1410,
-        "name": "Lehigh Valley IronPigs",
-        "link": "/api/v1/teams/1410"
-      },
-      "date": "2025-03-25",
-      "effectiveDate": "2025-03-25",
-      "resolutionDate": "2025-03-25",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Eiberson Castellano assigned to Lehigh Valley IronPigs."
-    },
-    {
       "id": 822099,
       "person": {
         "id": 682769,
@@ -505,6 +485,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Lehigh Valley IronPigs placed RHP Eiberson Castellano on the reserve list."
+    },
+    {
+      "id": 822042,
+      "person": {
+        "id": 682769,
+        "fullName": "Eiberson Castellano",
+        "link": "/api/v1/people/682769",
+        "nameSlug": "eiberson-castellano-682769"
+      },
+      "toTeam": {
+        "id": 1410,
+        "name": "Lehigh Valley IronPigs",
+        "link": "/api/v1/teams/1410"
+      },
+      "date": "2025-03-25",
+      "effectiveDate": "2025-03-25",
+      "resolutionDate": "2025-03-25",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Eiberson Castellano assigned to Lehigh Valley IronPigs."
     },
     {
       "id": 822024,
@@ -880,6 +880,26 @@
       "description": "Colorado Rockies recalled RHP Eiberson Castellano from Albuquerque Isotopes."
     },
     {
+      "id": 951806,
+      "person": {
+        "id": 682769,
+        "fullName": "Eiberson Castellano",
+        "link": "/api/v1/people/682769",
+        "nameSlug": "eiberson-castellano-682769"
+      },
+      "toTeam": {
+        "id": 342,
+        "name": "Albuquerque Isotopes",
+        "link": "/api/v1/teams/342"
+      },
+      "date": "2026-11-02",
+      "effectiveDate": "2026-11-02",
+      "resolutionDate": "2026-11-02",
+      "typeCode": "DFA",
+      "typeDesc": "Declared Free Agency",
+      "description": "RHP Eiberson Castellano elected free agency."
+    },
+    {
       "id": 947831,
       "person": {
         "id": 682769,
@@ -922,6 +942,46 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Eiberson Castellano assigned to Aguilas del Zulia."
+    },
+    {
+      "id": 951807,
+      "person": {
+        "id": 682769,
+        "fullName": "Eiberson Castellano",
+        "link": "/api/v1/people/682769",
+        "nameSlug": "eiberson-castellano-682769"
+      },
+      "toTeam": {
+        "id": 136,
+        "name": "Seattle Mariners",
+        "link": "/api/v1/teams/136"
+      },
+      "date": "2026-11-29",
+      "effectiveDate": "2026-11-29",
+      "resolutionDate": "2026-11-29",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Seattle Mariners signed free agent RHP Eiberson Castellano to a minor league contract."
+    },
+    {
+      "id": 951808,
+      "person": {
+        "id": 682769,
+        "fullName": "Eiberson Castellano",
+        "link": "/api/v1/people/682769",
+        "nameSlug": "eiberson-castellano-682769"
+      },
+      "toTeam": {
+        "id": 529,
+        "name": "Tacoma Rainiers",
+        "link": "/api/v1/teams/529"
+      },
+      "date": "2026-11-29",
+      "effectiveDate": "2026-11-29",
+      "resolutionDate": "2026-11-29",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Eiberson Castellano assigned to Tacoma Rainiers."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 684007,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:6518a2381e82ad943fd2e475184d6b15f0b05303f9929e3783653dddd2792ca6",
+  "fetched_at": "2026-12-07T01:18:58Z",
+  "checksum": "sha256:44f370bc6c657e3dbb64390ae3f20f2d8972adf88f0091692bebfcdc631d9e1c",
   "transactions": [
     {
       "id": 383865,
@@ -24,7 +24,7 @@
       "description": "LHP Shota Imanaga assigned to Canberra Cavalry."
     },
     {
-      "id": 669150,
+      "id": 669847,
       "person": {
         "id": 684007,
         "fullName": "Shota Imanaga",
@@ -44,7 +44,7 @@
       "description": "Japan activated LHP Shota Imanaga."
     },
     {
-      "id": 669847,
+      "id": 669150,
       "person": {
         "id": 684007,
         "fullName": "Shota Imanaga",
@@ -189,7 +189,7 @@
       "description": "Chicago Cubs sent LHP Shota Imanaga on a rehab assignment to ACL Cubs."
     },
     {
-      "id": 849416,
+      "id": 850726,
       "person": {
         "id": 684007,
         "fullName": "Shota Imanaga",
@@ -214,7 +214,7 @@
       "description": "Chicago Cubs sent LHP Shota Imanaga on a rehab assignment to Iowa Cubs."
     },
     {
-      "id": 850726,
+      "id": 849416,
       "person": {
         "id": 684007,
         "fullName": "Shota Imanaga",
@@ -397,6 +397,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "LHP Shota Imanaga elected free agency."
+    },
+    {
+      "id": 951467,
+      "person": {
+        "id": 684007,
+        "fullName": "Shota Imanaga",
+        "link": "/api/v1/people/684007",
+        "nameSlug": "shota-imanaga-684007"
+      },
+      "toTeam": {
+        "id": 140,
+        "name": "Texas Rangers",
+        "link": "/api/v1/teams/140"
+      },
+      "date": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "resolutionDate": "2026-11-30",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Texas Rangers signed free agent LHP Shota Imanaga."
     }
   ]
 }

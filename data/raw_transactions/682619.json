@@ -1,7 +1,7 @@
 {
   "player_id": 682619,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:33bd2289a87f964c27fcf45f66556ccb075422200a023cb54e72ffe72cb2fd5b",
+  "fetched_at": "2026-12-07T01:18:58Z",
+  "checksum": "sha256:9bac92a5ef98d35566aaf32908bf927edc2b07f57145de606c8edd61d4971a9c",
   "transactions": [
     {
       "id": 366382,
@@ -256,26 +256,6 @@
       "description": "Vancouver Canadians activated SS Orelvis Martinez from the 7-day injured list."
     },
     {
-      "id": 606010,
-      "person": {
-        "id": 682619,
-        "fullName": "Orelvis Martinez",
-        "link": "/api/v1/people/682619",
-        "nameSlug": "orelvis-martinez-682619"
-      },
-      "toTeam": {
-        "id": 141,
-        "name": "Toronto Blue Jays",
-        "link": "/api/v1/teams/141"
-      },
-      "date": "2022-03-14",
-      "effectiveDate": "2022-03-14",
-      "resolutionDate": "2022-03-14",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "Toronto Blue Jays invited non-roster SS Orelvis Martinez to spring training."
-    },
-    {
       "id": 611558,
       "person": {
         "id": 682619,
@@ -294,6 +274,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "SS Orelvis Martinez roster status changed by Toronto Blue Jays."
+    },
+    {
+      "id": 606010,
+      "person": {
+        "id": 682619,
+        "fullName": "Orelvis Martinez",
+        "link": "/api/v1/people/682619",
+        "nameSlug": "orelvis-martinez-682619"
+      },
+      "toTeam": {
+        "id": 141,
+        "name": "Toronto Blue Jays",
+        "link": "/api/v1/teams/141"
+      },
+      "date": "2022-03-14",
+      "effectiveDate": "2022-03-14",
+      "resolutionDate": "2022-03-14",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "Toronto Blue Jays invited non-roster SS Orelvis Martinez to spring training."
     },
     {
       "id": 611452,
@@ -914,6 +914,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "2B Orelvis Martinez assigned to Tigres del Licey."
+    },
+    {
+      "id": 951512,
+      "person": {
+        "id": 682619,
+        "fullName": "Orelvis Martinez",
+        "link": "/api/v1/people/682619",
+        "nameSlug": "orelvis-martinez-682619"
+      },
+      "toTeam": {
+        "id": 672,
+        "name": "Tigres del Licey",
+        "link": "/api/v1/teams/672"
+      },
+      "date": "2026-10-20",
+      "effectiveDate": "2026-10-20",
+      "resolutionDate": "2026-10-20",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Tigres del Licey activated 2B Orelvis Martinez."
     }
   ]
 }

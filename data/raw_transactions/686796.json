@@ -1,7 +1,7 @@
 {
   "player_id": 686796,
-  "fetched_at": "2026-11-21T18:47:39Z",
-  "checksum": "sha256:6df7264ab1e98ac4ca99c6307036cc48b1d945e6779b01992822bf67978d1844",
+  "fetched_at": "2026-12-07T01:18:58Z",
+  "checksum": "sha256:9a4e7dce6eea350511e421b774e9ce65c46552972320ac2b7f091f1bbae73761",
   "transactions": [
     {
       "id": 411028,
@@ -112,26 +112,6 @@
       "description": "LHP Blake Walston assigned to Diamondbacks Alternate Training Site from Hillsboro Hops."
     },
     {
-      "id": 462564,
-      "person": {
-        "id": 686796,
-        "fullName": "Blake Walston",
-        "link": "/api/v1/people/686796",
-        "nameSlug": "blake-walston-686796"
-      },
-      "toTeam": {
-        "id": 446,
-        "name": "Kane County Cougars",
-        "link": "/api/v1/teams/446"
-      },
-      "date": "2020-09-30",
-      "effectiveDate": "2020-09-30",
-      "resolutionDate": "2020-09-30",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "LHP Blake Walston assigned to Kane County Cougars."
-    },
-    {
       "id": 452557,
       "person": {
         "id": 686796,
@@ -156,7 +136,27 @@
       "description": "LHP Blake Walston assigned to Kane County Cougars from Diamondbacks Alternate Training Site."
     },
     {
-      "id": 467171,
+      "id": 462564,
+      "person": {
+        "id": 686796,
+        "fullName": "Blake Walston",
+        "link": "/api/v1/people/686796",
+        "nameSlug": "blake-walston-686796"
+      },
+      "toTeam": {
+        "id": 446,
+        "name": "Kane County Cougars",
+        "link": "/api/v1/teams/446"
+      },
+      "date": "2020-09-30",
+      "effectiveDate": "2020-09-30",
+      "resolutionDate": "2020-09-30",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Blake Walston assigned to Kane County Cougars."
+    },
+    {
+      "id": 482242,
       "person": {
         "id": 686796,
         "fullName": "Blake Walston",
@@ -196,7 +196,7 @@
       "description": "LHP Blake Walston assigned to Visalia Rawhide."
     },
     {
-      "id": 482242,
+      "id": 467171,
       "person": {
         "id": 686796,
         "fullName": "Blake Walston",
@@ -563,7 +563,7 @@
       "description": "Arizona Diamondbacks placed LHP Blake Walston on the 15-day injured list. Left elbow inflammtion."
     },
     {
-      "id": 794025,
+      "id": 794023,
       "person": {
         "id": 686796,
         "fullName": "Blake Walston",
@@ -588,7 +588,7 @@
       "description": "Arizona Diamondbacks sent LHP Blake Walston on a rehab assignment to Reno Aces."
     },
     {
-      "id": 794023,
+      "id": 794025,
       "person": {
         "id": 686796,
         "fullName": "Blake Walston",
@@ -789,7 +789,7 @@
       "description": "Arizona Diamondbacks placed LHP Blake Walston on the 60-day injured list. Left UCL surgery."
     },
     {
-      "id": 935274,
+      "id": 940647,
       "person": {
         "id": 686796,
         "fullName": "Blake Walston",
@@ -814,7 +814,7 @@
       "description": "Arizona Diamondbacks sent LHP Blake Walston on a rehab assignment to Reno Aces."
     },
     {
-      "id": 940647,
+      "id": 935274,
       "person": {
         "id": 686796,
         "fullName": "Blake Walston",
@@ -945,6 +945,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "LHP Blake Walston elected free agency."
+    },
+    {
+      "id": 951767,
+      "person": {
+        "id": 686796,
+        "fullName": "Blake Walston",
+        "link": "/api/v1/people/686796",
+        "nameSlug": "blake-walston-686796"
+      },
+      "toTeam": {
+        "id": 142,
+        "name": "Minnesota Twins",
+        "link": "/api/v1/teams/142"
+      },
+      "date": "2026-11-29",
+      "effectiveDate": "2026-11-29",
+      "resolutionDate": "2026-11-29",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Minnesota Twins signed free agent LHP Blake Walston to a minor league contract."
+    },
+    {
+      "id": 951768,
+      "person": {
+        "id": 686796,
+        "fullName": "Blake Walston",
+        "link": "/api/v1/people/686796",
+        "nameSlug": "blake-walston-686796"
+      },
+      "toTeam": {
+        "id": 1960,
+        "name": "St. Paul Saints",
+        "link": "/api/v1/teams/1960"
+      },
+      "date": "2026-11-29",
+      "effectiveDate": "2026-11-29",
+      "resolutionDate": "2026-11-29",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Blake Walston assigned to St. Paul Saints."
     }
   ]
 }

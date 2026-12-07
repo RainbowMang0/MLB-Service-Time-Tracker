@@ -1,7 +1,7 @@
 {
   "player_id": 681146,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:25b0de8674c30d29c23c0d9924aa1cd9022094acb74a5def87db1263de473ca8",
+  "fetched_at": "2026-12-07T01:18:58Z",
+  "checksum": "sha256:76d97c295cb4fc01f864dffe95f099a2c7a5b2ef919a5d53d325279316b25c7e",
   "transactions": [
     {
       "id": 360597,
@@ -180,6 +180,26 @@
       "description": "3B Jonah Bride assigned to Stockton Ports from Midland RockHounds."
     },
     {
+      "id": 467566,
+      "person": {
+        "id": 681146,
+        "fullName": "Jonah Bride",
+        "link": "/api/v1/people/681146",
+        "nameSlug": "jonah-bride-681146"
+      },
+      "toTeam": {
+        "id": 499,
+        "name": "Lansing Lugnuts",
+        "link": "/api/v1/teams/499"
+      },
+      "date": "2021-02-12",
+      "effectiveDate": "2021-02-12",
+      "resolutionDate": "2021-02-12",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "3B Jonah Bride assigned to Lansing Lugnuts."
+    },
+    {
       "id": 465351,
       "person": {
         "id": 681146,
@@ -200,7 +220,7 @@
       "description": "3B Jonah Bride assigned to Lansing Lugnuts."
     },
     {
-      "id": 467566,
+      "id": 489261,
       "person": {
         "id": 681146,
         "fullName": "Jonah Bride",
@@ -208,16 +228,16 @@
         "nameSlug": "jonah-bride-681146"
       },
       "toTeam": {
-        "id": 499,
-        "name": "Lansing Lugnuts",
-        "link": "/api/v1/teams/499"
+        "id": 237,
+        "name": "Midland RockHounds",
+        "link": "/api/v1/teams/237"
       },
-      "date": "2021-02-12",
-      "effectiveDate": "2021-02-12",
-      "resolutionDate": "2021-02-12",
+      "date": "2021-05-03",
+      "effectiveDate": "2021-05-03",
+      "resolutionDate": "2021-05-03",
       "typeCode": "ASG",
       "typeDesc": "Assigned",
-      "description": "3B Jonah Bride assigned to Lansing Lugnuts."
+      "description": "3B Jonah Bride assigned to Midland RockHounds."
     },
     {
       "id": 488424,
@@ -262,26 +282,6 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "3B Jonah Bride assigned to Midland RockHounds from Lansing Lugnuts."
-    },
-    {
-      "id": 489261,
-      "person": {
-        "id": 681146,
-        "fullName": "Jonah Bride",
-        "link": "/api/v1/people/681146",
-        "nameSlug": "jonah-bride-681146"
-      },
-      "toTeam": {
-        "id": 237,
-        "name": "Midland RockHounds",
-        "link": "/api/v1/teams/237"
-      },
-      "date": "2021-05-03",
-      "effectiveDate": "2021-05-03",
-      "resolutionDate": "2021-05-03",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "3B Jonah Bride assigned to Midland RockHounds."
     },
     {
       "id": 493481,
@@ -1416,26 +1416,6 @@
       "description": "Round Rock Express released 3B Jonah Bride."
     },
     {
-      "id": 928383,
-      "person": {
-        "id": 681146,
-        "fullName": "Jonah Bride",
-        "link": "/api/v1/people/681146",
-        "nameSlug": "jonah-bride-681146"
-      },
-      "toTeam": {
-        "id": 140,
-        "name": "Texas Rangers",
-        "link": "/api/v1/teams/140"
-      },
-      "date": "2026-07-17",
-      "effectiveDate": "2026-07-17",
-      "resolutionDate": "2026-07-17",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Texas Rangers signed free agent 3B Jonah Bride to a minor league contract."
-    },
-    {
       "id": 928384,
       "person": {
         "id": 681146,
@@ -1454,6 +1434,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "3B Jonah Bride assigned to Round Rock Express."
+    },
+    {
+      "id": 928383,
+      "person": {
+        "id": 681146,
+        "fullName": "Jonah Bride",
+        "link": "/api/v1/people/681146",
+        "nameSlug": "jonah-bride-681146"
+      },
+      "toTeam": {
+        "id": 140,
+        "name": "Texas Rangers",
+        "link": "/api/v1/teams/140"
+      },
+      "date": "2026-07-17",
+      "effectiveDate": "2026-07-17",
+      "resolutionDate": "2026-07-17",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Texas Rangers signed free agent 3B Jonah Bride to a minor league contract."
     },
     {
       "id": 936518,
@@ -1562,6 +1562,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "3B Jonah Bride elected free agency."
+    },
+    {
+      "id": 951739,
+      "person": {
+        "id": 681146,
+        "fullName": "Jonah Bride",
+        "link": "/api/v1/people/681146",
+        "nameSlug": "jonah-bride-681146"
+      },
+      "toTeam": {
+        "id": 117,
+        "name": "Houston Astros",
+        "link": "/api/v1/teams/117"
+      },
+      "date": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "resolutionDate": "2026-11-30",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Houston Astros signed free agent 3B Jonah Bride to a minor league contract."
+    },
+    {
+      "id": 951740,
+      "person": {
+        "id": 681146,
+        "fullName": "Jonah Bride",
+        "link": "/api/v1/people/681146",
+        "nameSlug": "jonah-bride-681146"
+      },
+      "toTeam": {
+        "id": 5434,
+        "name": "Sugar Land Space Cowboys",
+        "link": "/api/v1/teams/5434"
+      },
+      "date": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "resolutionDate": "2026-11-30",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "3B Jonah Bride assigned to Sugar Land Space Cowboys."
     }
   ]
 }

@@ -1,28 +1,8 @@
 {
   "player_id": 687223,
-  "fetched_at": "2026-11-21T18:47:39Z",
-  "checksum": "sha256:f64b93fa377a2fa460b211e0f5fead59425cfc76b8a48e33b0d17e6b4edea870",
+  "fetched_at": "2026-12-07T01:18:58Z",
+  "checksum": "sha256:c46aea076113d1bedf0ef9ad48c9395a45e889d00c312fe364937c8b43152078",
   "transactions": [
-    {
-      "id": 623308,
-      "person": {
-        "id": 687223,
-        "fullName": "Carson Palmquist",
-        "link": "/api/v1/people/687223",
-        "nameSlug": "carson-palmquist-687223"
-      },
-      "toTeam": {
-        "id": 236,
-        "name": "Miami Hurricanes",
-        "link": "/api/v1/teams/236"
-      },
-      "date": "2022-05-21",
-      "effectiveDate": "2022-05-21",
-      "resolutionDate": "2022-05-21",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "LHP Carson Palmquist assigned to Miami Hurricanes."
-    },
     {
       "id": 645620,
       "person": {
@@ -44,7 +24,7 @@
       "description": "Miami Hurricanes activated LHP Carson Palmquist."
     },
     {
-      "id": 645619,
+      "id": 623308,
       "person": {
         "id": 687223,
         "fullName": "Carson Palmquist",
@@ -52,16 +32,16 @@
         "nameSlug": "carson-palmquist-687223"
       },
       "toTeam": {
-        "id": 5580,
-        "name": "College Workout",
-        "link": "/api/v1/teams/5580"
+        "id": 236,
+        "name": "Miami Hurricanes",
+        "link": "/api/v1/teams/236"
       },
-      "date": "2022-06-11",
-      "effectiveDate": "2022-06-11",
-      "resolutionDate": "2022-06-11",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "College Workout activated LHP Carson Palmquist."
+      "date": "2022-05-21",
+      "effectiveDate": "2022-05-21",
+      "resolutionDate": "2022-05-21",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Carson Palmquist assigned to Miami Hurricanes."
     },
     {
       "id": 630306,
@@ -82,6 +62,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "LHP Carson Palmquist assigned to College Workout."
+    },
+    {
+      "id": 645619,
+      "person": {
+        "id": 687223,
+        "fullName": "Carson Palmquist",
+        "link": "/api/v1/people/687223",
+        "nameSlug": "carson-palmquist-687223"
+      },
+      "toTeam": {
+        "id": 5580,
+        "name": "College Workout",
+        "link": "/api/v1/teams/5580"
+      },
+      "date": "2022-06-11",
+      "effectiveDate": "2022-06-11",
+      "resolutionDate": "2022-06-11",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "College Workout activated LHP Carson Palmquist."
     },
     {
       "id": 645621,
@@ -292,26 +292,6 @@
       "description": "Hartford Yard Goats transferred LHP Carson Palmquist to the Development List."
     },
     {
-      "id": 774771,
-      "person": {
-        "id": 687223,
-        "fullName": "Carson Palmquist",
-        "link": "/api/v1/people/687223",
-        "nameSlug": "carson-palmquist-687223"
-      },
-      "toTeam": {
-        "id": 538,
-        "name": "Hartford Yard Goats",
-        "link": "/api/v1/teams/538"
-      },
-      "date": "2023-09-26",
-      "effectiveDate": "2024-05-28",
-      "resolutionDate": "2024-05-28",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Hartford Yard Goats placed LHP Carson Palmquist on the 7-day injured list."
-    },
-    {
       "id": 726814,
       "person": {
         "id": 687223,
@@ -350,6 +330,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Hartford Yard Goats activated LHP Carson Palmquist."
+    },
+    {
+      "id": 774771,
+      "person": {
+        "id": 687223,
+        "fullName": "Carson Palmquist",
+        "link": "/api/v1/people/687223",
+        "nameSlug": "carson-palmquist-687223"
+      },
+      "toTeam": {
+        "id": 538,
+        "name": "Hartford Yard Goats",
+        "link": "/api/v1/teams/538"
+      },
+      "date": "2023-09-26",
+      "effectiveDate": "2024-05-28",
+      "resolutionDate": "2024-05-28",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Hartford Yard Goats placed LHP Carson Palmquist on the 7-day injured list."
     },
     {
       "id": 739054,
@@ -928,7 +928,7 @@
       "description": "Washington Nationals optioned LHP Carson Palmquist to Rochester Red Wings."
     },
     {
-      "id": 942204,
+      "id": 939349,
       "person": {
         "id": 687223,
         "fullName": "Carson Palmquist",
@@ -948,7 +948,7 @@
       "description": "Rochester Red Wings placed LHP Carson Palmquist on the 7-day injured list."
     },
     {
-      "id": 939349,
+      "id": 942204,
       "person": {
         "id": 687223,
         "fullName": "Carson Palmquist",
@@ -1030,6 +1030,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "LHP Carson Palmquist elected free agency."
+    },
+    {
+      "id": 951854,
+      "person": {
+        "id": 687223,
+        "fullName": "Carson Palmquist",
+        "link": "/api/v1/people/687223",
+        "nameSlug": "carson-palmquist-687223"
+      },
+      "toTeam": {
+        "id": 534,
+        "name": "Rochester Red Wings",
+        "link": "/api/v1/teams/534"
+      },
+      "date": "2026-11-27",
+      "effectiveDate": "2026-11-27",
+      "resolutionDate": "2026-11-27",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Carson Palmquist assigned to Rochester Red Wings."
+    },
+    {
+      "id": 951853,
+      "person": {
+        "id": 687223,
+        "fullName": "Carson Palmquist",
+        "link": "/api/v1/people/687223",
+        "nameSlug": "carson-palmquist-687223"
+      },
+      "toTeam": {
+        "id": 120,
+        "name": "Washington Nationals",
+        "link": "/api/v1/teams/120"
+      },
+      "date": "2026-11-27",
+      "effectiveDate": "2026-11-27",
+      "resolutionDate": "2026-11-27",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Washington Nationals signed free agent LHP Carson Palmquist to a minor league contract."
     }
   ]
 }

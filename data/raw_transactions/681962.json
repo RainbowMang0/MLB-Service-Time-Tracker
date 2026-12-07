@@ -1,7 +1,7 @@
 {
   "player_id": 681962,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:68225eef8a95853b58ccef60be2f31491fc7cfd9912495342f3c249e6cb4a305",
+  "fetched_at": "2026-12-07T01:18:58Z",
+  "checksum": "sha256:db4e8689c24db9c1c07423081f9740baeb946a07614a8c615c57f44612a536ea",
   "transactions": [
     {
       "id": 359494,
@@ -88,6 +88,26 @@
       "description": "IF Vinny Capra assigned to Toronto Blue Jays."
     },
     {
+      "id": 489249,
+      "person": {
+        "id": 681962,
+        "fullName": "Vinny Capra",
+        "link": "/api/v1/people/681962",
+        "nameSlug": "vinny-capra-681962"
+      },
+      "toTeam": {
+        "id": 463,
+        "name": "New Hampshire Fisher Cats",
+        "link": "/api/v1/teams/463"
+      },
+      "date": "2019-04-04",
+      "effectiveDate": "2019-04-04",
+      "resolutionDate": "2019-04-04",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS Vinny Capra assigned to New Hampshire Fisher Cats."
+    },
+    {
       "id": 395121,
       "person": {
         "id": 681962,
@@ -110,26 +130,6 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "SS Vinny Capra assigned to Dunedin Blue Jays from Lansing Lugnuts."
-    },
-    {
-      "id": 489249,
-      "person": {
-        "id": 681962,
-        "fullName": "Vinny Capra",
-        "link": "/api/v1/people/681962",
-        "nameSlug": "vinny-capra-681962"
-      },
-      "toTeam": {
-        "id": 463,
-        "name": "New Hampshire Fisher Cats",
-        "link": "/api/v1/teams/463"
-      },
-      "date": "2019-04-04",
-      "effectiveDate": "2019-04-04",
-      "resolutionDate": "2019-04-04",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "SS Vinny Capra assigned to New Hampshire Fisher Cats."
     },
     {
       "id": 395243,
@@ -563,26 +563,6 @@
       "description": "Toronto Blue Jays activated SS Vinny Capra from the 60-day injured list."
     },
     {
-      "id": 661023,
-      "person": {
-        "id": 681962,
-        "fullName": "Vinny Capra",
-        "link": "/api/v1/people/681962",
-        "nameSlug": "vinny-capra-681962"
-      },
-      "toTeam": {
-        "id": 669,
-        "name": "Estrellas Orientales",
-        "link": "/api/v1/teams/669"
-      },
-      "date": "2022-11-18",
-      "effectiveDate": "2022-11-18",
-      "resolutionDate": "2022-11-18",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "SS Vinny Capra assigned to Estrellas Orientales."
-    },
-    {
       "id": 661159,
       "person": {
         "id": 681962,
@@ -643,6 +623,26 @@
       "description": "Estrellas Orientales activated SS Vinny Capra."
     },
     {
+      "id": 661023,
+      "person": {
+        "id": 681962,
+        "fullName": "Vinny Capra",
+        "link": "/api/v1/people/681962",
+        "nameSlug": "vinny-capra-681962"
+      },
+      "toTeam": {
+        "id": 669,
+        "name": "Estrellas Orientales",
+        "link": "/api/v1/teams/669"
+      },
+      "date": "2022-11-18",
+      "effectiveDate": "2022-11-18",
+      "resolutionDate": "2022-11-18",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS Vinny Capra assigned to Estrellas Orientales."
+    },
+    {
       "id": 661713,
       "person": {
         "id": 681962,
@@ -683,26 +683,6 @@
       "description": "SS Vinny Capra assigned to Buffalo Bisons."
     },
     {
-      "id": 678864,
-      "person": {
-        "id": 681962,
-        "fullName": "Vinny Capra",
-        "link": "/api/v1/people/681962",
-        "nameSlug": "vinny-capra-681962"
-      },
-      "toTeam": {
-        "id": 141,
-        "name": "Toronto Blue Jays",
-        "link": "/api/v1/teams/141"
-      },
-      "date": "2023-01-30",
-      "effectiveDate": "2023-01-30",
-      "resolutionDate": "2023-01-30",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "SS Vinny Capra roster status changed by Toronto Blue Jays."
-    },
-    {
       "id": 667129,
       "person": {
         "id": 681962,
@@ -721,6 +701,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "Toronto Blue Jays invited non-roster SS Vinny Capra and  to spring training."
+    },
+    {
+      "id": 678864,
+      "person": {
+        "id": 681962,
+        "fullName": "Vinny Capra",
+        "link": "/api/v1/people/681962",
+        "nameSlug": "vinny-capra-681962"
+      },
+      "toTeam": {
+        "id": 141,
+        "name": "Toronto Blue Jays",
+        "link": "/api/v1/teams/141"
+      },
+      "date": "2023-01-30",
+      "effectiveDate": "2023-01-30",
+      "resolutionDate": "2023-01-30",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "SS Vinny Capra roster status changed by Toronto Blue Jays."
     },
     {
       "id": 687831,
@@ -743,26 +743,6 @@
       "description": "Buffalo Bisons transferred SS Vinny Capra to the Development List."
     },
     {
-      "id": 688064,
-      "person": {
-        "id": 681962,
-        "fullName": "Vinny Capra",
-        "link": "/api/v1/people/681962",
-        "nameSlug": "vinny-capra-681962"
-      },
-      "toTeam": {
-        "id": 484,
-        "name": "Indianapolis Indians",
-        "link": "/api/v1/teams/484"
-      },
-      "date": "2023-04-30",
-      "effectiveDate": "2023-04-30",
-      "resolutionDate": "2023-04-30",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "SS Vinny Capra assigned to Indianapolis Indians."
-    },
-    {
       "id": 688490,
       "person": {
         "id": 681962,
@@ -781,6 +761,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Indianapolis Indians activated SS Vinny Capra."
+    },
+    {
+      "id": 688064,
+      "person": {
+        "id": 681962,
+        "fullName": "Vinny Capra",
+        "link": "/api/v1/people/681962",
+        "nameSlug": "vinny-capra-681962"
+      },
+      "toTeam": {
+        "id": 484,
+        "name": "Indianapolis Indians",
+        "link": "/api/v1/teams/484"
+      },
+      "date": "2023-04-30",
+      "effectiveDate": "2023-04-30",
+      "resolutionDate": "2023-04-30",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS Vinny Capra assigned to Indianapolis Indians."
     },
     {
       "id": 688063,
@@ -1395,26 +1395,6 @@
       "description": "Boston Red Sox signed free agent 3B Vinny Capra to a minor league contract."
     },
     {
-      "id": 893929,
-      "person": {
-        "id": 681962,
-        "fullName": "Vinny Capra",
-        "link": "/api/v1/people/681962",
-        "nameSlug": "vinny-capra-681962"
-      },
-      "toTeam": {
-        "id": 533,
-        "name": "Worcester Red Sox",
-        "link": "/api/v1/teams/533"
-      },
-      "date": "2025-11-27",
-      "effectiveDate": "2025-11-27",
-      "resolutionDate": "2025-11-27",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Worcester Red Sox activated 3B Vinny Capra."
-    },
-    {
       "id": 877816,
       "person": {
         "id": 681962,
@@ -1435,6 +1415,26 @@
       "description": "3B Vinny Capra assigned to Worcester Red Sox."
     },
     {
+      "id": 893929,
+      "person": {
+        "id": 681962,
+        "fullName": "Vinny Capra",
+        "link": "/api/v1/people/681962",
+        "nameSlug": "vinny-capra-681962"
+      },
+      "toTeam": {
+        "id": 533,
+        "name": "Worcester Red Sox",
+        "link": "/api/v1/teams/533"
+      },
+      "date": "2025-11-27",
+      "effectiveDate": "2025-11-27",
+      "resolutionDate": "2025-11-27",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Worcester Red Sox activated 3B Vinny Capra."
+    },
+    {
       "id": 948944,
       "person": {
         "id": 681962,
@@ -1453,6 +1453,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "3B Vinny Capra elected free agency."
+    },
+    {
+      "id": 951796,
+      "person": {
+        "id": 681962,
+        "fullName": "Vinny Capra",
+        "link": "/api/v1/people/681962",
+        "nameSlug": "vinny-capra-681962"
+      },
+      "toTeam": {
+        "id": 4904,
+        "name": "El Paso Chihuahuas",
+        "link": "/api/v1/teams/4904"
+      },
+      "date": "2026-11-28",
+      "effectiveDate": "2026-11-28",
+      "resolutionDate": "2026-11-28",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "3B Vinny Capra assigned to El Paso Chihuahuas."
+    },
+    {
+      "id": 951795,
+      "person": {
+        "id": 681962,
+        "fullName": "Vinny Capra",
+        "link": "/api/v1/people/681962",
+        "nameSlug": "vinny-capra-681962"
+      },
+      "toTeam": {
+        "id": 135,
+        "name": "San Diego Padres",
+        "link": "/api/v1/teams/135"
+      },
+      "date": "2026-11-28",
+      "effectiveDate": "2026-11-28",
+      "resolutionDate": "2026-11-28",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "San Diego Padres signed free agent 3B Vinny Capra to a minor league contract."
     }
   ]
 }
