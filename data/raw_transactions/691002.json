@@ -1,7 +1,7 @@
 {
   "player_id": 691002,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:adb5af6d63885fdfdcbe31fb976596c2c46b733441162fcf83811fedc8d3ba20",
+  "fetched_at": "2026-12-08T01:28:04Z",
+  "checksum": "sha256:526c09155912daa2d3a6468d6103dd9cb78f15a9af78936c33626411eff1b061",
   "transactions": [
     {
       "id": 418743,
@@ -727,6 +727,26 @@
       "typeCode": "SE",
       "typeDesc": "Selected",
       "description": "Washington Nationals selected the contract of 1B Yohandy Morales from Rochester Red Wings."
+    },
+    {
+      "id": 952147,
+      "person": {
+        "id": 691002,
+        "fullName": "Yohandy Morales",
+        "link": "/api/v1/people/691002",
+        "nameSlug": "yohandy-morales-691002"
+      },
+      "toTeam": {
+        "id": 685,
+        "name": "Cangrejeros de Santurce",
+        "link": "/api/v1/teams/685"
+      },
+      "date": "2026-12-07",
+      "effectiveDate": "2026-12-07",
+      "resolutionDate": "2026-12-07",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "1B Yohandy Morales assigned to Cangrejeros de Santurce."
     }
   ]
 }

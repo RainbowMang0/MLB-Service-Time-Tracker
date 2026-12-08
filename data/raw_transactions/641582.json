@@ -1,7 +1,7 @@
 {
   "player_id": 641582,
-  "fetched_at": "2026-11-14T17:44:12Z",
-  "checksum": "sha256:9125b4ded7b4c64bdad1787063a6645f5360e7f53d65a77846f7436f0728faac",
+  "fetched_at": "2026-12-08T01:28:04Z",
+  "checksum": "sha256:acec11119ace65a1ea06d4345ac246f5c43737f2e9257dada3525ac1efe98a37",
   "transactions": [
     {
       "id": 272678,
@@ -1695,6 +1695,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Naranjeros de Hermosillo placed RHP Matt Foster on the reserve list."
+    },
+    {
+      "id": 952110,
+      "person": {
+        "id": 641582,
+        "fullName": "Matt Foster",
+        "link": "/api/v1/people/641582",
+        "nameSlug": "matt-foster-641582"
+      },
+      "toTeam": {
+        "id": 671,
+        "name": "Leones del Escogido",
+        "link": "/api/v1/teams/671"
+      },
+      "date": "2026-12-07",
+      "effectiveDate": "2026-12-07",
+      "resolutionDate": "2026-12-07",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Matt Foster assigned to Leones del Escogido."
     }
   ]
 }

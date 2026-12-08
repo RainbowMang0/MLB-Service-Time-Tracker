@@ -1,7 +1,7 @@
 {
   "player_id": 691907,
-  "fetched_at": "2026-11-28T19:38:40Z",
-  "checksum": "sha256:02a289943553f2c33e7cbd755274f670fba044068de5d142928921da632f404d",
+  "fetched_at": "2026-12-08T01:28:04Z",
+  "checksum": "sha256:c33c8df3b830d5b1959cd4b0de2ac01c36565ac43cc26da6abd4a7172ecc5e7f",
   "transactions": [
     {
       "id": 422405,
@@ -1009,6 +1009,26 @@
       "typeCode": "DES",
       "typeDesc": "Designated for Assignment",
       "description": "Detroit Tigers designated SS Tsung-Che Cheng for assignment."
+    },
+    {
+      "id": 952148,
+      "person": {
+        "id": 691907,
+        "fullName": "Tsung-Che Cheng",
+        "link": "/api/v1/people/691907",
+        "nameSlug": "tsung-che-cheng-691907"
+      },
+      "toTeam": {
+        "id": 685,
+        "name": "Cangrejeros de Santurce",
+        "link": "/api/v1/teams/685"
+      },
+      "date": "2026-12-07",
+      "effectiveDate": "2026-12-07",
+      "resolutionDate": "2026-12-07",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS Tsung-Che Cheng assigned to Cangrejeros de Santurce."
     }
   ]
 }

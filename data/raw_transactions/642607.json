@@ -1,7 +1,7 @@
 {
   "player_id": 642607,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:f1e010521a229c0f5a8a7bf98950c952a202d9d0d3ec221828c4f193b3dd9597",
+  "fetched_at": "2026-12-08T01:28:04Z",
+  "checksum": "sha256:6d48acf85f1a11ee7a3794375b751f1929a0a962449fc0dbbd2fcde49779837f",
   "transactions": [
     {
       "id": 370432,
@@ -1290,6 +1290,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Algodoneros Union Laguna placed RHP Dario Agrazal on the reserve list."
+    },
+    {
+      "id": 952115,
+      "person": {
+        "id": 642607,
+        "fullName": "Dario Agrazal",
+        "link": "/api/v1/people/642607",
+        "nameSlug": "dario-agrazal-642607"
+      },
+      "toTeam": {
+        "id": 667,
+        "name": "Aguilas Cibaenas",
+        "link": "/api/v1/teams/667"
+      },
+      "date": "2026-12-07",
+      "effectiveDate": "2026-12-07",
+      "resolutionDate": "2026-12-07",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Dario Agrazal assigned to Aguilas Cibaenas."
     }
   ]
 }

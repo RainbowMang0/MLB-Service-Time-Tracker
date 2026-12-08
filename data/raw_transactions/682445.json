@@ -1,7 +1,7 @@
 {
   "player_id": 682445,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:2340b70ffd28ed3f4ac68f5d416a16b63596be235331f6cd553191a11da5b12d",
+  "fetched_at": "2026-12-08T01:28:04Z",
+  "checksum": "sha256:ca0afe7c94bf19f11a21c8964d1f03eb5aad8163c7a19ba221792f492d1e7e0f",
   "transactions": [
     {
       "id": 360879,
@@ -954,6 +954,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Domingo Gonzalez elected free agency."
+    },
+    {
+      "id": 952118,
+      "person": {
+        "id": 682445,
+        "fullName": "Domingo Gonzalez",
+        "link": "/api/v1/people/682445",
+        "nameSlug": "domingo-gonzalez-682445"
+      },
+      "toTeam": {
+        "id": 670,
+        "name": "Gigantes del Cibao",
+        "link": "/api/v1/teams/670"
+      },
+      "date": "2026-12-07",
+      "effectiveDate": "2026-12-07",
+      "resolutionDate": "2026-12-07",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Domingo Gonzalez assigned to Gigantes del Cibao."
     }
   ]
 }

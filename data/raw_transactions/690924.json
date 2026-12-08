@@ -1,7 +1,7 @@
 {
   "player_id": 690924,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:123347eeda627081bdf17b07d87d945c8e9dece147be0922659604e8497367fa",
+  "fetched_at": "2026-12-08T01:28:04Z",
+  "checksum": "sha256:6d83a74fe7f3e1b4ee2b2922396eb16d4bd064e8a3ef8b9528307207dfb7eac2",
   "transactions": [
     {
       "id": 407621,
@@ -1095,6 +1095,26 @@
       "typeCode": "CU",
       "typeDesc": "Recalled",
       "description": "Colorado Rockies recalled DH Braxton Fulford from Albuquerque Isotopes."
+    },
+    {
+      "id": 952113,
+      "person": {
+        "id": 690924,
+        "fullName": "Braxton Fulford",
+        "link": "/api/v1/people/690924",
+        "nameSlug": "braxton-fulford-690924"
+      },
+      "toTeam": {
+        "id": 668,
+        "name": "Toros del Este",
+        "link": "/api/v1/teams/668"
+      },
+      "date": "2026-12-07",
+      "effectiveDate": "2026-12-07",
+      "resolutionDate": "2026-12-07",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "C Braxton Fulford assigned to Toros del Este."
     }
   ]
 }

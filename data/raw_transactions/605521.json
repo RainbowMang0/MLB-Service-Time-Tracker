@@ -1,7 +1,7 @@
 {
   "player_id": 605521,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:8eabf1508368bdc0862fa2ae93b6fbd8777925c416b15933ecb15d94e17764ba",
+  "fetched_at": "2026-12-08T01:28:04Z",
+  "checksum": "sha256:a7255b1c47de305c42683ecb9263fb4dcea7bd3ac8432dc3bd71822316c3a80d",
   "transactions": [
     {
       "id": 230530,
@@ -1593,6 +1593,26 @@
       "typeCode": "REL",
       "typeDesc": "Released",
       "description": "Tecos de los Dos Laredos released RHP Art Warren."
+    },
+    {
+      "id": 952111,
+      "person": {
+        "id": 605521,
+        "fullName": "Art Warren",
+        "link": "/api/v1/people/605521",
+        "nameSlug": "art-warren-605521"
+      },
+      "toTeam": {
+        "id": 671,
+        "name": "Leones del Escogido",
+        "link": "/api/v1/teams/671"
+      },
+      "date": "2026-12-07",
+      "effectiveDate": "2026-12-07",
+      "resolutionDate": "2026-12-07",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Art Warren assigned to Leones del Escogido."
     }
   ]
 }

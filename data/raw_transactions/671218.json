@@ -1,7 +1,7 @@
 {
   "player_id": 671218,
-  "fetched_at": "2026-12-06T19:58:01Z",
-  "checksum": "sha256:12e3a7c42c26ec1f06be085bc9eb44b85455eac9c1483cf427f541da775708c0",
+  "fetched_at": "2026-12-08T01:28:04Z",
+  "checksum": "sha256:05df614ab616c0fdf5f25ee4c9f882d97c20ca7f1004831724a36c058e49efc5",
   "transactions": [
     {
       "id": 280000,
@@ -1852,6 +1852,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "LBPRC All-Stars activated LF Heliot Ramos."
+    },
+    {
+      "id": 952149,
+      "person": {
+        "id": 671218,
+        "fullName": "Heliot Ramos",
+        "link": "/api/v1/people/671218",
+        "nameSlug": "heliot-ramos-671218"
+      },
+      "toTeam": {
+        "id": 685,
+        "name": "Cangrejeros de Santurce",
+        "link": "/api/v1/teams/685"
+      },
+      "date": "2026-12-07",
+      "effectiveDate": "2026-12-07",
+      "resolutionDate": "2026-12-07",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LF Heliot Ramos assigned to Cangrejeros de Santurce."
     }
   ]
 }

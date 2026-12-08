@@ -1,7 +1,7 @@
 {
   "player_id": 672761,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:3c868d3aa963ddffc0d4f7ff10fceb532b96f90c6d204817bde1e8ccea381e0f",
+  "fetched_at": "2026-12-08T01:28:04Z",
+  "checksum": "sha256:8c9ef14f067dcc2776ebfac061e1a9f8ed3d9e96467ea6762454c6a611aa6714",
   "transactions": [
     {
       "id": 290583,
@@ -1156,6 +1156,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Detroit Tigers activated RF Wenceel Pérez from the 60-day injured list."
+    },
+    {
+      "id": 952122,
+      "person": {
+        "id": 672761,
+        "fullName": "Wenceel Pérez",
+        "link": "/api/v1/people/672761",
+        "nameSlug": "wenceel-perez-672761"
+      },
+      "toTeam": {
+        "id": 667,
+        "name": "Aguilas Cibaenas",
+        "link": "/api/v1/teams/667"
+      },
+      "date": "2026-12-07",
+      "effectiveDate": "2026-12-07",
+      "resolutionDate": "2026-12-07",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RF Wenceel Pérez assigned to Aguilas Cibaenas."
     }
   ]
 }

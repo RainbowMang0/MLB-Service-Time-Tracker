@@ -1,7 +1,7 @@
 {
   "player_id": 686676,
-  "fetched_at": "2026-12-03T14:38:22Z",
-  "checksum": "sha256:f9bd0488387b114b74440c2bafff489b5df3ef34048efb44a7c8f9e5013f8e81",
+  "fetched_at": "2026-12-08T01:28:04Z",
+  "checksum": "sha256:f24a3f6feca1da5c7140698b0ab9ea836194beeb4f3b5010578901e14041d2f6",
   "transactions": [
     {
       "id": 407728,
@@ -1082,6 +1082,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "C Korey Lee assigned to Tacoma Rainiers."
+    },
+    {
+      "id": 952117,
+      "person": {
+        "id": 686676,
+        "fullName": "Korey Lee",
+        "link": "/api/v1/people/686676",
+        "nameSlug": "korey-lee-686676"
+      },
+      "toTeam": {
+        "id": 672,
+        "name": "Tigres del Licey",
+        "link": "/api/v1/teams/672"
+      },
+      "date": "2026-12-07",
+      "effectiveDate": "2026-12-07",
+      "resolutionDate": "2026-12-07",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "C Korey Lee assigned to Tigres del Licey."
     }
   ]
 }

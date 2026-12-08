@@ -1,7 +1,7 @@
 {
   "player_id": 677649,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:9627cf49ebeacdd7bd51c94c15424af9caded3aff77632d4e146c44cc601bf25",
+  "fetched_at": "2026-12-08T01:28:04Z",
+  "checksum": "sha256:64e329ad8591ddea41def8332308f0be1e4ed67539a31c9e29d13ccfd2ce99cf",
   "transactions": [
     {
       "id": 322261,
@@ -1103,6 +1103,26 @@
       "typeCode": "NUM",
       "typeDesc": "Number Change",
       "description": "SS Ezequiel Duran changed number to 20."
+    },
+    {
+      "id": 952112,
+      "person": {
+        "id": 677649,
+        "fullName": "Ezequiel Duran",
+        "link": "/api/v1/people/677649",
+        "nameSlug": "ezequiel-duran-677649"
+      },
+      "toTeam": {
+        "id": 667,
+        "name": "Aguilas Cibaenas",
+        "link": "/api/v1/teams/667"
+      },
+      "date": "2026-12-07",
+      "effectiveDate": "2026-12-07",
+      "resolutionDate": "2026-12-07",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS Ezequiel Duran assigned to Aguilas Cibaenas."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 571448,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:2e53ebc2853e822d3163e9e5a8403c55babd67de16074f8e6883d5bca25479a4",
+  "fetched_at": "2026-12-08T01:28:04Z",
+  "checksum": "sha256:180ea28b4f3e8e788cc091048f2ba73eb9d887da10b11ed6640beacd0f212883",
   "transactions": [
     {
       "id": 15325,
@@ -908,6 +908,26 @@
       "typeCode": "NUM",
       "typeDesc": "Number Change",
       "description": "3B Nolan Arenado changed number to 28."
+    },
+    {
+      "id": 952137,
+      "person": {
+        "id": 571448,
+        "fullName": "Nolan Arenado",
+        "link": "/api/v1/people/571448",
+        "nameSlug": "nolan-arenado-571448"
+      },
+      "toTeam": {
+        "id": 689,
+        "name": "Leones de Ponce",
+        "link": "/api/v1/teams/689"
+      },
+      "date": "2026-12-07",
+      "effectiveDate": "2026-12-07",
+      "resolutionDate": "2026-12-07",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "3B Nolan Arenado assigned to Leones de Ponce."
     }
   ]
 }

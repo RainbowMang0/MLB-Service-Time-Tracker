@@ -1,7 +1,7 @@
 {
   "player_id": 686228,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:bd21b8c84c1bff19ccef416ea68978015d98b39d8aca8e611c87f29748b3df38",
+  "fetched_at": "2026-12-08T01:28:04Z",
+  "checksum": "sha256:eb36c1413f57a595d539d45a9eab26783d98c942ed238c1017a8af95ab79b597",
   "transactions": [
     {
       "id": 397044,
@@ -867,6 +867,26 @@
       "typeCode": "CU",
       "typeDesc": "Recalled",
       "description": "Arizona Diamondbacks recalled RHP Juan Burgos from Reno Aces."
+    },
+    {
+      "id": 952123,
+      "person": {
+        "id": 686228,
+        "fullName": "Juan Burgos",
+        "link": "/api/v1/people/686228",
+        "nameSlug": "juan-burgos-686228"
+      },
+      "toTeam": {
+        "id": 669,
+        "name": "Estrellas Orientales",
+        "link": "/api/v1/teams/669"
+      },
+      "date": "2026-12-07",
+      "effectiveDate": "2026-12-07",
+      "resolutionDate": "2026-12-07",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Juan Burgos assigned to Estrellas Orientales."
     }
   ]
 }

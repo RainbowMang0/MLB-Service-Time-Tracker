@@ -1,7 +1,7 @@
 {
   "player_id": 606115,
-  "fetched_at": "2026-12-04T20:25:43Z",
-  "checksum": "sha256:c7578974cd8a962516976e01f8bf712652ec0fa7d8ee734fd7643df828588f9e",
+  "fetched_at": "2026-12-08T01:28:04Z",
+  "checksum": "sha256:fa6adc5c0e913b82b531e5901d943a26d888a8700e5f7dc9d8bc85eccc4cb163",
   "transactions": [
     {
       "id": 370842,
@@ -1554,6 +1554,30 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "SS Orlando Arcia assigned to Louisville Bats."
+    },
+    {
+      "id": 952151,
+      "person": {
+        "id": 606115,
+        "fullName": "Orlando Arcia",
+        "link": "/api/v1/people/606115",
+        "nameSlug": "orlando-arcia-606115"
+      },
+      "fromTeam": {
+        "id": 694,
+        "name": "Caribes de Anzoategui",
+        "link": "/api/v1/teams/694"
+      },
+      "toTeam": {
+        "id": 696,
+        "name": "Navegantes del Magallanes",
+        "link": "/api/v1/teams/696"
+      },
+      "date": "2026-12-07",
+      "effectiveDate": "2026-12-07",
+      "typeCode": "TR",
+      "typeDesc": "Trade",
+      "description": "Navegantes del Magallanes traded 2B Diego Velasquez and RHP Angel Perez to Caribes de Anzoategui for SS Orlando Arcia."
     }
   ]
 }

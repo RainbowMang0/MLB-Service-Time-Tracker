@@ -1,7 +1,7 @@
 {
   "player_id": 674370,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:c13d31352985b0906b66859664b958cffd409d02b1600aa8a7aaea3b1897291a",
+  "fetched_at": "2026-12-08T01:28:04Z",
+  "checksum": "sha256:569d815ca5ac27daa6a572eb769df96805b46af2fd710a904dd011ee6f7de412",
   "transactions": [
     {
       "id": 300352,
@@ -1394,6 +1394,26 @@
       "typeCode": "REL",
       "typeDesc": "Released",
       "description": "Charlotte Knights released RHP Osvaldo Bido."
+    },
+    {
+      "id": 952121,
+      "person": {
+        "id": 674370,
+        "fullName": "Osvaldo Bido",
+        "link": "/api/v1/people/674370",
+        "nameSlug": "osvaldo-bido-674370"
+      },
+      "toTeam": {
+        "id": 667,
+        "name": "Aguilas Cibaenas",
+        "link": "/api/v1/teams/667"
+      },
+      "date": "2026-12-07",
+      "effectiveDate": "2026-12-07",
+      "resolutionDate": "2026-12-07",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Osvaldo Bido assigned to Aguilas Cibaenas."
     }
   ]
 }

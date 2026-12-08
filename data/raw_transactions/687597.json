@@ -1,7 +1,7 @@
 {
   "player_id": 687597,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:fb5ef6131f9416ece4eaf7d62f806dff5fe30e8998f80d45d13f614db8b59b74",
+  "fetched_at": "2026-12-08T01:28:04Z",
+  "checksum": "sha256:6168aa5e8e672767fb29aded71deb1a606334367acc9a1c8fc44d2a03d95aa48",
   "transactions": [
     {
       "id": 605213,
@@ -721,6 +721,26 @@
       "typeCode": "CU",
       "typeDesc": "Recalled",
       "description": "Colorado Rockies recalled LF Jordan Beck from Albuquerque Isotopes."
+    },
+    {
+      "id": 952114,
+      "person": {
+        "id": 687597,
+        "fullName": "Jordan Beck",
+        "link": "/api/v1/people/687597",
+        "nameSlug": "jordan-beck-687597"
+      },
+      "toTeam": {
+        "id": 668,
+        "name": "Toros del Este",
+        "link": "/api/v1/teams/668"
+      },
+      "date": "2026-12-07",
+      "effectiveDate": "2026-12-07",
+      "resolutionDate": "2026-12-07",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RF Jordan Beck assigned to Toros del Este."
     }
   ]
 }

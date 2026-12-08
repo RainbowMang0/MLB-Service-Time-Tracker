@@ -1,7 +1,7 @@
 {
   "player_id": 641943,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:ed1bedb32e7aaab7c4b4823e5172f3c6ed33a8d76b79f43850ab8ba8ed8ed539",
+  "fetched_at": "2026-12-08T01:28:04Z",
+  "checksum": "sha256:277c35dde27051b3cada56d099801b8a3fa36dd4eaf60dce9354b6937f19b7c9",
   "transactions": [
     {
       "id": 272333,
@@ -2142,6 +2142,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "CF Joshua Palacios elected free agency."
+    },
+    {
+      "id": 952150,
+      "person": {
+        "id": 641943,
+        "fullName": "Joshua Palacios",
+        "link": "/api/v1/people/641943",
+        "nameSlug": "joshua-palacios-641943"
+      },
+      "toTeam": {
+        "id": 685,
+        "name": "Cangrejeros de Santurce",
+        "link": "/api/v1/teams/685"
+      },
+      "date": "2026-12-07",
+      "effectiveDate": "2026-12-07",
+      "resolutionDate": "2026-12-07",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "CF Joshua Palacios assigned to Cangrejeros de Santurce."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 596142,
-  "fetched_at": "2026-12-01T01:18:39Z",
-  "checksum": "sha256:3eaef6af8882cf08d7b1308f77b0a30baf9d956821a2e136427f18cdfb1baed3",
+  "fetched_at": "2026-12-08T01:28:04Z",
+  "checksum": "sha256:6d91c4e3ea36dd55748aa24642f77af1ff8bd581e9a2335c1fac6d35af004a50",
   "transactions": [
     {
       "id": 53148,
@@ -2453,6 +2453,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Miami Marlins signed free agent C Gary Sánchez."
+    },
+    {
+      "id": 952119,
+      "person": {
+        "id": 596142,
+        "fullName": "Gary Sánchez",
+        "link": "/api/v1/people/596142",
+        "nameSlug": "gary-sanchez-596142"
+      },
+      "toTeam": {
+        "id": 670,
+        "name": "Gigantes del Cibao",
+        "link": "/api/v1/teams/670"
+      },
+      "date": "2026-12-07",
+      "effectiveDate": "2026-12-07",
+      "resolutionDate": "2026-12-07",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "C Gary Sánchez assigned to Gigantes del Cibao."
     }
   ]
 }
