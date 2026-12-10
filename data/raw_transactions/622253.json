@@ -1,7 +1,7 @@
 {
   "player_id": 622253,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:27adaab93d78730122c397b32b82a6ec71dbc12e2d544b846bc40b262bb6404b",
+  "fetched_at": "2026-12-10T02:32:30Z",
+  "checksum": "sha256:d68f7e19df5d5d1dd5b05613f298288ff81f9e5e0152fc5e8987e097d99e9246",
   "transactions": [
     {
       "id": 230060,
@@ -1841,6 +1841,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Dillon Tate elected free agency."
+    },
+    {
+      "id": 952168,
+      "person": {
+        "id": 622253,
+        "fullName": "Dillon Tate",
+        "link": "/api/v1/people/622253",
+        "nameSlug": "dillon-tate-622253"
+      },
+      "toTeam": {
+        "id": 696,
+        "name": "Navegantes del Magallanes",
+        "link": "/api/v1/teams/696"
+      },
+      "date": "2026-12-08",
+      "effectiveDate": "2026-12-08",
+      "resolutionDate": "2026-12-08",
+      "typeCode": "REL",
+      "typeDesc": "Released",
+      "description": "Navegantes del Magallanes released RHP Dillon Tate."
     }
   ]
 }

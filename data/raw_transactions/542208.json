@@ -1,7 +1,7 @@
 {
   "player_id": 542208,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:89fb54e94f424f6718ed5196e8edb83880ddc9612600a79d0a3bb71233831f54",
+  "fetched_at": "2026-12-10T02:32:30Z",
+  "checksum": "sha256:b4b3c77dcecde9c43a1cd791c71c681f166d9944de129e287ef551a3bf8e4d5a",
   "transactions": [
     {
       "id": 371080,
@@ -2305,6 +2305,50 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "C Carlos Pérez assigned to Cardenales de Lara."
+    },
+    {
+      "id": 952242,
+      "person": {
+        "id": 542208,
+        "fullName": "Carlos Pérez",
+        "link": "/api/v1/people/542208",
+        "nameSlug": "carlos-perez-542208"
+      },
+      "toTeam": {
+        "id": 400,
+        "name": "Las Vegas Aviators",
+        "link": "/api/v1/teams/400"
+      },
+      "date": "2026-12-09",
+      "effectiveDate": "2026-12-09",
+      "resolutionDate": "2026-12-09",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "C Carlos Pérez assigned to Las Vegas Aviators."
+    },
+    {
+      "id": 952239,
+      "person": {
+        "id": 542208,
+        "fullName": "Carlos Pérez",
+        "link": "/api/v1/people/542208",
+        "nameSlug": "carlos-perez-542208"
+      },
+      "fromTeam": {
+        "id": 116,
+        "name": "Detroit Tigers",
+        "link": "/api/v1/teams/116"
+      },
+      "toTeam": {
+        "id": 133,
+        "name": "Athletics",
+        "link": "/api/v1/teams/133"
+      },
+      "date": "2026-12-09",
+      "effectiveDate": "2026-12-09",
+      "typeCode": "R5M",
+      "typeDesc": "Rule 5 Draft Minors",
+      "description": "Athletics purchased contract of C Carlos Pérez  in the Rule 5 Draft, AAA Phase."
     }
   ]
 }

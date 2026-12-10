@@ -1,7 +1,7 @@
 {
   "player_id": 687074,
-  "fetched_at": "2026-11-25T21:12:42Z",
-  "checksum": "sha256:93c7279c4e2603be9dd54f6084daf3c7f0ebdff359b96086338c68ba65d83954",
+  "fetched_at": "2026-12-10T02:32:30Z",
+  "checksum": "sha256:06c28f5aa0ec8eabd13d1b67eb96f8144adf45f1ebcc174cc1d6aa96f1152bca",
   "transactions": [
     {
       "id": 411174,
@@ -1192,6 +1192,50 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Tyler Owens assigned to Aguilas Cibaenas."
+    },
+    {
+      "id": 952269,
+      "person": {
+        "id": 687074,
+        "fullName": "Tyler Owens",
+        "link": "/api/v1/people/687074",
+        "nameSlug": "tyler-owens-687074"
+      },
+      "toTeam": {
+        "id": 529,
+        "name": "Tacoma Rainiers",
+        "link": "/api/v1/teams/529"
+      },
+      "date": "2026-12-09",
+      "effectiveDate": "2026-12-09",
+      "resolutionDate": "2026-12-09",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Tyler Owens assigned to Tacoma Rainiers."
+    },
+    {
+      "id": 952265,
+      "person": {
+        "id": 687074,
+        "fullName": "Tyler Owens",
+        "link": "/api/v1/people/687074",
+        "nameSlug": "tyler-owens-687074"
+      },
+      "fromTeam": {
+        "id": 134,
+        "name": "Pittsburgh Pirates",
+        "link": "/api/v1/teams/134"
+      },
+      "toTeam": {
+        "id": 136,
+        "name": "Seattle Mariners",
+        "link": "/api/v1/teams/136"
+      },
+      "date": "2026-12-09",
+      "effectiveDate": "2026-12-09",
+      "typeCode": "R5M",
+      "typeDesc": "Rule 5 Draft Minors",
+      "description": "Seattle Mariners purchased contract of RHP Tyler Owens  in the Rule 5 Draft, AAA Phase."
     }
   ]
 }

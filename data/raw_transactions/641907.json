@@ -1,7 +1,7 @@
 {
   "player_id": 641907,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:ec3d76502413caa6c4f1f0341b972f69e20742c357ca42e38e14f2e48255c6ea",
+  "fetched_at": "2026-12-10T02:32:30Z",
+  "checksum": "sha256:7fccc1a356db3c3f952fab50dfd5ca638f4508795e05b82b8af1e768da58d678",
   "transactions": [
     {
       "id": 157421,
@@ -1609,6 +1609,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Patrick Murphy assigned to Charros de Jalisco."
+    },
+    {
+      "id": 952202,
+      "person": {
+        "id": 641907,
+        "fullName": "Patrick Murphy",
+        "link": "/api/v1/people/641907",
+        "nameSlug": "patrick-murphy-641907"
+      },
+      "toTeam": {
+        "id": 674,
+        "name": "Charros de Jalisco",
+        "link": "/api/v1/teams/674"
+      },
+      "date": "2026-12-08",
+      "effectiveDate": "2026-12-08",
+      "resolutionDate": "2026-12-08",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Charros de Jalisco placed RHP Patrick Murphy on the reserve list."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 680729,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:ab178ec364d854c7133a2c5eba4a4690027a9e4231b755ee825d98744fc60fc5",
+  "fetched_at": "2026-12-10T02:32:30Z",
+  "checksum": "sha256:eaac53f76ab68e2239d2f1f0a26b5204daaa95b08f81a03acf3548c8d4af79cb",
   "transactions": [
     {
       "id": 389817,
@@ -520,6 +520,50 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Oklahoma City Comets activated LHP Garrett McDaniels from the 7-day injured list."
+    },
+    {
+      "id": 952307,
+      "person": {
+        "id": 680729,
+        "fullName": "Garrett McDaniels",
+        "link": "/api/v1/people/680729",
+        "nameSlug": "garrett-mcdaniels-680729"
+      },
+      "toTeam": {
+        "id": 5434,
+        "name": "Sugar Land Space Cowboys",
+        "link": "/api/v1/teams/5434"
+      },
+      "date": "2026-12-09",
+      "effectiveDate": "2026-12-09",
+      "resolutionDate": "2026-12-09",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Garrett McDaniels assigned to Sugar Land Space Cowboys."
+    },
+    {
+      "id": 952305,
+      "person": {
+        "id": 680729,
+        "fullName": "Garrett McDaniels",
+        "link": "/api/v1/people/680729",
+        "nameSlug": "garrett-mcdaniels-680729"
+      },
+      "fromTeam": {
+        "id": 119,
+        "name": "Los Angeles Dodgers",
+        "link": "/api/v1/teams/119"
+      },
+      "toTeam": {
+        "id": 117,
+        "name": "Houston Astros",
+        "link": "/api/v1/teams/117"
+      },
+      "date": "2026-12-09",
+      "effectiveDate": "2026-12-09",
+      "typeCode": "R5M",
+      "typeDesc": "Rule 5 Draft Minors",
+      "description": "Houston Astros purchased contract of LHP Garrett McDaniels  in the Rule 5 Draft, AAA Phase."
     }
   ]
 }

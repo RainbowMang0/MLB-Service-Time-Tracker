@@ -1,7 +1,7 @@
 {
   "player_id": 678662,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:59009f230ac759e3e478b2d4b7a9990afdcbf22ec0408c1985f832f661c4dcf5",
+  "fetched_at": "2026-12-10T02:32:30Z",
+  "checksum": "sha256:f4de7065cc1277ea76b5eb4cd55e09969ca8a9b68c8781dc16a4aaa233f99006",
   "transactions": [
     {
       "id": 337979,
@@ -709,6 +709,26 @@
       "typeCode": "NUM",
       "typeDesc": "Number Change",
       "description": "SS Ezequiel Tovar changed number to 14."
+    },
+    {
+      "id": 952153,
+      "person": {
+        "id": 678662,
+        "fullName": "Ezequiel Tovar",
+        "link": "/api/v1/people/678662",
+        "nameSlug": "ezequiel-tovar-678662"
+      },
+      "toTeam": {
+        "id": 699,
+        "name": "Tigres de Aragua",
+        "link": "/api/v1/teams/699"
+      },
+      "date": "2026-12-08",
+      "effectiveDate": "2026-12-08",
+      "resolutionDate": "2026-12-08",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS Ezequiel Tovar assigned to Tigres de Aragua."
     }
   ]
 }

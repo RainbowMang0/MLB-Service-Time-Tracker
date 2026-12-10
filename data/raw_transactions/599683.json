@@ -1,7 +1,7 @@
 {
   "player_id": 599683,
-  "fetched_at": "2026-12-03T14:38:22Z",
-  "checksum": "sha256:b0ca1ef09a969544122a66bebe9bdc67151661dc708a00017f1af43f049b7f6b",
+  "fetched_at": "2026-12-10T02:32:30Z",
+  "checksum": "sha256:7eeda6a6c61f1be9b7ce7abe4bf919c1af1995ae6e9b69106e02e56d699498c3",
   "transactions": [
     {
       "id": 72790,
@@ -1477,6 +1477,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Warwick Saupold assigned to Brisbane Bandits."
+    },
+    {
+      "id": 952368,
+      "person": {
+        "id": 599683,
+        "fullName": "Warwick Saupold",
+        "link": "/api/v1/people/599683",
+        "nameSlug": "warwick-saupold-599683"
+      },
+      "toTeam": {
+        "id": 4065,
+        "name": "Brisbane Bandits",
+        "link": "/api/v1/teams/4065"
+      },
+      "date": "2026-12-09",
+      "effectiveDate": "2026-12-09",
+      "resolutionDate": "2026-12-09",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Brisbane Bandits placed RHP Warwick Saupold on the temporarily inactive list."
     }
   ]
 }

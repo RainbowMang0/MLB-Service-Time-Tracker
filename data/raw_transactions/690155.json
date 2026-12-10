@@ -1,7 +1,7 @@
 {
   "player_id": 690155,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:5189c2a185b88e74dbd5de92294003c7a67190ddfe230fd4b311576416d6a3ab",
+  "fetched_at": "2026-12-10T02:32:30Z",
+  "checksum": "sha256:2a48f377129c72cd07c82741a5a5b9e21d6e4fb7b11ef063632e25057e6d258e",
   "transactions": [
     {
       "id": 643415,
@@ -624,6 +624,50 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Jacksonville Jumbo Shrimp activated RHP Matt Pushard."
+    },
+    {
+      "id": 952284,
+      "person": {
+        "id": 690155,
+        "fullName": "Matt Pushard",
+        "link": "/api/v1/people/690155",
+        "nameSlug": "matt-pushard-690155"
+      },
+      "toTeam": {
+        "id": 1960,
+        "name": "St. Paul Saints",
+        "link": "/api/v1/teams/1960"
+      },
+      "date": "2026-12-09",
+      "effectiveDate": "2026-12-09",
+      "resolutionDate": "2026-12-09",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Matt Pushard assigned to St. Paul Saints."
+    },
+    {
+      "id": 952279,
+      "person": {
+        "id": 690155,
+        "fullName": "Matt Pushard",
+        "link": "/api/v1/people/690155",
+        "nameSlug": "matt-pushard-690155"
+      },
+      "fromTeam": {
+        "id": 146,
+        "name": "Miami Marlins",
+        "link": "/api/v1/teams/146"
+      },
+      "toTeam": {
+        "id": 142,
+        "name": "Minnesota Twins",
+        "link": "/api/v1/teams/142"
+      },
+      "date": "2026-12-09",
+      "effectiveDate": "2026-12-09",
+      "typeCode": "R5M",
+      "typeDesc": "Rule 5 Draft Minors",
+      "description": "Minnesota Twins purchased contract of RHP Matt Pushard  in the Rule 5 Draft, AAA Phase."
     }
   ]
 }

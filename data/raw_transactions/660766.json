@@ -1,7 +1,7 @@
 {
   "player_id": 660766,
-  "fetched_at": "2026-11-23T00:03:40Z",
-  "checksum": "sha256:551d0a13c8aa0f628fc18789cb4f049e1a0f765e3798025106803d8acb174503",
+  "fetched_at": "2026-12-10T02:32:30Z",
+  "checksum": "sha256:69cec746e429a034cb02b4e0465c2d030f2add37f72e54283b9983bee322b463",
   "transactions": [
     {
       "id": 369941,
@@ -1638,6 +1638,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "1B Juan Yepez assigned to Cardenales de Lara."
+    },
+    {
+      "id": 952386,
+      "person": {
+        "id": 660766,
+        "fullName": "Juan Yepez",
+        "link": "/api/v1/people/660766",
+        "nameSlug": "juan-yepez-660766"
+      },
+      "toTeam": {
+        "id": 5482,
+        "name": "Algodoneros de Guasave",
+        "link": "/api/v1/teams/5482"
+      },
+      "date": "2026-12-09",
+      "effectiveDate": "2026-12-09",
+      "resolutionDate": "2026-12-09",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "1B Juan Yepez assigned to Algodoneros de Guasave."
     }
   ]
 }

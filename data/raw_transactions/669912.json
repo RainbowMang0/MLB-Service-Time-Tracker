@@ -1,7 +1,7 @@
 {
   "player_id": 669912,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:77fccc3ce5c089ada17b124799545f28ea764bf8f057e9bd9f639145c5cbece9",
+  "fetched_at": "2026-12-10T02:32:30Z",
+  "checksum": "sha256:246daef1a52a65f6398fff47b72ea508687bb0ce587e158179703c1d1e55d707",
   "transactions": [
     {
       "id": 277892,
@@ -1243,6 +1243,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "LHP Kirby Snead elected free agency."
+    },
+    {
+      "id": 952223,
+      "person": {
+        "id": 669912,
+        "fullName": "Kirby Snead",
+        "link": "/api/v1/people/669912",
+        "nameSlug": "kirby-snead-669912"
+      },
+      "toTeam": {
+        "id": 143,
+        "name": "Philadelphia Phillies",
+        "link": "/api/v1/teams/143"
+      },
+      "date": "2026-12-08",
+      "effectiveDate": "2026-12-08",
+      "resolutionDate": "2026-12-08",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Philadelphia Phillies signed free agent LHP Kirby Snead to a minor league contract."
+    },
+    {
+      "id": 952224,
+      "person": {
+        "id": 669912,
+        "fullName": "Kirby Snead",
+        "link": "/api/v1/people/669912",
+        "nameSlug": "kirby-snead-669912"
+      },
+      "toTeam": {
+        "id": 522,
+        "name": "Reading Fightin Phils",
+        "link": "/api/v1/teams/522"
+      },
+      "date": "2026-12-09",
+      "effectiveDate": "2026-12-09",
+      "resolutionDate": "2026-12-09",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Kirby Snead assigned to Reading Fightin Phils."
     }
   ]
 }

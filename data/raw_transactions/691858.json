@@ -1,7 +1,7 @@
 {
   "player_id": 691858,
-  "fetched_at": "2026-11-14T17:44:12Z",
-  "checksum": "sha256:9f927858872279da00b9fb6c32913007e1eb3a1647a135e8e57c728e86256781",
+  "fetched_at": "2026-12-10T02:32:30Z",
+  "checksum": "sha256:2211c2f6a9246d225a779d7ef97f72773bbe6d45bf62ca55270cafa8121b80bb",
   "transactions": [
     {
       "id": 420840,
@@ -1010,6 +1010,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "2B Jared Serna assigned to Charros de Jalisco."
+    },
+    {
+      "id": 952203,
+      "person": {
+        "id": 691858,
+        "fullName": "Jared Serna",
+        "link": "/api/v1/people/691858",
+        "nameSlug": "jared-serna-691858"
+      },
+      "toTeam": {
+        "id": 674,
+        "name": "Charros de Jalisco",
+        "link": "/api/v1/teams/674"
+      },
+      "date": "2026-12-08",
+      "effectiveDate": "2026-12-08",
+      "resolutionDate": "2026-12-08",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Charros de Jalisco placed 2B Jared Serna on the reserve list."
     }
   ]
 }
