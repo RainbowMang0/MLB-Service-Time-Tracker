@@ -1,7 +1,7 @@
 {
   "player_id": 544365,
-  "fetched_at": "2026-12-07T00:23:32Z",
-  "checksum": "sha256:3600fab2857d018b22a770cbaafaf929311448a64dfd8867b47198de096604c5",
+  "fetched_at": "2026-12-13T03:59:52Z",
+  "checksum": "sha256:0b62096525176160a734a2449581d2ad6c3681a56a7c9584cb834426a4f6918f",
   "transactions": [
     {
       "id": 371042,
@@ -2422,6 +2422,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Charros de Jalisco placed LHP Manny Banuelos on the reserve list."
+    },
+    {
+      "id": 952543,
+      "person": {
+        "id": 544365,
+        "fullName": "Manny Banuelos",
+        "link": "/api/v1/people/544365",
+        "nameSlug": "manny-banuelos-544365"
+      },
+      "toTeam": {
+        "id": 674,
+        "name": "Charros de Jalisco",
+        "link": "/api/v1/teams/674"
+      },
+      "date": "2026-12-12",
+      "effectiveDate": "2026-12-12",
+      "resolutionDate": "2026-12-12",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Charros de Jalisco activated LHP Manny Banuelos from the reserve list."
     }
   ]
 }

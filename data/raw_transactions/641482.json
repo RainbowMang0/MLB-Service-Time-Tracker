@@ -1,7 +1,7 @@
 {
   "player_id": 641482,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:fa497f1d2ea5876727b154d55d78a1ea96e2f876f5b532457487c8ef8674cc4d",
+  "fetched_at": "2026-12-13T03:59:52Z",
+  "checksum": "sha256:dadb5d6f4849ab909afed4040226f967e62a9c34642beba7eaa4113731e7cebb",
   "transactions": [
     {
       "id": 164904,
@@ -2343,6 +2343,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "LHP Nestor Cortes elected free agency."
+    },
+    {
+      "id": 952456,
+      "person": {
+        "id": 641482,
+        "fullName": "Nestor Cortes",
+        "link": "/api/v1/people/641482",
+        "nameSlug": "nestor-cortes-641482"
+      },
+      "toTeam": {
+        "id": 669,
+        "name": "Estrellas Orientales",
+        "link": "/api/v1/teams/669"
+      },
+      "date": "2026-12-11",
+      "effectiveDate": "2026-12-11",
+      "resolutionDate": "2026-12-11",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Nestor Cortes assigned to Estrellas Orientales."
     }
   ]
 }

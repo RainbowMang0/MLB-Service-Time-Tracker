@@ -1,6 +1,6 @@
 {
   "player_id": 672640,
-  "fetched_at": "2026-12-10T02:32:30Z",
+  "fetched_at": "2026-12-13T03:59:52Z",
   "checksum": "sha256:cb06e8a66d52643b3725647e9954b7ed75c026ee262ebb5b0289c24cecfb4b68",
   "transactions": [
     {
@@ -540,7 +540,7 @@
       "description": "Buffalo Bisons placed SS Otto Lopez on the 7-day injured list."
     },
     {
-      "id": 616953,
+      "id": 616954,
       "person": {
         "id": 672640,
         "fullName": "Otto Lopez",
@@ -565,7 +565,7 @@
       "description": "Buffalo Bisons sent SS Otto Lopez on a rehab assignment to Dunedin Blue Jays."
     },
     {
-      "id": 616954,
+      "id": 616953,
       "person": {
         "id": 672640,
         "fullName": "Otto Lopez",
@@ -1049,6 +1049,25 @@
       "description": "Toronto Blue Jays optioned SS Otto Lopez to Buffalo Bisons."
     },
     {
+      "id": 714202,
+      "person": {
+        "id": 672640,
+        "fullName": "Otto Lopez",
+        "link": "/api/v1/people/672640",
+        "nameSlug": "otto-lopez-672640"
+      },
+      "toTeam": {
+        "id": 422,
+        "name": "Buffalo Bisons",
+        "link": "/api/v1/teams/422"
+      },
+      "date": "2023-07-23",
+      "effectiveDate": "2023-07-23",
+      "resolutionDate": "2023-07-23",
+      "typeCode": "SC",
+      "typeDesc": "Status Change"
+    },
+    {
       "id": 716593,
       "person": {
         "id": 672640,
@@ -1067,25 +1086,6 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Buffalo Bisons placed SS Otto Lopez on the 7-day injured list."
-    },
-    {
-      "id": 714202,
-      "person": {
-        "id": 672640,
-        "fullName": "Otto Lopez",
-        "link": "/api/v1/people/672640",
-        "nameSlug": "otto-lopez-672640"
-      },
-      "toTeam": {
-        "id": 422,
-        "name": "Buffalo Bisons",
-        "link": "/api/v1/teams/422"
-      },
-      "date": "2023-07-23",
-      "effectiveDate": "2023-07-23",
-      "resolutionDate": "2023-07-23",
-      "typeCode": "SC",
-      "typeDesc": "Status Change"
     },
     {
       "id": 716594,
@@ -1326,30 +1326,6 @@
       "description": "SS Otto Lopez roster status changed by San Francisco Giants."
     },
     {
-      "id": 761661,
-      "person": {
-        "id": 672640,
-        "fullName": "Otto Lopez",
-        "link": "/api/v1/people/672640",
-        "nameSlug": "otto-lopez-672640"
-      },
-      "fromTeam": {
-        "id": 146,
-        "name": "Miami Marlins",
-        "link": "/api/v1/teams/146"
-      },
-      "toTeam": {
-        "id": 564,
-        "name": "Jacksonville Jumbo Shrimp",
-        "link": "/api/v1/teams/564"
-      },
-      "date": "2024-04-04",
-      "effectiveDate": "2024-04-04",
-      "typeCode": "OPT",
-      "typeDesc": "Optioned",
-      "description": "Miami Marlins optioned SS Otto Lopez to Jacksonville Jumbo Shrimp."
-    },
-    {
       "id": 760637,
       "person": {
         "id": 672640,
@@ -1372,6 +1348,30 @@
       "typeCode": "CLW",
       "typeDesc": "Claimed Off Waivers",
       "description": "Miami Marlins claimed SS Otto Lopez off waivers from San Francisco Giants."
+    },
+    {
+      "id": 761661,
+      "person": {
+        "id": 672640,
+        "fullName": "Otto Lopez",
+        "link": "/api/v1/people/672640",
+        "nameSlug": "otto-lopez-672640"
+      },
+      "fromTeam": {
+        "id": 146,
+        "name": "Miami Marlins",
+        "link": "/api/v1/teams/146"
+      },
+      "toTeam": {
+        "id": 564,
+        "name": "Jacksonville Jumbo Shrimp",
+        "link": "/api/v1/teams/564"
+      },
+      "date": "2024-04-04",
+      "effectiveDate": "2024-04-04",
+      "typeCode": "OPT",
+      "typeDesc": "Optioned",
+      "description": "Miami Marlins optioned SS Otto Lopez to Jacksonville Jumbo Shrimp."
     },
     {
       "id": 763383,

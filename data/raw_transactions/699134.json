@@ -1,7 +1,7 @@
 {
   "player_id": 699134,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:4b28cda67042b903d859457c7ea7bf70681989c76cdcb9f8e41f364b235d2c86",
+  "fetched_at": "2026-12-13T03:59:52Z",
+  "checksum": "sha256:74ef9d6298e52046fd7a85ff3456ed8af03d6e77414efaff899f8d9726c50bf0",
   "transactions": [
     {
       "id": 459997,
@@ -538,6 +538,26 @@
       "typeCode": "CU",
       "typeDesc": "Recalled",
       "description": "San Diego Padres recalled RHP Bradgley Rodriguez from San Antonio Missions."
+    },
+    {
+      "id": 952515,
+      "person": {
+        "id": 699134,
+        "fullName": "Bradgley Rodriguez",
+        "link": "/api/v1/people/699134",
+        "nameSlug": "bradgley-rodriguez-699134"
+      },
+      "toTeam": {
+        "id": 698,
+        "name": "Tiburones de La Guaira",
+        "link": "/api/v1/teams/698"
+      },
+      "date": "2026-12-12",
+      "effectiveDate": "2026-12-12",
+      "resolutionDate": "2026-12-12",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Bradgley Rodriguez assigned to Tiburones de La Guaira."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 649966,
-  "fetched_at": "2026-12-10T02:32:30Z",
-  "checksum": "sha256:475436176a659642bf39c61b2ed212a2450ae6a6cbef92afe420e348e7eab595",
+  "fetched_at": "2026-12-13T03:59:52Z",
+  "checksum": "sha256:7004b9779feaa9e1e27d9319550100eafa364ecac51a962d032b899f85d1d081",
   "transactions": [
     {
       "id": 177726,
@@ -2012,6 +2012,46 @@
       "typeCode": "TR",
       "typeDesc": "Trade",
       "description": "Yaquis de Obregon traded 2B Luis Urías to Naranjeros de Hermosillo for RHP Angel Hernandez and SS Reivaj Garcia."
+    },
+    {
+      "id": 952482,
+      "person": {
+        "id": 649966,
+        "fullName": "Luis Urías",
+        "link": "/api/v1/people/649966",
+        "nameSlug": "luis-urias-649966"
+      },
+      "toTeam": {
+        "id": 677,
+        "name": "Naranjeros de Hermosillo",
+        "link": "/api/v1/teams/677"
+      },
+      "date": "2026-12-11",
+      "effectiveDate": "2026-12-11",
+      "resolutionDate": "2026-12-11",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Naranjeros de Hermosillo activated 2B Luis Urías from the reserve list."
+    },
+    {
+      "id": 952483,
+      "person": {
+        "id": 649966,
+        "fullName": "Luis Urías",
+        "link": "/api/v1/people/649966",
+        "nameSlug": "luis-urias-649966"
+      },
+      "toTeam": {
+        "id": 677,
+        "name": "Naranjeros de Hermosillo",
+        "link": "/api/v1/teams/677"
+      },
+      "date": "2026-12-11",
+      "effectiveDate": "2026-12-11",
+      "resolutionDate": "2026-12-11",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Naranjeros de Hermosillo activated 2B Luis Urías from the reserve list."
     }
   ]
 }

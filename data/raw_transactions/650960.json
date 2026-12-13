@@ -1,7 +1,7 @@
 {
   "player_id": 650960,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:d59444da05e5e67ac5ed4ddf13f215d99a9f544b52faa32e4a798ec8f58ae54e",
+  "fetched_at": "2026-12-13T03:59:52Z",
+  "checksum": "sha256:008206920f164e8202391550fdc44e762bd15e0764de7d4b5f4bc82c7f924977",
   "transactions": [
     {
       "id": 180387,
@@ -2816,6 +2816,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "New York Mets activated RHP Daniel Duarte from the 15-day injured list."
+    },
+    {
+      "id": 952485,
+      "person": {
+        "id": 650960,
+        "fullName": "Daniel Duarte",
+        "link": "/api/v1/people/650960",
+        "nameSlug": "daniel-duarte-650960"
+      },
+      "toTeam": {
+        "id": 675,
+        "name": "Caneros de los Mochis",
+        "link": "/api/v1/teams/675"
+      },
+      "date": "2026-12-11",
+      "effectiveDate": "2026-12-11",
+      "resolutionDate": "2026-12-11",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Daniel Duarte assigned to Caneros de los Mochis."
     }
   ]
 }
