@@ -1,7 +1,7 @@
 {
   "player_id": 678877,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:3c7ee46fa88c9afb66478a04f00d08ad84951e0683c1226b9132ae801bb9894f",
+  "fetched_at": "2026-12-14T08:49:26Z",
+  "checksum": "sha256:ee6fd9ec31a38820ab0f68da21d7c63aaedf1cf72f219892ea129d2f4b4d3618",
   "transactions": [
     {
       "id": 338597,
@@ -116,6 +116,26 @@
       "description": "1B Jhonkensy Noel assigned to AZL Indians Red from AZL Indians Blue."
     },
     {
+      "id": 488464,
+      "person": {
+        "id": 678877,
+        "fullName": "Jhonkensy Noel",
+        "link": "/api/v1/people/678877",
+        "nameSlug": "jhonkensy-noel-678877"
+      },
+      "toTeam": {
+        "id": 481,
+        "name": "Hill City Howlers",
+        "link": "/api/v1/teams/481"
+      },
+      "date": "2021-04-29",
+      "effectiveDate": "2021-04-29",
+      "resolutionDate": "2021-04-29",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "3B Jhonkensy Noel assigned to Lynchburg Hillcats."
+    },
+    {
       "id": 480811,
       "person": {
         "id": 678877,
@@ -138,26 +158,6 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "3B Jhonkensy Noel assigned to Lynchburg Hillcats from AZL Indians Blue."
-    },
-    {
-      "id": 488464,
-      "person": {
-        "id": 678877,
-        "fullName": "Jhonkensy Noel",
-        "link": "/api/v1/people/678877",
-        "nameSlug": "jhonkensy-noel-678877"
-      },
-      "toTeam": {
-        "id": 481,
-        "name": "Hill City Howlers",
-        "link": "/api/v1/teams/481"
-      },
-      "date": "2021-04-29",
-      "effectiveDate": "2021-04-29",
-      "resolutionDate": "2021-04-29",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "3B Jhonkensy Noel assigned to Lynchburg Hillcats."
     },
     {
       "id": 489305,
@@ -578,26 +578,6 @@
       "description": "Cleveland Guardians recalled 3B Jhonkensy Noel from Columbus Clippers."
     },
     {
-      "id": 733437,
-      "person": {
-        "id": 678877,
-        "fullName": "Jhonkensy Noel",
-        "link": "/api/v1/people/678877",
-        "nameSlug": "jhonkensy-noel-678877"
-      },
-      "toTeam": {
-        "id": 669,
-        "name": "Estrellas Orientales",
-        "link": "/api/v1/teams/669"
-      },
-      "date": "2023-11-19",
-      "effectiveDate": "2023-11-19",
-      "resolutionDate": "2023-11-19",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Estrellas Orientales activated 3B Jhonkensy Noel."
-    },
-    {
       "id": 733413,
       "person": {
         "id": 678877,
@@ -616,6 +596,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "3B Jhonkensy Noel assigned to Estrellas Orientales."
+    },
+    {
+      "id": 733437,
+      "person": {
+        "id": 678877,
+        "fullName": "Jhonkensy Noel",
+        "link": "/api/v1/people/678877",
+        "nameSlug": "jhonkensy-noel-678877"
+      },
+      "toTeam": {
+        "id": 669,
+        "name": "Estrellas Orientales",
+        "link": "/api/v1/teams/669"
+      },
+      "date": "2023-11-19",
+      "effectiveDate": "2023-11-19",
+      "resolutionDate": "2023-11-19",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Estrellas Orientales activated 3B Jhonkensy Noel."
     },
     {
       "id": 754835,
@@ -1110,7 +1110,7 @@
       "description": "Norfolk Tides placed RF Jhonkensy Noel on the 7-day injured list."
     },
     {
-      "id": 929409,
+      "id": 929871,
       "person": {
         "id": 678877,
         "fullName": "Jhonkensy Noel",
@@ -1135,7 +1135,7 @@
       "description": "Norfolk Tides sent RF Jhonkensy Noel on a rehab assignment to FCL Orioles."
     },
     {
-      "id": 929871,
+      "id": 929409,
       "person": {
         "id": 678877,
         "fullName": "Jhonkensy Noel",
@@ -1218,6 +1218,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RF Jhonkensy Noel assigned to Toros del Este."
+    },
+    {
+      "id": 952127,
+      "person": {
+        "id": 678877,
+        "fullName": "Jhonkensy Noel",
+        "link": "/api/v1/people/678877",
+        "nameSlug": "jhonkensy-noel-678877"
+      },
+      "toTeam": {
+        "id": 668,
+        "name": "Toros del Este",
+        "link": "/api/v1/teams/668"
+      },
+      "date": "2026-10-16",
+      "effectiveDate": "2026-10-16",
+      "resolutionDate": "2026-10-16",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Toros del Este activated RF Jhonkensy Noel."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 680737,
-  "fetched_at": "2026-11-26T21:01:30Z",
-  "checksum": "sha256:1b4b3a7cfa9349c7e6321bdcbed3a60706b7186664d14f09172b4f05ac7947c8",
+  "fetched_at": "2026-12-14T08:49:26Z",
+  "checksum": "sha256:5923f8eb3c36d1932380570d571ffe308d7b93c5061fb2e747897331d1adfa23",
   "transactions": [
     {
       "id": 367983,
@@ -132,7 +132,7 @@
       "description": "Fort Myers Miracle placed 2B Michael Helman on the 7-day injured list."
     },
     {
-      "id": 429718,
+      "id": 463013,
       "person": {
         "id": 680737,
         "fullName": "Michael Helman",
@@ -152,7 +152,7 @@
       "description": "Fort Myers Miracle activated 2B Michael Helman from the 7-day injured list."
     },
     {
-      "id": 463013,
+      "id": 429718,
       "person": {
         "id": 680737,
         "fullName": "Michael Helman",
@@ -192,7 +192,27 @@
       "description": "2B Michael Helman assigned to Minnesota Twins."
     },
     {
-      "id": 482185,
+      "id": 465404,
+      "person": {
+        "id": 680737,
+        "fullName": "Michael Helman",
+        "link": "/api/v1/people/680737",
+        "nameSlug": "michael-helman-680737"
+      },
+      "toTeam": {
+        "id": 492,
+        "name": "Cedar Rapids Kernels",
+        "link": "/api/v1/teams/492"
+      },
+      "date": "2021-02-12",
+      "effectiveDate": "2021-02-12",
+      "resolutionDate": "2021-02-12",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Cedar Rapids Kernels activated 2B Michael Helman."
+    },
+    {
+      "id": 482221,
       "person": {
         "id": 680737,
         "fullName": "Michael Helman",
@@ -232,47 +252,27 @@
       "description": "Cedar Rapids Kernels activated 2B Michael Helman."
     },
     {
+      "id": 482185,
+      "person": {
+        "id": 680737,
+        "fullName": "Michael Helman",
+        "link": "/api/v1/people/680737",
+        "nameSlug": "michael-helman-680737"
+      },
+      "toTeam": {
+        "id": 492,
+        "name": "Cedar Rapids Kernels",
+        "link": "/api/v1/teams/492"
+      },
+      "date": "2021-02-12",
+      "effectiveDate": "2021-02-12",
+      "resolutionDate": "2021-02-12",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Cedar Rapids Kernels activated 2B Michael Helman."
+    },
+    {
       "id": 467619,
-      "person": {
-        "id": 680737,
-        "fullName": "Michael Helman",
-        "link": "/api/v1/people/680737",
-        "nameSlug": "michael-helman-680737"
-      },
-      "toTeam": {
-        "id": 492,
-        "name": "Cedar Rapids Kernels",
-        "link": "/api/v1/teams/492"
-      },
-      "date": "2021-02-12",
-      "effectiveDate": "2021-02-12",
-      "resolutionDate": "2021-02-12",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Cedar Rapids Kernels activated 2B Michael Helman."
-    },
-    {
-      "id": 465404,
-      "person": {
-        "id": 680737,
-        "fullName": "Michael Helman",
-        "link": "/api/v1/people/680737",
-        "nameSlug": "michael-helman-680737"
-      },
-      "toTeam": {
-        "id": 492,
-        "name": "Cedar Rapids Kernels",
-        "link": "/api/v1/teams/492"
-      },
-      "date": "2021-02-12",
-      "effectiveDate": "2021-02-12",
-      "resolutionDate": "2021-02-12",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Cedar Rapids Kernels activated 2B Michael Helman."
-    },
-    {
-      "id": 482221,
       "person": {
         "id": 680737,
         "fullName": "Michael Helman",
@@ -366,7 +366,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2022-04-04",
@@ -404,7 +404,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {
@@ -548,26 +548,6 @@
       "description": "St. Paul Saints placed 2B Michael Helman on the 7-day injured list. Left shoulder dislocation."
     },
     {
-      "id": 706432,
-      "person": {
-        "id": 680737,
-        "fullName": "Michael Helman",
-        "link": "/api/v1/people/680737",
-        "nameSlug": "michael-helman-680737"
-      },
-      "toTeam": {
-        "id": 1960,
-        "name": "St. Paul Saints",
-        "link": "/api/v1/teams/1960"
-      },
-      "date": "2023-06-24",
-      "effectiveDate": "2023-06-24",
-      "resolutionDate": "2023-06-24",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "St. Paul Saints transferred 2B Michael Helman from the 7-day injured list to the 60-day injured list. Left shoulder dislocation."
-    },
-    {
       "id": 711648,
       "person": {
         "id": 680737,
@@ -588,6 +568,26 @@
       "description": "St. Paul Saints transferred 2B Michael Helman from the 7-day injured list to the 60-day injured list."
     },
     {
+      "id": 706432,
+      "person": {
+        "id": 680737,
+        "fullName": "Michael Helman",
+        "link": "/api/v1/people/680737",
+        "nameSlug": "michael-helman-680737"
+      },
+      "toTeam": {
+        "id": 1960,
+        "name": "St. Paul Saints",
+        "link": "/api/v1/teams/1960"
+      },
+      "date": "2023-06-24",
+      "effectiveDate": "2023-06-24",
+      "resolutionDate": "2023-06-24",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "St. Paul Saints transferred 2B Michael Helman from the 7-day injured list to the 60-day injured list. Left shoulder dislocation."
+    },
+    {
       "id": 722337,
       "person": {
         "id": 680737,
@@ -602,7 +602,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2023-08-28",
@@ -641,7 +641,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {
@@ -1044,30 +1044,6 @@
       "description": "Pittsburgh Pirates designated CF Michael Helman for assignment."
     },
     {
-      "id": 839116,
-      "person": {
-        "id": 680737,
-        "fullName": "Michael Helman",
-        "link": "/api/v1/people/680737",
-        "nameSlug": "michael-helman-680737"
-      },
-      "fromTeam": {
-        "id": 134,
-        "name": "Pittsburgh Pirates",
-        "link": "/api/v1/teams/134"
-      },
-      "toTeam": {
-        "id": 140,
-        "name": "Texas Rangers",
-        "link": "/api/v1/teams/140"
-      },
-      "date": "2025-05-19",
-      "effectiveDate": "2025-05-19",
-      "typeCode": "CLW",
-      "typeDesc": "Claimed Off Waivers",
-      "description": "Texas Rangers claimed CF Michael Helman off waivers from Pittsburgh Pirates."
-    },
-    {
       "id": 839117,
       "person": {
         "id": 680737,
@@ -1090,6 +1066,30 @@
       "typeCode": "OPT",
       "typeDesc": "Optioned",
       "description": "Texas Rangers optioned CF Michael Helman to Round Rock Express."
+    },
+    {
+      "id": 839116,
+      "person": {
+        "id": 680737,
+        "fullName": "Michael Helman",
+        "link": "/api/v1/people/680737",
+        "nameSlug": "michael-helman-680737"
+      },
+      "fromTeam": {
+        "id": 134,
+        "name": "Pittsburgh Pirates",
+        "link": "/api/v1/teams/134"
+      },
+      "toTeam": {
+        "id": 140,
+        "name": "Texas Rangers",
+        "link": "/api/v1/teams/140"
+      },
+      "date": "2025-05-19",
+      "effectiveDate": "2025-05-19",
+      "typeCode": "CLW",
+      "typeDesc": "Claimed Off Waivers",
+      "description": "Texas Rangers claimed CF Michael Helman off waivers from Pittsburgh Pirates."
     },
     {
       "id": 851068,
@@ -1390,26 +1390,6 @@
       "description": "Texas Rangers sent CF Michael Helman on a rehab assignment to Round Rock Express."
     },
     {
-      "id": 948741,
-      "person": {
-        "id": 680737,
-        "fullName": "Michael Helman",
-        "link": "/api/v1/people/680737",
-        "nameSlug": "michael-helman-680737"
-      },
-      "toTeam": {
-        "id": 102,
-        "name": "Round Rock Express",
-        "link": "/api/v1/teams/102"
-      },
-      "date": "2026-09-22",
-      "effectiveDate": "2026-09-22",
-      "resolutionDate": "2026-09-22",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Round Rock Express activated CF Michael Helman."
-    },
-    {
       "id": 943700,
       "person": {
         "id": 680737,
@@ -1428,6 +1408,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Texas Rangers activated CF Michael Helman from the 60-day injured list."
+    },
+    {
+      "id": 948741,
+      "person": {
+        "id": 680737,
+        "fullName": "Michael Helman",
+        "link": "/api/v1/people/680737",
+        "nameSlug": "michael-helman-680737"
+      },
+      "toTeam": {
+        "id": 102,
+        "name": "Round Rock Express",
+        "link": "/api/v1/teams/102"
+      },
+      "date": "2026-09-22",
+      "effectiveDate": "2026-09-22",
+      "resolutionDate": "2026-09-22",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Round Rock Express activated CF Michael Helman."
     },
     {
       "id": 948742,

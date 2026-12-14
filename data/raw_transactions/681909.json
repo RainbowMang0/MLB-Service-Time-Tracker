@@ -1,28 +1,8 @@
 {
   "player_id": 681909,
-  "fetched_at": "2026-12-03T14:38:22Z",
-  "checksum": "sha256:c27eacfc697302700b8f15f7d13e809331325bcedeb971394e0e340505442b06",
+  "fetched_at": "2026-12-14T08:49:26Z",
+  "checksum": "sha256:19a6c95de4f6271ea40fd52862b318bd98931f8beeeb3f041c19a7fdc190c0c0",
   "transactions": [
-    {
-      "id": 362876,
-      "person": {
-        "id": 681909,
-        "fullName": "Justin Dean",
-        "link": "/api/v1/people/681909",
-        "nameSlug": "justin-dean-681909"
-      },
-      "toTeam": {
-        "id": 429,
-        "name": "Danville Otterbots",
-        "link": "/api/v1/teams/429"
-      },
-      "date": "2018-06-19",
-      "effectiveDate": "2018-06-19",
-      "resolutionDate": "2018-06-19",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "OF Justin Dean assigned to Danville Braves."
-    },
     {
       "id": 362877,
       "person": {
@@ -42,6 +22,26 @@
       "typeCode": "SGN",
       "typeDesc": "Signed",
       "description": "Atlanta Braves signed OF Justin Dean."
+    },
+    {
+      "id": 362876,
+      "person": {
+        "id": 681909,
+        "fullName": "Justin Dean",
+        "link": "/api/v1/people/681909",
+        "nameSlug": "justin-dean-681909"
+      },
+      "toTeam": {
+        "id": 429,
+        "name": "Danville Otterbots",
+        "link": "/api/v1/teams/429"
+      },
+      "date": "2018-06-19",
+      "effectiveDate": "2018-06-19",
+      "resolutionDate": "2018-06-19",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "OF Justin Dean assigned to Danville Braves."
     },
     {
       "id": 372462,
@@ -542,26 +542,6 @@
       "description": "OF Justin Dean assigned to Caneros de los Mochis."
     },
     {
-      "id": 667105,
-      "person": {
-        "id": 681909,
-        "fullName": "Justin Dean",
-        "link": "/api/v1/people/681909",
-        "nameSlug": "justin-dean-681909"
-      },
-      "toTeam": {
-        "id": 1192,
-        "name": "Mexico Rojo",
-        "link": "/api/v1/teams/1192"
-      },
-      "date": "2023-01-29",
-      "effectiveDate": "2023-01-29",
-      "resolutionDate": "2023-01-29",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "OF Justin Dean assigned to Mexico."
-    },
-    {
       "id": 673732,
       "person": {
         "id": 681909,
@@ -571,7 +551,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2023-01-29",
@@ -582,7 +562,7 @@
       "description": "Mexico activated OF Justin Dean."
     },
     {
-      "id": 667633,
+      "id": 667105,
       "person": {
         "id": 681909,
         "fullName": "Justin Dean",
@@ -590,16 +570,16 @@
         "nameSlug": "justin-dean-681909"
       },
       "toTeam": {
-        "id": 144,
-        "name": "Atlanta Braves",
-        "link": "/api/v1/teams/144"
+        "id": 1192,
+        "name": "Mexico",
+        "link": "/api/v1/teams/1192"
       },
-      "date": "2023-02-01",
-      "effectiveDate": "2023-02-01",
-      "resolutionDate": "2023-02-01",
+      "date": "2023-01-29",
+      "effectiveDate": "2023-01-29",
+      "resolutionDate": "2023-01-29",
       "typeCode": "ASG",
       "typeDesc": "Assigned",
-      "description": "Atlanta Braves invited non-roster OF Justin Dean to spring training."
+      "description": "OF Justin Dean assigned to Mexico."
     },
     {
       "id": 678816,
@@ -620,6 +600,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "OF Justin Dean roster status changed by Atlanta Braves."
+    },
+    {
+      "id": 667633,
+      "person": {
+        "id": 681909,
+        "fullName": "Justin Dean",
+        "link": "/api/v1/people/681909",
+        "nameSlug": "justin-dean-681909"
+      },
+      "toTeam": {
+        "id": 144,
+        "name": "Atlanta Braves",
+        "link": "/api/v1/teams/144"
+      },
+      "date": "2023-02-01",
+      "effectiveDate": "2023-02-01",
+      "resolutionDate": "2023-02-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "Atlanta Braves invited non-roster OF Justin Dean to spring training."
     },
     {
       "id": 680439,
@@ -1026,26 +1026,6 @@
       "description": "CF Justin Dean assigned to Oklahoma City Comets."
     },
     {
-      "id": 808959,
-      "person": {
-        "id": 681909,
-        "fullName": "Justin Dean",
-        "link": "/api/v1/people/681909",
-        "nameSlug": "justin-dean-681909"
-      },
-      "toTeam": {
-        "id": 119,
-        "name": "Los Angeles Dodgers",
-        "link": "/api/v1/teams/119"
-      },
-      "date": "2024-12-15",
-      "effectiveDate": "2024-12-15",
-      "resolutionDate": "2024-12-15",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Los Angeles Dodgers signed free agent CF Justin Dean to a minor league contract."
-    },
-    {
       "id": 808961,
       "person": {
         "id": 681909,
@@ -1066,7 +1046,27 @@
       "description": "Oklahoma City Comets activated CF Justin Dean."
     },
     {
-      "id": 808958,
+      "id": 808959,
+      "person": {
+        "id": 681909,
+        "fullName": "Justin Dean",
+        "link": "/api/v1/people/681909",
+        "nameSlug": "justin-dean-681909"
+      },
+      "toTeam": {
+        "id": 119,
+        "name": "Los Angeles Dodgers",
+        "link": "/api/v1/teams/119"
+      },
+      "date": "2024-12-15",
+      "effectiveDate": "2024-12-15",
+      "resolutionDate": "2024-12-15",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Los Angeles Dodgers signed free agent CF Justin Dean to a minor league contract."
+    },
+    {
+      "id": 808904,
       "person": {
         "id": 681909,
         "fullName": "Justin Dean",
@@ -1086,7 +1086,7 @@
       "description": "Caneros de los Mochis placed CF Justin Dean on the reserve list."
     },
     {
-      "id": 808904,
+      "id": 808958,
       "person": {
         "id": 681909,
         "fullName": "Justin Dean",

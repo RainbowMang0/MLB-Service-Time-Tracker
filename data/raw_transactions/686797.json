@@ -1,7 +1,7 @@
 {
   "player_id": 686797,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:d464aeeacc4a7367f1622eaaaeaa70ed6209d84bfee862dbd7492143540cd041",
+  "fetched_at": "2026-12-14T08:49:26Z",
+  "checksum": "sha256:549bca75e1c007106cc8ecc0c5d4a1dc68bce2788f9b4db70806cd09538fe355",
   "transactions": [
     {
       "id": 437960,
@@ -122,7 +122,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2022-09-17",
@@ -130,26 +130,6 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "SS Brooks Lee assigned to Wichita Wind Surge from Cedar Rapids Kernels."
-    },
-    {
-      "id": 678990,
-      "person": {
-        "id": 686797,
-        "fullName": "Brooks Lee",
-        "link": "/api/v1/people/686797",
-        "nameSlug": "brooks-lee-686797"
-      },
-      "toTeam": {
-        "id": 142,
-        "name": "Minnesota Twins",
-        "link": "/api/v1/teams/142"
-      },
-      "date": "2023-01-13",
-      "effectiveDate": "2023-01-13",
-      "resolutionDate": "2023-01-13",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "SS Brooks Lee roster status changed by Minnesota Twins."
     },
     {
       "id": 665259,
@@ -170,6 +150,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "Minnesota Twins invited non-roster SS Brooks Lee to spring training."
+    },
+    {
+      "id": 678990,
+      "person": {
+        "id": 686797,
+        "fullName": "Brooks Lee",
+        "link": "/api/v1/people/686797",
+        "nameSlug": "brooks-lee-686797"
+      },
+      "toTeam": {
+        "id": 142,
+        "name": "Minnesota Twins",
+        "link": "/api/v1/teams/142"
+      },
+      "date": "2023-01-13",
+      "effectiveDate": "2023-01-13",
+      "resolutionDate": "2023-01-13",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "SS Brooks Lee roster status changed by Minnesota Twins."
     },
     {
       "id": 758290,
@@ -201,7 +201,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {
@@ -276,7 +276,7 @@
       "description": "St. Paul Saints placed SS Brooks Lee on the 7-day injured list."
     },
     {
-      "id": 772933,
+      "id": 774216,
       "person": {
         "id": 686797,
         "fullName": "Brooks Lee",
@@ -301,7 +301,7 @@
       "description": "St. Paul Saints sent SS Brooks Lee on a rehab assignment to FCL Twins."
     },
     {
-      "id": 774216,
+      "id": 772933,
       "person": {
         "id": 686797,
         "fullName": "Brooks Lee",
@@ -500,26 +500,6 @@
       "description": "Minnesota Twins placed SS Brooks Lee on the 10-day injured list retroactive to March 24, 2025. Lumbar strain."
     },
     {
-      "id": 822292,
-      "person": {
-        "id": 686797,
-        "fullName": "Brooks Lee",
-        "link": "/api/v1/people/686797",
-        "nameSlug": "brooks-lee-686797"
-      },
-      "toTeam": {
-        "id": 142,
-        "name": "Minnesota Twins",
-        "link": "/api/v1/teams/142"
-      },
-      "date": "2025-03-26",
-      "effectiveDate": "2025-03-24",
-      "resolutionDate": "2025-03-24",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Minnesota Twins placed SS Brooks Lee on the 10-day injured list retroactive to March 24, 2025. Lumbar strain."
-    },
-    {
       "id": 822244,
       "person": {
         "id": 686797,
@@ -538,6 +518,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Minnesota Twins placed SS Brooks Lee on the 10-day injured list retroactive to March 24, 2025. Back tightness."
+    },
+    {
+      "id": 822292,
+      "person": {
+        "id": 686797,
+        "fullName": "Brooks Lee",
+        "link": "/api/v1/people/686797",
+        "nameSlug": "brooks-lee-686797"
+      },
+      "toTeam": {
+        "id": 142,
+        "name": "Minnesota Twins",
+        "link": "/api/v1/teams/142"
+      },
+      "date": "2025-03-26",
+      "effectiveDate": "2025-03-24",
+      "resolutionDate": "2025-03-24",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Minnesota Twins placed SS Brooks Lee on the 10-day injured list retroactive to March 24, 2025. Lumbar strain."
     },
     {
       "id": 826340,

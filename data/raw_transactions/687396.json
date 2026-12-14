@@ -1,7 +1,7 @@
 {
   "player_id": 687396,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:099779e1c4d042457ebeaa5903eb01375ae9d9bb5b814541b04e5f95533c737e",
+  "fetched_at": "2026-12-14T08:49:26Z",
+  "checksum": "sha256:952d4268203e63416aad4e641424fb4e2852da10eadc35d106c401b36b9f795d",
   "transactions": [
     {
       "id": 410513,
@@ -64,7 +64,7 @@
       "description": "Elizabethton Twins placed LHP Brent Headrick on the 7-day injured list."
     },
     {
-      "id": 424503,
+      "id": 462505,
       "person": {
         "id": 687396,
         "fullName": "Brent Headrick",
@@ -84,7 +84,7 @@
       "description": "Elizabethton Twins activated LHP Brent Headrick from the 7-day injured list."
     },
     {
-      "id": 462505,
+      "id": 424503,
       "person": {
         "id": 687396,
         "fullName": "Brent Headrick",
@@ -302,7 +302,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2022-07-23",
@@ -327,7 +327,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2022-07-23",
@@ -346,7 +346,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {
@@ -409,30 +409,6 @@
       "description": "Minnesota Twins recalled LHP Brent Headrick from St. Paul Saints."
     },
     {
-      "id": 687380,
-      "person": {
-        "id": 687396,
-        "fullName": "Brent Headrick",
-        "link": "/api/v1/people/687396",
-        "nameSlug": "brent-headrick-687396"
-      },
-      "fromTeam": {
-        "id": 142,
-        "name": "Minnesota Twins",
-        "link": "/api/v1/teams/142"
-      },
-      "toTeam": {
-        "id": 1960,
-        "name": "St. Paul Saints",
-        "link": "/api/v1/teams/1960"
-      },
-      "date": "2023-04-27",
-      "effectiveDate": "2023-04-26",
-      "typeCode": "OPT",
-      "typeDesc": "Optioned",
-      "description": "Minnesota Twins optioned LHP Brent Headrick to St. Paul Saints."
-    },
-    {
       "id": 687591,
       "person": {
         "id": 687396,
@@ -452,6 +428,30 @@
       },
       "date": "2023-04-27",
       "effectiveDate": "2023-04-27",
+      "typeCode": "OPT",
+      "typeDesc": "Optioned",
+      "description": "Minnesota Twins optioned LHP Brent Headrick to St. Paul Saints."
+    },
+    {
+      "id": 687380,
+      "person": {
+        "id": 687396,
+        "fullName": "Brent Headrick",
+        "link": "/api/v1/people/687396",
+        "nameSlug": "brent-headrick-687396"
+      },
+      "fromTeam": {
+        "id": 142,
+        "name": "Minnesota Twins",
+        "link": "/api/v1/teams/142"
+      },
+      "toTeam": {
+        "id": 1960,
+        "name": "St. Paul Saints",
+        "link": "/api/v1/teams/1960"
+      },
+      "date": "2023-04-27",
+      "effectiveDate": "2023-04-26",
       "typeCode": "OPT",
       "typeDesc": "Optioned",
       "description": "Minnesota Twins optioned LHP Brent Headrick to St. Paul Saints."
