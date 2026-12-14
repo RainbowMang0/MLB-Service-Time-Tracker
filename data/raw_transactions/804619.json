@@ -1,28 +1,8 @@
 {
   "player_id": 804619,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:30f0bd3e7e3f27d710fd5d66fc64e09ab495d888993e18b94f113d4cd92c2bc1",
+  "fetched_at": "2026-12-14T09:04:50Z",
+  "checksum": "sha256:e3cec96fe9751e3f6982f10f6026a4904bdd5804bb93b483e7ecdc6dc3b1b469",
   "transactions": [
-    {
-      "id": 644296,
-      "person": {
-        "id": 804619,
-        "fullName": "John Klein",
-        "link": "/api/v1/people/804619",
-        "nameSlug": "john-klein-804619"
-      },
-      "toTeam": {
-        "id": 474,
-        "name": "FCL Twins",
-        "link": "/api/v1/teams/474"
-      },
-      "date": "2022-08-08",
-      "effectiveDate": "2022-08-08",
-      "resolutionDate": "2022-08-08",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP John Klein assigned to FCL Twins."
-    },
     {
       "id": 644295,
       "person": {
@@ -42,6 +22,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Minnesota Twins signed free agent RHP John Klein to a minor league contract."
+    },
+    {
+      "id": 644296,
+      "person": {
+        "id": 804619,
+        "fullName": "John Klein",
+        "link": "/api/v1/people/804619",
+        "nameSlug": "john-klein-804619"
+      },
+      "toTeam": {
+        "id": 474,
+        "name": "FCL Twins",
+        "link": "/api/v1/teams/474"
+      },
+      "date": "2022-08-08",
+      "effectiveDate": "2022-08-08",
+      "resolutionDate": "2022-08-08",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP John Klein assigned to FCL Twins."
     },
     {
       "id": 709935,
@@ -242,7 +242,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2025-03-29",
@@ -261,7 +261,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {
