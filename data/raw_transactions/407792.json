@@ -1,7 +1,7 @@
 {
   "player_id": 407792,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:4482c5b09e88b4b11d2d8f4e8e82eab7dec254dd074cff69326f219349fa6cbc",
+  "fetched_at": "2026-12-14T07:16:56Z",
+  "checksum": "sha256:be116b3e9ba2bb30436aeac64d7f92a48aa551e71d7837bc0c895ea425e07d7f",
   "transactions": [
     {
       "id": 1149,
@@ -398,31 +398,6 @@
       "description": "Alfredo Amezaga roster status changed by Colorado Springs Sky Sox."
     },
     {
-      "id": 99613,
-      "person": {
-        "id": 407792,
-        "fullName": "Alfredo Amezaga",
-        "link": "/api/v1/people/407792",
-        "nameSlug": "alfredo-amezaga-407792"
-      },
-      "fromTeam": {
-        "id": 588,
-        "name": "New Orleans Baby Cakes",
-        "link": "/api/v1/teams/588"
-      },
-      "toTeam": {
-        "id": 146,
-        "name": "Miami Marlins",
-        "link": "/api/v1/teams/146"
-      },
-      "date": "2011-08-06",
-      "effectiveDate": "2011-08-06",
-      "resolutionDate": "2011-08-06",
-      "typeCode": "SE",
-      "typeDesc": "Selected",
-      "description": "Florida Marlins selected the contract of 2B Alfredo Amezaga from New Orleans Zephyrs."
-    },
-    {
       "id": 99612,
       "person": {
         "id": 407792,
@@ -446,6 +421,31 @@
       "typeCode": "TR",
       "typeDesc": "Trade",
       "description": "Colorado Springs Sky Sox traded 2B Alfredo Amezaga to New Orleans Zephyrs for SS Jesus Merchan."
+    },
+    {
+      "id": 99613,
+      "person": {
+        "id": 407792,
+        "fullName": "Alfredo Amezaga",
+        "link": "/api/v1/people/407792",
+        "nameSlug": "alfredo-amezaga-407792"
+      },
+      "fromTeam": {
+        "id": 588,
+        "name": "New Orleans Baby Cakes",
+        "link": "/api/v1/teams/588"
+      },
+      "toTeam": {
+        "id": 146,
+        "name": "Miami Marlins",
+        "link": "/api/v1/teams/146"
+      },
+      "date": "2011-08-06",
+      "effectiveDate": "2011-08-06",
+      "resolutionDate": "2011-08-06",
+      "typeCode": "SE",
+      "typeDesc": "Selected",
+      "description": "Florida Marlins selected the contract of 2B Alfredo Amezaga from New Orleans Zephyrs."
     },
     {
       "id": 102870,
@@ -537,7 +537,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2012-02-01",
@@ -637,7 +637,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2013-02-01",
@@ -928,26 +928,6 @@
       "description": "Tomateros de Culiacan placed SS Alfredo Amezaga on the reserve list."
     },
     {
-      "id": 294406,
-      "person": {
-        "id": 407792,
-        "fullName": "Alfredo Amezaga",
-        "link": "/api/v1/people/407792",
-        "nameSlug": "alfredo-amezaga-407792"
-      },
-      "toTeam": {
-        "id": 678,
-        "name": "Tomateros de Culiacan",
-        "link": "/api/v1/teams/678"
-      },
-      "date": "2016-12-03",
-      "effectiveDate": "2016-12-03",
-      "resolutionDate": "2016-12-03",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Tomateros de Culiacan activated SS Alfredo Amezaga."
-    },
-    {
       "id": 335465,
       "person": {
         "id": 407792,
@@ -966,6 +946,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Tomateros de Culiacan placed SS Alfredo Amezaga on the reserve list."
+    },
+    {
+      "id": 294406,
+      "person": {
+        "id": 407792,
+        "fullName": "Alfredo Amezaga",
+        "link": "/api/v1/people/407792",
+        "nameSlug": "alfredo-amezaga-407792"
+      },
+      "toTeam": {
+        "id": 678,
+        "name": "Tomateros de Culiacan",
+        "link": "/api/v1/teams/678"
+      },
+      "date": "2016-12-03",
+      "effectiveDate": "2016-12-03",
+      "resolutionDate": "2016-12-03",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Tomateros de Culiacan activated SS Alfredo Amezaga."
     },
     {
       "id": 304242,
@@ -1057,7 +1057,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2018-01-30",
