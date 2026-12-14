@@ -1,7 +1,7 @@
 {
   "player_id": 650960,
-  "fetched_at": "2026-12-13T03:59:52Z",
-  "checksum": "sha256:008206920f164e8202391550fdc44e762bd15e0764de7d4b5f4bc82c7f924977",
+  "fetched_at": "2026-12-14T08:26:21Z",
+  "checksum": "sha256:9f0eeec2b24088b5f2d145fcad2fce79787eae855e6a2e587f0841bca75b4392",
   "transactions": [
     {
       "id": 180387,
@@ -108,26 +108,6 @@
       "description": "RHP Daniel Duarte assigned to DSL Rangers1 from AZL Rangers."
     },
     {
-      "id": 291505,
-      "person": {
-        "id": 650960,
-        "fullName": "Daniel Duarte",
-        "link": "/api/v1/people/650960",
-        "nameSlug": "daniel-duarte-650960"
-      },
-      "toTeam": {
-        "id": 680,
-        "name": "Yaquis de Obregon",
-        "link": "/api/v1/teams/680"
-      },
-      "date": "2016-10-11",
-      "effectiveDate": "2016-10-11",
-      "resolutionDate": "2016-10-11",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Yaquis de Obregon activated RHP Daniel Duarte."
-    },
-    {
       "id": 289926,
       "person": {
         "id": 650960,
@@ -166,6 +146,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Yaquis de Obregon placed RHP Daniel Duarte on the reserve list."
+    },
+    {
+      "id": 291505,
+      "person": {
+        "id": 650960,
+        "fullName": "Daniel Duarte",
+        "link": "/api/v1/people/650960",
+        "nameSlug": "daniel-duarte-650960"
+      },
+      "toTeam": {
+        "id": 680,
+        "name": "Yaquis de Obregon",
+        "link": "/api/v1/teams/680"
+      },
+      "date": "2016-10-11",
+      "effectiveDate": "2016-10-11",
+      "resolutionDate": "2016-10-11",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Yaquis de Obregon activated RHP Daniel Duarte."
     },
     {
       "id": 293164,
@@ -778,7 +778,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2020-02-01",
@@ -1324,26 +1324,6 @@
       "description": "Mayos de Navojoa activated RHP Daniel Duarte."
     },
     {
-      "id": 604194,
-      "person": {
-        "id": 650960,
-        "fullName": "Daniel Duarte",
-        "link": "/api/v1/people/650960",
-        "nameSlug": "daniel-duarte-650960"
-      },
-      "toTeam": {
-        "id": 669,
-        "name": "Estrellas Orientales",
-        "link": "/api/v1/teams/669"
-      },
-      "date": "2022-01-03",
-      "effectiveDate": "2022-01-03",
-      "resolutionDate": "2022-01-03",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Estrellas Orientales activated RHP Daniel Duarte."
-    },
-    {
       "id": 602252,
       "person": {
         "id": 650960,
@@ -1364,6 +1344,26 @@
       "description": "RHP Daniel Duarte assigned to Estrellas Orientales."
     },
     {
+      "id": 604194,
+      "person": {
+        "id": 650960,
+        "fullName": "Daniel Duarte",
+        "link": "/api/v1/people/650960",
+        "nameSlug": "daniel-duarte-650960"
+      },
+      "toTeam": {
+        "id": 669,
+        "name": "Estrellas Orientales",
+        "link": "/api/v1/teams/669"
+      },
+      "date": "2022-01-03",
+      "effectiveDate": "2022-01-03",
+      "resolutionDate": "2022-01-03",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Estrellas Orientales activated RHP Daniel Duarte."
+    },
+    {
       "id": 602755,
       "person": {
         "id": 650960,
@@ -1373,7 +1373,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2022-01-24",
@@ -1566,26 +1566,6 @@
       "description": "Cincinnati Reds sent RHP Daniel Duarte on a rehab assignment to Louisville Bats."
     },
     {
-      "id": 653881,
-      "person": {
-        "id": 650960,
-        "fullName": "Daniel Duarte",
-        "link": "/api/v1/people/650960",
-        "nameSlug": "daniel-duarte-650960"
-      },
-      "toTeam": {
-        "id": 113,
-        "name": "Cincinnati Reds",
-        "link": "/api/v1/teams/113"
-      },
-      "date": "2022-09-25",
-      "effectiveDate": "2022-09-25",
-      "resolutionDate": "2022-09-25",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Cincinnati Reds reassigned RHP Daniel Duarte to the minor leagues."
-    },
-    {
       "id": 653792,
       "person": {
         "id": 650960,
@@ -1604,6 +1584,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Cincinnati Reds activated RHP Daniel Duarte from the 60-day injured list."
+    },
+    {
+      "id": 653881,
+      "person": {
+        "id": 650960,
+        "fullName": "Daniel Duarte",
+        "link": "/api/v1/people/650960",
+        "nameSlug": "daniel-duarte-650960"
+      },
+      "toTeam": {
+        "id": 113,
+        "name": "Cincinnati Reds",
+        "link": "/api/v1/teams/113"
+      },
+      "date": "2022-09-25",
+      "effectiveDate": "2022-09-25",
+      "resolutionDate": "2022-09-25",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Cincinnati Reds reassigned RHP Daniel Duarte to the minor leagues."
     },
     {
       "id": 653795,
@@ -1674,7 +1674,7 @@
       "description": "RHP Daniel Duarte elected free agency."
     },
     {
-      "id": 661394,
+      "id": 661393,
       "person": {
         "id": 650960,
         "fullName": "Daniel Duarte",
@@ -1682,16 +1682,16 @@
         "nameSlug": "daniel-duarte-650960"
       },
       "toTeam": {
-        "id": 113,
-        "name": "Cincinnati Reds",
-        "link": "/api/v1/teams/113"
+        "id": 416,
+        "name": "Louisville Bats",
+        "link": "/api/v1/teams/416"
       },
       "date": "2022-11-22",
       "effectiveDate": "2022-11-22",
       "resolutionDate": "2022-11-22",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "RHP Daniel Duarte roster status changed by Cincinnati Reds."
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Daniel Duarte assigned to Louisville Bats."
     },
     {
       "id": 661392,
@@ -1714,7 +1714,7 @@
       "description": "Cincinnati Reds signed free agent RHP Daniel Duarte to a minor league contract and invited him to spring training."
     },
     {
-      "id": 661393,
+      "id": 661394,
       "person": {
         "id": 650960,
         "fullName": "Daniel Duarte",
@@ -1722,16 +1722,16 @@
         "nameSlug": "daniel-duarte-650960"
       },
       "toTeam": {
-        "id": 416,
-        "name": "Louisville Bats",
-        "link": "/api/v1/teams/416"
+        "id": 113,
+        "name": "Cincinnati Reds",
+        "link": "/api/v1/teams/113"
       },
       "date": "2022-11-22",
       "effectiveDate": "2022-11-22",
       "resolutionDate": "2022-11-22",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Daniel Duarte assigned to Louisville Bats."
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "RHP Daniel Duarte roster status changed by Cincinnati Reds."
     },
     {
       "id": 679157,
@@ -2450,26 +2450,6 @@
       "description": "RHP Daniel Duarte assigned to Caneros de los Mochis."
     },
     {
-      "id": 875071,
-      "person": {
-        "id": 650960,
-        "fullName": "Daniel Duarte",
-        "link": "/api/v1/people/650960",
-        "nameSlug": "daniel-duarte-650960"
-      },
-      "toTeam": {
-        "id": 1960,
-        "name": "St. Paul Saints",
-        "link": "/api/v1/teams/1960"
-      },
-      "date": "2025-11-06",
-      "effectiveDate": "2025-11-06",
-      "resolutionDate": "2025-11-06",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "St. Paul Saints activated RHP Daniel Duarte."
-    },
-    {
       "id": 875993,
       "person": {
         "id": 650960,
@@ -2490,7 +2470,7 @@
       "description": "RHP Daniel Duarte elected free agency."
     },
     {
-      "id": 885471,
+      "id": 875071,
       "person": {
         "id": 650960,
         "fullName": "Daniel Duarte",
@@ -2498,16 +2478,16 @@
         "nameSlug": "daniel-duarte-650960"
       },
       "toTeam": {
-        "id": 121,
-        "name": "New York Mets",
-        "link": "/api/v1/teams/121"
+        "id": 1960,
+        "name": "St. Paul Saints",
+        "link": "/api/v1/teams/1960"
       },
-      "date": "2025-12-08",
-      "effectiveDate": "2025-12-08",
-      "resolutionDate": "2025-12-08",
+      "date": "2025-11-06",
+      "effectiveDate": "2025-11-06",
+      "resolutionDate": "2025-11-06",
       "typeCode": "SC",
       "typeDesc": "Status Change",
-      "description": "RHP Daniel Duarte roster status changed by New York Mets."
+      "description": "St. Paul Saints activated RHP Daniel Duarte."
     },
     {
       "id": 878734,
@@ -2528,6 +2508,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Daniel Duarte assigned to Syracuse Mets."
+    },
+    {
+      "id": 885471,
+      "person": {
+        "id": 650960,
+        "fullName": "Daniel Duarte",
+        "link": "/api/v1/people/650960",
+        "nameSlug": "daniel-duarte-650960"
+      },
+      "toTeam": {
+        "id": 121,
+        "name": "New York Mets",
+        "link": "/api/v1/teams/121"
+      },
+      "date": "2025-12-08",
+      "effectiveDate": "2025-12-08",
+      "resolutionDate": "2025-12-08",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "RHP Daniel Duarte roster status changed by New York Mets."
     },
     {
       "id": 878733,

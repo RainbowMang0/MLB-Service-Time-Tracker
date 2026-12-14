@@ -1,7 +1,7 @@
 {
   "player_id": 656448,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:86a91cfd18b6065f156656b2b98a4c0972c5bb81fa9c638cf7497a7be7e98279",
+  "fetched_at": "2026-12-14T08:26:21Z",
+  "checksum": "sha256:d02e8156d465ba659426083b54637d92913d981b8efb41eb4118c7f728a9fbad",
   "transactions": [
     {
       "id": 196021,
@@ -443,7 +443,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2019-11-20",
@@ -482,7 +482,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {
@@ -557,6 +557,26 @@
       "description": "CF Stone Garrett assigned to Hillsboro Hops ."
     },
     {
+      "id": 488881,
+      "person": {
+        "id": 656448,
+        "fullName": "Stone Garrett",
+        "link": "/api/v1/people/656448",
+        "nameSlug": "stone-garrett-656448"
+      },
+      "toTeam": {
+        "id": 5368,
+        "name": "Amarillo Sod Poodles",
+        "link": "/api/v1/teams/5368"
+      },
+      "date": "2021-05-03",
+      "effectiveDate": "2021-05-03",
+      "resolutionDate": "2021-05-03",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "CF Stone Garrett assigned to Amarillo Sod Poodles."
+    },
+    {
       "id": 483754,
       "person": {
         "id": 656448,
@@ -582,26 +602,6 @@
     },
     {
       "id": 489718,
-      "person": {
-        "id": 656448,
-        "fullName": "Stone Garrett",
-        "link": "/api/v1/people/656448",
-        "nameSlug": "stone-garrett-656448"
-      },
-      "toTeam": {
-        "id": 5368,
-        "name": "Amarillo Sod Poodles",
-        "link": "/api/v1/teams/5368"
-      },
-      "date": "2021-05-03",
-      "effectiveDate": "2021-05-03",
-      "resolutionDate": "2021-05-03",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "CF Stone Garrett assigned to Amarillo Sod Poodles."
-    },
-    {
-      "id": 488881,
       "person": {
         "id": 656448,
         "fullName": "Stone Garrett",
@@ -749,26 +749,6 @@
       "description": "Washington Nationals signed free agent CF Stone Garrett."
     },
     {
-      "id": 662643,
-      "person": {
-        "id": 656448,
-        "fullName": "Stone Garrett",
-        "link": "/api/v1/people/656448",
-        "nameSlug": "stone-garrett-656448"
-      },
-      "toTeam": {
-        "id": 678,
-        "name": "Tomateros de Culiacan",
-        "link": "/api/v1/teams/678"
-      },
-      "date": "2022-12-06",
-      "effectiveDate": "2022-12-06",
-      "resolutionDate": "2022-12-06",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Tomateros de Culiacan activated CF Stone Garrett."
-    },
-    {
       "id": 662638,
       "person": {
         "id": 656448,
@@ -787,6 +767,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "CF Stone Garrett assigned to Tomateros de Culiacan."
+    },
+    {
+      "id": 662643,
+      "person": {
+        "id": 656448,
+        "fullName": "Stone Garrett",
+        "link": "/api/v1/people/656448",
+        "nameSlug": "stone-garrett-656448"
+      },
+      "toTeam": {
+        "id": 678,
+        "name": "Tomateros de Culiacan",
+        "link": "/api/v1/teams/678"
+      },
+      "date": "2022-12-06",
+      "effectiveDate": "2022-12-06",
+      "resolutionDate": "2022-12-06",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Tomateros de Culiacan activated CF Stone Garrett."
     },
     {
       "id": 679972,
@@ -937,31 +937,6 @@
       "description": "Washington Nationals placed CF Stone Garrett on the 10-day injured list retroactive to March 25, 2024. Left ankle surgery."
     },
     {
-      "id": 765379,
-      "person": {
-        "id": 656448,
-        "fullName": "Stone Garrett",
-        "link": "/api/v1/people/656448",
-        "nameSlug": "stone-garrett-656448"
-      },
-      "fromTeam": {
-        "id": 120,
-        "name": "Washington Nationals",
-        "link": "/api/v1/teams/120"
-      },
-      "toTeam": {
-        "id": 547,
-        "name": "Harrisburg Senators",
-        "link": "/api/v1/teams/547"
-      },
-      "date": "2024-04-13",
-      "effectiveDate": "2024-04-13",
-      "resolutionDate": "2024-04-13",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "Washington Nationals sent CF Stone Garrett on a rehab assignment to Harrisburg Senators."
-    },
-    {
       "id": 763193,
       "person": {
         "id": 656448,
@@ -987,7 +962,52 @@
       "description": "Washington Nationals sent CF Stone Garrett on a rehab assignment to Harrisburg Senators."
     },
     {
-      "id": 765380,
+      "id": 765379,
+      "person": {
+        "id": 656448,
+        "fullName": "Stone Garrett",
+        "link": "/api/v1/people/656448",
+        "nameSlug": "stone-garrett-656448"
+      },
+      "fromTeam": {
+        "id": 120,
+        "name": "Washington Nationals",
+        "link": "/api/v1/teams/120"
+      },
+      "toTeam": {
+        "id": 547,
+        "name": "Harrisburg Senators",
+        "link": "/api/v1/teams/547"
+      },
+      "date": "2024-04-13",
+      "effectiveDate": "2024-04-13",
+      "resolutionDate": "2024-04-13",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "Washington Nationals sent CF Stone Garrett on a rehab assignment to Harrisburg Senators."
+    },
+    {
+      "id": 800009,
+      "person": {
+        "id": 656448,
+        "fullName": "Stone Garrett",
+        "link": "/api/v1/people/656448",
+        "nameSlug": "stone-garrett-656448"
+      },
+      "toTeam": {
+        "id": 120,
+        "name": "Washington Nationals",
+        "link": "/api/v1/teams/120"
+      },
+      "date": "2024-04-24",
+      "effectiveDate": "2024-04-24",
+      "resolutionDate": "2024-04-24",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Washington Nationals reassigned LF Stone Garrett to the minor leagues."
+    },
+    {
+      "id": 765522,
       "person": {
         "id": 656448,
         "fullName": "Stone Garrett",
@@ -1012,27 +1032,7 @@
       "description": "Washington Nationals sent CF Stone Garrett on a rehab assignment to Rochester Red Wings."
     },
     {
-      "id": 800009,
-      "person": {
-        "id": 656448,
-        "fullName": "Stone Garrett",
-        "link": "/api/v1/people/656448",
-        "nameSlug": "stone-garrett-656448"
-      },
-      "toTeam": {
-        "id": 120,
-        "name": "Washington Nationals",
-        "link": "/api/v1/teams/120"
-      },
-      "date": "2024-04-24",
-      "effectiveDate": "2024-04-24",
-      "resolutionDate": "2024-04-24",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Washington Nationals reassigned LF Stone Garrett to the minor leagues."
-    },
-    {
-      "id": 765522,
+      "id": 765380,
       "person": {
         "id": 656448,
         "fullName": "Stone Garrett",

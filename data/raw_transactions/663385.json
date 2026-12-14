@@ -1,28 +1,8 @@
 {
   "player_id": 663385,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:7259576b122c97280cdad81b1db19ef65b6d1d51de25a7f57428a06eea89d6f2",
+  "fetched_at": "2026-12-14T08:26:21Z",
+  "checksum": "sha256:15e72085054fe2f8ef99a1cba2814d0af9804fd92a02b4d62a71f2ecb6ba23e9",
   "transactions": [
-    {
-      "id": 231692,
-      "person": {
-        "id": 663385,
-        "fullName": "Chad Smith",
-        "link": "/api/v1/people/663385",
-        "nameSlug": "chad-smith-663385"
-      },
-      "toTeam": {
-        "id": 545,
-        "name": "Mahoning Valley Scrappers",
-        "link": "/api/v1/teams/545"
-      },
-      "date": "2015-06-18",
-      "effectiveDate": "2015-06-18",
-      "resolutionDate": "2015-06-18",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Chad Smith assigned to Mahoning Valley Scrappers."
-    },
     {
       "id": 231691,
       "person": {
@@ -42,6 +22,26 @@
       "typeCode": "SGN",
       "typeDesc": "Signed",
       "description": "Cleveland Indians signed RHP Chad Smith."
+    },
+    {
+      "id": 231692,
+      "person": {
+        "id": 663385,
+        "fullName": "Chad Smith",
+        "link": "/api/v1/people/663385",
+        "nameSlug": "chad-smith-663385"
+      },
+      "toTeam": {
+        "id": 545,
+        "name": "Mahoning Valley Scrappers",
+        "link": "/api/v1/teams/545"
+      },
+      "date": "2015-06-18",
+      "effectiveDate": "2015-06-18",
+      "resolutionDate": "2015-06-18",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Chad Smith assigned to Mahoning Valley Scrappers."
     },
     {
       "id": 273971,
@@ -214,7 +214,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2019-11-19",
@@ -268,7 +268,7 @@
       "description": "RHP Chad Smith assigned to Albuquerque Isotopes."
     },
     {
-      "id": 475150,
+      "id": 470058,
       "person": {
         "id": 663385,
         "fullName": "Chad Smith",
@@ -285,7 +285,7 @@
       "resolutionDate": "2021-02-16",
       "typeCode": "ASG",
       "typeDesc": "Assigned",
-      "description": "P Chad Smith assigned to Colorado Rockies ."
+      "description": "Colorado Rockies invited non-roster RHP Chad Smith to spring training."
     },
     {
       "id": 469594,
@@ -308,7 +308,7 @@
       "description": "Colorado Rockies invited non-roster RHP Chad Smith to spring training."
     },
     {
-      "id": 470058,
+      "id": 475150,
       "person": {
         "id": 663385,
         "fullName": "Chad Smith",
@@ -325,27 +325,7 @@
       "resolutionDate": "2021-02-16",
       "typeCode": "ASG",
       "typeDesc": "Assigned",
-      "description": "Colorado Rockies invited non-roster RHP Chad Smith to spring training."
-    },
-    {
-      "id": 483338,
-      "person": {
-        "id": 663385,
-        "fullName": "Chad Smith",
-        "link": "/api/v1/people/663385",
-        "nameSlug": "chad-smith-663385"
-      },
-      "toTeam": {
-        "id": 342,
-        "name": "Albuquerque Isotopes",
-        "link": "/api/v1/teams/342"
-      },
-      "date": "2021-05-03",
-      "effectiveDate": "2021-05-03",
-      "resolutionDate": "2021-05-03",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Chad Smith assigned to Albuquerque Isotopes."
+      "description": "P Chad Smith assigned to Colorado Rockies ."
     },
     {
       "id": 483310,
@@ -370,6 +350,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Chad Smith assigned to Albuquerque Isotopes from Rockies Alternate Training Site."
+    },
+    {
+      "id": 483338,
+      "person": {
+        "id": 663385,
+        "fullName": "Chad Smith",
+        "link": "/api/v1/people/663385",
+        "nameSlug": "chad-smith-663385"
+      },
+      "toTeam": {
+        "id": 342,
+        "name": "Albuquerque Isotopes",
+        "link": "/api/v1/teams/342"
+      },
+      "date": "2021-05-03",
+      "effectiveDate": "2021-05-03",
+      "resolutionDate": "2021-05-03",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Chad Smith assigned to Albuquerque Isotopes."
     },
     {
       "id": 500397,

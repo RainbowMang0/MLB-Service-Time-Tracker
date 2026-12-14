@@ -1,7 +1,7 @@
 {
   "player_id": 660896,
-  "fetched_at": "2026-11-27T20:47:01Z",
-  "checksum": "sha256:33d03b82e0d01573707e136a07103651d246f6d248ced658c85df8d250c48331",
+  "fetched_at": "2026-12-14T08:26:21Z",
+  "checksum": "sha256:e9f91e4c7c68ba658c7d5982946916a76b25e81bd06ae8bbab07524f633c4115",
   "transactions": [
     {
       "id": 370539,
@@ -540,7 +540,7 @@
       "description": "Minnesota Twins reassigned RHP Jorge Alcala to the minor leagues."
     },
     {
-      "id": 452744,
+      "id": 478515,
       "person": {
         "id": 660896,
         "fullName": "Jorge Alcala",
@@ -560,7 +560,7 @@
       "description": "Minnesota Twins activated RHP Jorge Alcala."
     },
     {
-      "id": 478515,
+      "id": 452744,
       "person": {
         "id": 660896,
         "fullName": "Jorge Alcala",
@@ -891,7 +891,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2023-09-12",
@@ -916,7 +916,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2023-09-12",
@@ -1256,7 +1256,7 @@
       "description": "RHP Jorge Alcala roster status changed by Minnesota Twins."
     },
     {
-      "id": 863022,
+      "id": 847023,
       "person": {
         "id": 660896,
         "fullName": "Jorge Alcala",
@@ -1276,7 +1276,7 @@
       "description": "Boston Red Sox activated RHP Jorge Alcala."
     },
     {
-      "id": 847023,
+      "id": 863022,
       "person": {
         "id": 660896,
         "fullName": "Jorge Alcala",
@@ -1509,26 +1509,6 @@
       "description": "Buffalo Bisons sent RHP Jorge Alcala on a rehab assignment to FCL Blue Jays."
     },
     {
-      "id": 935493,
-      "person": {
-        "id": 660896,
-        "fullName": "Jorge Alcala",
-        "link": "/api/v1/people/660896",
-        "nameSlug": "jorge-alcala-660896"
-      },
-      "toTeam": {
-        "id": 424,
-        "name": "Dunedin Blue Jays",
-        "link": "/api/v1/teams/424"
-      },
-      "date": "2026-07-28",
-      "effectiveDate": "2026-07-28",
-      "resolutionDate": "2026-07-28",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "sent RHP Jorge Alcala on a rehab assignment to Dunedin Blue Jays."
-    },
-    {
       "id": 932305,
       "person": {
         "id": 660896,
@@ -1554,7 +1534,7 @@
       "description": "Buffalo Bisons sent RHP Jorge Alcala on a rehab assignment to Dunedin Blue Jays."
     },
     {
-      "id": 935210,
+      "id": 935493,
       "person": {
         "id": 660896,
         "fullName": "Jorge Alcala",
@@ -1562,16 +1542,16 @@
         "nameSlug": "jorge-alcala-660896"
       },
       "toTeam": {
-        "id": 422,
-        "name": "Buffalo Bisons",
-        "link": "/api/v1/teams/422"
+        "id": 424,
+        "name": "Dunedin Blue Jays",
+        "link": "/api/v1/teams/424"
       },
-      "date": "2026-08-04",
-      "effectiveDate": "2026-08-04",
-      "resolutionDate": "2026-08-04",
-      "typeCode": "REL",
-      "typeDesc": "Released",
-      "description": "Buffalo Bisons released RHP Jorge Alcala."
+      "date": "2026-07-28",
+      "effectiveDate": "2026-07-28",
+      "resolutionDate": "2026-07-28",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "sent RHP Jorge Alcala on a rehab assignment to Dunedin Blue Jays."
     },
     {
       "id": 935205,
@@ -1592,6 +1572,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Buffalo Bisons activated RHP Jorge Alcala from the 7-day injured list."
+    },
+    {
+      "id": 935210,
+      "person": {
+        "id": 660896,
+        "fullName": "Jorge Alcala",
+        "link": "/api/v1/people/660896",
+        "nameSlug": "jorge-alcala-660896"
+      },
+      "toTeam": {
+        "id": 422,
+        "name": "Buffalo Bisons",
+        "link": "/api/v1/teams/422"
+      },
+      "date": "2026-08-04",
+      "effectiveDate": "2026-08-04",
+      "resolutionDate": "2026-08-04",
+      "typeCode": "REL",
+      "typeDesc": "Released",
+      "description": "Buffalo Bisons released RHP Jorge Alcala."
     },
     {
       "id": 946387,

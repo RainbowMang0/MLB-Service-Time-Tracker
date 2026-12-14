@@ -1,7 +1,7 @@
 {
   "player_id": 642707,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:425d1629ef4849b2b9bf3361aea68839934ba91fc3211d69827a016bcbc50739",
+  "fetched_at": "2026-12-14T08:26:21Z",
+  "checksum": "sha256:f6e87f0cf1a45647fb86379dda95284b3a48124b42906f72314e42443bf695f0",
   "transactions": [
     {
       "id": 369580,
@@ -92,26 +92,6 @@
       "description": "San Diego Padres claimed SS Allen Cordoba off waivers from St. Louis Cardinals."
     },
     {
-      "id": 337733,
-      "person": {
-        "id": 642707,
-        "fullName": "Allen Córdoba",
-        "link": "/api/v1/people/642707",
-        "nameSlug": "allen-cordoba-642707"
-      },
-      "toTeam": {
-        "id": 677,
-        "name": "Naranjeros de Hermosillo",
-        "link": "/api/v1/teams/677"
-      },
-      "date": "2017-11-21",
-      "effectiveDate": "2017-11-21",
-      "resolutionDate": "2017-11-21",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Naranjeros de Hermosillo activated OF Allen Cordoba."
-    },
-    {
       "id": 337601,
       "person": {
         "id": 642707,
@@ -130,6 +110,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "SS Allen Cordoba assigned to Naranjeros de Hermosillo."
+    },
+    {
+      "id": 337733,
+      "person": {
+        "id": 642707,
+        "fullName": "Allen Córdoba",
+        "link": "/api/v1/people/642707",
+        "nameSlug": "allen-cordoba-642707"
+      },
+      "toTeam": {
+        "id": 677,
+        "name": "Naranjeros de Hermosillo",
+        "link": "/api/v1/teams/677"
+      },
+      "date": "2017-11-21",
+      "effectiveDate": "2017-11-21",
+      "resolutionDate": "2017-11-21",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Naranjeros de Hermosillo activated OF Allen Cordoba."
     },
     {
       "id": 338574,
@@ -217,6 +217,26 @@
       "description": "San Diego Padres sent SS Allen Cordoba on a rehab assignment to Lake Elsinore Storm."
     },
     {
+      "id": 365477,
+      "person": {
+        "id": 642707,
+        "fullName": "Allen Córdoba",
+        "link": "/api/v1/people/642707",
+        "nameSlug": "allen-cordoba-642707"
+      },
+      "toTeam": {
+        "id": 135,
+        "name": "San Diego Padres",
+        "link": "/api/v1/teams/135"
+      },
+      "date": "2018-07-01",
+      "effectiveDate": "2018-07-01",
+      "resolutionDate": "2018-07-01",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "San Diego Padres reassigned SS Allen Cordoba to the minor leagues."
+    },
+    {
       "id": 365478,
       "person": {
         "id": 642707,
@@ -239,26 +259,6 @@
       "typeCode": "OPT",
       "typeDesc": "Optioned",
       "description": "San Diego Padres optioned SS Allen Cordoba to Lake Elsinore Storm."
-    },
-    {
-      "id": 365477,
-      "person": {
-        "id": 642707,
-        "fullName": "Allen Córdoba",
-        "link": "/api/v1/people/642707",
-        "nameSlug": "allen-cordoba-642707"
-      },
-      "toTeam": {
-        "id": 135,
-        "name": "San Diego Padres",
-        "link": "/api/v1/teams/135"
-      },
-      "date": "2018-07-01",
-      "effectiveDate": "2018-07-01",
-      "resolutionDate": "2018-07-01",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "San Diego Padres reassigned SS Allen Cordoba to the minor leagues."
     },
     {
       "id": 375440,
@@ -358,7 +358,6 @@
       },
       "toTeam": {
         "id": 5440,
-        "name": "Panama",
         "link": "/api/v1/teams/5440"
       },
       "date": "2019-02-03",
@@ -602,7 +601,6 @@
       },
       "toTeam": {
         "id": 5440,
-        "name": "Panama",
         "link": "/api/v1/teams/5440"
       },
       "date": "2021-01-25",
@@ -793,26 +791,6 @@
       "description": "LF Allen Cordoba roster status changed by Cincinnati Reds."
     },
     {
-      "id": 601066,
-      "person": {
-        "id": 642707,
-        "fullName": "Allen Córdoba",
-        "link": "/api/v1/people/642707",
-        "nameSlug": "allen-cordoba-642707"
-      },
-      "toTeam": {
-        "id": 416,
-        "name": "Louisville Bats",
-        "link": "/api/v1/teams/416"
-      },
-      "date": "2021-12-01",
-      "effectiveDate": "2021-12-01",
-      "resolutionDate": "2021-12-01",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "LF Allen Cordoba assigned to Louisville Bats."
-    },
-    {
       "id": 601065,
       "person": {
         "id": 642707,
@@ -831,6 +809,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Cincinnati Reds signed free agent LF Allen Cordoba to a minor league contract and invited him to spring training."
+    },
+    {
+      "id": 601066,
+      "person": {
+        "id": 642707,
+        "fullName": "Allen Córdoba",
+        "link": "/api/v1/people/642707",
+        "nameSlug": "allen-cordoba-642707"
+      },
+      "toTeam": {
+        "id": 416,
+        "name": "Louisville Bats",
+        "link": "/api/v1/teams/416"
+      },
+      "date": "2021-12-01",
+      "effectiveDate": "2021-12-01",
+      "resolutionDate": "2021-12-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LF Allen Cordoba assigned to Louisville Bats."
     },
     {
       "id": 614600,
@@ -1033,7 +1031,7 @@
       "description": "Yaquis de Obregon activated LF Allen Córdoba."
     },
     {
-      "id": 668978,
+      "id": 669706,
       "person": {
         "id": 642707,
         "fullName": "Allen Córdoba",
@@ -1053,7 +1051,7 @@
       "description": "Panama activated LF Allen Córdoba."
     },
     {
-      "id": 669706,
+      "id": 668978,
       "person": {
         "id": 642707,
         "fullName": "Allen Córdoba",
@@ -1122,7 +1120,6 @@
       },
       "toTeam": {
         "id": 5440,
-        "name": "Panama",
         "link": "/api/v1/teams/5440"
       },
       "date": "2024-02-01",
@@ -1131,26 +1128,6 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "LF Allen Córdoba assigned to Panama."
-    },
-    {
-      "id": 801655,
-      "person": {
-        "id": 642707,
-        "fullName": "Allen Córdoba",
-        "link": "/api/v1/people/642707",
-        "nameSlug": "allen-cordoba-642707"
-      },
-      "toTeam": {
-        "id": 680,
-        "name": "Yaquis de Obregon",
-        "link": "/api/v1/teams/680"
-      },
-      "date": "2024-10-11",
-      "effectiveDate": "2024-10-11",
-      "resolutionDate": "2024-10-11",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "SS Allen Córdoba assigned to Yaquis de Obregon."
     },
     {
       "id": 809444,
@@ -1193,6 +1170,26 @@
       "description": "Yaquis de Obregon activated LF Allen Córdoba."
     },
     {
+      "id": 801655,
+      "person": {
+        "id": 642707,
+        "fullName": "Allen Córdoba",
+        "link": "/api/v1/people/642707",
+        "nameSlug": "allen-cordoba-642707"
+      },
+      "toTeam": {
+        "id": 680,
+        "name": "Yaquis de Obregon",
+        "link": "/api/v1/teams/680"
+      },
+      "date": "2024-10-11",
+      "effectiveDate": "2024-10-11",
+      "resolutionDate": "2024-10-11",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS Allen Córdoba assigned to Yaquis de Obregon."
+    },
+    {
       "id": 830288,
       "person": {
         "id": 642707,
@@ -1233,7 +1230,7 @@
       "description": "LF Allen Córdoba assigned to LMB All-Stars."
     },
     {
-      "id": 900686,
+      "id": 852041,
       "person": {
         "id": 642707,
         "fullName": "Allen Córdoba",
@@ -1253,7 +1250,7 @@
       "description": "Diablos Rojos del Mexico activated LF Allen Córdoba."
     },
     {
-      "id": 852041,
+      "id": 900686,
       "person": {
         "id": 642707,
         "fullName": "Allen Córdoba",
@@ -1346,7 +1343,6 @@
       },
       "toTeam": {
         "id": 6487,
-        "name": "Mexico Verde",
         "link": "/api/v1/teams/6487"
       },
       "date": "2026-01-27",
