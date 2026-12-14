@@ -1,7 +1,7 @@
 {
   "player_id": 629498,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:373f12dddb03670692cdeb7ff8a8f5d6fb0c50758dd9764c7048bee9a23c9087",
+  "fetched_at": "2026-12-14T08:18:36Z",
+  "checksum": "sha256:2fc4e955c68115aabe741bbb24cee2731a7d9f4f5392f562ffda568f96badf55",
   "transactions": [
     {
       "id": 143514,
@@ -289,7 +289,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2020-03-27",
@@ -329,7 +329,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {
@@ -794,7 +794,7 @@
       "description": "RHP Johan Quezada assigned to Memphis Redbirds from Springfield Cardinals."
     },
     {
-      "id": 604058,
+      "id": 600030,
       "person": {
         "id": 629498,
         "fullName": "Johan Quezada",
@@ -814,7 +814,7 @@
       "description": "Toros del Este activated RHP Johan Quezada."
     },
     {
-      "id": 600030,
+      "id": 604058,
       "person": {
         "id": 629498,
         "fullName": "Johan Quezada",
@@ -1012,6 +1012,26 @@
       "description": "RHP Johan Quezada assigned to Memphis Redbirds from Springfield Cardinals."
     },
     {
+      "id": 657181,
+      "person": {
+        "id": 629498,
+        "fullName": "Johan Quezada",
+        "link": "/api/v1/people/629498",
+        "nameSlug": "johan-quezada-629498"
+      },
+      "toTeam": {
+        "id": 668,
+        "name": "Toros del Este",
+        "link": "/api/v1/teams/668"
+      },
+      "date": "2022-10-28",
+      "effectiveDate": "2022-10-28",
+      "resolutionDate": "2022-10-28",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Toros del Este activated RHP Johan Quezada."
+    },
+    {
       "id": 667973,
       "person": {
         "id": 629498,
@@ -1053,26 +1073,6 @@
     },
     {
       "id": 659857,
-      "person": {
-        "id": 629498,
-        "fullName": "Johan Quezada",
-        "link": "/api/v1/people/629498",
-        "nameSlug": "johan-quezada-629498"
-      },
-      "toTeam": {
-        "id": 668,
-        "name": "Toros del Este",
-        "link": "/api/v1/teams/668"
-      },
-      "date": "2022-10-28",
-      "effectiveDate": "2022-10-28",
-      "resolutionDate": "2022-10-28",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Toros del Este activated RHP Johan Quezada."
-    },
-    {
-      "id": 657181,
       "person": {
         "id": 629498,
         "fullName": "Johan Quezada",
@@ -1344,26 +1344,6 @@
       "description": "RHP Johan Quezada elected free agency."
     },
     {
-      "id": 729893,
-      "person": {
-        "id": 629498,
-        "fullName": "Johan Quezada",
-        "link": "/api/v1/people/629498",
-        "nameSlug": "johan-quezada-629498"
-      },
-      "toTeam": {
-        "id": 668,
-        "name": "Toros del Este",
-        "link": "/api/v1/teams/668"
-      },
-      "date": "2023-10-28",
-      "effectiveDate": "2023-10-28",
-      "resolutionDate": "2023-10-28",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Johan Quezada assigned to Toros del Este."
-    },
-    {
       "id": 734722,
       "person": {
         "id": 629498,
@@ -1382,6 +1362,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Toros del Este activated RHP Johan Quezada."
+    },
+    {
+      "id": 729893,
+      "person": {
+        "id": 629498,
+        "fullName": "Johan Quezada",
+        "link": "/api/v1/people/629498",
+        "nameSlug": "johan-quezada-629498"
+      },
+      "toTeam": {
+        "id": 668,
+        "name": "Toros del Este",
+        "link": "/api/v1/teams/668"
+      },
+      "date": "2023-10-28",
+      "effectiveDate": "2023-10-28",
+      "resolutionDate": "2023-10-28",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Johan Quezada assigned to Toros del Este."
     },
     {
       "id": 772281,
@@ -1424,26 +1424,6 @@
       "description": "RHP Johan Quezada assigned to Guerreros de Oaxaca."
     },
     {
-      "id": 796635,
-      "person": {
-        "id": 629498,
-        "fullName": "Johan Quezada",
-        "link": "/api/v1/people/629498",
-        "nameSlug": "johan-quezada-629498"
-      },
-      "toTeam": {
-        "id": 579,
-        "name": "Guerreros de Oaxaca",
-        "link": "/api/v1/teams/579"
-      },
-      "date": "2024-08-27",
-      "effectiveDate": "2024-08-27",
-      "resolutionDate": "2024-08-27",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Johan Quezada assigned to Guerreros de Oaxaca."
-    },
-    {
       "id": 830724,
       "person": {
         "id": 629498,
@@ -1462,6 +1442,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Guerreros de Oaxaca activated RHP Johan Quezada from the reserve list."
+    },
+    {
+      "id": 796635,
+      "person": {
+        "id": 629498,
+        "fullName": "Johan Quezada",
+        "link": "/api/v1/people/629498",
+        "nameSlug": "johan-quezada-629498"
+      },
+      "toTeam": {
+        "id": 579,
+        "name": "Guerreros de Oaxaca",
+        "link": "/api/v1/teams/579"
+      },
+      "date": "2024-08-27",
+      "effectiveDate": "2024-08-27",
+      "resolutionDate": "2024-08-27",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Johan Quezada assigned to Guerreros de Oaxaca."
     }
   ]
 }

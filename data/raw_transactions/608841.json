@@ -1,7 +1,7 @@
 {
   "player_id": 608841,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:dc426469c41baa74bfdb4f798880416046df13364966ee19e68f4461bb502b48",
+  "fetched_at": "2026-12-14T08:18:36Z",
+  "checksum": "sha256:769a2e89273669cde9dd8834b2066cee731d23628eff2d432b2339566677f4af",
   "transactions": [
     {
       "id": 370715,
@@ -247,7 +247,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2015-01-28",
@@ -342,26 +342,6 @@
       "description": "Tomateros de Culiacan placed IF Joey Meneses on the reserve list."
     },
     {
-      "id": 381155,
-      "person": {
-        "id": 608841,
-        "fullName": "Joey Meneses",
-        "link": "/api/v1/people/608841",
-        "nameSlug": "joey-meneses-608841"
-      },
-      "toTeam": {
-        "id": 678,
-        "name": "Tomateros de Culiacan",
-        "link": "/api/v1/teams/678"
-      },
-      "date": "2015-12-12",
-      "effectiveDate": "2015-12-12",
-      "resolutionDate": "2015-12-12",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Tomateros de Culiacan placed 1B Joey Meneses on the reserve list."
-    },
-    {
       "id": 251786,
       "person": {
         "id": 608841,
@@ -380,6 +360,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Tomateros de Culiacan activated 1B Joey Meneses."
+    },
+    {
+      "id": 381155,
+      "person": {
+        "id": 608841,
+        "fullName": "Joey Meneses",
+        "link": "/api/v1/people/608841",
+        "nameSlug": "joey-meneses-608841"
+      },
+      "toTeam": {
+        "id": 678,
+        "name": "Tomateros de Culiacan",
+        "link": "/api/v1/teams/678"
+      },
+      "date": "2015-12-12",
+      "effectiveDate": "2015-12-12",
+      "resolutionDate": "2015-12-12",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Tomateros de Culiacan placed 1B Joey Meneses on the reserve list."
     },
     {
       "id": 257542,
@@ -535,7 +535,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2018-01-30",
@@ -655,7 +655,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2020-02-01",
@@ -664,26 +664,6 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "1B Joey Meneses assigned to Mexico."
-    },
-    {
-      "id": 489838,
-      "person": {
-        "id": 608841,
-        "fullName": "Joey Meneses",
-        "link": "/api/v1/people/608841",
-        "nameSlug": "joey-meneses-608841"
-      },
-      "toTeam": {
-        "id": 546,
-        "name": "Portland Sea Dogs",
-        "link": "/api/v1/teams/546"
-      },
-      "date": "2020-03-29",
-      "effectiveDate": "2020-03-29",
-      "resolutionDate": "2020-03-29",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "1B Joey Meneses assigned to Portland Sea Dogs."
     },
     {
       "id": 489001,
@@ -707,6 +687,26 @@
     },
     {
       "id": 442011,
+      "person": {
+        "id": 608841,
+        "fullName": "Joey Meneses",
+        "link": "/api/v1/people/608841",
+        "nameSlug": "joey-meneses-608841"
+      },
+      "toTeam": {
+        "id": 546,
+        "name": "Portland Sea Dogs",
+        "link": "/api/v1/teams/546"
+      },
+      "date": "2020-03-29",
+      "effectiveDate": "2020-03-29",
+      "resolutionDate": "2020-03-29",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "1B Joey Meneses assigned to Portland Sea Dogs."
+    },
+    {
+      "id": 489838,
       "person": {
         "id": 608841,
         "fullName": "Joey Meneses",
@@ -755,7 +755,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2021-01-31",
@@ -959,7 +959,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2022-01-24",
@@ -1030,7 +1030,7 @@
       "description": "1B Joey Meneses assigned to Washington Nationals."
     },
     {
-      "id": 684944,
+      "id": 684668,
       "person": {
         "id": 608841,
         "fullName": "Joey Meneses",
@@ -1050,7 +1050,7 @@
       "description": "Washington Nationals activated 1B Joey Meneses."
     },
     {
-      "id": 684668,
+      "id": 684944,
       "person": {
         "id": 608841,
         "fullName": "Joey Meneses",
@@ -1154,7 +1154,7 @@
       "description": "Washington Nationals placed 1B Joey Meneses on the paternity list."
     },
     {
-      "id": 693435,
+      "id": 752547,
       "person": {
         "id": 608841,
         "fullName": "Joey Meneses",
@@ -1174,7 +1174,7 @@
       "description": "Washington Nationals activated 1B Joey Meneses from the paternity list."
     },
     {
-      "id": 752547,
+      "id": 693435,
       "person": {
         "id": 608841,
         "fullName": "Joey Meneses",
@@ -1262,27 +1262,7 @@
       "description": "Washington Nationals recalled 1B Joey Meneses from Rochester Red Wings."
     },
     {
-      "id": 802777,
-      "person": {
-        "id": 608841,
-        "fullName": "Joey Meneses",
-        "link": "/api/v1/people/608841",
-        "nameSlug": "joey-meneses-608841"
-      },
-      "toTeam": {
-        "id": 678,
-        "name": "Tomateros de Culiacan",
-        "link": "/api/v1/teams/678"
-      },
-      "date": "2024-10-18",
-      "effectiveDate": "2024-10-18",
-      "resolutionDate": "2024-10-18",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "1B Joey Meneses assigned to Tomateros de Culiacan."
-    },
-    {
-      "id": 807134,
+      "id": 807133,
       "person": {
         "id": 608841,
         "fullName": "Joey Meneses",
@@ -1322,7 +1302,7 @@
       "description": "Tomateros de Culiacan activated 1B Joey Meneses."
     },
     {
-      "id": 807133,
+      "id": 807134,
       "person": {
         "id": 608841,
         "fullName": "Joey Meneses",
@@ -1340,6 +1320,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Tomateros de Culiacan activated 1B Joey Meneses."
+    },
+    {
+      "id": 802777,
+      "person": {
+        "id": 608841,
+        "fullName": "Joey Meneses",
+        "link": "/api/v1/people/608841",
+        "nameSlug": "joey-meneses-608841"
+      },
+      "toTeam": {
+        "id": 678,
+        "name": "Tomateros de Culiacan",
+        "link": "/api/v1/teams/678"
+      },
+      "date": "2024-10-18",
+      "effectiveDate": "2024-10-18",
+      "resolutionDate": "2024-10-18",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "1B Joey Meneses assigned to Tomateros de Culiacan."
     },
     {
       "id": 804527,
@@ -1426,26 +1426,6 @@
       "description": "New York Mets signed free agent 1B Joey Meneses to a minor league contract."
     },
     {
-      "id": 807136,
-      "person": {
-        "id": 608841,
-        "fullName": "Joey Meneses",
-        "link": "/api/v1/people/608841",
-        "nameSlug": "joey-meneses-608841"
-      },
-      "toTeam": {
-        "id": 552,
-        "name": "Syracuse Mets",
-        "link": "/api/v1/teams/552"
-      },
-      "date": "2024-11-27",
-      "effectiveDate": "2024-11-27",
-      "resolutionDate": "2024-11-27",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "1B Joey Meneses assigned to Syracuse Mets."
-    },
-    {
       "id": 822628,
       "person": {
         "id": 608841,
@@ -1464,6 +1444,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Syracuse Mets activated 1B Joey Meneses."
+    },
+    {
+      "id": 807136,
+      "person": {
+        "id": 608841,
+        "fullName": "Joey Meneses",
+        "link": "/api/v1/people/608841",
+        "nameSlug": "joey-meneses-608841"
+      },
+      "toTeam": {
+        "id": 552,
+        "name": "Syracuse Mets",
+        "link": "/api/v1/teams/552"
+      },
+      "date": "2024-11-27",
+      "effectiveDate": "2024-11-27",
+      "resolutionDate": "2024-11-27",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "1B Joey Meneses assigned to Syracuse Mets."
     },
     {
       "id": 859764,
@@ -1526,26 +1526,6 @@
       "description": "Syracuse Mets activated 1B Joey Meneses from the 7-day injured list."
     },
     {
-      "id": 873693,
-      "person": {
-        "id": 608841,
-        "fullName": "Joey Meneses",
-        "link": "/api/v1/people/608841",
-        "nameSlug": "joey-meneses-608841"
-      },
-      "toTeam": {
-        "id": 678,
-        "name": "Tomateros de Culiacan",
-        "link": "/api/v1/teams/678"
-      },
-      "date": "2025-10-21",
-      "effectiveDate": "2025-10-21",
-      "resolutionDate": "2025-10-21",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "1B Joey Meneses assigned to Tomateros de Culiacan."
-    },
-    {
       "id": 877338,
       "person": {
         "id": 608841,
@@ -1564,6 +1544,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Tomateros de Culiacan activated 1B Joey Meneses."
+    },
+    {
+      "id": 873693,
+      "person": {
+        "id": 608841,
+        "fullName": "Joey Meneses",
+        "link": "/api/v1/people/608841",
+        "nameSlug": "joey-meneses-608841"
+      },
+      "toTeam": {
+        "id": 678,
+        "name": "Tomateros de Culiacan",
+        "link": "/api/v1/teams/678"
+      },
+      "date": "2025-10-21",
+      "effectiveDate": "2025-10-21",
+      "resolutionDate": "2025-10-21",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "1B Joey Meneses assigned to Tomateros de Culiacan."
     },
     {
       "id": 876232,
@@ -1635,7 +1635,6 @@
       },
       "toTeam": {
         "id": 6487,
-        "name": "Mexico Verde",
         "link": "/api/v1/teams/6487"
       },
       "date": "2026-01-27",
@@ -1666,7 +1665,7 @@
       "description": "Athletics invited non-roster 1B Joey Meneses to spring training."
     },
     {
-      "id": 884888,
+      "id": 944598,
       "person": {
         "id": 608841,
         "fullName": "Joey Meneses",
@@ -1686,7 +1685,7 @@
       "description": "Mexico activated 1B Joey Meneses."
     },
     {
-      "id": 944598,
+      "id": 884888,
       "person": {
         "id": 608841,
         "fullName": "Joey Meneses",

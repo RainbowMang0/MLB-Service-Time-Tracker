@@ -1,7 +1,7 @@
 {
   "player_id": 641432,
-  "fetched_at": "2026-11-28T19:38:40Z",
-  "checksum": "sha256:f9d52c3feaca98e3d8a2f5717151b0d5035d8462e8db935527f8d8a1aa840a16",
+  "fetched_at": "2026-12-14T08:18:36Z",
+  "checksum": "sha256:22324c00e1b72b7e5c77e892075b93a8c68d17215f7623732bd952c4be825cda",
   "transactions": [
     {
       "id": 231479,
@@ -755,6 +755,26 @@
       "description": "Texas Rangers activated LF Willie Calhoun."
     },
     {
+      "id": 614858,
+      "person": {
+        "id": 641432,
+        "fullName": "Willie Calhoun",
+        "link": "/api/v1/people/641432",
+        "nameSlug": "willie-calhoun-641432"
+      },
+      "toTeam": {
+        "id": 140,
+        "name": "Texas Rangers",
+        "link": "/api/v1/teams/140"
+      },
+      "date": "2021-12-01",
+      "effectiveDate": "2021-12-01",
+      "resolutionDate": "2021-12-01",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Texas Rangers activated LF Willie Calhoun."
+    },
+    {
       "id": 615395,
       "person": {
         "id": 641432,
@@ -776,26 +796,6 @@
     },
     {
       "id": 600997,
-      "person": {
-        "id": 641432,
-        "fullName": "Willie Calhoun",
-        "link": "/api/v1/people/641432",
-        "nameSlug": "willie-calhoun-641432"
-      },
-      "toTeam": {
-        "id": 140,
-        "name": "Texas Rangers",
-        "link": "/api/v1/teams/140"
-      },
-      "date": "2021-12-01",
-      "effectiveDate": "2021-12-01",
-      "resolutionDate": "2021-12-01",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Texas Rangers activated LF Willie Calhoun."
-    },
-    {
-      "id": 614858,
       "person": {
         "id": 641432,
         "fullName": "Willie Calhoun",
@@ -1555,26 +1555,6 @@
       "description": "Tigres de Quintana Roo released 1B Willie Calhoun."
     },
     {
-      "id": 901346,
-      "person": {
-        "id": 641432,
-        "fullName": "Willie Calhoun",
-        "link": "/api/v1/people/641432",
-        "nameSlug": "willie-calhoun-641432"
-      },
-      "toTeam": {
-        "id": 6304,
-        "name": "Charros de Jalisco",
-        "link": "/api/v1/teams/6304"
-      },
-      "date": "2025-07-29",
-      "effectiveDate": "2025-07-29",
-      "resolutionDate": "2025-07-29",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Charros de Jalisco activated 1B Willie Calhoun."
-    },
-    {
       "id": 859826,
       "person": {
         "id": 641432,
@@ -1593,6 +1573,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Charros de Jalisco signed free agent 1B Willie Calhoun."
+    },
+    {
+      "id": 901346,
+      "person": {
+        "id": 641432,
+        "fullName": "Willie Calhoun",
+        "link": "/api/v1/people/641432",
+        "nameSlug": "willie-calhoun-641432"
+      },
+      "toTeam": {
+        "id": 6304,
+        "name": "Charros de Jalisco",
+        "link": "/api/v1/teams/6304"
+      },
+      "date": "2025-07-29",
+      "effectiveDate": "2025-07-29",
+      "resolutionDate": "2025-07-29",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Charros de Jalisco activated 1B Willie Calhoun."
     },
     {
       "id": 872563,
@@ -1644,7 +1644,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2026-01-27",

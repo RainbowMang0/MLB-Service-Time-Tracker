@@ -1,7 +1,7 @@
 {
   "player_id": 622103,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:93929616ef277ead0b660cb139969fb15eb93146598b10424ad674a9f84fab55",
+  "fetched_at": "2026-12-14T08:18:36Z",
+  "checksum": "sha256:e285d5800cd86b3022605deb581510a8a4f78412baf662443b5e2a13f07737fd",
   "transactions": [
     {
       "id": 180286,
@@ -64,26 +64,6 @@
       "description": "RHP Gerardo Reyes assigned to Yaquis de Obregon."
     },
     {
-      "id": 209831,
-      "person": {
-        "id": 622103,
-        "fullName": "Gerardo Reyes",
-        "link": "/api/v1/people/622103",
-        "nameSlug": "gerardo-reyes-622103"
-      },
-      "toTeam": {
-        "id": 680,
-        "name": "Yaquis de Obregon",
-        "link": "/api/v1/teams/680"
-      },
-      "date": "2014-10-21",
-      "effectiveDate": "2014-10-21",
-      "resolutionDate": "2014-10-21",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Yaquis de Obregon placed RHP Gerardo Reyes on the reserve list."
-    },
-    {
       "id": 211280,
       "person": {
         "id": 622103,
@@ -102,6 +82,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Yaquis de Obregon activated RHP Gerardo Reyes."
+    },
+    {
+      "id": 209831,
+      "person": {
+        "id": 622103,
+        "fullName": "Gerardo Reyes",
+        "link": "/api/v1/people/622103",
+        "nameSlug": "gerardo-reyes-622103"
+      },
+      "toTeam": {
+        "id": 680,
+        "name": "Yaquis de Obregon",
+        "link": "/api/v1/teams/680"
+      },
+      "date": "2014-10-21",
+      "effectiveDate": "2014-10-21",
+      "resolutionDate": "2014-10-21",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Yaquis de Obregon placed RHP Gerardo Reyes on the reserve list."
     },
     {
       "id": 213284,
@@ -360,7 +360,7 @@
       "description": "RHP Gerardo Reyes assigned to CAL South Division All-Stars."
     },
     {
-      "id": 332937,
+      "id": 470945,
       "person": {
         "id": 622103,
         "fullName": "Gerardo Reyes",
@@ -380,7 +380,7 @@
       "description": "RHP Gerardo Reyes assigned to San Diego Padres Futures."
     },
     {
-      "id": 470945,
+      "id": 332937,
       "person": {
         "id": 622103,
         "fullName": "Gerardo Reyes",
@@ -1268,26 +1268,6 @@
       "description": "RHP Gerardo Reyes elected free agency."
     },
     {
-      "id": 664198,
-      "person": {
-        "id": 622103,
-        "fullName": "Gerardo Reyes",
-        "link": "/api/v1/people/622103",
-        "nameSlug": "gerardo-reyes-622103"
-      },
-      "toTeam": {
-        "id": 108,
-        "name": "Los Angeles Angels",
-        "link": "/api/v1/teams/108"
-      },
-      "date": "2022-12-19",
-      "effectiveDate": "2022-12-19",
-      "resolutionDate": "2022-12-19",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Los Angeles Angels signed free agent RHP Gerardo Reyes to a minor league contract."
-    },
-    {
       "id": 679084,
       "person": {
         "id": 622103,
@@ -1306,6 +1286,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "RHP Gerardo Reyes roster status changed by Los Angeles Angels."
+    },
+    {
+      "id": 664198,
+      "person": {
+        "id": 622103,
+        "fullName": "Gerardo Reyes",
+        "link": "/api/v1/people/622103",
+        "nameSlug": "gerardo-reyes-622103"
+      },
+      "toTeam": {
+        "id": 108,
+        "name": "Los Angeles Angels",
+        "link": "/api/v1/teams/108"
+      },
+      "date": "2022-12-19",
+      "effectiveDate": "2022-12-19",
+      "resolutionDate": "2022-12-19",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Los Angeles Angels signed free agent RHP Gerardo Reyes to a minor league contract."
     },
     {
       "id": 670082,
@@ -1792,7 +1792,7 @@
       "description": "RHP Gerardo Reyes assigned to Yaquis de Obregon."
     },
     {
-      "id": 739198,
+      "id": 735145,
       "person": {
         "id": 622103,
         "fullName": "Gerardo Reyes",
@@ -1807,9 +1807,9 @@
       "date": "2023-12-10",
       "effectiveDate": "2023-12-10",
       "resolutionDate": "2023-12-10",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "RHP Gerardo Reyes roster status changed by Oakland Athletics."
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Oakland Athletics signed free agent RHP Gerardo Reyes to a minor league contract."
     },
     {
       "id": 735147,
@@ -1832,7 +1832,7 @@
       "description": "RHP Gerardo Reyes assigned to Las Vegas Aviators."
     },
     {
-      "id": 735145,
+      "id": 739198,
       "person": {
         "id": 622103,
         "fullName": "Gerardo Reyes",
@@ -1847,9 +1847,9 @@
       "date": "2023-12-10",
       "effectiveDate": "2023-12-10",
       "resolutionDate": "2023-12-10",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Oakland Athletics signed free agent RHP Gerardo Reyes to a minor league contract."
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "RHP Gerardo Reyes roster status changed by Oakland Athletics."
     },
     {
       "id": 735259,
@@ -1892,7 +1892,7 @@
       "description": "Las Vegas Aviators placed RHP Gerardo Reyes on the 7-day injured list."
     },
     {
-      "id": 765426,
+      "id": 765032,
       "person": {
         "id": 622103,
         "fullName": "Gerardo Reyes",
@@ -1912,7 +1912,7 @@
       "description": "Las Vegas Aviators activated RHP Gerardo Reyes from the 7-day injured list."
     },
     {
-      "id": 765032,
+      "id": 765426,
       "person": {
         "id": 622103,
         "fullName": "Gerardo Reyes",
@@ -2129,7 +2129,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2026-01-27",

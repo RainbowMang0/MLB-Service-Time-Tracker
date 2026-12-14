@@ -1,7 +1,7 @@
 {
   "player_id": 641927,
-  "fetched_at": "2026-11-21T18:47:39Z",
-  "checksum": "sha256:46a483fd302503bec1b76ab7d7b2ab46f57cf5607b17b46530616e0613c4d53c",
+  "fetched_at": "2026-12-14T08:18:36Z",
+  "checksum": "sha256:c902d5a4f781b98564c498e180873956dfc276c559bdd45266ada94cd3c4e6a5",
   "transactions": [
     {
       "id": 318979,
@@ -318,7 +318,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {
@@ -449,6 +449,26 @@
       "description": "Minnesota Twins placed RHP Bailey Ober on the 10-day injured list. Right hip strain."
     },
     {
+      "id": 615481,
+      "person": {
+        "id": 641927,
+        "fullName": "Bailey Ober",
+        "link": "/api/v1/people/641927",
+        "nameSlug": "bailey-ober-641927"
+      },
+      "toTeam": {
+        "id": 142,
+        "name": "Minnesota Twins",
+        "link": "/api/v1/teams/142"
+      },
+      "date": "2021-10-05",
+      "effectiveDate": "2021-10-05",
+      "resolutionDate": "2021-10-05",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Minnesota Twins activated RHP Bailey Ober from the 10-day injured list."
+    },
+    {
       "id": 520100,
       "person": {
         "id": 641927,
@@ -470,26 +490,6 @@
     },
     {
       "id": 614944,
-      "person": {
-        "id": 641927,
-        "fullName": "Bailey Ober",
-        "link": "/api/v1/people/641927",
-        "nameSlug": "bailey-ober-641927"
-      },
-      "toTeam": {
-        "id": 142,
-        "name": "Minnesota Twins",
-        "link": "/api/v1/teams/142"
-      },
-      "date": "2021-10-05",
-      "effectiveDate": "2021-10-05",
-      "resolutionDate": "2021-10-05",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Minnesota Twins activated RHP Bailey Ober from the 10-day injured list."
-    },
-    {
-      "id": 615481,
       "person": {
         "id": 641927,
         "fullName": "Bailey Ober",
@@ -1133,7 +1133,7 @@
       "description": "Minnesota Twins sent RHP Bailey Ober on a rehab assignment to Cedar Rapids Kernels."
     },
     {
-      "id": 926364,
+      "id": 924943,
       "person": {
         "id": 641927,
         "fullName": "Bailey Ober",
@@ -1158,7 +1158,7 @@
       "description": "Minnesota Twins sent RHP Bailey Ober on a rehab assignment to St. Paul Saints."
     },
     {
-      "id": 924943,
+      "id": 926364,
       "person": {
         "id": 641927,
         "fullName": "Bailey Ober",

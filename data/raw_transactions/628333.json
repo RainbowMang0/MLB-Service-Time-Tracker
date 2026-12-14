@@ -1,7 +1,7 @@
 {
   "player_id": 628333,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:1e81e35a16b8afd635fb20576f25b2eb0880847caf5107cd50fbcdfc12462696",
+  "fetched_at": "2026-12-14T08:18:36Z",
+  "checksum": "sha256:5cc497e253db7ee3425914fb6f09dbad7a7850ffea80e7a062e8472288a1cd5a",
   "transactions": [
     {
       "id": 177212,
@@ -1127,7 +1127,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2024-02-01",
@@ -1218,26 +1218,6 @@
       "description": "Leones de Yucatan placed RHP Odrisamer Despaigne on the reserve list."
     },
     {
-      "id": 794630,
-      "person": {
-        "id": 628333,
-        "fullName": "Odrisamer Despaigne",
-        "link": "/api/v1/people/628333",
-        "nameSlug": "odrisamer-despaigne-628333"
-      },
-      "toTeam": {
-        "id": 496,
-        "name": "Leones de Yucatan",
-        "link": "/api/v1/teams/496"
-      },
-      "date": "2024-08-15",
-      "effectiveDate": "2024-08-15",
-      "resolutionDate": "2024-08-15",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Odrisamer Despaigne assigned to Leones de Yucatan."
-    },
-    {
       "id": 830175,
       "person": {
         "id": 628333,
@@ -1276,6 +1256,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Leones de Yucatan activated RHP Odrisamer Despaigne from the reserve list."
+    },
+    {
+      "id": 794630,
+      "person": {
+        "id": 628333,
+        "fullName": "Odrisamer Despaigne",
+        "link": "/api/v1/people/628333",
+        "nameSlug": "odrisamer-despaigne-628333"
+      },
+      "toTeam": {
+        "id": 496,
+        "name": "Leones de Yucatan",
+        "link": "/api/v1/teams/496"
+      },
+      "date": "2024-08-15",
+      "effectiveDate": "2024-08-15",
+      "resolutionDate": "2024-08-15",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Odrisamer Despaigne assigned to Leones de Yucatan."
     },
     {
       "id": 801649,
@@ -1362,7 +1362,7 @@
       "description": "Leones de Yucatan placed RHP Odrisamer Despaigne on the 15-day injured list."
     },
     {
-      "id": 901195,
+      "id": 841081,
       "person": {
         "id": 628333,
         "fullName": "Odrisamer Despaigne",
@@ -1382,7 +1382,7 @@
       "description": "Leones de Yucatan activated RHP Odrisamer Despaigne from the 15-day injured list."
     },
     {
-      "id": 841081,
+      "id": 901195,
       "person": {
         "id": 628333,
         "fullName": "Odrisamer Despaigne",
@@ -1475,7 +1475,6 @@
       },
       "toTeam": {
         "id": 6487,
-        "name": "Mexico Verde",
         "link": "/api/v1/teams/6487"
       },
       "date": "2026-01-30",
