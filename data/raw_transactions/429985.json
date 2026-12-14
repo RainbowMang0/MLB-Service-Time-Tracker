@@ -1,7 +1,7 @@
 {
   "player_id": 429985,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:6520be7e90f5b6d17fd291be988dd72b4f90b290b0c7890d3d11f28dbd2fba6c",
+  "fetched_at": "2026-12-14T07:24:29Z",
+  "checksum": "sha256:a5782ee3449e3e06827f56f6a1daeddcb6469a4c848b408bc82797ee72bbef08",
   "transactions": [
     {
       "id": 2061,
@@ -274,6 +274,26 @@
       "description": "Washington Nationals signed free agent RHP Chad Gaudin to a minor league contract and invited him to spring training."
     },
     {
+      "id": 80546,
+      "person": {
+        "id": 429985,
+        "fullName": "Chad Gaudin",
+        "link": "/api/v1/people/429985",
+        "nameSlug": "chad-gaudin-429985"
+      },
+      "toTeam": {
+        "id": 120,
+        "name": "Washington Nationals",
+        "link": "/api/v1/teams/120"
+      },
+      "date": "2011-03-30",
+      "effectiveDate": "2011-03-30",
+      "resolutionDate": "2011-03-30",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Washington Nationals activated RHP Chad Gaudin."
+    },
+    {
       "id": 80545,
       "person": {
         "id": 429985,
@@ -297,26 +317,6 @@
       "typeCode": "SE",
       "typeDesc": "Selected",
       "description": "Washington Nationals selected the contract of Chad Gaudin from Syracuse Chiefs."
-    },
-    {
-      "id": 80546,
-      "person": {
-        "id": 429985,
-        "fullName": "Chad Gaudin",
-        "link": "/api/v1/people/429985",
-        "nameSlug": "chad-gaudin-429985"
-      },
-      "toTeam": {
-        "id": 120,
-        "name": "Washington Nationals",
-        "link": "/api/v1/teams/120"
-      },
-      "date": "2011-03-30",
-      "effectiveDate": "2011-03-30",
-      "resolutionDate": "2011-03-30",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Washington Nationals activated RHP Chad Gaudin."
     },
     {
       "id": 84302,
@@ -549,26 +549,6 @@
       "description": "Miami Marlins signed free agent RHP Chad Gaudin to a minor league contract and invited him to spring training."
     },
     {
-      "id": 113104,
-      "person": {
-        "id": 429985,
-        "fullName": "Chad Gaudin",
-        "link": "/api/v1/people/429985",
-        "nameSlug": "chad-gaudin-429985"
-      },
-      "toTeam": {
-        "id": 146,
-        "name": "Miami Marlins",
-        "link": "/api/v1/teams/146"
-      },
-      "date": "2012-04-01",
-      "effectiveDate": "2012-04-01",
-      "resolutionDate": "2012-04-01",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Miami Marlins activated RHP Chad Gaudin."
-    },
-    {
       "id": 113102,
       "person": {
         "id": 429985,
@@ -592,6 +572,26 @@
       "typeCode": "SE",
       "typeDesc": "Selected",
       "description": "Miami Marlins selected the contract of Chad Gaudin from New Orleans Zephyrs."
+    },
+    {
+      "id": 113104,
+      "person": {
+        "id": 429985,
+        "fullName": "Chad Gaudin",
+        "link": "/api/v1/people/429985",
+        "nameSlug": "chad-gaudin-429985"
+      },
+      "toTeam": {
+        "id": 146,
+        "name": "Miami Marlins",
+        "link": "/api/v1/teams/146"
+      },
+      "date": "2012-04-01",
+      "effectiveDate": "2012-04-01",
+      "resolutionDate": "2012-04-01",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Miami Marlins activated RHP Chad Gaudin."
     },
     {
       "id": 138442,
@@ -678,26 +678,6 @@
       "description": "San Francisco Giants placed RHP Chad Gaudin on the 15-day disabled list retroactive to June 21, 2013. Bruised right elbow."
     },
     {
-      "id": 163266,
-      "person": {
-        "id": 429985,
-        "fullName": "Chad Gaudin",
-        "link": "/api/v1/people/429985",
-        "nameSlug": "chad-gaudin-429985"
-      },
-      "toTeam": {
-        "id": 137,
-        "name": "San Francisco Giants",
-        "link": "/api/v1/teams/137"
-      },
-      "date": "2013-07-07",
-      "effectiveDate": "2013-07-07",
-      "resolutionDate": "2013-07-07",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "San Francisco Giants activated RHP Chad Gaudin from the 15-day disabled list."
-    },
-    {
       "id": 168842,
       "person": {
         "id": 429985,
@@ -716,6 +696,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Chad Gaudin roster status changed by San Francisco Giants."
+    },
+    {
+      "id": 163266,
+      "person": {
+        "id": 429985,
+        "fullName": "Chad Gaudin",
+        "link": "/api/v1/people/429985",
+        "nameSlug": "chad-gaudin-429985"
+      },
+      "toTeam": {
+        "id": 137,
+        "name": "San Francisco Giants",
+        "link": "/api/v1/teams/137"
+      },
+      "date": "2013-07-07",
+      "effectiveDate": "2013-07-07",
+      "resolutionDate": "2013-07-07",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "San Francisco Giants activated RHP Chad Gaudin from the 15-day disabled list."
     },
     {
       "id": 168852,
@@ -798,26 +798,6 @@
       "description": "Philadelphia Phillies released RHP Chad Gaudin."
     },
     {
-      "id": 216357,
-      "person": {
-        "id": 429985,
-        "fullName": "Chad Gaudin",
-        "link": "/api/v1/people/429985",
-        "nameSlug": "chad-gaudin-429985"
-      },
-      "toTeam": {
-        "id": 119,
-        "name": "Los Angeles Dodgers",
-        "link": "/api/v1/teams/119"
-      },
-      "date": "2015-02-25",
-      "effectiveDate": "2015-02-25",
-      "resolutionDate": "2015-02-25",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Los Angeles Dodgers signed free agent RHP Chad Gaudin to a minor league contract and invited him to spring training."
-    },
-    {
       "id": 216358,
       "person": {
         "id": 429985,
@@ -836,6 +816,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Chad Gaudin assigned to Oklahoma City Dodgers."
+    },
+    {
+      "id": 216357,
+      "person": {
+        "id": 429985,
+        "fullName": "Chad Gaudin",
+        "link": "/api/v1/people/429985",
+        "nameSlug": "chad-gaudin-429985"
+      },
+      "toTeam": {
+        "id": 119,
+        "name": "Los Angeles Dodgers",
+        "link": "/api/v1/teams/119"
+      },
+      "date": "2015-02-25",
+      "effectiveDate": "2015-02-25",
+      "resolutionDate": "2015-02-25",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Los Angeles Dodgers signed free agent RHP Chad Gaudin to a minor league contract and invited him to spring training."
     },
     {
       "id": 250570,
@@ -1171,7 +1171,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2019-01-29",

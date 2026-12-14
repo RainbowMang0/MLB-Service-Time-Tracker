@@ -1,7 +1,7 @@
 {
   "player_id": 430652,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:7143526b081ef91e21afb46264a15c962b419a0062f216ad7bb718e4f9ba166e",
+  "fetched_at": "2026-12-14T07:24:29Z",
+  "checksum": "sha256:3be5377ae25a9b06fea5410c9b47c2591d4b6f003711896d1cb097f065cf3bb7",
   "transactions": [
     {
       "id": 1336,
@@ -94,46 +94,6 @@
       "description": "Houston Astros designated RF Jason Bourgeois for assignment."
     },
     {
-      "id": 141232,
-      "person": {
-        "id": 430652,
-        "fullName": "Jason Bourgeois",
-        "link": "/api/v1/people/430652",
-        "nameSlug": "jason-bourgeois-430652"
-      },
-      "toTeam": {
-        "id": 117,
-        "name": "Houston Astros",
-        "link": "/api/v1/teams/117"
-      },
-      "date": "2010-01-15",
-      "effectiveDate": "2010-01-15",
-      "resolutionDate": "2010-01-15",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Jason Bourgeois roster status changed by Houston Astros."
-    },
-    {
-      "id": 31511,
-      "person": {
-        "id": 430652,
-        "fullName": "Jason Bourgeois",
-        "link": "/api/v1/people/430652",
-        "nameSlug": "jason-bourgeois-430652"
-      },
-      "toTeam": {
-        "id": 117,
-        "name": "Houston Astros",
-        "link": "/api/v1/teams/117"
-      },
-      "date": "2010-01-15",
-      "effectiveDate": "2010-01-15",
-      "resolutionDate": "2010-01-15",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "Houston Astros invited non-roster RF Jason Bourgeois to spring training."
-    },
-    {
       "id": 31436,
       "person": {
         "id": 430652,
@@ -157,6 +117,46 @@
       "typeCode": "OUT",
       "typeDesc": "Outrighted",
       "description": "Houston Astros sent Jason Bourgeois outright to Round Rock Express."
+    },
+    {
+      "id": 31511,
+      "person": {
+        "id": 430652,
+        "fullName": "Jason Bourgeois",
+        "link": "/api/v1/people/430652",
+        "nameSlug": "jason-bourgeois-430652"
+      },
+      "toTeam": {
+        "id": 117,
+        "name": "Houston Astros",
+        "link": "/api/v1/teams/117"
+      },
+      "date": "2010-01-15",
+      "effectiveDate": "2010-01-15",
+      "resolutionDate": "2010-01-15",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "Houston Astros invited non-roster RF Jason Bourgeois to spring training."
+    },
+    {
+      "id": 141232,
+      "person": {
+        "id": 430652,
+        "fullName": "Jason Bourgeois",
+        "link": "/api/v1/people/430652",
+        "nameSlug": "jason-bourgeois-430652"
+      },
+      "toTeam": {
+        "id": 117,
+        "name": "Houston Astros",
+        "link": "/api/v1/teams/117"
+      },
+      "date": "2010-01-15",
+      "effectiveDate": "2010-01-15",
+      "resolutionDate": "2010-01-15",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Jason Bourgeois roster status changed by Houston Astros."
     },
     {
       "id": 56325,
@@ -184,26 +184,6 @@
       "description": "Houston Astros selected the contract of Jason Bourgeois from Round Rock Express."
     },
     {
-      "id": 60588,
-      "person": {
-        "id": 430652,
-        "fullName": "Jason Bourgeois",
-        "link": "/api/v1/people/430652",
-        "nameSlug": "jason-bourgeois-430652"
-      },
-      "toTeam": {
-        "id": 102,
-        "name": "Round Rock Express",
-        "link": "/api/v1/teams/102"
-      },
-      "date": "2010-07-02",
-      "effectiveDate": "2010-07-02",
-      "resolutionDate": "2010-07-02",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "CF Jason Bourgeois assigned to Round Rock Express."
-    },
-    {
       "id": 60080,
       "person": {
         "id": 430652,
@@ -222,6 +202,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "Jason Bourgeois assigned to Houston Astros."
+    },
+    {
+      "id": 60588,
+      "person": {
+        "id": 430652,
+        "fullName": "Jason Bourgeois",
+        "link": "/api/v1/people/430652",
+        "nameSlug": "jason-bourgeois-430652"
+      },
+      "toTeam": {
+        "id": 102,
+        "name": "Round Rock Express",
+        "link": "/api/v1/teams/102"
+      },
+      "date": "2010-07-02",
+      "effectiveDate": "2010-07-02",
+      "resolutionDate": "2010-07-02",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "CF Jason Bourgeois assigned to Round Rock Express."
     },
     {
       "id": 60083,
@@ -1262,7 +1262,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2017-01-29",

@@ -1,7 +1,7 @@
 {
   "player_id": 429715,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:1b9d423054e437084f330891635a89b5d5cb76b4c599046faa6e543f77ce135a",
+  "fetched_at": "2026-12-14T07:24:29Z",
+  "checksum": "sha256:fb93a5d8ae255e9fbf20842823e1095c732d4e53c8deed11aa62bd6c0f3f2ec0",
   "transactions": [
     {
       "id": 144414,
@@ -73,7 +73,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2010-02-01",
@@ -738,26 +738,6 @@
       "description": "Travis Blackley roster status changed by Houston Astros."
     },
     {
-      "id": 148923,
-      "person": {
-        "id": 429715,
-        "fullName": "Travis Blackley",
-        "link": "/api/v1/people/429715",
-        "nameSlug": "travis-blackley-429715"
-      },
-      "toTeam": {
-        "id": 117,
-        "name": "Houston Astros",
-        "link": "/api/v1/teams/117"
-      },
-      "date": "2013-04-06",
-      "effectiveDate": "2013-04-05",
-      "resolutionDate": "2013-04-05",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Houston Astros placed LHP Travis Blackley on the 15-day disabled list retroactive to April 5, 2013. Left shoulder strain."
-    },
-    {
       "id": 150193,
       "person": {
         "id": 429715,
@@ -776,6 +756,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Travis Blackley roster status changed by Houston Astros."
+    },
+    {
+      "id": 148923,
+      "person": {
+        "id": 429715,
+        "fullName": "Travis Blackley",
+        "link": "/api/v1/people/429715",
+        "nameSlug": "travis-blackley-429715"
+      },
+      "toTeam": {
+        "id": 117,
+        "name": "Houston Astros",
+        "link": "/api/v1/teams/117"
+      },
+      "date": "2013-04-06",
+      "effectiveDate": "2013-04-05",
+      "resolutionDate": "2013-04-05",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Houston Astros placed LHP Travis Blackley on the 15-day disabled list retroactive to April 5, 2013. Left shoulder strain."
     },
     {
       "id": 149945,
@@ -887,6 +887,26 @@
       "description": "LHP Travis Blackley roster status changed by Oklahoma City RedHawks."
     },
     {
+      "id": 168127,
+      "person": {
+        "id": 429715,
+        "fullName": "Travis Blackley",
+        "link": "/api/v1/people/429715",
+        "nameSlug": "travis-blackley-429715"
+      },
+      "toTeam": {
+        "id": 102,
+        "name": "Round Rock Express",
+        "link": "/api/v1/teams/102"
+      },
+      "date": "2013-08-14",
+      "effectiveDate": "2013-08-14",
+      "resolutionDate": "2013-08-14",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "Travis Blackley assigned to Round Rock Express."
+    },
+    {
       "id": 168125,
       "person": {
         "id": 429715,
@@ -909,26 +929,6 @@
       "typeCode": "TR",
       "typeDesc": "Trade",
       "description": "Houston Astros traded LHP Travis Blackley to Texas Rangers."
-    },
-    {
-      "id": 168127,
-      "person": {
-        "id": 429715,
-        "fullName": "Travis Blackley",
-        "link": "/api/v1/people/429715",
-        "nameSlug": "travis-blackley-429715"
-      },
-      "toTeam": {
-        "id": 102,
-        "name": "Round Rock Express",
-        "link": "/api/v1/teams/102"
-      },
-      "date": "2013-08-14",
-      "effectiveDate": "2013-08-14",
-      "resolutionDate": "2013-08-14",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "Travis Blackley assigned to Round Rock Express."
     },
     {
       "id": 168808,

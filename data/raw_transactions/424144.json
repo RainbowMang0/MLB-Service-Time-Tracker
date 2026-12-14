@@ -1,7 +1,7 @@
 {
   "player_id": 424144,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:142e960b4e1e19ed2141b08e632105b166f1d87f2a0fe70eeb11230c1c5241b2",
+  "fetched_at": "2026-12-14T07:24:29Z",
+  "checksum": "sha256:c5915cf0f97df44e53e5482e7d8e093506ea41b4487c174a265cfc7f2c32f0e9",
   "transactions": [
     {
       "id": 4226,
@@ -349,26 +349,6 @@
       "description": "New York Mets released LHP Oliver Perez."
     },
     {
-      "id": 85683,
-      "person": {
-        "id": 424144,
-        "fullName": "Oliver Pérez",
-        "link": "/api/v1/people/424144",
-        "nameSlug": "oliver-perez-424144"
-      },
-      "toTeam": {
-        "id": 120,
-        "name": "Washington Nationals",
-        "link": "/api/v1/teams/120"
-      },
-      "date": "2011-03-25",
-      "effectiveDate": "2011-03-25",
-      "resolutionDate": "2011-03-25",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "Oliver Perez assigned to Washington Nationals."
-    },
-    {
       "id": 85684,
       "person": {
         "id": 424144,
@@ -387,6 +367,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Washington Nationals signed free agent LHP Oliver Perez to a minor league contract."
+    },
+    {
+      "id": 85683,
+      "person": {
+        "id": 424144,
+        "fullName": "Oliver Pérez",
+        "link": "/api/v1/people/424144",
+        "nameSlug": "oliver-perez-424144"
+      },
+      "toTeam": {
+        "id": 120,
+        "name": "Washington Nationals",
+        "link": "/api/v1/teams/120"
+      },
+      "date": "2011-03-25",
+      "effectiveDate": "2011-03-25",
+      "resolutionDate": "2011-03-25",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "Oliver Perez assigned to Washington Nationals."
     },
     {
       "id": 85685,
@@ -732,7 +732,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2014-01-30",
@@ -920,7 +920,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2017-01-29",
@@ -1231,26 +1231,6 @@
       "description": "Cleveland Indians selected the contract of LHP Oliver Perez."
     },
     {
-      "id": 477442,
-      "person": {
-        "id": 424144,
-        "fullName": "Oliver Pérez",
-        "link": "/api/v1/people/424144",
-        "nameSlug": "oliver-perez-424144"
-      },
-      "toTeam": {
-        "id": 114,
-        "name": "Cleveland Guardians",
-        "link": "/api/v1/teams/114"
-      },
-      "date": "2021-03-27",
-      "effectiveDate": "2021-03-27",
-      "resolutionDate": "2021-03-27",
-      "typeCode": "SE",
-      "typeDesc": "Selected",
-      "description": "Cleveland Indians selected the contract of P Oliver Perez."
-    },
-    {
       "id": 474134,
       "person": {
         "id": 424144,
@@ -1273,6 +1253,26 @@
       "typeCode": "SE",
       "typeDesc": "Selected",
       "description": "Cleveland Indians selected the contract of P Oliver Perez from Columbus Clippers."
+    },
+    {
+      "id": 477442,
+      "person": {
+        "id": 424144,
+        "fullName": "Oliver Pérez",
+        "link": "/api/v1/people/424144",
+        "nameSlug": "oliver-perez-424144"
+      },
+      "toTeam": {
+        "id": 114,
+        "name": "Cleveland Guardians",
+        "link": "/api/v1/teams/114"
+      },
+      "date": "2021-03-27",
+      "effectiveDate": "2021-03-27",
+      "resolutionDate": "2021-03-27",
+      "typeCode": "SE",
+      "typeDesc": "Selected",
+      "description": "Cleveland Indians selected the contract of P Oliver Perez."
     },
     {
       "id": 480544,
@@ -1399,26 +1399,6 @@
       "description": "Toros de Tijuana activated LHP Oliver Perez from the reserve list."
     },
     {
-      "id": 655571,
-      "person": {
-        "id": 424144,
-        "fullName": "Oliver Pérez",
-        "link": "/api/v1/people/424144",
-        "nameSlug": "oliver-perez-424144"
-      },
-      "toTeam": {
-        "id": 678,
-        "name": "Tomateros de Culiacan",
-        "link": "/api/v1/teams/678"
-      },
-      "date": "2021-12-01",
-      "effectiveDate": "2021-12-01",
-      "resolutionDate": "2021-12-01",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Tomateros de Culiacan activated LHP Oliver Perez."
-    },
-    {
       "id": 603907,
       "person": {
         "id": 424144,
@@ -1459,7 +1439,7 @@
       "description": "Tomateros de Culiacan activated LHP Oliver Perez."
     },
     {
-      "id": 607714,
+      "id": 655571,
       "person": {
         "id": 424144,
         "fullName": "Oliver Pérez",
@@ -1467,16 +1447,16 @@
         "nameSlug": "oliver-perez-424144"
       },
       "toTeam": {
-        "id": 109,
-        "name": "Arizona Diamondbacks",
-        "link": "/api/v1/teams/109"
+        "id": 678,
+        "name": "Tomateros de Culiacan",
+        "link": "/api/v1/teams/678"
       },
-      "date": "2022-03-21",
-      "effectiveDate": "2022-03-21",
-      "resolutionDate": "2022-03-21",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Arizona Diamondbacks signed free agent LHP Oliver Perez to a minor league contract and invited him to spring training."
+      "date": "2021-12-01",
+      "effectiveDate": "2021-12-01",
+      "resolutionDate": "2021-12-01",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Tomateros de Culiacan activated LHP Oliver Perez."
     },
     {
       "id": 607715,
@@ -1497,6 +1477,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "LHP Oliver Perez assigned to Reno Aces."
+    },
+    {
+      "id": 607714,
+      "person": {
+        "id": 424144,
+        "fullName": "Oliver Pérez",
+        "link": "/api/v1/people/424144",
+        "nameSlug": "oliver-perez-424144"
+      },
+      "toTeam": {
+        "id": 109,
+        "name": "Arizona Diamondbacks",
+        "link": "/api/v1/teams/109"
+      },
+      "date": "2022-03-21",
+      "effectiveDate": "2022-03-21",
+      "resolutionDate": "2022-03-21",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Arizona Diamondbacks signed free agent LHP Oliver Perez to a minor league contract and invited him to spring training."
     },
     {
       "id": 611072,
@@ -1782,7 +1782,7 @@
       "description": "LHP Oliver Pérez retired."
     },
     {
-      "id": 669074,
+      "id": 669817,
       "person": {
         "id": 424144,
         "fullName": "Oliver Pérez",
@@ -1802,7 +1802,7 @@
       "description": "Mexico activated LHP Oliver Pérez."
     },
     {
-      "id": 669817,
+      "id": 669074,
       "person": {
         "id": 424144,
         "fullName": "Oliver Pérez",
