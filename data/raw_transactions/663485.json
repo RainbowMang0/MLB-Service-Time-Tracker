@@ -1,7 +1,7 @@
 {
   "player_id": 663485,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:8dcb155a9254e95f15ab5f7ff4074f24965b666608ab4382f602d3d742a32aff",
+  "fetched_at": "2026-12-14T08:34:06Z",
+  "checksum": "sha256:d64fcf21b0e2809676b1a5f42247f699167e7ec8efdc9bdb92676515c15d9291",
   "transactions": [
     {
       "id": 350343,
@@ -276,26 +276,6 @@
       "description": "Pensacola Blue Wahoos placed RHP Cole Sands on the 7-day injured list."
     },
     {
-      "id": 429443,
-      "person": {
-        "id": 663485,
-        "fullName": "Cole Sands",
-        "link": "/api/v1/people/663485",
-        "nameSlug": "cole-sands-663485"
-      },
-      "toTeam": {
-        "id": 4124,
-        "name": "Pensacola Blue Wahoos",
-        "link": "/api/v1/teams/4124"
-      },
-      "date": "2019-09-16",
-      "effectiveDate": "2019-09-16",
-      "resolutionDate": "2019-09-16",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Pensacola Blue Wahoos activated RHP Cole Sands from the 7-day injured list."
-    },
-    {
       "id": 464224,
       "person": {
         "id": 663485,
@@ -316,7 +296,7 @@
       "description": "Pensacola Blue Wahoos activated RHP Cole Sands from the 7-day injured list."
     },
     {
-      "id": 466590,
+      "id": 429443,
       "person": {
         "id": 663485,
         "fullName": "Cole Sands",
@@ -324,16 +304,16 @@
         "nameSlug": "cole-sands-663485"
       },
       "toTeam": {
-        "id": 3898,
-        "name": "Wichita Wind Surge",
-        "link": "/api/v1/teams/3898"
+        "id": 4124,
+        "name": "Pensacola Blue Wahoos",
+        "link": "/api/v1/teams/4124"
       },
-      "date": "2021-02-12",
-      "effectiveDate": "2021-02-12",
-      "resolutionDate": "2021-02-12",
+      "date": "2019-09-16",
+      "effectiveDate": "2019-09-16",
+      "resolutionDate": "2019-09-16",
       "typeCode": "SC",
       "typeDesc": "Status Change",
-      "description": "Wichita Wind Surge activated RHP Cole Sands."
+      "description": "Pensacola Blue Wahoos activated RHP Cole Sands from the 7-day injured list."
     },
     {
       "id": 468851,
@@ -345,7 +325,27 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
+        "link": "/api/v1/teams/3898"
+      },
+      "date": "2021-02-12",
+      "effectiveDate": "2021-02-12",
+      "resolutionDate": "2021-02-12",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Wichita Wind Surge activated RHP Cole Sands."
+    },
+    {
+      "id": 466590,
+      "person": {
+        "id": 663485,
+        "fullName": "Cole Sands",
+        "link": "/api/v1/people/663485",
+        "nameSlug": "cole-sands-663485"
+      },
+      "toTeam": {
+        "id": 3898,
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2021-02-12",
@@ -365,7 +365,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2021-06-21",
@@ -385,7 +385,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2021-07-14",
@@ -405,7 +405,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {
@@ -694,7 +694,7 @@
       "description": "Minnesota Twins recalled RHP Cole Sands from St. Paul Saints."
     },
     {
-      "id": 630613,
+      "id": 630661,
       "person": {
         "id": 663485,
         "fullName": "Cole Sands",
@@ -718,7 +718,7 @@
       "description": "Minnesota Twins optioned RHP Cole Sands to St. Paul Saints."
     },
     {
-      "id": 630661,
+      "id": 630613,
       "person": {
         "id": 663485,
         "fullName": "Cole Sands",
@@ -786,7 +786,7 @@
       "description": "Minnesota Twins placed RHP Cole Sands on the 15-day injured list. Right elbow contusion."
     },
     {
-      "id": 649854,
+      "id": 651150,
       "person": {
         "id": 663485,
         "fullName": "Cole Sands",
@@ -811,7 +811,7 @@
       "description": "Minnesota Twins sent RHP Cole Sands on a rehab assignment to St. Paul Saints."
     },
     {
-      "id": 651150,
+      "id": 649854,
       "person": {
         "id": 663485,
         "fullName": "Cole Sands",
@@ -1392,31 +1392,6 @@
       "description": "Minnesota Twins sent RHP Cole Sands on a rehab assignment to St. Paul Saints."
     },
     {
-      "id": 928072,
-      "person": {
-        "id": 663485,
-        "fullName": "Cole Sands",
-        "link": "/api/v1/people/663485",
-        "nameSlug": "cole-sands-663485"
-      },
-      "fromTeam": {
-        "id": 142,
-        "name": "Minnesota Twins",
-        "link": "/api/v1/teams/142"
-      },
-      "toTeam": {
-        "id": 474,
-        "name": "FCL Twins",
-        "link": "/api/v1/teams/474"
-      },
-      "date": "2026-07-14",
-      "effectiveDate": "2026-07-14",
-      "resolutionDate": "2026-07-14",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "Minnesota Twins sent RHP Cole Sands on a rehab assignment to FCL Twins."
-    },
-    {
       "id": 927433,
       "person": {
         "id": 663485,
@@ -1442,7 +1417,32 @@
       "description": "Minnesota Twins sent RHP Cole Sands on a rehab assignment to FCL Twins."
     },
     {
-      "id": 928334,
+      "id": 928072,
+      "person": {
+        "id": 663485,
+        "fullName": "Cole Sands",
+        "link": "/api/v1/people/663485",
+        "nameSlug": "cole-sands-663485"
+      },
+      "fromTeam": {
+        "id": 142,
+        "name": "Minnesota Twins",
+        "link": "/api/v1/teams/142"
+      },
+      "toTeam": {
+        "id": 474,
+        "name": "FCL Twins",
+        "link": "/api/v1/teams/474"
+      },
+      "date": "2026-07-14",
+      "effectiveDate": "2026-07-14",
+      "resolutionDate": "2026-07-14",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "Minnesota Twins sent RHP Cole Sands on a rehab assignment to FCL Twins."
+    },
+    {
+      "id": 928335,
       "person": {
         "id": 663485,
         "fullName": "Cole Sands",
@@ -1467,7 +1467,7 @@
       "description": "Minnesota Twins sent RHP Cole Sands on a rehab assignment to St. Paul Saints."
     },
     {
-      "id": 928335,
+      "id": 928334,
       "person": {
         "id": 663485,
         "fullName": "Cole Sands",

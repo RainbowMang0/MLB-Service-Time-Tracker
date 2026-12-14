@@ -1,7 +1,7 @@
 {
   "player_id": 664350,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:4deaa7f4f2433bb6126cf64c326c254653bcf2d7018a44501e5c913ae665a687",
+  "fetched_at": "2026-12-14T08:34:06Z",
+  "checksum": "sha256:49f5080252131079383890e164f47fc955881be1a1050dd36b429d350453f65d",
   "transactions": [
     {
       "id": 369925,
@@ -184,6 +184,26 @@
       "description": "RHP Sixto Sanchez assigned to Phillies Extended Spring Training from Clearwater Threshers."
     },
     {
+      "id": 358736,
+      "person": {
+        "id": 664350,
+        "fullName": "Sixto Sánchez",
+        "link": "/api/v1/people/664350",
+        "nameSlug": "sixto-sanchez-664350"
+      },
+      "toTeam": {
+        "id": 566,
+        "name": "Clearwater Threshers",
+        "link": "/api/v1/teams/566"
+      },
+      "date": "2018-04-15",
+      "effectiveDate": "2018-06-09",
+      "resolutionDate": "2018-06-09",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Clearwater Threshers placed RHP Sixto Sanchez on the 7-day disabled list."
+    },
+    {
       "id": 349590,
       "person": {
         "id": 664350,
@@ -206,26 +226,6 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Sixto Sanchez assigned to Clearwater Threshers from Phillies Extended Spring Training."
-    },
-    {
-      "id": 358736,
-      "person": {
-        "id": 664350,
-        "fullName": "Sixto Sánchez",
-        "link": "/api/v1/people/664350",
-        "nameSlug": "sixto-sanchez-664350"
-      },
-      "toTeam": {
-        "id": 566,
-        "name": "Clearwater Threshers",
-        "link": "/api/v1/teams/566"
-      },
-      "date": "2018-04-15",
-      "effectiveDate": "2018-06-09",
-      "resolutionDate": "2018-06-09",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Clearwater Threshers placed RHP Sixto Sanchez on the 7-day disabled list."
     },
     {
       "id": 357908,
@@ -384,26 +384,6 @@
       "description": "RHP Sixto Sanchez assigned to Jacksonville Jumbo Shrimp from Jupiter Hammerheads."
     },
     {
-      "id": 413771,
-      "person": {
-        "id": 664350,
-        "fullName": "Sixto Sánchez",
-        "link": "/api/v1/people/664350",
-        "nameSlug": "sixto-sanchez-664350"
-      },
-      "toTeam": {
-        "id": 319,
-        "name": "National League Futures",
-        "link": "/api/v1/teams/319"
-      },
-      "date": "2019-07-06",
-      "effectiveDate": "2019-07-06",
-      "resolutionDate": "2019-07-06",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Sixto Sanchez assigned to National League Futures."
-    },
-    {
       "id": 415734,
       "person": {
         "id": 664350,
@@ -422,6 +402,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Jacksonville Jumbo Shrimp placed RHP Sixto Sanchez on the temporarily inactive list."
+    },
+    {
+      "id": 413771,
+      "person": {
+        "id": 664350,
+        "fullName": "Sixto Sánchez",
+        "link": "/api/v1/people/664350",
+        "nameSlug": "sixto-sanchez-664350"
+      },
+      "toTeam": {
+        "id": 319,
+        "name": "National League Futures",
+        "link": "/api/v1/teams/319"
+      },
+      "date": "2019-07-06",
+      "effectiveDate": "2019-07-06",
+      "resolutionDate": "2019-07-06",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Sixto Sanchez assigned to National League Futures."
     },
     {
       "id": 416651,
@@ -482,7 +482,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2020-03-06",

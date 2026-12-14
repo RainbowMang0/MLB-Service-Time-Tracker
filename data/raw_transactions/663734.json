@@ -1,28 +1,8 @@
 {
   "player_id": 663734,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:4d872272b2bfe0e385010139c2c6198dbe171846c6130d4453a241c9f150357a",
+  "fetched_at": "2026-12-14T08:34:06Z",
+  "checksum": "sha256:66e0867b98824fb8a31a31ded25145d7d87d0f93781b0f291514332f7252d672",
   "transactions": [
-    {
-      "id": 230950,
-      "person": {
-        "id": 663734,
-        "fullName": "Nick Neidert",
-        "link": "/api/v1/people/663734",
-        "nameSlug": "nick-neidert-663734"
-      },
-      "toTeam": {
-        "id": 136,
-        "name": "Seattle Mariners",
-        "link": "/api/v1/teams/136"
-      },
-      "date": "2015-06-16",
-      "effectiveDate": "2015-06-16",
-      "resolutionDate": "2015-06-16",
-      "typeCode": "SGN",
-      "typeDesc": "Signed",
-      "description": "Seattle Mariners signed RHP Nick Neidert."
-    },
     {
       "id": 230951,
       "person": {
@@ -42,6 +22,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Nick Neidert assigned to AZL Mariners."
+    },
+    {
+      "id": 230950,
+      "person": {
+        "id": 663734,
+        "fullName": "Nick Neidert",
+        "link": "/api/v1/people/663734",
+        "nameSlug": "nick-neidert-663734"
+      },
+      "toTeam": {
+        "id": 136,
+        "name": "Seattle Mariners",
+        "link": "/api/v1/teams/136"
+      },
+      "date": "2015-06-16",
+      "effectiveDate": "2015-06-16",
+      "resolutionDate": "2015-06-16",
+      "typeCode": "SGN",
+      "typeDesc": "Signed",
+      "description": "Seattle Mariners signed RHP Nick Neidert."
     },
     {
       "id": 266723,
@@ -402,7 +402,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {
@@ -431,7 +431,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2020-03-20",
@@ -450,7 +450,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {

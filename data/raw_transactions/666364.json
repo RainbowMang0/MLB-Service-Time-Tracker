@@ -1,7 +1,7 @@
 {
   "player_id": 666364,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:8e85200b728768d7d4d91cf994a08c8040d2889cff6ef9a43bb513323d061cd3",
+  "fetched_at": "2026-12-14T08:34:06Z",
+  "checksum": "sha256:e879360c21179cc9dec71161ee20e0dbb12f27ed572ad7a8bd4393e9849b6b81",
   "transactions": [
     {
       "id": 256108,
@@ -430,7 +430,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2021-03-30",
@@ -449,7 +449,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {
@@ -478,7 +478,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2021-05-04",
@@ -497,7 +497,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2021-06-05",
@@ -517,7 +517,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {
@@ -893,6 +893,26 @@
       "description": "St. Paul Saints released RHP Jordan Balazovic."
     },
     {
+      "id": 809823,
+      "person": {
+        "id": 666364,
+        "fullName": "Jordan Balazovic",
+        "link": "/api/v1/people/666364",
+        "nameSlug": "jordan-balazovic-666364"
+      },
+      "toTeam": {
+        "id": 116,
+        "name": "Detroit Tigers",
+        "link": "/api/v1/teams/116"
+      },
+      "date": "2024-12-22",
+      "effectiveDate": "2024-12-22",
+      "resolutionDate": "2024-12-22",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Detroit Tigers signed free agent RHP Jordan Balazovic to a minor league contract."
+    },
+    {
       "id": 852182,
       "person": {
         "id": 666364,
@@ -931,26 +951,6 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "RHP Jordan Balazovic roster status changed by Detroit Tigers."
-    },
-    {
-      "id": 809823,
-      "person": {
-        "id": 666364,
-        "fullName": "Jordan Balazovic",
-        "link": "/api/v1/people/666364",
-        "nameSlug": "jordan-balazovic-666364"
-      },
-      "toTeam": {
-        "id": 116,
-        "name": "Detroit Tigers",
-        "link": "/api/v1/teams/116"
-      },
-      "date": "2024-12-22",
-      "effectiveDate": "2024-12-22",
-      "resolutionDate": "2024-12-22",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Detroit Tigers signed free agent RHP Jordan Balazovic to a minor league contract."
     },
     {
       "id": 822853,

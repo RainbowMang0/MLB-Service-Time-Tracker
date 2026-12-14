@@ -1,7 +1,7 @@
 {
   "player_id": 666974,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:2e4ef0bee60700574d35b167698096a80ac81ca7cceac566c3b764f4d5246950",
+  "fetched_at": "2026-12-14T08:34:06Z",
+  "checksum": "sha256:6eac7aad9ffacd8adcdbf1f96c0a67052d32f4ae95134138737d0fedb05f21d2",
   "transactions": [
     {
       "id": 253762,
@@ -104,6 +104,26 @@
       "description": "RHP Yennier Cano assigned to GCL Twins."
     },
     {
+      "id": 463926,
+      "person": {
+        "id": 666974,
+        "fullName": "Yennier Cano",
+        "link": "/api/v1/people/666974",
+        "nameSlug": "yennier-cano-666974"
+      },
+      "toTeam": {
+        "id": 509,
+        "name": "Fort Myers Mighty Mussels",
+        "link": "/api/v1/teams/509"
+      },
+      "date": "2019-07-30",
+      "effectiveDate": "2019-07-30",
+      "resolutionDate": "2019-07-30",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Yennier Cano assigned to Fort Myers Miracle."
+    },
+    {
       "id": 420590,
       "person": {
         "id": 666974,
@@ -128,27 +148,7 @@
       "description": "RHP Yennier Cano assigned to Fort Myers Miracle from GCL Twins."
     },
     {
-      "id": 463926,
-      "person": {
-        "id": 666974,
-        "fullName": "Yennier Cano",
-        "link": "/api/v1/people/666974",
-        "nameSlug": "yennier-cano-666974"
-      },
-      "toTeam": {
-        "id": 509,
-        "name": "Fort Myers Mighty Mussels",
-        "link": "/api/v1/teams/509"
-      },
-      "date": "2019-07-30",
-      "effectiveDate": "2019-07-30",
-      "resolutionDate": "2019-07-30",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Yennier Cano assigned to Fort Myers Miracle."
-    },
-    {
-      "id": 472208,
+      "id": 457744,
       "person": {
         "id": 666974,
         "fullName": "Yennier Cano",
@@ -168,7 +168,7 @@
       "description": "RHP Yennier Cano assigned to Atenienses de Manati."
     },
     {
-      "id": 457744,
+      "id": 472208,
       "person": {
         "id": 666974,
         "fullName": "Yennier Cano",
@@ -242,7 +242,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2021-05-01",
@@ -261,7 +261,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {
@@ -274,26 +274,6 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Yennier Cano assigned to St. Paul Saints from Wichita Wind Surge."
-    },
-    {
-      "id": 608897,
-      "person": {
-        "id": 666974,
-        "fullName": "Yennier Cano",
-        "link": "/api/v1/people/666974",
-        "nameSlug": "yennier-cano-666974"
-      },
-      "toTeam": {
-        "id": 142,
-        "name": "Minnesota Twins",
-        "link": "/api/v1/teams/142"
-      },
-      "date": "2022-03-29",
-      "effectiveDate": "2022-03-29",
-      "resolutionDate": "2022-03-29",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Yennier Cano assigned to Minnesota Twins."
     },
     {
       "id": 612072,
@@ -314,6 +294,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "RHP Yennier Cano roster status changed by Minnesota Twins."
+    },
+    {
+      "id": 608897,
+      "person": {
+        "id": 666974,
+        "fullName": "Yennier Cano",
+        "link": "/api/v1/people/666974",
+        "nameSlug": "yennier-cano-666974"
+      },
+      "toTeam": {
+        "id": 142,
+        "name": "Minnesota Twins",
+        "link": "/api/v1/teams/142"
+      },
+      "date": "2022-03-29",
+      "effectiveDate": "2022-03-29",
+      "resolutionDate": "2022-03-29",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Yennier Cano assigned to Minnesota Twins."
     },
     {
       "id": 620798,

@@ -1,7 +1,7 @@
 {
   "player_id": 666023,
-  "fetched_at": "2026-11-11T19:19:55Z",
-  "checksum": "sha256:a018e614f40e1fbba1ea1bb4b2025bb0f9a58ef24d8cc906c53823801950fb50",
+  "fetched_at": "2026-12-14T08:34:06Z",
+  "checksum": "sha256:313887758978ee20b1facfbe01eef6792e6df82add0050cca6792327eb92e8ac",
   "transactions": [
     {
       "id": 248420,
@@ -473,7 +473,6 @@
       },
       "toTeam": {
         "id": 5440,
-        "name": "Panama",
         "link": "/api/v1/teams/5440"
       },
       "date": "2022-01-22",
@@ -575,26 +574,6 @@
       "description": "C Freddy Fermin returned to Omaha Storm Chasers from Kansas City Royals."
     },
     {
-      "id": 670566,
-      "person": {
-        "id": 666023,
-        "fullName": "Freddy Fermin",
-        "link": "/api/v1/people/666023",
-        "nameSlug": "freddy-fermin-666023"
-      },
-      "toTeam": {
-        "id": 695,
-        "name": "Leones del Caracas",
-        "link": "/api/v1/teams/695"
-      },
-      "date": "2022-10-22",
-      "effectiveDate": "2022-10-22",
-      "resolutionDate": "2022-10-22",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Leones del Caracas activated C Freddy Fermin."
-    },
-    {
       "id": 656757,
       "person": {
         "id": 666023,
@@ -613,6 +592,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "C Freddy Fermin assigned to Leones del Caracas."
+    },
+    {
+      "id": 670566,
+      "person": {
+        "id": 666023,
+        "fullName": "Freddy Fermin",
+        "link": "/api/v1/people/666023",
+        "nameSlug": "freddy-fermin-666023"
+      },
+      "toTeam": {
+        "id": 695,
+        "name": "Leones del Caracas",
+        "link": "/api/v1/teams/695"
+      },
+      "date": "2022-10-22",
+      "effectiveDate": "2022-10-22",
+      "resolutionDate": "2022-10-22",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Leones del Caracas activated C Freddy Fermin."
     },
     {
       "id": 660170,
