@@ -1,7 +1,7 @@
 {
   "player_id": 675649,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:7e3b34ac1e890176432e80f6f9dc4e2defad5cffa17d86ab8366e7cf0770474a",
+  "fetched_at": "2026-12-14T08:41:41Z",
+  "checksum": "sha256:e5ed631eee1868f799ead3928354e641b2bc3845205c81ded65bee41f5336ecf",
   "transactions": [
     {
       "id": 318842,
@@ -266,7 +266,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2020-11-19",
@@ -285,7 +285,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2020-11-20",
@@ -615,26 +615,6 @@
       "description": "Jacksonville Jumbo Shrimp activated OF Brian Miller from the 7-day injured list."
     },
     {
-      "id": 666706,
-      "person": {
-        "id": 675649,
-        "fullName": "Brian Miller",
-        "link": "/api/v1/people/675649",
-        "nameSlug": "brian-miller-675649"
-      },
-      "toTeam": {
-        "id": 146,
-        "name": "Miami Marlins",
-        "link": "/api/v1/teams/146"
-      },
-      "date": "2023-01-25",
-      "effectiveDate": "2023-01-25",
-      "resolutionDate": "2023-01-25",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "Miami Marlins invited non-roster OF Brian Miller to spring training."
-    },
-    {
       "id": 678932,
       "person": {
         "id": 675649,
@@ -653,6 +633,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "OF Brian Miller roster status changed by Miami Marlins."
+    },
+    {
+      "id": 666706,
+      "person": {
+        "id": 675649,
+        "fullName": "Brian Miller",
+        "link": "/api/v1/people/675649",
+        "nameSlug": "brian-miller-675649"
+      },
+      "toTeam": {
+        "id": 146,
+        "name": "Miami Marlins",
+        "link": "/api/v1/teams/146"
+      },
+      "date": "2023-01-25",
+      "effectiveDate": "2023-01-25",
+      "resolutionDate": "2023-01-25",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "Miami Marlins invited non-roster OF Brian Miller to spring training."
     },
     {
       "id": 719019,

@@ -1,7 +1,7 @@
 {
   "player_id": 676632,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:516ee0b9cffbe3fa2cc03187e0f292b40f61ddc88d46764e9788f37db5e2c087",
+  "fetched_at": "2026-12-14T08:41:41Z",
+  "checksum": "sha256:ed5c7fb0e46f6004ff31457d60a4a0e7d34734b5869e6636245c34bf907160e3",
   "transactions": [
     {
       "id": 317464,
@@ -232,7 +232,7 @@
       "description": "RF Bligh Madris assigned to Brisbane Bandits."
     },
     {
-      "id": 489364,
+      "id": 488524,
       "person": {
         "id": 676632,
         "fullName": "Bligh Madris",
@@ -252,7 +252,7 @@
       "description": "OF Bligh Madris assigned to Indianapolis Indians."
     },
     {
-      "id": 488524,
+      "id": 489364,
       "person": {
         "id": 676632,
         "fullName": "Bligh Madris",
@@ -316,7 +316,7 @@
       "description": "OF Bligh Madris and  assigned to Gigantes de Carolina."
     },
     {
-      "id": 601686,
+      "id": 604279,
       "person": {
         "id": 676632,
         "fullName": "Bligh Madris",
@@ -336,7 +336,7 @@
       "description": "Team Machin activated OF Bligh Madris."
     },
     {
-      "id": 604279,
+      "id": 601686,
       "person": {
         "id": 676632,
         "fullName": "Bligh Madris",
@@ -637,30 +637,6 @@
       "description": "Durham Bulls activated OF Bligh Madris."
     },
     {
-      "id": 652749,
-      "person": {
-        "id": 676632,
-        "fullName": "Bligh Madris",
-        "link": "/api/v1/people/676632",
-        "nameSlug": "bligh-madris-676632"
-      },
-      "fromTeam": {
-        "id": 134,
-        "name": "Pittsburgh Pirates",
-        "link": "/api/v1/teams/134"
-      },
-      "toTeam": {
-        "id": 139,
-        "name": "Tampa Bay Rays",
-        "link": "/api/v1/teams/139"
-      },
-      "date": "2022-09-16",
-      "effectiveDate": "2022-09-16",
-      "typeCode": "CLW",
-      "typeDesc": "Claimed Off Waivers",
-      "description": "Tampa Bay Rays claimed OF Bligh Madris off waivers from Pittsburgh Pirates."
-    },
-    {
       "id": 652750,
       "person": {
         "id": 676632,
@@ -683,6 +659,30 @@
       "typeCode": "OPT",
       "typeDesc": "Optioned",
       "description": "Tampa Bay Rays optioned OF Bligh Madris to Durham Bulls."
+    },
+    {
+      "id": 652749,
+      "person": {
+        "id": 676632,
+        "fullName": "Bligh Madris",
+        "link": "/api/v1/people/676632",
+        "nameSlug": "bligh-madris-676632"
+      },
+      "fromTeam": {
+        "id": 134,
+        "name": "Pittsburgh Pirates",
+        "link": "/api/v1/teams/134"
+      },
+      "toTeam": {
+        "id": 139,
+        "name": "Tampa Bay Rays",
+        "link": "/api/v1/teams/139"
+      },
+      "date": "2022-09-16",
+      "effectiveDate": "2022-09-16",
+      "typeCode": "CLW",
+      "typeDesc": "Claimed Off Waivers",
+      "description": "Tampa Bay Rays claimed OF Bligh Madris off waivers from Pittsburgh Pirates."
     },
     {
       "id": 654999,
@@ -769,7 +769,7 @@
       "description": "OF Bligh Madris assigned to Sultanes de Monterrey."
     },
     {
-      "id": 658756,
+      "id": 670382,
       "person": {
         "id": 676632,
         "fullName": "Bligh Madris",
@@ -789,7 +789,7 @@
       "description": "Sultanes de Monterrey placed OF Bligh Madris on the reserve list."
     },
     {
-      "id": 670382,
+      "id": 658756,
       "person": {
         "id": 676632,
         "fullName": "Bligh Madris",
@@ -1616,7 +1616,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2026-01-27",
@@ -1667,26 +1667,6 @@
       "description": "OF Bligh Madris assigned to Memphis Redbirds."
     },
     {
-      "id": 886986,
-      "person": {
-        "id": 676632,
-        "fullName": "Bligh Madris",
-        "link": "/api/v1/people/676632",
-        "nameSlug": "bligh-madris-676632"
-      },
-      "toTeam": {
-        "id": 138,
-        "name": "St. Louis Cardinals",
-        "link": "/api/v1/teams/138"
-      },
-      "date": "2026-02-21",
-      "effectiveDate": "2026-02-21",
-      "resolutionDate": "2026-02-21",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "OF Bligh Madris assigned to St. Louis Cardinals."
-    },
-    {
       "id": 888618,
       "person": {
         "id": 676632,
@@ -1705,6 +1685,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "OF Bligh Madris roster status changed by St. Louis Cardinals."
+    },
+    {
+      "id": 886986,
+      "person": {
+        "id": 676632,
+        "fullName": "Bligh Madris",
+        "link": "/api/v1/people/676632",
+        "nameSlug": "bligh-madris-676632"
+      },
+      "toTeam": {
+        "id": 138,
+        "name": "St. Louis Cardinals",
+        "link": "/api/v1/teams/138"
+      },
+      "date": "2026-02-21",
+      "effectiveDate": "2026-02-21",
+      "resolutionDate": "2026-02-21",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "OF Bligh Madris assigned to St. Louis Cardinals."
     },
     {
       "id": 893047,
@@ -1755,6 +1755,25 @@
       "description": "OF Bligh Madris assigned to Memphis Redbirds from Springfield Cardinals."
     },
     {
+      "id": 927115,
+      "person": {
+        "id": 676632,
+        "fullName": "Bligh Madris",
+        "link": "/api/v1/people/676632",
+        "nameSlug": "bligh-madris-676632"
+      },
+      "toTeam": {
+        "id": 235,
+        "name": "Memphis Redbirds",
+        "link": "/api/v1/teams/235"
+      },
+      "date": "2026-07-11",
+      "effectiveDate": "2026-07-11",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "OF Bligh Madris roster status changed by Memphis Redbirds."
+    },
+    {
       "id": 929183,
       "person": {
         "id": 676632,
@@ -1773,25 +1792,6 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Memphis Redbirds placed OF Bligh Madris on the temporarily inactive list."
-    },
-    {
-      "id": 927115,
-      "person": {
-        "id": 676632,
-        "fullName": "Bligh Madris",
-        "link": "/api/v1/people/676632",
-        "nameSlug": "bligh-madris-676632"
-      },
-      "toTeam": {
-        "id": 235,
-        "name": "Memphis Redbirds",
-        "link": "/api/v1/teams/235"
-      },
-      "date": "2026-07-11",
-      "effectiveDate": "2026-07-11",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "OF Bligh Madris roster status changed by Memphis Redbirds."
     },
     {
       "id": 929184,
@@ -1814,26 +1814,6 @@
       "description": "Memphis Redbirds released OF Bligh Madris."
     },
     {
-      "id": 938526,
-      "person": {
-        "id": 676632,
-        "fullName": "Bligh Madris",
-        "link": "/api/v1/people/676632",
-        "nameSlug": "bligh-madris-676632"
-      },
-      "toTeam": {
-        "id": 138,
-        "name": "St. Louis Cardinals",
-        "link": "/api/v1/teams/138"
-      },
-      "date": "2026-08-19",
-      "effectiveDate": "2026-08-19",
-      "resolutionDate": "2026-08-19",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "St. Louis Cardinals signed free agent OF Bligh Madris to a minor league contract."
-    },
-    {
       "id": 938527,
       "person": {
         "id": 676632,
@@ -1852,6 +1832,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "OF Bligh Madris assigned to Memphis Redbirds."
+    },
+    {
+      "id": 938526,
+      "person": {
+        "id": 676632,
+        "fullName": "Bligh Madris",
+        "link": "/api/v1/people/676632",
+        "nameSlug": "bligh-madris-676632"
+      },
+      "toTeam": {
+        "id": 138,
+        "name": "St. Louis Cardinals",
+        "link": "/api/v1/teams/138"
+      },
+      "date": "2026-08-19",
+      "effectiveDate": "2026-08-19",
+      "resolutionDate": "2026-08-19",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "St. Louis Cardinals signed free agent OF Bligh Madris to a minor league contract."
     },
     {
       "id": 948990,

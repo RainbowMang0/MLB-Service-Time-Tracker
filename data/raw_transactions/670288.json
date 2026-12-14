@@ -1,7 +1,7 @@
 {
   "player_id": 670288,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:ea0ef03a1292b95912da55b88d141438f9329e7df9c1edbae160d78a058536fc",
+  "fetched_at": "2026-12-14T08:41:41Z",
+  "checksum": "sha256:da946d91ada58b831970ff8229278a51e1e7439d202881853b5272175e472c86",
   "transactions": [
     {
       "id": 272351,
@@ -380,30 +380,6 @@
       "description": "LHP Jake Fishman assigned to Toronto Blue Jays."
     },
     {
-      "id": 457989,
-      "person": {
-        "id": 670288,
-        "fullName": "Jake Fishman",
-        "link": "/api/v1/people/670288",
-        "nameSlug": "jake-fishman-670288"
-      },
-      "fromTeam": {
-        "id": 422,
-        "name": "Buffalo Bisons",
-        "link": "/api/v1/teams/422"
-      },
-      "toTeam": {
-        "id": 3898,
-        "name": "Wichita Wind Surge",
-        "link": "/api/v1/teams/3898"
-      },
-      "date": "2020-12-10",
-      "effectiveDate": "2020-12-10",
-      "typeCode": "CLW",
-      "typeDesc": "Claimed Off Waivers",
-      "description": "Wichita Wind Surge claimed LHP Jake Fishman off waivers from Buffalo Bisons."
-    },
-    {
       "id": 458824,
       "person": {
         "id": 670288,
@@ -424,6 +400,30 @@
       "description": "LHP Jake Fishman assigned to Miami Marlins."
     },
     {
+      "id": 457989,
+      "person": {
+        "id": 670288,
+        "fullName": "Jake Fishman",
+        "link": "/api/v1/people/670288",
+        "nameSlug": "jake-fishman-670288"
+      },
+      "fromTeam": {
+        "id": 422,
+        "name": "Buffalo Bisons",
+        "link": "/api/v1/teams/422"
+      },
+      "toTeam": {
+        "id": 3898,
+        "name": "Wichita Turbo Tubs",
+        "link": "/api/v1/teams/3898"
+      },
+      "date": "2020-12-10",
+      "effectiveDate": "2020-12-10",
+      "typeCode": "CLW",
+      "typeDesc": "Claimed Off Waivers",
+      "description": "Wichita Wind Surge claimed LHP Jake Fishman off waivers from Buffalo Bisons."
+    },
+    {
       "id": 463653,
       "person": {
         "id": 670288,
@@ -433,7 +433,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2020-12-10",
@@ -588,26 +588,6 @@
       "description": "Jacksonville Jumbo Shrimp activated LHP Jake Fishman from the temporarily inactive list."
     },
     {
-      "id": 606991,
-      "person": {
-        "id": 670288,
-        "fullName": "Jake Fishman",
-        "link": "/api/v1/people/670288",
-        "nameSlug": "jake-fishman-670288"
-      },
-      "toTeam": {
-        "id": 146,
-        "name": "Miami Marlins",
-        "link": "/api/v1/teams/146"
-      },
-      "date": "2022-03-18",
-      "effectiveDate": "2022-03-18",
-      "resolutionDate": "2022-03-18",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "LHP Jake Fishman assigned to Miami Marlins."
-    },
-    {
       "id": 612150,
       "person": {
         "id": 670288,
@@ -626,6 +606,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "LHP Jake Fishman roster status changed by Miami Marlins."
+    },
+    {
+      "id": 606991,
+      "person": {
+        "id": 670288,
+        "fullName": "Jake Fishman",
+        "link": "/api/v1/people/670288",
+        "nameSlug": "jake-fishman-670288"
+      },
+      "toTeam": {
+        "id": 146,
+        "name": "Miami Marlins",
+        "link": "/api/v1/teams/146"
+      },
+      "date": "2022-03-18",
+      "effectiveDate": "2022-03-18",
+      "resolutionDate": "2022-03-18",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Jake Fishman assigned to Miami Marlins."
     },
     {
       "id": 641176,
@@ -852,66 +852,6 @@
       "description": "Miami Marlins sent LHP Jake Fishman outright to Jacksonville Jumbo Shrimp."
     },
     {
-      "id": 680006,
-      "person": {
-        "id": 670288,
-        "fullName": "Jake Fishman",
-        "link": "/api/v1/people/670288",
-        "nameSlug": "jake-fishman-670288"
-      },
-      "toTeam": {
-        "id": 400,
-        "name": "Las Vegas Aviators",
-        "link": "/api/v1/teams/400"
-      },
-      "date": "2022-12-20",
-      "effectiveDate": "2022-12-20",
-      "resolutionDate": "2022-12-20",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Las Vegas Aviators activated LHP Jake Fishman."
-    },
-    {
-      "id": 663741,
-      "person": {
-        "id": 670288,
-        "fullName": "Jake Fishman",
-        "link": "/api/v1/people/670288",
-        "nameSlug": "jake-fishman-670288"
-      },
-      "toTeam": {
-        "id": 133,
-        "name": "Athletics",
-        "link": "/api/v1/teams/133"
-      },
-      "date": "2022-12-20",
-      "effectiveDate": "2022-12-20",
-      "resolutionDate": "2022-12-20",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Oakland Athletics signed free agent LHP Jake Fishman to a minor league contract and invited him to spring training."
-    },
-    {
-      "id": 679071,
-      "person": {
-        "id": 670288,
-        "fullName": "Jake Fishman",
-        "link": "/api/v1/people/670288",
-        "nameSlug": "jake-fishman-670288"
-      },
-      "toTeam": {
-        "id": 133,
-        "name": "Athletics",
-        "link": "/api/v1/teams/133"
-      },
-      "date": "2022-12-20",
-      "effectiveDate": "2022-12-20",
-      "resolutionDate": "2022-12-20",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "LHP Jake Fishman roster status changed by Oakland Athletics."
-    },
-    {
       "id": 680009,
       "person": {
         "id": 670288,
@@ -950,6 +890,66 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "LHP Jake Fishman assigned to Las Vegas Aviators."
+    },
+    {
+      "id": 679071,
+      "person": {
+        "id": 670288,
+        "fullName": "Jake Fishman",
+        "link": "/api/v1/people/670288",
+        "nameSlug": "jake-fishman-670288"
+      },
+      "toTeam": {
+        "id": 133,
+        "name": "Athletics",
+        "link": "/api/v1/teams/133"
+      },
+      "date": "2022-12-20",
+      "effectiveDate": "2022-12-20",
+      "resolutionDate": "2022-12-20",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "LHP Jake Fishman roster status changed by Oakland Athletics."
+    },
+    {
+      "id": 663741,
+      "person": {
+        "id": 670288,
+        "fullName": "Jake Fishman",
+        "link": "/api/v1/people/670288",
+        "nameSlug": "jake-fishman-670288"
+      },
+      "toTeam": {
+        "id": 133,
+        "name": "Athletics",
+        "link": "/api/v1/teams/133"
+      },
+      "date": "2022-12-20",
+      "effectiveDate": "2022-12-20",
+      "resolutionDate": "2022-12-20",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Oakland Athletics signed free agent LHP Jake Fishman to a minor league contract and invited him to spring training."
+    },
+    {
+      "id": 680006,
+      "person": {
+        "id": 670288,
+        "fullName": "Jake Fishman",
+        "link": "/api/v1/people/670288",
+        "nameSlug": "jake-fishman-670288"
+      },
+      "toTeam": {
+        "id": 400,
+        "name": "Las Vegas Aviators",
+        "link": "/api/v1/teams/400"
+      },
+      "date": "2022-12-20",
+      "effectiveDate": "2022-12-20",
+      "resolutionDate": "2022-12-20",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Las Vegas Aviators activated LHP Jake Fishman."
     },
     {
       "id": 669221,

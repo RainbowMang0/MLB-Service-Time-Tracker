@@ -1,7 +1,7 @@
 {
   "player_id": 669304,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:106b26f7659ef02e4eac563d2db80c835db1d6477dd69a57373cac4d82dd8e50",
+  "fetched_at": "2026-12-14T08:41:41Z",
+  "checksum": "sha256:d297be7e205bacd4935e69158786dfbb96050378a7b2dfb9fd804066cab07b63",
   "transactions": [
     {
       "id": 274778,
@@ -269,7 +269,27 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
+        "link": "/api/v1/teams/3898"
+      },
+      "date": "2021-02-12",
+      "effectiveDate": "2021-02-12",
+      "resolutionDate": "2021-02-12",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS Jose Miranda assigned to Wichita Wind Surge."
+    },
+    {
+      "id": 488658,
+      "person": {
+        "id": 669304,
+        "fullName": "Jose F Miranda",
+        "link": "/api/v1/people/669304",
+        "nameSlug": "jose-f-miranda-669304"
+      },
+      "toTeam": {
+        "id": 3898,
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2021-02-12",
@@ -289,7 +309,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2021-02-12",
@@ -298,26 +318,6 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "3B Jose Miranda assigned to Wichita Wind Surge."
-    },
-    {
-      "id": 488658,
-      "person": {
-        "id": 669304,
-        "fullName": "Jose F Miranda",
-        "link": "/api/v1/people/669304",
-        "nameSlug": "jose-f-miranda-669304"
-      },
-      "toTeam": {
-        "id": 3898,
-        "name": "Wichita Wind Surge",
-        "link": "/api/v1/teams/3898"
-      },
-      "date": "2021-02-12",
-      "effectiveDate": "2021-02-12",
-      "resolutionDate": "2021-02-12",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "SS Jose Miranda assigned to Wichita Wind Surge."
     },
     {
       "id": 466116,
@@ -329,7 +329,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2021-02-12",
@@ -409,7 +409,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {
@@ -1038,26 +1038,6 @@
       "description": "3B Jose Miranda assigned to Criollos de Caguas."
     },
     {
-      "id": 884152,
-      "person": {
-        "id": 669304,
-        "fullName": "Jose F Miranda",
-        "link": "/api/v1/people/669304",
-        "nameSlug": "jose-f-miranda-669304"
-      },
-      "toTeam": {
-        "id": 135,
-        "name": "San Diego Padres",
-        "link": "/api/v1/teams/135"
-      },
-      "date": "2026-01-03",
-      "effectiveDate": "2026-01-03",
-      "resolutionDate": "2026-01-03",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "3B Jose Miranda roster status changed by San Diego Padres."
-    },
-    {
       "id": 894505,
       "person": {
         "id": 669304,
@@ -1076,6 +1056,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "El Paso Chihuahuas activated 3B Jose Miranda."
+    },
+    {
+      "id": 884152,
+      "person": {
+        "id": 669304,
+        "fullName": "Jose F Miranda",
+        "link": "/api/v1/people/669304",
+        "nameSlug": "jose-f-miranda-669304"
+      },
+      "toTeam": {
+        "id": 135,
+        "name": "San Diego Padres",
+        "link": "/api/v1/teams/135"
+      },
+      "date": "2026-01-03",
+      "effectiveDate": "2026-01-03",
+      "resolutionDate": "2026-01-03",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "3B Jose Miranda roster status changed by San Diego Padres."
     },
     {
       "id": 880664,

@@ -1,7 +1,7 @@
 {
   "player_id": 670623,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:1df07e8cccd8adb770992cfb1f26edf0138c32c5e8de8fc514479add2772c7d7",
+  "fetched_at": "2026-12-14T08:41:41Z",
+  "checksum": "sha256:c0bd06f81448dd49ba96d4b101d4778458661b77121f4609bf6a16f7f71c94bd",
   "transactions": [
     {
       "id": 431300,
@@ -108,26 +108,6 @@
       "description": "South Bend Cubs activated SS Isaac Paredes from the temporarily inactive list."
     },
     {
-      "id": 326903,
-      "person": {
-        "id": 670623,
-        "fullName": "Isaac Paredes",
-        "link": "/api/v1/people/670623",
-        "nameSlug": "isaac-paredes-670623"
-      },
-      "toTeam": {
-        "id": 582,
-        "name": "West Michigan Whitecaps",
-        "link": "/api/v1/teams/582"
-      },
-      "date": "2017-07-31",
-      "effectiveDate": "2017-07-31",
-      "resolutionDate": "2017-07-31",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "SS Isaac Paredes assigned to West Michigan Whitecaps."
-    },
-    {
       "id": 326873,
       "person": {
         "id": 670623,
@@ -152,6 +132,26 @@
       "description": "Detroit Tigers traded C Alex Avila and LHP Justin Wilson to Chicago Cubs for Player To Be Named Later, SS Isaac Paredes and 3B Jeimer Candelario."
     },
     {
+      "id": 326903,
+      "person": {
+        "id": 670623,
+        "fullName": "Isaac Paredes",
+        "link": "/api/v1/people/670623",
+        "nameSlug": "isaac-paredes-670623"
+      },
+      "toTeam": {
+        "id": 582,
+        "name": "West Michigan Whitecaps",
+        "link": "/api/v1/teams/582"
+      },
+      "date": "2017-07-31",
+      "effectiveDate": "2017-07-31",
+      "resolutionDate": "2017-07-31",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS Isaac Paredes assigned to West Michigan Whitecaps."
+    },
+    {
       "id": 338572,
       "person": {
         "id": 670623,
@@ -170,6 +170,30 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "SS Isaac Paredes assigned to Naranjeros de Hermosillo."
+    },
+    {
+      "id": 338569,
+      "person": {
+        "id": 670623,
+        "fullName": "Isaac Paredes",
+        "link": "/api/v1/people/670623",
+        "nameSlug": "isaac-paredes-670623"
+      },
+      "fromTeam": {
+        "id": 677,
+        "name": "Naranjeros de Hermosillo",
+        "link": "/api/v1/teams/677"
+      },
+      "toTeam": {
+        "id": 680,
+        "name": "Yaquis de Obregon",
+        "link": "/api/v1/teams/680"
+      },
+      "date": "2017-12-12",
+      "effectiveDate": "2017-12-12",
+      "typeCode": "TR",
+      "typeDesc": "Trade",
+      "description": "Yaquis de Obregon traded OF Cedric Hunter, RHP Luis Mendoza and RHP Javier Medina to Naranjeros de Hermosillo for Arturo Rodriguez, Isaac Paredes, RHP Jacob Dorris and Nathanael Santiago."
     },
     {
       "id": 338623,
@@ -210,30 +234,6 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Yaquis de Obregon activated SS Isaac Paredes."
-    },
-    {
-      "id": 338569,
-      "person": {
-        "id": 670623,
-        "fullName": "Isaac Paredes",
-        "link": "/api/v1/people/670623",
-        "nameSlug": "isaac-paredes-670623"
-      },
-      "fromTeam": {
-        "id": 677,
-        "name": "Naranjeros de Hermosillo",
-        "link": "/api/v1/teams/677"
-      },
-      "toTeam": {
-        "id": 680,
-        "name": "Yaquis de Obregon",
-        "link": "/api/v1/teams/680"
-      },
-      "date": "2017-12-12",
-      "effectiveDate": "2017-12-12",
-      "typeCode": "TR",
-      "typeDesc": "Trade",
-      "description": "Yaquis de Obregon traded OF Cedric Hunter, RHP Luis Mendoza and RHP Javier Medina to Naranjeros de Hermosillo for Arturo Rodriguez, Isaac Paredes, RHP Jacob Dorris and Nathanael Santiago."
     },
     {
       "id": 344271,
@@ -589,7 +589,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2021-01-31",
@@ -996,26 +996,6 @@
       "description": "SS Isaac Paredes assigned to Venados de Mazatlan."
     },
     {
-      "id": 602125,
-      "person": {
-        "id": 670623,
-        "fullName": "Isaac Paredes",
-        "link": "/api/v1/people/670623",
-        "nameSlug": "isaac-paredes-670623"
-      },
-      "toTeam": {
-        "id": 677,
-        "name": "Naranjeros de Hermosillo",
-        "link": "/api/v1/teams/677"
-      },
-      "date": "2021-12-24",
-      "effectiveDate": "2021-12-24",
-      "resolutionDate": "2021-12-24",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "SS Isaac Paredes assigned to Naranjeros de Hermosillo."
-    },
-    {
       "id": 603915,
       "person": {
         "id": 670623,
@@ -1034,6 +1014,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Naranjeros de Hermosillo activated SS Isaac Paredes."
+    },
+    {
+      "id": 602125,
+      "person": {
+        "id": 670623,
+        "fullName": "Isaac Paredes",
+        "link": "/api/v1/people/670623",
+        "nameSlug": "isaac-paredes-670623"
+      },
+      "toTeam": {
+        "id": 677,
+        "name": "Naranjeros de Hermosillo",
+        "link": "/api/v1/teams/677"
+      },
+      "date": "2021-12-24",
+      "effectiveDate": "2021-12-24",
+      "resolutionDate": "2021-12-24",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS Isaac Paredes assigned to Naranjeros de Hermosillo."
     },
     {
       "id": 609621,
@@ -1286,7 +1286,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2024-02-01",
@@ -1505,26 +1505,6 @@
       "description": "3B Isaac Paredes changed number to 15."
     },
     {
-      "id": 854182,
-      "person": {
-        "id": 670623,
-        "fullName": "Isaac Paredes",
-        "link": "/api/v1/people/670623",
-        "nameSlug": "isaac-paredes-670623"
-      },
-      "toTeam": {
-        "id": 159,
-        "name": "American League All-Stars",
-        "link": "/api/v1/teams/159"
-      },
-      "date": "2025-07-14",
-      "effectiveDate": "2025-07-14",
-      "resolutionDate": "2025-07-14",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "3B Isaac Paredes assigned to American League All-Stars."
-    },
-    {
       "id": 855331,
       "person": {
         "id": 670623,
@@ -1543,6 +1523,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "American League All-Stars placed 3B Isaac Paredes on the reserve list."
+    },
+    {
+      "id": 854182,
+      "person": {
+        "id": 670623,
+        "fullName": "Isaac Paredes",
+        "link": "/api/v1/people/670623",
+        "nameSlug": "isaac-paredes-670623"
+      },
+      "toTeam": {
+        "id": 159,
+        "name": "American League All-Stars",
+        "link": "/api/v1/teams/159"
+      },
+      "date": "2025-07-14",
+      "effectiveDate": "2025-07-14",
+      "resolutionDate": "2025-07-14",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "3B Isaac Paredes assigned to American League All-Stars."
     },
     {
       "id": 856756,

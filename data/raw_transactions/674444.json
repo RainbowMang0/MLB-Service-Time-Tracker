@@ -1,7 +1,7 @@
 {
   "player_id": 674444,
-  "fetched_at": "2026-11-30T00:56:54Z",
-  "checksum": "sha256:bd49dc8a5661366fbfd1b821f0ef38ba55abad582155ec19e26bfd2f8553d6e9",
+  "fetched_at": "2026-12-14T08:41:41Z",
+  "checksum": "sha256:620b27b5df40d1e1b1b247f2eb416d16afe15cbd5718d72e544f6c904660be8c",
   "transactions": [
     {
       "id": 300977,
@@ -92,26 +92,6 @@
       "description": "RHP Steven Cruz assigned to Elizabethton Twins from GCL Twins."
     },
     {
-      "id": 463442,
-      "person": {
-        "id": 674444,
-        "fullName": "Steven Cruz",
-        "link": "/api/v1/people/674444",
-        "nameSlug": "steven-cruz-674444"
-      },
-      "toTeam": {
-        "id": 492,
-        "name": "Cedar Rapids Kernels",
-        "link": "/api/v1/teams/492"
-      },
-      "date": "2019-10-08",
-      "effectiveDate": "2019-10-08",
-      "resolutionDate": "2019-10-08",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Steven Cruz assigned to Cedar Rapids Kernels."
-    },
-    {
       "id": 442822,
       "person": {
         "id": 674444,
@@ -136,7 +116,27 @@
       "description": "RHP Steven Cruz assigned to Cedar Rapids Kernels from Elizabethton Twins."
     },
     {
-      "id": 481890,
+      "id": 463442,
+      "person": {
+        "id": 674444,
+        "fullName": "Steven Cruz",
+        "link": "/api/v1/people/674444",
+        "nameSlug": "steven-cruz-674444"
+      },
+      "toTeam": {
+        "id": 492,
+        "name": "Cedar Rapids Kernels",
+        "link": "/api/v1/teams/492"
+      },
+      "date": "2019-10-08",
+      "effectiveDate": "2019-10-08",
+      "resolutionDate": "2019-10-08",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Steven Cruz assigned to Cedar Rapids Kernels."
+    },
+    {
+      "id": 465790,
       "person": {
         "id": 674444,
         "fullName": "Steven Cruz",
@@ -156,7 +156,7 @@
       "description": "RHP Steven Cruz assigned to Fort Myers Mighty Mussels."
     },
     {
-      "id": 465790,
+      "id": 481890,
       "person": {
         "id": 674444,
         "fullName": "Steven Cruz",
@@ -300,26 +300,6 @@
       "description": "Cedar Rapids Kernels activated RHP Steven Cruz from the 7-day injured list."
     },
     {
-      "id": 608523,
-      "person": {
-        "id": 674444,
-        "fullName": "Steven Cruz",
-        "link": "/api/v1/people/674444",
-        "nameSlug": "steven-cruz-674444"
-      },
-      "toTeam": {
-        "id": 142,
-        "name": "Minnesota Twins",
-        "link": "/api/v1/teams/142"
-      },
-      "date": "2022-03-26",
-      "effectiveDate": "2022-03-26",
-      "resolutionDate": "2022-03-26",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Steven Cruz assigned to Minnesota Twins."
-    },
-    {
       "id": 612069,
       "person": {
         "id": 674444,
@@ -340,6 +320,26 @@
       "description": "RHP Steven Cruz roster status changed by Minnesota Twins."
     },
     {
+      "id": 608523,
+      "person": {
+        "id": 674444,
+        "fullName": "Steven Cruz",
+        "link": "/api/v1/people/674444",
+        "nameSlug": "steven-cruz-674444"
+      },
+      "toTeam": {
+        "id": 142,
+        "name": "Minnesota Twins",
+        "link": "/api/v1/teams/142"
+      },
+      "date": "2022-03-26",
+      "effectiveDate": "2022-03-26",
+      "resolutionDate": "2022-03-26",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Steven Cruz assigned to Minnesota Twins."
+    },
+    {
       "id": 666499,
       "person": {
         "id": 674444,
@@ -349,7 +349,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2022-04-04",
@@ -374,33 +374,13 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2022-04-04",
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Steven Cruz assigned to Wichita Wind Surge from Cedar Rapids Kernels."
-    },
-    {
-      "id": 659197,
-      "person": {
-        "id": 674444,
-        "fullName": "Steven Cruz",
-        "link": "/api/v1/people/674444",
-        "nameSlug": "steven-cruz-674444"
-      },
-      "toTeam": {
-        "id": 671,
-        "name": "Leones del Escogido",
-        "link": "/api/v1/teams/671"
-      },
-      "date": "2022-11-10",
-      "effectiveDate": "2022-11-10",
-      "resolutionDate": "2022-11-10",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Steven Cruz assigned to Leones del Escogido."
     },
     {
       "id": 666500,
@@ -421,6 +401,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Leones del Escogido activated RHP Steven Cruz."
+    },
+    {
+      "id": 659197,
+      "person": {
+        "id": 674444,
+        "fullName": "Steven Cruz",
+        "link": "/api/v1/people/674444",
+        "nameSlug": "steven-cruz-674444"
+      },
+      "toTeam": {
+        "id": 671,
+        "name": "Leones del Escogido",
+        "link": "/api/v1/teams/671"
+      },
+      "date": "2022-11-10",
+      "effectiveDate": "2022-11-10",
+      "resolutionDate": "2022-11-10",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Steven Cruz assigned to Leones del Escogido."
     },
     {
       "id": 666498,

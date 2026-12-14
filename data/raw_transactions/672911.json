@@ -1,7 +1,7 @@
 {
   "player_id": 672911,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:6caeb2369718c3f83fe4dec3abec41f9b8343aa098d34880613b624a15eb626f",
+  "fetched_at": "2026-12-14T08:41:41Z",
+  "checksum": "sha256:9e803b27686c5173366175492ac3a5718d15f3caaee9ad8d1075d5aeb1b65de5",
   "transactions": [
     {
       "id": 290965,
@@ -24,26 +24,6 @@
       "description": "P Jesus Cruz assigned to Charros de Jalisco."
     },
     {
-      "id": 290966,
-      "person": {
-        "id": 672911,
-        "fullName": "Jesus Cruz",
-        "link": "/api/v1/people/672911",
-        "nameSlug": "jesus-cruz-672911"
-      },
-      "toTeam": {
-        "id": 674,
-        "name": "Charros de Jalisco",
-        "link": "/api/v1/teams/674"
-      },
-      "date": "2016-10-20",
-      "effectiveDate": "2016-10-20",
-      "resolutionDate": "2016-10-20",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "P Jesus Cruz roster status changed by Charros de Jalisco."
-    },
-    {
       "id": 290967,
       "person": {
         "id": 672911,
@@ -62,6 +42,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Charros de Jalisco activated RHP Jesus Cruz."
+    },
+    {
+      "id": 290966,
+      "person": {
+        "id": 672911,
+        "fullName": "Jesus Cruz",
+        "link": "/api/v1/people/672911",
+        "nameSlug": "jesus-cruz-672911"
+      },
+      "toTeam": {
+        "id": 674,
+        "name": "Charros de Jalisco",
+        "link": "/api/v1/teams/674"
+      },
+      "date": "2016-10-20",
+      "effectiveDate": "2016-10-20",
+      "resolutionDate": "2016-10-20",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "P Jesus Cruz roster status changed by Charros de Jalisco."
     },
     {
       "id": 294778,
@@ -768,6 +768,26 @@
       "description": "RHP Jesus Cruz assigned to Charros de Jalisco."
     },
     {
+      "id": 472250,
+      "person": {
+        "id": 672911,
+        "fullName": "Jesus Cruz",
+        "link": "/api/v1/people/672911",
+        "nameSlug": "jesus-cruz-672911"
+      },
+      "toTeam": {
+        "id": 694,
+        "name": "Caribes de Anzoategui",
+        "link": "/api/v1/teams/694"
+      },
+      "date": "2021-01-15",
+      "effectiveDate": "2021-01-15",
+      "resolutionDate": "2021-01-15",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Jesus Cruz assigned to Caribes de Anzoategui."
+    },
+    {
       "id": 459715,
       "person": {
         "id": 672911,
@@ -788,7 +808,7 @@
       "description": "RHP Jesus Cruz assigned to Caribes de Anzoategui."
     },
     {
-      "id": 472250,
+      "id": 462250,
       "person": {
         "id": 672911,
         "fullName": "Jesus Cruz",
@@ -796,16 +816,16 @@
         "nameSlug": "jesus-cruz-672911"
       },
       "toTeam": {
-        "id": 694,
-        "name": "Caribes de Anzoategui",
-        "link": "/api/v1/teams/694"
+        "id": 138,
+        "name": "St. Louis Cardinals",
+        "link": "/api/v1/teams/138"
       },
-      "date": "2021-01-15",
-      "effectiveDate": "2021-01-15",
-      "resolutionDate": "2021-01-15",
+      "date": "2021-02-11",
+      "effectiveDate": "2021-02-11",
+      "resolutionDate": "2021-02-11",
       "typeCode": "ASG",
       "typeDesc": "Assigned",
-      "description": "RHP Jesus Cruz assigned to Caribes de Anzoategui."
+      "description": "St. Louis Cardinals invited non-roster RHP Jesus Cruz to spring training."
     },
     {
       "id": 474627,
@@ -828,7 +848,7 @@
       "description": "P Jesus Cruz assigned to St. Louis Cardinals ."
     },
     {
-      "id": 462250,
+      "id": 609179,
       "person": {
         "id": 672911,
         "fullName": "Jesus Cruz",
@@ -836,16 +856,16 @@
         "nameSlug": "jesus-cruz-672911"
       },
       "toTeam": {
-        "id": 138,
-        "name": "St. Louis Cardinals",
-        "link": "/api/v1/teams/138"
+        "id": 235,
+        "name": "Memphis Redbirds",
+        "link": "/api/v1/teams/235"
       },
-      "date": "2021-02-11",
-      "effectiveDate": "2021-02-11",
-      "resolutionDate": "2021-02-11",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "St. Louis Cardinals invited non-roster RHP Jesus Cruz to spring training."
+      "date": "2021-04-30",
+      "effectiveDate": "2021-04-30",
+      "resolutionDate": "2021-04-30",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Memphis Redbirds activated RHP Jesus Cruz."
     },
     {
       "id": 481426,
@@ -870,26 +890,6 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Jesus Cruz assigned to Memphis Redbirds from Cardinals Alternate Training Site."
-    },
-    {
-      "id": 609179,
-      "person": {
-        "id": 672911,
-        "fullName": "Jesus Cruz",
-        "link": "/api/v1/people/672911",
-        "nameSlug": "jesus-cruz-672911"
-      },
-      "toTeam": {
-        "id": 235,
-        "name": "Memphis Redbirds",
-        "link": "/api/v1/teams/235"
-      },
-      "date": "2021-04-30",
-      "effectiveDate": "2021-04-30",
-      "resolutionDate": "2021-04-30",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Memphis Redbirds activated RHP Jesus Cruz."
     },
     {
       "id": 525173,
@@ -952,26 +952,6 @@
       "description": "St. Louis Cardinals released RHP Jesus Cruz."
     },
     {
-      "id": 614448,
-      "person": {
-        "id": 672911,
-        "fullName": "Jesus Cruz",
-        "link": "/api/v1/people/672911",
-        "nameSlug": "jesus-cruz-672911"
-      },
-      "toTeam": {
-        "id": 464,
-        "name": "FCL Braves",
-        "link": "/api/v1/teams/464"
-      },
-      "date": "2022-04-06",
-      "effectiveDate": "2022-04-06",
-      "resolutionDate": "2022-04-06",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Jesus Cruz assigned to FCL Braves."
-    },
-    {
       "id": 614447,
       "person": {
         "id": 672911,
@@ -990,6 +970,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Atlanta Braves signed free agent RHP Jesus Cruz to a minor league contract."
+    },
+    {
+      "id": 614448,
+      "person": {
+        "id": 672911,
+        "fullName": "Jesus Cruz",
+        "link": "/api/v1/people/672911",
+        "nameSlug": "jesus-cruz-672911"
+      },
+      "toTeam": {
+        "id": 464,
+        "name": "FCL Braves",
+        "link": "/api/v1/teams/464"
+      },
+      "date": "2022-04-06",
+      "effectiveDate": "2022-04-06",
+      "resolutionDate": "2022-04-06",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Jesus Cruz assigned to FCL Braves."
     },
     {
       "id": 615317,
@@ -1173,26 +1173,6 @@
       "description": "RHP Jesus Cruz elected free agency."
     },
     {
-      "id": 660329,
-      "person": {
-        "id": 672911,
-        "fullName": "Jesus Cruz",
-        "link": "/api/v1/people/672911",
-        "nameSlug": "jesus-cruz-672911"
-      },
-      "toTeam": {
-        "id": 673,
-        "name": "Aguilas de Mexicali",
-        "link": "/api/v1/teams/673"
-      },
-      "date": "2022-11-15",
-      "effectiveDate": "2022-11-15",
-      "resolutionDate": "2022-11-15",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Jesus Cruz assigned to Aguilas de Mexicali."
-    },
-    {
       "id": 666526,
       "person": {
         "id": 672911,
@@ -1211,6 +1191,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Aguilas de Mexicali activated RHP Jesus Cruz."
+    },
+    {
+      "id": 660329,
+      "person": {
+        "id": 672911,
+        "fullName": "Jesus Cruz",
+        "link": "/api/v1/people/672911",
+        "nameSlug": "jesus-cruz-672911"
+      },
+      "toTeam": {
+        "id": 673,
+        "name": "Aguilas de Mexicali",
+        "link": "/api/v1/teams/673"
+      },
+      "date": "2022-11-15",
+      "effectiveDate": "2022-11-15",
+      "resolutionDate": "2022-11-15",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Jesus Cruz assigned to Aguilas de Mexicali."
     },
     {
       "id": 666524,
@@ -1373,26 +1373,6 @@
       "description": "Lehigh Valley IronPigs released RHP Jesus Cruz."
     },
     {
-      "id": 820067,
-      "person": {
-        "id": 672911,
-        "fullName": "Jesus Cruz",
-        "link": "/api/v1/people/672911",
-        "nameSlug": "jesus-cruz-672911"
-      },
-      "toTeam": {
-        "id": 496,
-        "name": "Leones de Yucatan",
-        "link": "/api/v1/teams/496"
-      },
-      "date": "2023-07-27",
-      "effectiveDate": "2023-07-27",
-      "resolutionDate": "2023-07-27",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Leones de Yucatan activated RHP Jesus Cruz."
-    },
-    {
       "id": 715123,
       "person": {
         "id": 672911,
@@ -1411,6 +1391,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Leones de Yucatan signed free agent RHP Jesus Cruz."
+    },
+    {
+      "id": 820067,
+      "person": {
+        "id": 672911,
+        "fullName": "Jesus Cruz",
+        "link": "/api/v1/people/672911",
+        "nameSlug": "jesus-cruz-672911"
+      },
+      "toTeam": {
+        "id": 496,
+        "name": "Leones de Yucatan",
+        "link": "/api/v1/teams/496"
+      },
+      "date": "2023-07-27",
+      "effectiveDate": "2023-07-27",
+      "resolutionDate": "2023-07-27",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Leones de Yucatan activated RHP Jesus Cruz."
     },
     {
       "id": 730057,
@@ -1502,7 +1502,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2025-01-29",
@@ -1511,26 +1511,6 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Jesus Cruz assigned to Mexico."
-    },
-    {
-      "id": 820069,
-      "person": {
-        "id": 672911,
-        "fullName": "Jesus Cruz",
-        "link": "/api/v1/people/672911",
-        "nameSlug": "jesus-cruz-672911"
-      },
-      "toTeam": {
-        "id": 559,
-        "name": "Rocket City Trash Pandas",
-        "link": "/api/v1/teams/559"
-      },
-      "date": "2025-03-03",
-      "effectiveDate": "2025-03-03",
-      "resolutionDate": "2025-03-03",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Jesus Cruz assigned to Rocket City Trash Pandas."
     },
     {
       "id": 820068,
@@ -1551,6 +1531,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Los Angeles Angels signed free agent RHP Jesus Cruz to a minor league contract."
+    },
+    {
+      "id": 820069,
+      "person": {
+        "id": 672911,
+        "fullName": "Jesus Cruz",
+        "link": "/api/v1/people/672911",
+        "nameSlug": "jesus-cruz-672911"
+      },
+      "toTeam": {
+        "id": 559,
+        "name": "Rocket City Trash Pandas",
+        "link": "/api/v1/teams/559"
+      },
+      "date": "2025-03-03",
+      "effectiveDate": "2025-03-03",
+      "resolutionDate": "2025-03-03",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Jesus Cruz assigned to Rocket City Trash Pandas."
     },
     {
       "id": 824912,
@@ -1637,26 +1637,6 @@
       "description": "RHP Jesus Cruz assigned to Saraperos de Saltillo."
     },
     {
-      "id": 872614,
-      "person": {
-        "id": 672911,
-        "fullName": "Jesus Cruz",
-        "link": "/api/v1/people/672911",
-        "nameSlug": "jesus-cruz-672911"
-      },
-      "toTeam": {
-        "id": 673,
-        "name": "Aguilas de Mexicali",
-        "link": "/api/v1/teams/673"
-      },
-      "date": "2025-10-15",
-      "effectiveDate": "2025-10-15",
-      "resolutionDate": "2025-10-15",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Jesus Cruz assigned to Aguilas de Mexicali."
-    },
-    {
       "id": 881847,
       "person": {
         "id": 672911,
@@ -1675,6 +1655,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Aguilas de Mexicali activated RHP Jesus Cruz."
+    },
+    {
+      "id": 872614,
+      "person": {
+        "id": 672911,
+        "fullName": "Jesus Cruz",
+        "link": "/api/v1/people/672911",
+        "nameSlug": "jesus-cruz-672911"
+      },
+      "toTeam": {
+        "id": 673,
+        "name": "Aguilas de Mexicali",
+        "link": "/api/v1/teams/673"
+      },
+      "date": "2025-10-15",
+      "effectiveDate": "2025-10-15",
+      "resolutionDate": "2025-10-15",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Jesus Cruz assigned to Aguilas de Mexicali."
     },
     {
       "id": 881846,
@@ -1706,7 +1706,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2026-01-27",
