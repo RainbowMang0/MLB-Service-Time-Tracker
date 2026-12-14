@@ -1,7 +1,7 @@
 {
   "player_id": 661255,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:0ace4da3cba33493b283cf38eb80f5844d0546465c055519ee91fd293b38cf27",
+  "fetched_at": "2026-12-14T03:25:06Z",
+  "checksum": "sha256:a85bbffd2a3c4f520e2c706c9a5e2df34448c9b99f8ee679a81fcae59a9af2f2",
   "transactions": [
     {
       "id": 214364,
@@ -1781,6 +1781,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Yoan López assigned to Caneros de los Mochis."
+    },
+    {
+      "id": 952567,
+      "person": {
+        "id": 661255,
+        "fullName": "Yoan López",
+        "link": "/api/v1/people/661255",
+        "nameSlug": "yoan-lopez-661255"
+      },
+      "toTeam": {
+        "id": 675,
+        "name": "Caneros de los Mochis",
+        "link": "/api/v1/teams/675"
+      },
+      "date": "2026-12-13",
+      "effectiveDate": "2026-12-13",
+      "resolutionDate": "2026-12-13",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Caneros de los Mochis placed RHP Yoan López on the reserve list."
     }
   ]
 }

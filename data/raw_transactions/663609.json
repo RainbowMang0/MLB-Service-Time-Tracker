@@ -1,7 +1,7 @@
 {
   "player_id": 663609,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:7e87b51f0c12777e2335329f2768d104e6eca26b09bfc9c241266b02295ba0b9",
+  "fetched_at": "2026-12-14T03:25:06Z",
+  "checksum": "sha256:681340921fe91235b1490e2367c501772a6d8fd8271ce2380215c55ca1c7ebfa",
   "transactions": [
     {
       "id": 255016,
@@ -1194,6 +1194,26 @@
       "typeCode": "REL",
       "typeDesc": "Released",
       "description": "Reno Aces released 1B Luken Baker."
+    },
+    {
+      "id": 952548,
+      "person": {
+        "id": 663609,
+        "fullName": "Luken Baker",
+        "link": "/api/v1/people/663609",
+        "nameSlug": "luken-baker-663609"
+      },
+      "toTeam": {
+        "id": 670,
+        "name": "Gigantes del Cibao",
+        "link": "/api/v1/teams/670"
+      },
+      "date": "2026-12-13",
+      "effectiveDate": "2026-12-13",
+      "resolutionDate": "2026-12-13",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "1B Luken Baker assigned to Gigantes del Cibao."
     }
   ]
 }
