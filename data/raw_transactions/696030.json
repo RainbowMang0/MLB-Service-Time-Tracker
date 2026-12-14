@@ -1,7 +1,7 @@
 {
   "player_id": 696030,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:d87db041135bc7650e79abed2d440e40e6ed7bc08527bfb33c07e59fdf61f4c3",
+  "fetched_at": "2026-12-14T08:57:13Z",
+  "checksum": "sha256:da61c7c986467eacfc074cd7f05be61e9026b50ed8105b790c369b9215a26b1a",
   "transactions": [
     {
       "id": 453203,
@@ -337,7 +337,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2022-01-24",
@@ -452,26 +452,6 @@
       "description": "Hickory Crawdads placed RF Alejandro Osuna on the 7-day injured list."
     },
     {
-      "id": 722736,
-      "person": {
-        "id": 696030,
-        "fullName": "Alejandro Osuna",
-        "link": "/api/v1/people/696030",
-        "nameSlug": "alejandro-osuna-696030"
-      },
-      "toTeam": {
-        "id": 448,
-        "name": "Hickory Crawdads",
-        "link": "/api/v1/teams/448"
-      },
-      "date": "2023-08-30",
-      "effectiveDate": "2023-08-30",
-      "resolutionDate": "2023-08-30",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Hickory Crawdads activated RF Alejandro Osuna from the 7-day injured list."
-    },
-    {
       "id": 761558,
       "person": {
         "id": 696030,
@@ -492,7 +472,27 @@
       "description": "Hickory Crawdads activated RF Alejandro Osuna from the 7-day injured list."
     },
     {
-      "id": 726167,
+      "id": 722736,
+      "person": {
+        "id": 696030,
+        "fullName": "Alejandro Osuna",
+        "link": "/api/v1/people/696030",
+        "nameSlug": "alejandro-osuna-696030"
+      },
+      "toTeam": {
+        "id": 448,
+        "name": "Hickory Crawdads",
+        "link": "/api/v1/teams/448"
+      },
+      "date": "2023-08-30",
+      "effectiveDate": "2023-08-30",
+      "resolutionDate": "2023-08-30",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Hickory Crawdads activated RF Alejandro Osuna from the 7-day injured list."
+    },
+    {
+      "id": 729968,
       "person": {
         "id": 696030,
         "fullName": "Alejandro Osuna",
@@ -512,7 +512,7 @@
       "description": "Surprise Saguaros activated RF Alejandro Osuna."
     },
     {
-      "id": 729968,
+      "id": 726167,
       "person": {
         "id": 696030,
         "fullName": "Alejandro Osuna",

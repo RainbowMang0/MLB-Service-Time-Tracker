@@ -1,28 +1,8 @@
 {
   "player_id": 702193,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:3fce90a0b12f24541a3763421a77c83999cec993f4a944fbfeb7f399a685d31b",
+  "fetched_at": "2026-12-14T08:57:13Z",
+  "checksum": "sha256:613c486204df674c495becab3f5b0f413545cf40b3c3a923655cc8453b3fdf09",
   "transactions": [
-    {
-      "id": 640445,
-      "person": {
-        "id": 702193,
-        "fullName": "Andrew Morris",
-        "link": "/api/v1/people/702193",
-        "nameSlug": "andrew-morris-702193"
-      },
-      "toTeam": {
-        "id": 2350,
-        "name": "Texas Tech Red Raiders",
-        "link": "/api/v1/teams/2350"
-      },
-      "date": "2022-02-08",
-      "effectiveDate": "2022-02-08",
-      "resolutionDate": "2022-02-08",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Texas Tech Red Raiders activated RHP Andrew Morris."
-    },
     {
       "id": 603516,
       "person": {
@@ -42,6 +22,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Andrew Morris assigned to Texas Tech Red Raiders."
+    },
+    {
+      "id": 640445,
+      "person": {
+        "id": 702193,
+        "fullName": "Andrew Morris",
+        "link": "/api/v1/people/702193",
+        "nameSlug": "andrew-morris-702193"
+      },
+      "toTeam": {
+        "id": 2350,
+        "name": "Texas Tech Red Raiders",
+        "link": "/api/v1/teams/2350"
+      },
+      "date": "2022-02-08",
+      "effectiveDate": "2022-02-08",
+      "resolutionDate": "2022-02-08",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Texas Tech Red Raiders activated RHP Andrew Morris."
     },
     {
       "id": 640446,
@@ -241,7 +241,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2024-05-21",
@@ -266,7 +266,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2024-05-21",
@@ -285,7 +285,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {

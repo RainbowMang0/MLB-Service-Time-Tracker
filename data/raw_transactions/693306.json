@@ -1,7 +1,7 @@
 {
   "player_id": 693306,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:029fd23285f62bd65317a884b23c082e1e7555c9b4116ede15f7caea5be7ef98",
+  "fetched_at": "2026-12-14T08:57:13Z",
+  "checksum": "sha256:897bb5aad36772cf217447b862efcf265049c60ea4533bc6818636058beffde0",
   "transactions": [
     {
       "id": 445768,
@@ -64,26 +64,6 @@
       "description": "1B Aaron Sabato assigned to Minnesota Twins."
     },
     {
-      "id": 474904,
-      "person": {
-        "id": 693306,
-        "fullName": "Aaron Sabato",
-        "link": "/api/v1/people/693306",
-        "nameSlug": "aaron-sabato-693306"
-      },
-      "toTeam": {
-        "id": 142,
-        "name": "Minnesota Twins",
-        "link": "/api/v1/teams/142"
-      },
-      "date": "2021-02-15",
-      "effectiveDate": "2021-02-15",
-      "resolutionDate": "2021-02-15",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "1B Aaron Sabato assigned to Minnesota Twins ."
-    },
-    {
       "id": 469873,
       "person": {
         "id": 693306,
@@ -102,6 +82,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "1B Aaron Sabato assigned to Minnesota Twins."
+    },
+    {
+      "id": 474904,
+      "person": {
+        "id": 693306,
+        "fullName": "Aaron Sabato",
+        "link": "/api/v1/people/693306",
+        "nameSlug": "aaron-sabato-693306"
+      },
+      "toTeam": {
+        "id": 142,
+        "name": "Minnesota Twins",
+        "link": "/api/v1/teams/142"
+      },
+      "date": "2021-02-15",
+      "effectiveDate": "2021-02-15",
+      "resolutionDate": "2021-02-15",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "1B Aaron Sabato assigned to Minnesota Twins ."
     },
     {
       "id": 481926,
@@ -152,26 +152,6 @@
       "description": "1B Aaron Sabato assigned to Cedar Rapids Kernels from Fort Myers Mighty Mussels."
     },
     {
-      "id": 521140,
-      "person": {
-        "id": 693306,
-        "fullName": "Aaron Sabato",
-        "link": "/api/v1/people/693306",
-        "nameSlug": "aaron-sabato-693306"
-      },
-      "toTeam": {
-        "id": 3305,
-        "name": "Twins Organization",
-        "link": "/api/v1/teams/3305"
-      },
-      "date": "2021-10-07",
-      "effectiveDate": "2021-10-07",
-      "resolutionDate": "2021-10-07",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "1B Aaron Sabato assigned to Twins Organization."
-    },
-    {
       "id": 635943,
       "person": {
         "id": 693306,
@@ -192,7 +172,7 @@
       "description": "Twins Organization activated 1B Aaron Sabato."
     },
     {
-      "id": 612016,
+      "id": 521140,
       "person": {
         "id": 693306,
         "fullName": "Aaron Sabato",
@@ -200,16 +180,16 @@
         "nameSlug": "aaron-sabato-693306"
       },
       "toTeam": {
-        "id": 142,
-        "name": "Minnesota Twins",
-        "link": "/api/v1/teams/142"
+        "id": 3305,
+        "name": "Twins Organization",
+        "link": "/api/v1/teams/3305"
       },
-      "date": "2022-03-13",
-      "effectiveDate": "2022-03-13",
-      "resolutionDate": "2022-03-13",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "1B Aaron Sabato roster status changed by Minnesota Twins."
+      "date": "2021-10-07",
+      "effectiveDate": "2021-10-07",
+      "resolutionDate": "2021-10-07",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "1B Aaron Sabato assigned to Twins Organization."
     },
     {
       "id": 605909,
@@ -230,6 +210,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "Minnesota Twins invited non-roster 1B Aaron Sabato to spring training."
+    },
+    {
+      "id": 612016,
+      "person": {
+        "id": 693306,
+        "fullName": "Aaron Sabato",
+        "link": "/api/v1/people/693306",
+        "nameSlug": "aaron-sabato-693306"
+      },
+      "toTeam": {
+        "id": 142,
+        "name": "Minnesota Twins",
+        "link": "/api/v1/teams/142"
+      },
+      "date": "2022-03-13",
+      "effectiveDate": "2022-03-13",
+      "resolutionDate": "2022-03-13",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "1B Aaron Sabato roster status changed by Minnesota Twins."
     },
     {
       "id": 634263,
@@ -281,7 +281,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2022-08-11",
@@ -301,7 +301,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2022-08-11",
@@ -326,7 +326,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2022-08-11",
@@ -345,27 +345,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
-        "link": "/api/v1/teams/3898"
-      },
-      "date": "2022-10-04",
-      "effectiveDate": "2022-10-04",
-      "resolutionDate": "2022-10-04",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Wichita Wind Surge activated 1B Aaron Sabato from the 7-day injured list."
-    },
-    {
-      "id": 655398,
-      "person": {
-        "id": 693306,
-        "fullName": "Aaron Sabato",
-        "link": "/api/v1/people/693306",
-        "nameSlug": "aaron-sabato-693306"
-      },
-      "toTeam": {
-        "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2022-10-04",
@@ -385,7 +365,27 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
+        "link": "/api/v1/teams/3898"
+      },
+      "date": "2022-10-04",
+      "effectiveDate": "2022-10-04",
+      "resolutionDate": "2022-10-04",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Wichita Wind Surge activated 1B Aaron Sabato from the 7-day injured list."
+    },
+    {
+      "id": 655398,
+      "person": {
+        "id": 693306,
+        "fullName": "Aaron Sabato",
+        "link": "/api/v1/people/693306",
+        "nameSlug": "aaron-sabato-693306"
+      },
+      "toTeam": {
+        "id": 3898,
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2022-10-04",
@@ -405,7 +405,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2022-10-04",
@@ -413,26 +413,6 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "1B Aaron Sabato roster status changed by Wichita Wind Surge."
-    },
-    {
-      "id": 678993,
-      "person": {
-        "id": 693306,
-        "fullName": "Aaron Sabato",
-        "link": "/api/v1/people/693306",
-        "nameSlug": "aaron-sabato-693306"
-      },
-      "toTeam": {
-        "id": 142,
-        "name": "Minnesota Twins",
-        "link": "/api/v1/teams/142"
-      },
-      "date": "2023-01-13",
-      "effectiveDate": "2023-01-13",
-      "resolutionDate": "2023-01-13",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "1B Aaron Sabato roster status changed by Minnesota Twins."
     },
     {
       "id": 665260,
@@ -455,7 +435,7 @@
       "description": "Minnesota Twins invited non-roster 1B Aaron Sabato to spring training."
     },
     {
-      "id": 695148,
+      "id": 678993,
       "person": {
         "id": 693306,
         "fullName": "Aaron Sabato",
@@ -463,16 +443,16 @@
         "nameSlug": "aaron-sabato-693306"
       },
       "toTeam": {
-        "id": 3898,
-        "name": "Wichita Wind Surge",
-        "link": "/api/v1/teams/3898"
+        "id": 142,
+        "name": "Minnesota Twins",
+        "link": "/api/v1/teams/142"
       },
-      "date": "2023-05-23",
-      "effectiveDate": "2023-05-23",
-      "resolutionDate": "2023-05-23",
+      "date": "2023-01-13",
+      "effectiveDate": "2023-01-13",
+      "resolutionDate": "2023-01-13",
       "typeCode": "SC",
       "typeDesc": "Status Change",
-      "description": "Wichita Wind Surge activated 1B Aaron Sabato."
+      "description": "1B Aaron Sabato roster status changed by Minnesota Twins."
     },
     {
       "id": 760822,
@@ -484,7 +464,27 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
+        "link": "/api/v1/teams/3898"
+      },
+      "date": "2023-05-23",
+      "effectiveDate": "2023-05-23",
+      "resolutionDate": "2023-05-23",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Wichita Wind Surge activated 1B Aaron Sabato."
+    },
+    {
+      "id": 695148,
+      "person": {
+        "id": 693306,
+        "fullName": "Aaron Sabato",
+        "link": "/api/v1/people/693306",
+        "nameSlug": "aaron-sabato-693306"
+      },
+      "toTeam": {
+        "id": 3898,
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2023-05-23",
@@ -535,26 +535,6 @@
       "description": "Minnesota Twins invited non-roster 1B Aaron Sabato to spring training."
     },
     {
-      "id": 761441,
-      "person": {
-        "id": 693306,
-        "fullName": "Aaron Sabato",
-        "link": "/api/v1/people/693306",
-        "nameSlug": "aaron-sabato-693306"
-      },
-      "toTeam": {
-        "id": 3898,
-        "name": "Wichita Wind Surge",
-        "link": "/api/v1/teams/3898"
-      },
-      "date": "2024-04-05",
-      "effectiveDate": "2024-04-05",
-      "resolutionDate": "2024-04-05",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Wichita Wind Surge placed 1B Aaron Sabato on the 7-day injured list."
-    },
-    {
       "id": 760824,
       "person": {
         "id": 693306,
@@ -564,7 +544,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2024-04-05",
@@ -573,6 +553,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Wichita Wind Surge placed 1B Aaron Sabato on the 7-day injured list. Left oblique strain."
+    },
+    {
+      "id": 761441,
+      "person": {
+        "id": 693306,
+        "fullName": "Aaron Sabato",
+        "link": "/api/v1/people/693306",
+        "nameSlug": "aaron-sabato-693306"
+      },
+      "toTeam": {
+        "id": 3898,
+        "name": "Wichita Turbo Tubs",
+        "link": "/api/v1/teams/3898"
+      },
+      "date": "2024-04-05",
+      "effectiveDate": "2024-04-05",
+      "resolutionDate": "2024-04-05",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Wichita Wind Surge placed 1B Aaron Sabato on the 7-day injured list."
     },
     {
       "id": 765793,
@@ -584,7 +584,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {
@@ -609,7 +609,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2024-05-07",
@@ -629,7 +629,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2024-07-11",
@@ -649,7 +649,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2024-07-26",
@@ -669,7 +669,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2024-07-26",
@@ -678,26 +678,6 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Wichita Wind Surge activated 1B Aaron Sabato from the 7-day injured list."
-    },
-    {
-      "id": 816971,
-      "person": {
-        "id": 693306,
-        "fullName": "Aaron Sabato",
-        "link": "/api/v1/people/693306",
-        "nameSlug": "aaron-sabato-693306"
-      },
-      "toTeam": {
-        "id": 142,
-        "name": "Minnesota Twins",
-        "link": "/api/v1/teams/142"
-      },
-      "date": "2025-02-23",
-      "effectiveDate": "2025-02-23",
-      "resolutionDate": "2025-02-23",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "1B Aaron Sabato roster status changed by Minnesota Twins."
     },
     {
       "id": 816970,
@@ -720,6 +700,26 @@
       "description": "1B Aaron Sabato assigned to Minnesota Twins."
     },
     {
+      "id": 816971,
+      "person": {
+        "id": 693306,
+        "fullName": "Aaron Sabato",
+        "link": "/api/v1/people/693306",
+        "nameSlug": "aaron-sabato-693306"
+      },
+      "toTeam": {
+        "id": 142,
+        "name": "Minnesota Twins",
+        "link": "/api/v1/teams/142"
+      },
+      "date": "2025-02-23",
+      "effectiveDate": "2025-02-23",
+      "resolutionDate": "2025-02-23",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "1B Aaron Sabato roster status changed by Minnesota Twins."
+    },
+    {
       "id": 825783,
       "person": {
         "id": 693306,
@@ -729,7 +729,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2025-04-04",
@@ -749,7 +749,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {
@@ -774,7 +774,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2025-04-15",
@@ -814,7 +814,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {

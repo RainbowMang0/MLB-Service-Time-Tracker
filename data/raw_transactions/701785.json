@@ -1,7 +1,7 @@
 {
   "player_id": 701785,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:af48b8d9245973b5a123acc891486ad14594e7127701e50fdaf7b979ffbe2610",
+  "fetched_at": "2026-12-14T08:57:13Z",
+  "checksum": "sha256:582da7ff06880a0e934f9805e24549110a99639a8f38abb35047a8638b703c3e",
   "transactions": [
     {
       "id": 604306,
@@ -24,26 +24,6 @@
       "description": "3B Kaelen Culpepper and  assigned to Kansas State Wildcats."
     },
     {
-      "id": 609453,
-      "person": {
-        "id": 701785,
-        "fullName": "Kaelen Culpepper",
-        "link": "/api/v1/people/701785",
-        "nameSlug": "kaelen-culpepper-701785"
-      },
-      "toTeam": {
-        "id": 517,
-        "name": "Bluefield Ridge Runners",
-        "link": "/api/v1/teams/517"
-      },
-      "date": "2022-04-01",
-      "effectiveDate": "2022-04-01",
-      "resolutionDate": "2022-04-01",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "3B Kaelan Culpepper assigned to Bluefield Ridge Runners."
-    },
-    {
       "id": 638542,
       "person": {
         "id": 701785,
@@ -62,6 +42,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Bluefield Ridge Runners activated 3B Kaelen Culpepper."
+    },
+    {
+      "id": 609453,
+      "person": {
+        "id": 701785,
+        "fullName": "Kaelen Culpepper",
+        "link": "/api/v1/people/701785",
+        "nameSlug": "kaelen-culpepper-701785"
+      },
+      "toTeam": {
+        "id": 517,
+        "name": "Bluefield Ridge Runners",
+        "link": "/api/v1/teams/517"
+      },
+      "date": "2022-04-01",
+      "effectiveDate": "2022-04-01",
+      "resolutionDate": "2022-04-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "3B Kaelan Culpepper assigned to Bluefield Ridge Runners."
     },
     {
       "id": 694319,
@@ -381,7 +381,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2025-06-20",
@@ -406,7 +406,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2025-06-20",
@@ -485,7 +485,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {
