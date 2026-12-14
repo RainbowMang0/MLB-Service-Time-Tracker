@@ -1,7 +1,7 @@
 {
   "player_id": 591994,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:aebda8ef92bf5a573898c290c4e8d759ee02ebe514a1a99519957eaa8dee58a8",
+  "fetched_at": "2026-12-14T08:03:03Z",
+  "checksum": "sha256:f5bc3cba69b72b358e461e56dbcd910783d1331b8822da0d057c24d3bfd3119b",
   "transactions": [
     {
       "id": 44783,
@@ -94,6 +94,26 @@
       "description": "DSL Pirates released OF Willy Garcia."
     },
     {
+      "id": 92399,
+      "person": {
+        "id": 591994,
+        "fullName": "Willy García",
+        "link": "/api/v1/people/591994",
+        "nameSlug": "willy-garcia-591994"
+      },
+      "toTeam": {
+        "id": 3288,
+        "name": "Pirates Alternate Training Site",
+        "link": "/api/v1/teams/3288"
+      },
+      "date": "2011-06-20",
+      "effectiveDate": "2011-06-20",
+      "resolutionDate": "2011-06-20",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "OF Willy Garcia assigned to Pirates Extended Spring Training."
+    },
+    {
       "id": 92400,
       "person": {
         "id": 591994,
@@ -117,26 +137,6 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "Willy Garcia assigned to GCL Pirates from Pirates Extended Spring Training."
-    },
-    {
-      "id": 92399,
-      "person": {
-        "id": 591994,
-        "fullName": "Willy García",
-        "link": "/api/v1/people/591994",
-        "nameSlug": "willy-garcia-591994"
-      },
-      "toTeam": {
-        "id": 3288,
-        "name": "Pirates Alternate Training Site",
-        "link": "/api/v1/teams/3288"
-      },
-      "date": "2011-06-20",
-      "effectiveDate": "2011-06-20",
-      "resolutionDate": "2011-06-20",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "OF Willy Garcia assigned to Pirates Extended Spring Training."
     },
     {
       "id": 102534,
@@ -1063,7 +1063,6 @@
       },
       "toTeam": {
         "id": 5440,
-        "name": "Panama",
         "link": "/api/v1/teams/5440"
       },
       "date": "2021-01-25",

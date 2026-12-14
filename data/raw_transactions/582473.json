@@ -1,7 +1,7 @@
 {
   "player_id": 582473,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:3dd1f90ba23f98cb77612b8a90714c9acf755db45f04fcba7954e4a5f4890ab8",
+  "fetched_at": "2026-12-14T08:03:03Z",
+  "checksum": "sha256:8f08c7d9665c6cbe390d8f0e455ff4fec23126b51511c607cb397608819d3f89",
   "transactions": [
     {
       "id": 32613,
@@ -889,6 +889,26 @@
       "description": "Altoona Curve released 2B Sherman Johnson."
     },
     {
+      "id": 486364,
+      "person": {
+        "id": 582473,
+        "fullName": "Sherman Johnson",
+        "link": "/api/v1/people/582473",
+        "nameSlug": "sherman-johnson-582473"
+      },
+      "toTeam": {
+        "id": 3898,
+        "name": "Wichita Turbo Tubs",
+        "link": "/api/v1/teams/3898"
+      },
+      "date": "2021-05-12",
+      "effectiveDate": "2021-05-12",
+      "resolutionDate": "2021-05-12",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "2B Sherman Johnson assigned to Wichita Wind Surge."
+    },
+    {
       "id": 486377,
       "person": {
         "id": 582473,
@@ -909,26 +929,6 @@
       "description": "Minnesota Twins signed free agent 2B Sherman Johnson to a minor league contract."
     },
     {
-      "id": 486364,
-      "person": {
-        "id": 582473,
-        "fullName": "Sherman Johnson",
-        "link": "/api/v1/people/582473",
-        "nameSlug": "sherman-johnson-582473"
-      },
-      "toTeam": {
-        "id": 3898,
-        "name": "Wichita Wind Surge",
-        "link": "/api/v1/teams/3898"
-      },
-      "date": "2021-05-12",
-      "effectiveDate": "2021-05-12",
-      "resolutionDate": "2021-05-12",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "2B Sherman Johnson assigned to Wichita Wind Surge."
-    },
-    {
       "id": 491979,
       "person": {
         "id": 582473,
@@ -938,7 +938,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {

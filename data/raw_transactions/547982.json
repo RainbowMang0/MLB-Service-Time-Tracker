@@ -1,7 +1,7 @@
 {
   "player_id": 547982,
-  "fetched_at": "2026-11-22T19:09:26Z",
-  "checksum": "sha256:596daab3d1fa0255fcb2e6f3086fe24666472e64238696b354900ddfdfab1706",
+  "fetched_at": "2026-12-14T08:03:03Z",
+  "checksum": "sha256:729ff9c936bc9cb508614fe878c107aab4d663506e7b982664aeed4170f8f5a0",
   "transactions": [
     {
       "id": 84891,
@@ -1233,26 +1233,6 @@
       "description": "CF Leonys Martin assigned to Tacoma Rainiers."
     },
     {
-      "id": 672771,
-      "person": {
-        "id": 547982,
-        "fullName": "Leonys Martin",
-        "link": "/api/v1/people/547982",
-        "nameSlug": "leonys-martin-547982"
-      },
-      "toTeam": {
-        "id": 136,
-        "name": "Seattle Mariners",
-        "link": "/api/v1/teams/136"
-      },
-      "date": "2023-02-10",
-      "effectiveDate": "2023-02-10",
-      "resolutionDate": "2023-02-10",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "CF Leonys Martin roster status changed by Seattle Mariners."
-    },
-    {
       "id": 676827,
       "person": {
         "id": 547982,
@@ -1291,6 +1271,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Seattle Mariners signed free agent CF Leonys Martin to a minor league contract."
+    },
+    {
+      "id": 672771,
+      "person": {
+        "id": 547982,
+        "fullName": "Leonys Martin",
+        "link": "/api/v1/people/547982",
+        "nameSlug": "leonys-martin-547982"
+      },
+      "toTeam": {
+        "id": 136,
+        "name": "Seattle Mariners",
+        "link": "/api/v1/teams/136"
+      },
+      "date": "2023-02-10",
+      "effectiveDate": "2023-02-10",
+      "resolutionDate": "2023-02-10",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "CF Leonys Martin roster status changed by Seattle Mariners."
     },
     {
       "id": 676826,
@@ -1535,6 +1535,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "CF Leonys Martin assigned to Yaquis de Obregon."
+    },
+    {
+      "id": 952431,
+      "person": {
+        "id": 547982,
+        "fullName": "Leonys Martin",
+        "link": "/api/v1/people/547982",
+        "nameSlug": "leonys-martin-547982"
+      },
+      "toTeam": {
+        "id": 680,
+        "name": "Yaquis de Obregon",
+        "link": "/api/v1/teams/680"
+      },
+      "date": "2026-12-10",
+      "effectiveDate": "2026-12-10",
+      "resolutionDate": "2026-12-10",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Yaquis de Obregon placed CF Leonys Martin on the reserve list."
     }
   ]
 }

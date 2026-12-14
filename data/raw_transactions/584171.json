@@ -1,7 +1,7 @@
 {
   "player_id": 584171,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:1c8d201d995532fc8ad9a02bd5ee15f3140cac253ff6e4b65e61bde6f5298bd8",
+  "fetched_at": "2026-12-14T08:03:03Z",
+  "checksum": "sha256:8a04fdccce1ee17055a3ed4c694130b51667c51ea8839da6f4e5763ff125b3ba",
   "transactions": [
     {
       "id": 33327,
@@ -585,7 +585,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2017-01-29",
@@ -1378,6 +1378,26 @@
       "description": "Baltimore Orioles sent RHP Hector Velazquez outright to Norfolk Tides."
     },
     {
+      "id": 448388,
+      "person": {
+        "id": 584171,
+        "fullName": "Hector Velázquez",
+        "link": "/api/v1/people/584171",
+        "nameSlug": "hector-velazquez-584171"
+      },
+      "toTeam": {
+        "id": 3252,
+        "name": "Astros Alternate Training Site",
+        "link": "/api/v1/teams/3252"
+      },
+      "date": "2020-07-29",
+      "effectiveDate": "2020-07-29",
+      "resolutionDate": "2020-07-29",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Hector Velazquez assigned to Astros Alternate Training Site."
+    },
+    {
       "id": 448386,
       "person": {
         "id": 584171,
@@ -1402,7 +1422,7 @@
       "description": "Baltimore Orioles traded RHP Hector Velazquez to Houston Astros for Player To Be Named Later."
     },
     {
-      "id": 448388,
+      "id": 464546,
       "person": {
         "id": 584171,
         "fullName": "Hector Velázquez",
@@ -1410,16 +1430,16 @@
         "nameSlug": "hector-velazquez-584171"
       },
       "toTeam": {
-        "id": 3252,
-        "name": "Astros Alternate Training Site",
-        "link": "/api/v1/teams/3252"
+        "id": 102,
+        "name": "Round Rock Express",
+        "link": "/api/v1/teams/102"
       },
-      "date": "2020-07-29",
-      "effectiveDate": "2020-07-29",
-      "resolutionDate": "2020-07-29",
+      "date": "2020-10-01",
+      "effectiveDate": "2020-10-01",
+      "resolutionDate": "2020-10-01",
       "typeCode": "ASG",
       "typeDesc": "Assigned",
-      "description": "RHP Hector Velazquez assigned to Astros Alternate Training Site."
+      "description": "RHP Hector Velazquez assigned to Round Rock Express."
     },
     {
       "id": 453838,
@@ -1444,26 +1464,6 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Hector Velazquez assigned to Round Rock Express from Astros Alternate Training Site."
-    },
-    {
-      "id": 464546,
-      "person": {
-        "id": 584171,
-        "fullName": "Hector Velázquez",
-        "link": "/api/v1/people/584171",
-        "nameSlug": "hector-velazquez-584171"
-      },
-      "toTeam": {
-        "id": 102,
-        "name": "Round Rock Express",
-        "link": "/api/v1/teams/102"
-      },
-      "date": "2020-10-01",
-      "effectiveDate": "2020-10-01",
-      "resolutionDate": "2020-10-01",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Hector Velazquez assigned to Round Rock Express."
     },
     {
       "id": 453567,
@@ -1535,7 +1535,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2021-01-31",
@@ -1546,7 +1546,7 @@
       "description": "RHP Hector Velazquez assigned to Mexico."
     },
     {
-      "id": 466894,
+      "id": 469338,
       "person": {
         "id": 584171,
         "fullName": "Hector Velázquez",
@@ -1554,16 +1554,16 @@
         "nameSlug": "hector-velazquez-584171"
       },
       "toTeam": {
-        "id": 5434,
-        "name": "Sugar Land Space Cowboys",
-        "link": "/api/v1/teams/5434"
+        "id": 117,
+        "name": "Houston Astros",
+        "link": "/api/v1/teams/117"
       },
       "date": "2021-02-12",
       "effectiveDate": "2021-02-12",
       "resolutionDate": "2021-02-12",
       "typeCode": "ASG",
       "typeDesc": "Assigned",
-      "description": "RHP Hector Velazquez assigned to Sugar Land Skeeters."
+      "description": "Houston Astros invited non-roster RHP Hector Velazquez to spring training."
     },
     {
       "id": 475092,
@@ -1586,7 +1586,7 @@
       "description": "P Hector Velazquez assigned to Houston Astros ."
     },
     {
-      "id": 470024,
+      "id": 466894,
       "person": {
         "id": 584171,
         "fullName": "Hector Velázquez",
@@ -1594,19 +1594,19 @@
         "nameSlug": "hector-velazquez-584171"
       },
       "toTeam": {
-        "id": 117,
-        "name": "Houston Astros",
-        "link": "/api/v1/teams/117"
+        "id": 5434,
+        "name": "Sugar Land Space Cowboys",
+        "link": "/api/v1/teams/5434"
       },
       "date": "2021-02-12",
       "effectiveDate": "2021-02-12",
       "resolutionDate": "2021-02-12",
       "typeCode": "ASG",
       "typeDesc": "Assigned",
-      "description": "Houston Astros invited non-roster RHP Hector Velazquez to spring training."
+      "description": "RHP Hector Velazquez assigned to Sugar Land Skeeters."
     },
     {
-      "id": 469338,
+      "id": 470024,
       "person": {
         "id": 584171,
         "fullName": "Hector Velázquez",

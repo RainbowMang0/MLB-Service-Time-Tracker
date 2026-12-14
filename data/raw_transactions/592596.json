@@ -1,7 +1,7 @@
 {
   "player_id": 592596,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:0e09a7825180f76bc3a3036d34f5d67d728dff2ddebee224c0876998280e05bb",
+  "fetched_at": "2026-12-14T08:03:03Z",
+  "checksum": "sha256:caccfaa107c32f35bc10586d822e7a168c709f8770b9e94830d1bb73ba3a1e22",
   "transactions": [
     {
       "id": 56669,
@@ -507,7 +507,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2015-01-28",
@@ -558,26 +558,6 @@
       "description": "El Paso Chihuahuas released OF Rico Noel."
     },
     {
-      "id": 235908,
-      "person": {
-        "id": 592596,
-        "fullName": "Rico Noel",
-        "link": "/api/v1/people/592596",
-        "nameSlug": "rico-noel-592596"
-      },
-      "toTeam": {
-        "id": 531,
-        "name": "Scranton/Wilkes-Barre Highlanders",
-        "link": "/api/v1/teams/531"
-      },
-      "date": "2015-07-02",
-      "effectiveDate": "2015-07-02",
-      "resolutionDate": "2015-07-02",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "OF Rico Noel assigned to Scranton/Wilkes-Barre RailRiders."
-    },
-    {
       "id": 235907,
       "person": {
         "id": 592596,
@@ -596,6 +576,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "New York Yankees signed free agent OF Rico Noel to a minor league contract."
+    },
+    {
+      "id": 235908,
+      "person": {
+        "id": 592596,
+        "fullName": "Rico Noel",
+        "link": "/api/v1/people/592596",
+        "nameSlug": "rico-noel-592596"
+      },
+      "toTeam": {
+        "id": 531,
+        "name": "Scranton/Wilkes-Barre Highlanders",
+        "link": "/api/v1/teams/531"
+      },
+      "date": "2015-07-02",
+      "effectiveDate": "2015-07-02",
+      "resolutionDate": "2015-07-02",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "OF Rico Noel assigned to Scranton/Wilkes-Barre RailRiders."
     },
     {
       "id": 237281,
@@ -1124,6 +1124,30 @@
       "description": "Bravos de Leon released OF Rico Noel."
     },
     {
+      "id": 327811,
+      "person": {
+        "id": 592596,
+        "fullName": "Rico Noel",
+        "link": "/api/v1/people/592596",
+        "nameSlug": "rico-noel-592596"
+      },
+      "fromTeam": {
+        "id": 259,
+        "name": "Fresno Grizzlies",
+        "link": "/api/v1/teams/259"
+      },
+      "toTeam": {
+        "id": 482,
+        "name": "Corpus Christi Hooks",
+        "link": "/api/v1/teams/482"
+      },
+      "date": "2017-08-04",
+      "effectiveDate": "2017-08-04",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "OF Rico Noel assigned to Corpus Christi Hooks from Fresno Grizzlies."
+    },
+    {
       "id": 327777,
       "person": {
         "id": 592596,
@@ -1164,30 +1188,6 @@
       "description": "OF Rico Noel assigned to Fresno Grizzlies."
     },
     {
-      "id": 327811,
-      "person": {
-        "id": 592596,
-        "fullName": "Rico Noel",
-        "link": "/api/v1/people/592596",
-        "nameSlug": "rico-noel-592596"
-      },
-      "fromTeam": {
-        "id": 259,
-        "name": "Fresno Grizzlies",
-        "link": "/api/v1/teams/259"
-      },
-      "toTeam": {
-        "id": 482,
-        "name": "Corpus Christi Hooks",
-        "link": "/api/v1/teams/482"
-      },
-      "date": "2017-08-04",
-      "effectiveDate": "2017-08-04",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "OF Rico Noel assigned to Corpus Christi Hooks from Fresno Grizzlies."
-    },
-    {
       "id": 329063,
       "person": {
         "id": 592596,
@@ -1212,7 +1212,7 @@
       "description": "CF Rico Noel assigned to Fresno Grizzlies from Corpus Christi Hooks."
     },
     {
-      "id": 333676,
+      "id": 333675,
       "person": {
         "id": 592596,
         "fullName": "Rico Noel",
@@ -1232,7 +1232,7 @@
       "description": "CF Rico Noel assigned to Charros de Jalisco."
     },
     {
-      "id": 333675,
+      "id": 333676,
       "person": {
         "id": 592596,
         "fullName": "Rico Noel",
@@ -1312,26 +1312,6 @@
       "description": "CF Rico Noel assigned to Tomateros de Culiacan."
     },
     {
-      "id": 339217,
-      "person": {
-        "id": 592596,
-        "fullName": "Rico Noel",
-        "link": "/api/v1/people/592596",
-        "nameSlug": "rico-noel-592596"
-      },
-      "toTeam": {
-        "id": 678,
-        "name": "Tomateros de Culiacan",
-        "link": "/api/v1/teams/678"
-      },
-      "date": "2017-12-23",
-      "effectiveDate": "2017-12-23",
-      "resolutionDate": "2017-12-23",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Tomateros de Culiacan placed CF Rico Noel on the reserve list."
-    },
-    {
       "id": 339379,
       "person": {
         "id": 592596,
@@ -1352,6 +1332,26 @@
       "description": "Tomateros de Culiacan activated CF Rico Noel."
     },
     {
+      "id": 339217,
+      "person": {
+        "id": 592596,
+        "fullName": "Rico Noel",
+        "link": "/api/v1/people/592596",
+        "nameSlug": "rico-noel-592596"
+      },
+      "toTeam": {
+        "id": 678,
+        "name": "Tomateros de Culiacan",
+        "link": "/api/v1/teams/678"
+      },
+      "date": "2017-12-23",
+      "effectiveDate": "2017-12-23",
+      "resolutionDate": "2017-12-23",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Tomateros de Culiacan placed CF Rico Noel on the reserve list."
+    },
+    {
       "id": 340935,
       "person": {
         "id": 592596,
@@ -1361,7 +1361,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2018-01-30",
@@ -1390,26 +1390,6 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Tomateros de Culiacan placed CF Rico Noel on the reserve list."
-    },
-    {
-      "id": 385001,
-      "person": {
-        "id": 592596,
-        "fullName": "Rico Noel",
-        "link": "/api/v1/people/592596",
-        "nameSlug": "rico-noel-592596"
-      },
-      "toTeam": {
-        "id": 675,
-        "name": "Caneros de los Mochis",
-        "link": "/api/v1/teams/675"
-      },
-      "date": "2018-12-16",
-      "effectiveDate": "2018-12-16",
-      "resolutionDate": "2018-12-16",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "OF Rico Noel assigned to Caneros de los Mochis."
     },
     {
       "id": 385000,
@@ -1450,6 +1430,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "OF Rico Noel assigned to Tomateros de Culiacan."
+    },
+    {
+      "id": 385001,
+      "person": {
+        "id": 592596,
+        "fullName": "Rico Noel",
+        "link": "/api/v1/people/592596",
+        "nameSlug": "rico-noel-592596"
+      },
+      "toTeam": {
+        "id": 675,
+        "name": "Caneros de los Mochis",
+        "link": "/api/v1/teams/675"
+      },
+      "date": "2018-12-16",
+      "effectiveDate": "2018-12-16",
+      "resolutionDate": "2018-12-16",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "OF Rico Noel assigned to Caneros de los Mochis."
     },
     {
       "id": 402783,
@@ -1512,7 +1512,7 @@
       "description": "OF Rico Noel roster status changed by Sugar Land Skeeters."
     },
     {
-      "id": 464590,
+      "id": 422370,
       "person": {
         "id": 592596,
         "fullName": "Rico Noel",
@@ -1532,7 +1532,7 @@
       "description": "Sugar Land Skeeters activated OF Rico Noel."
     },
     {
-      "id": 422370,
+      "id": 464590,
       "person": {
         "id": 592596,
         "fullName": "Rico Noel",
@@ -1561,7 +1561,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2020-02-01",
