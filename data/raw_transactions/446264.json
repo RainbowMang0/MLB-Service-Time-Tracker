@@ -1,7 +1,7 @@
 {
   "player_id": 446264,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:9634454526bbcc8ff503e7874ce7803129b9ffbe51b63ab79d8690389accb9c1",
+  "fetched_at": "2026-12-14T07:32:01Z",
+  "checksum": "sha256:23b0327158e17f9bde1088b249a18eba3cf67a7be45234e1d64b7c4fd78a2fc9",
   "transactions": [
     {
       "id": 371068,
@@ -531,26 +531,6 @@
       "description": "Lehigh Valley IronPigs released RHP Barry Enright."
     },
     {
-      "id": 202485,
-      "person": {
-        "id": 446264,
-        "fullName": "Barry Enright",
-        "link": "/api/v1/people/446264",
-        "nameSlug": "barry-enright-446264"
-      },
-      "toTeam": {
-        "id": 342,
-        "name": "Albuquerque Isotopes",
-        "link": "/api/v1/teams/342"
-      },
-      "date": "2014-07-28",
-      "effectiveDate": "2014-09-17",
-      "resolutionDate": "2014-07-28",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "Barry Enright assigned to Albuquerque Isotopes."
-    },
-    {
       "id": 202484,
       "person": {
         "id": 446264,
@@ -569,6 +549,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Los Angeles Dodgers signed free agent RHP Barry Enright to a minor league contract."
+    },
+    {
+      "id": 202485,
+      "person": {
+        "id": 446264,
+        "fullName": "Barry Enright",
+        "link": "/api/v1/people/446264",
+        "nameSlug": "barry-enright-446264"
+      },
+      "toTeam": {
+        "id": 342,
+        "name": "Albuquerque Isotopes",
+        "link": "/api/v1/teams/342"
+      },
+      "date": "2014-07-28",
+      "effectiveDate": "2014-09-17",
+      "resolutionDate": "2014-07-28",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "Barry Enright assigned to Albuquerque Isotopes."
     },
     {
       "id": 213897,
@@ -800,7 +800,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2017-01-29",
@@ -1048,7 +1048,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2018-01-30",

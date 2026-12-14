@@ -1,7 +1,7 @@
 {
   "player_id": 445995,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:b7d60a4ed70e383bc1413a25df24165533fe482847f9e9858c39ea9b3ecdb78b",
+  "fetched_at": "2026-12-14T07:32:01Z",
+  "checksum": "sha256:577dc03349d1970256830380effef1204f933929b76d58c9c2ed33491ca60539",
   "transactions": [
     {
       "id": 3292,
@@ -54,31 +54,6 @@
       "description": "San Diego Padres optioned LHP Arturo Lopez to Portland Beavers."
     },
     {
-      "id": 11013,
-      "person": {
-        "id": 445995,
-        "fullName": "Arturo Lopez",
-        "link": "/api/v1/people/445995",
-        "nameSlug": "arturo-lopez-445995"
-      },
-      "fromTeam": {
-        "id": 135,
-        "name": "San Diego Padres",
-        "link": "/api/v1/teams/135"
-      },
-      "toTeam": {
-        "id": 121,
-        "name": "New York Mets",
-        "link": "/api/v1/teams/121"
-      },
-      "date": "2009-06-19",
-      "effectiveDate": "2009-06-19",
-      "resolutionDate": "2009-06-19",
-      "typeCode": "CLW",
-      "typeDesc": "Claimed Off Waivers",
-      "description": "New York Mets claimed LHP Arturo Lopez off waivers from San Diego Padres."
-    },
-    {
       "id": 11014,
       "person": {
         "id": 445995,
@@ -102,6 +77,31 @@
       "typeCode": "OPT",
       "typeDesc": "Optioned",
       "description": "New York Mets optioned LHP Arturo Lopez to Buffalo Bisons."
+    },
+    {
+      "id": 11013,
+      "person": {
+        "id": 445995,
+        "fullName": "Arturo Lopez",
+        "link": "/api/v1/people/445995",
+        "nameSlug": "arturo-lopez-445995"
+      },
+      "fromTeam": {
+        "id": 135,
+        "name": "San Diego Padres",
+        "link": "/api/v1/teams/135"
+      },
+      "toTeam": {
+        "id": 121,
+        "name": "New York Mets",
+        "link": "/api/v1/teams/121"
+      },
+      "date": "2009-06-19",
+      "effectiveDate": "2009-06-19",
+      "resolutionDate": "2009-06-19",
+      "typeCode": "CLW",
+      "typeDesc": "Claimed Off Waivers",
+      "description": "New York Mets claimed LHP Arturo Lopez off waivers from San Diego Padres."
     },
     {
       "id": 16000,
@@ -339,6 +339,26 @@
       "description": "Diablos Rojos del Mexico placed LHP Arturo Lopez on the reserve list."
     },
     {
+      "id": 142713,
+      "person": {
+        "id": 445995,
+        "fullName": "Arturo Lopez",
+        "link": "/api/v1/people/445995",
+        "nameSlug": "arturo-lopez-445995"
+      },
+      "toTeam": {
+        "id": 422,
+        "name": "Buffalo Bisons",
+        "link": "/api/v1/teams/422"
+      },
+      "date": "2010-06-01",
+      "effectiveDate": "2010-06-01",
+      "resolutionDate": "2010-06-01",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "LHP Arturo Lopez roster status changed by Buffalo Bisons."
+    },
+    {
       "id": 142715,
       "person": {
         "id": 445995,
@@ -377,26 +397,6 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "LHP Arturo Lopez roster status changed by Diablos Rojos del Mexico."
-    },
-    {
-      "id": 142713,
-      "person": {
-        "id": 445995,
-        "fullName": "Arturo Lopez",
-        "link": "/api/v1/people/445995",
-        "nameSlug": "arturo-lopez-445995"
-      },
-      "toTeam": {
-        "id": 422,
-        "name": "Buffalo Bisons",
-        "link": "/api/v1/teams/422"
-      },
-      "date": "2010-06-01",
-      "effectiveDate": "2010-06-01",
-      "resolutionDate": "2010-06-01",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "LHP Arturo Lopez roster status changed by Buffalo Bisons."
     },
     {
       "id": 88291,
@@ -499,26 +499,6 @@
       "description": "LHP Arturo Lopez elected free agency."
     },
     {
-      "id": 107328,
-      "person": {
-        "id": 445995,
-        "fullName": "Arturo Lopez",
-        "link": "/api/v1/people/445995",
-        "nameSlug": "arturo-lopez-445995"
-      },
-      "toTeam": {
-        "id": 675,
-        "name": "Caneros de los Mochis",
-        "link": "/api/v1/teams/675"
-      },
-      "date": "2011-11-25",
-      "effectiveDate": "2011-11-25",
-      "resolutionDate": "2011-11-25",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Arturo Lopez roster status changed by Caneros de los Mochis."
-    },
-    {
       "id": 107329,
       "person": {
         "id": 445995,
@@ -537,6 +517,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Caneros de los Mochis placed LHP Arturo Lopez on the 7-day disabled list."
+    },
+    {
+      "id": 107328,
+      "person": {
+        "id": 445995,
+        "fullName": "Arturo Lopez",
+        "link": "/api/v1/people/445995",
+        "nameSlug": "arturo-lopez-445995"
+      },
+      "toTeam": {
+        "id": 675,
+        "name": "Caneros de los Mochis",
+        "link": "/api/v1/teams/675"
+      },
+      "date": "2011-11-25",
+      "effectiveDate": "2011-11-25",
+      "resolutionDate": "2011-11-25",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Arturo Lopez roster status changed by Caneros de los Mochis."
     },
     {
       "id": 107326,
@@ -608,7 +608,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2013-01-31",
@@ -831,26 +831,6 @@
       "description": "LHP Arturo Lopez assigned to Mexican League Norte All-Stars."
     },
     {
-      "id": 247977,
-      "person": {
-        "id": 445995,
-        "fullName": "Arturo Lopez",
-        "link": "/api/v1/people/445995",
-        "nameSlug": "arturo-lopez-445995"
-      },
-      "toTeam": {
-        "id": 680,
-        "name": "Yaquis de Obregon",
-        "link": "/api/v1/teams/680"
-      },
-      "date": "2015-10-23",
-      "effectiveDate": "2015-10-23",
-      "resolutionDate": "2015-10-23",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "LHP Arturo Lopez assigned to Yaquis de Obregon."
-    },
-    {
       "id": 253656,
       "person": {
         "id": 445995,
@@ -869,6 +849,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "LHP Arturo Lopez roster status changed by Yaquis de Obregon."
+    },
+    {
+      "id": 247977,
+      "person": {
+        "id": 445995,
+        "fullName": "Arturo Lopez",
+        "link": "/api/v1/people/445995",
+        "nameSlug": "arturo-lopez-445995"
+      },
+      "toTeam": {
+        "id": 680,
+        "name": "Yaquis de Obregon",
+        "link": "/api/v1/teams/680"
+      },
+      "date": "2015-10-23",
+      "effectiveDate": "2015-10-23",
+      "resolutionDate": "2015-10-23",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Arturo Lopez assigned to Yaquis de Obregon."
     },
     {
       "id": 253657,
@@ -900,7 +900,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2016-01-27",
@@ -1352,7 +1352,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2021-01-31",
@@ -1643,7 +1643,7 @@
       "description": "Diablos Rojos del Mexico placed LHP Arturo Lopez on the reserve list."
     },
     {
-      "id": 709033,
+      "id": 762265,
       "person": {
         "id": 445995,
         "fullName": "Arturo Lopez",
@@ -1658,9 +1658,9 @@
       "date": "2023-07-04",
       "effectiveDate": "2023-07-04",
       "resolutionDate": "2023-07-04",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "LHP Arturo Lopez assigned to Diablos Rojos del Mexico."
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Diablos Rojos del Mexico activated LHP Arturo Lopez from the reserve list."
     },
     {
       "id": 763079,
@@ -1683,7 +1683,7 @@
       "description": "Diablos Rojos del Mexico activated LHP Arturo Lopez from the reserve list."
     },
     {
-      "id": 762265,
+      "id": 709033,
       "person": {
         "id": 445995,
         "fullName": "Arturo Lopez",
@@ -1698,9 +1698,9 @@
       "date": "2023-07-04",
       "effectiveDate": "2023-07-04",
       "resolutionDate": "2023-07-04",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Diablos Rojos del Mexico activated LHP Arturo Lopez from the reserve list."
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Arturo Lopez assigned to Diablos Rojos del Mexico."
     },
     {
       "id": 730048,
@@ -1783,7 +1783,7 @@
       "description": "Diablos Rojos del Mexico placed LHP Arturo Lopez on the reserve list."
     },
     {
-      "id": 868083,
+      "id": 831022,
       "person": {
         "id": 445995,
         "fullName": "Arturo Lopez",
@@ -1803,7 +1803,7 @@
       "description": "LHP Arturo Lopez retired."
     },
     {
-      "id": 831022,
+      "id": 868083,
       "person": {
         "id": 445995,
         "fullName": "Arturo Lopez",

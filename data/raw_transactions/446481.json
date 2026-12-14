@@ -1,7 +1,7 @@
 {
   "player_id": 446481,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:7f6475b836d4fba9293bb098960ce05588781ff28106df624fad32762b966685",
+  "fetched_at": "2026-12-14T07:32:01Z",
+  "checksum": "sha256:bdc57de040efcc33bf82de95cc3980d90a03690995feac9f95ed446b2389bfbb",
   "transactions": [
     {
       "id": 74773,
@@ -722,31 +722,6 @@
       "description": "Pittsburgh Pirates sent 2B Sean Rodriguez on a rehab assignment to Indianapolis Indians."
     },
     {
-      "id": 367439,
-      "person": {
-        "id": 446481,
-        "fullName": "Sean Rodríguez",
-        "link": "/api/v1/people/446481",
-        "nameSlug": "sean-rodriguez-446481"
-      },
-      "fromTeam": {
-        "id": 134,
-        "name": "Pittsburgh Pirates",
-        "link": "/api/v1/teams/134"
-      },
-      "toTeam": {
-        "id": 3390,
-        "name": "Bradenton Marauders",
-        "link": "/api/v1/teams/3390"
-      },
-      "date": "2018-07-09",
-      "effectiveDate": "2018-07-09",
-      "resolutionDate": "2018-07-09",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "Pittsburgh Pirates sent 2B Sean Rodriguez on a rehab assignment to Bradenton Marauders."
-    },
-    {
       "id": 367408,
       "person": {
         "id": 446481,
@@ -795,6 +770,31 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "Sean Rodriguez assigned to Bradenton Marauders from Pittsburgh Pirates."
+    },
+    {
+      "id": 367439,
+      "person": {
+        "id": 446481,
+        "fullName": "Sean Rodríguez",
+        "link": "/api/v1/people/446481",
+        "nameSlug": "sean-rodriguez-446481"
+      },
+      "fromTeam": {
+        "id": 134,
+        "name": "Pittsburgh Pirates",
+        "link": "/api/v1/teams/134"
+      },
+      "toTeam": {
+        "id": 3390,
+        "name": "Bradenton Marauders",
+        "link": "/api/v1/teams/3390"
+      },
+      "date": "2018-07-09",
+      "effectiveDate": "2018-07-09",
+      "resolutionDate": "2018-07-09",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "Pittsburgh Pirates sent 2B Sean Rodriguez on a rehab assignment to Bradenton Marauders."
     },
     {
       "id": 368157,
@@ -1075,7 +1075,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2020-02-18",
@@ -1095,7 +1095,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2020-06-27",
@@ -1115,7 +1115,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2020-07-01",
@@ -1175,7 +1175,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {
