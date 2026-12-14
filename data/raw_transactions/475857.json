@@ -1,7 +1,7 @@
 {
   "player_id": 475857,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:69978d58ca4540bb93b94a0c5929006a65ba1d759c571d7dacb9fbbf756fbf34",
+  "fetched_at": "2026-12-14T07:39:33Z",
+  "checksum": "sha256:2b354bc16df2d73494812b33a911f9b1e743d2062181c0ba8585e1db280c9907",
   "transactions": [
     {
       "id": 371101,
@@ -299,6 +299,26 @@
       "description": "Arizona Diamondbacks optioned Ryan Cook to Reno Aces."
     },
     {
+      "id": 98696,
+      "person": {
+        "id": 475857,
+        "fullName": "Ryan Cook",
+        "link": "/api/v1/people/475857",
+        "nameSlug": "ryan-cook-475857"
+      },
+      "toTeam": {
+        "id": 109,
+        "name": "Arizona Diamondbacks",
+        "link": "/api/v1/teams/109"
+      },
+      "date": "2011-07-30",
+      "effectiveDate": "2011-08-01",
+      "resolutionDate": "2011-07-30",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Ryan Cook roster status changed by Arizona Diamondbacks."
+    },
+    {
       "id": 98668,
       "person": {
         "id": 475857,
@@ -322,26 +342,6 @@
       "typeCode": "CU",
       "typeDesc": "Recalled",
       "description": "Arizona Diamondbacks recalled Ryan Cook from Reno Aces."
-    },
-    {
-      "id": 98696,
-      "person": {
-        "id": 475857,
-        "fullName": "Ryan Cook",
-        "link": "/api/v1/people/475857",
-        "nameSlug": "ryan-cook-475857"
-      },
-      "toTeam": {
-        "id": 109,
-        "name": "Arizona Diamondbacks",
-        "link": "/api/v1/teams/109"
-      },
-      "date": "2011-07-30",
-      "effectiveDate": "2011-08-01",
-      "resolutionDate": "2011-07-30",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Ryan Cook roster status changed by Arizona Diamondbacks."
     },
     {
       "id": 98903,
@@ -1170,26 +1170,6 @@
       "description": "RHP Ryan Cook elected free agency."
     },
     {
-      "id": 436756,
-      "person": {
-        "id": 475857,
-        "fullName": "Ryan Cook",
-        "link": "/api/v1/people/475857",
-        "nameSlug": "ryan-cook-475857"
-      },
-      "toTeam": {
-        "id": 241,
-        "name": "Tokyo Yomiuri Giants",
-        "link": "/api/v1/teams/241"
-      },
-      "date": "2019-03-16",
-      "effectiveDate": "2019-03-16",
-      "resolutionDate": "2019-03-16",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Yomiuri Giants activated RHP Ryan Cook."
-    },
-    {
       "id": 390952,
       "person": {
         "id": 475857,
@@ -1208,6 +1188,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Ryan Cook assigned to Yomiuri Giants."
+    },
+    {
+      "id": 436756,
+      "person": {
+        "id": 475857,
+        "fullName": "Ryan Cook",
+        "link": "/api/v1/people/475857",
+        "nameSlug": "ryan-cook-475857"
+      },
+      "toTeam": {
+        "id": 241,
+        "name": "Tokyo Yomiuri Giants",
+        "link": "/api/v1/teams/241"
+      },
+      "date": "2019-03-16",
+      "effectiveDate": "2019-03-16",
+      "resolutionDate": "2019-03-16",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Yomiuri Giants activated RHP Ryan Cook."
     },
     {
       "id": 436757,
@@ -1239,7 +1239,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2020-01-21",
@@ -1259,7 +1259,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {

@@ -1,7 +1,7 @@
 {
   "player_id": 456071,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:e489ab42bb6a39fff9f4b75ca81411a552b5fb9ba04f59ea777fc5b999ff0f29",
+  "fetched_at": "2026-12-14T07:39:33Z",
+  "checksum": "sha256:a09f3685db3f7e0dfa06cc1fe2c68e5239845d1d02508692a98cb2110d5a16b3",
   "transactions": [
     {
       "id": 14223,
@@ -889,26 +889,6 @@
       "description": "Colorado Rockies designated LHP Yohan Flande for assignment."
     },
     {
-      "id": 277144,
-      "person": {
-        "id": 456071,
-        "fullName": "Yohan Flande",
-        "link": "/api/v1/people/456071",
-        "nameSlug": "yohan-flande-456071"
-      },
-      "toTeam": {
-        "id": 342,
-        "name": "Albuquerque Isotopes",
-        "link": "/api/v1/teams/342"
-      },
-      "date": "2016-07-05",
-      "effectiveDate": "2016-07-05",
-      "resolutionDate": "2016-07-05",
-      "typeCode": "DFA",
-      "typeDesc": "Declared Free Agency",
-      "description": "LHP Yohan Flande elected free agency."
-    },
-    {
       "id": 277143,
       "person": {
         "id": 456071,
@@ -931,6 +911,26 @@
       "typeCode": "OUT",
       "typeDesc": "Outrighted",
       "description": "Colorado Rockies sent LHP Yohan Flande outright to Albuquerque Isotopes."
+    },
+    {
+      "id": 277144,
+      "person": {
+        "id": 456071,
+        "fullName": "Yohan Flande",
+        "link": "/api/v1/people/456071",
+        "nameSlug": "yohan-flande-456071"
+      },
+      "toTeam": {
+        "id": 342,
+        "name": "Albuquerque Isotopes",
+        "link": "/api/v1/teams/342"
+      },
+      "date": "2016-07-05",
+      "effectiveDate": "2016-07-05",
+      "resolutionDate": "2016-07-05",
+      "typeCode": "DFA",
+      "typeDesc": "Declared Free Agency",
+      "description": "LHP Yohan Flande elected free agency."
     },
     {
       "id": 294451,
@@ -1082,7 +1082,6 @@
       },
       "toTeam": {
         "id": 5440,
-        "name": "Panama",
         "link": "/api/v1/teams/5440"
       },
       "date": "2021-01-25",

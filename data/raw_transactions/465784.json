@@ -1,7 +1,7 @@
 {
   "player_id": 465784,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:51b383a866efdc99dd0a5232b0d6ee4159813a5f298074d9cc629d1d48ac1c4b",
+  "fetched_at": "2026-12-14T07:39:33Z",
+  "checksum": "sha256:a54ad442b1ef08f0ca78b290534498797b9677cc770f38dc4af411897ee8e6de",
   "transactions": [
     {
       "id": 2591,
@@ -333,7 +333,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2011-02-01",
@@ -964,26 +964,6 @@
       "description": "Baltimore Orioles released SS Everth Cabrera."
     },
     {
-      "id": 238538,
-      "person": {
-        "id": 465784,
-        "fullName": "Everth Cabrera",
-        "link": "/api/v1/people/465784",
-        "nameSlug": "everth-cabrera-465784"
-      },
-      "toTeam": {
-        "id": 137,
-        "name": "San Francisco Giants",
-        "link": "/api/v1/teams/137"
-      },
-      "date": "2015-07-15",
-      "effectiveDate": "2015-07-15",
-      "resolutionDate": "2015-07-15",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "San Francisco Giants signed free agent SS Everth Cabrera to a minor league contract."
-    },
-    {
       "id": 238539,
       "person": {
         "id": 465784,
@@ -1002,6 +982,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "SS Everth Cabrera assigned to Sacramento River Cats."
+    },
+    {
+      "id": 238538,
+      "person": {
+        "id": 465784,
+        "fullName": "Everth Cabrera",
+        "link": "/api/v1/people/465784",
+        "nameSlug": "everth-cabrera-465784"
+      },
+      "toTeam": {
+        "id": 137,
+        "name": "San Francisco Giants",
+        "link": "/api/v1/teams/137"
+      },
+      "date": "2015-07-15",
+      "effectiveDate": "2015-07-15",
+      "resolutionDate": "2015-07-15",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "San Francisco Giants signed free agent SS Everth Cabrera to a minor league contract."
     },
     {
       "id": 238535,

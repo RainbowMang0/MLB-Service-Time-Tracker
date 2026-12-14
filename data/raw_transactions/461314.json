@@ -1,7 +1,7 @@
 {
   "player_id": 461314,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:ede63ea124fd661846c6a2a140a6fa1d30d485cdbcf9cd2c62e3d798cab67ea3",
+  "fetched_at": "2026-12-14T07:39:33Z",
+  "checksum": "sha256:808752ec03a42d2098002feb2344e2fd6c82bd3a8475b29cfeb0510e09a7f658",
   "transactions": [
     {
       "id": 118108,
@@ -829,7 +829,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2019-12-19",
@@ -849,7 +849,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2020-06-26",
@@ -858,26 +858,6 @@
       "typeCode": "REL",
       "typeDesc": "Released",
       "description": "Wichita Wind Surge released LF Matt Kemp."
-    },
-    {
-      "id": 446422,
-      "person": {
-        "id": 461314,
-        "fullName": "Matt Kemp",
-        "link": "/api/v1/people/461314",
-        "nameSlug": "matt-kemp-461314"
-      },
-      "toTeam": {
-        "id": 115,
-        "name": "Colorado Rockies",
-        "link": "/api/v1/teams/115"
-      },
-      "date": "2020-07-03",
-      "effectiveDate": "2020-07-03",
-      "resolutionDate": "2020-07-03",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Colorado Rockies signed free agent LF Matt Kemp to a minor league contract."
     },
     {
       "id": 446425,
@@ -898,6 +878,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "LF Matt Kemp assigned to Albuquerque Isotopes."
+    },
+    {
+      "id": 446422,
+      "person": {
+        "id": 461314,
+        "fullName": "Matt Kemp",
+        "link": "/api/v1/people/461314",
+        "nameSlug": "matt-kemp-461314"
+      },
+      "toTeam": {
+        "id": 115,
+        "name": "Colorado Rockies",
+        "link": "/api/v1/teams/115"
+      },
+      "date": "2020-07-03",
+      "effectiveDate": "2020-07-03",
+      "resolutionDate": "2020-07-03",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Colorado Rockies signed free agent LF Matt Kemp to a minor league contract."
     },
     {
       "id": 446426,

@@ -1,7 +1,7 @@
 {
   "player_id": 467143,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:92268d4f35482a15bd4778d52648288e9528fe6de1498eec7cb0e86f2975a0b4",
+  "fetched_at": "2026-12-14T07:39:33Z",
+  "checksum": "sha256:061f26021532979b83c4f587c39a4c729939495513e1e4c3767e19a62e5577f8",
   "transactions": [
     {
       "id": 1218,
@@ -448,31 +448,6 @@
       "description": "sent SS Hector Gomez on a rehab assignment to Modesto Nuts."
     },
     {
-      "id": 127342,
-      "person": {
-        "id": 467143,
-        "fullName": "Héctor Gómez",
-        "link": "/api/v1/people/467143",
-        "nameSlug": "hector-gomez-467143"
-      },
-      "fromTeam": {
-        "id": 158,
-        "name": "Milwaukee Brewers",
-        "link": "/api/v1/teams/158"
-      },
-      "toTeam": {
-        "id": 503,
-        "name": "Florida Fire Frogs",
-        "link": "/api/v1/teams/503"
-      },
-      "date": "2012-06-28",
-      "effectiveDate": "2012-06-29",
-      "resolutionDate": "2012-06-28",
-      "typeCode": "OPT",
-      "typeDesc": "Optioned",
-      "description": "Milwaukee Brewers optioned SS Hector Gomez to Brevard County Manatees."
-    },
-    {
       "id": 127341,
       "person": {
         "id": 467143,
@@ -496,6 +471,31 @@
       "typeCode": "CLW",
       "typeDesc": "Claimed Off Waivers",
       "description": "Milwaukee Brewers claimed SS Hector Gomez off waivers from Colorado Rockies."
+    },
+    {
+      "id": 127342,
+      "person": {
+        "id": 467143,
+        "fullName": "Héctor Gómez",
+        "link": "/api/v1/people/467143",
+        "nameSlug": "hector-gomez-467143"
+      },
+      "fromTeam": {
+        "id": 158,
+        "name": "Milwaukee Brewers",
+        "link": "/api/v1/teams/158"
+      },
+      "toTeam": {
+        "id": 503,
+        "name": "Florida Fire Frogs",
+        "link": "/api/v1/teams/503"
+      },
+      "date": "2012-06-28",
+      "effectiveDate": "2012-06-29",
+      "resolutionDate": "2012-06-28",
+      "typeCode": "OPT",
+      "typeDesc": "Optioned",
+      "description": "Milwaukee Brewers optioned SS Hector Gomez to Brevard County Manatees."
     },
     {
       "id": 127505,
@@ -1371,7 +1371,6 @@
       },
       "toTeam": {
         "id": 5440,
-        "name": "Panama",
         "link": "/api/v1/teams/5440"
       },
       "date": "2021-01-25",
@@ -1422,26 +1421,6 @@
       "description": "El Aguila de Veracruz activated SS Hector Gomez from the reserve list."
     },
     {
-      "id": 522731,
-      "person": {
-        "id": 467143,
-        "fullName": "Héctor Gómez",
-        "link": "/api/v1/people/467143",
-        "nameSlug": "hector-gomez-467143"
-      },
-      "toTeam": {
-        "id": 670,
-        "name": "Gigantes del Cibao",
-        "link": "/api/v1/teams/670"
-      },
-      "date": "2021-10-27",
-      "effectiveDate": "2021-10-27",
-      "resolutionDate": "2021-10-27",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "SS Hector Gomez assigned to Gigantes del Cibao."
-    },
-    {
       "id": 600883,
       "person": {
         "id": 467143,
@@ -1460,6 +1439,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Gigantes del Cibao activated SS Hector Gomez."
+    },
+    {
+      "id": 522731,
+      "person": {
+        "id": 467143,
+        "fullName": "Héctor Gómez",
+        "link": "/api/v1/people/467143",
+        "nameSlug": "hector-gomez-467143"
+      },
+      "toTeam": {
+        "id": 670,
+        "name": "Gigantes del Cibao",
+        "link": "/api/v1/teams/670"
+      },
+      "date": "2021-10-27",
+      "effectiveDate": "2021-10-27",
+      "resolutionDate": "2021-10-27",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS Hector Gomez assigned to Gigantes del Cibao."
     },
     {
       "id": 600884,

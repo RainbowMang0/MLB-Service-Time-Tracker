@@ -1,7 +1,7 @@
 {
   "player_id": 456068,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:e1449d4469d76142c52bb005ed8571e476a4066e3c01811760de830366a3f722",
+  "fetched_at": "2026-12-14T07:39:33Z",
+  "checksum": "sha256:cd695752a62ae35615a2beec11064a7dfa9f19f34632af46cecb9db790aea231",
   "transactions": [
     {
       "id": 1158,
@@ -392,7 +392,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2012-02-01",
@@ -1367,26 +1367,6 @@
       "description": "Chicago White Sox sent RHP Miguel Gonzalez on a rehab assignment to Charlotte Knights."
     },
     {
-      "id": 381579,
-      "person": {
-        "id": 456068,
-        "fullName": "Miguel González",
-        "link": "/api/v1/people/456068",
-        "nameSlug": "miguel-gonzalez-456068"
-      },
-      "toTeam": {
-        "id": 145,
-        "name": "Chicago White Sox",
-        "link": "/api/v1/teams/145"
-      },
-      "date": "2018-10-29",
-      "effectiveDate": "2018-10-29",
-      "resolutionDate": "2018-10-29",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Chicago White Sox activated RHP Miguel Gonzalez from the 60-day disabled list."
-    },
-    {
       "id": 381580,
       "person": {
         "id": 456068,
@@ -1405,6 +1385,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Miguel Gonzalez elected free agency."
+    },
+    {
+      "id": 381579,
+      "person": {
+        "id": 456068,
+        "fullName": "Miguel González",
+        "link": "/api/v1/people/456068",
+        "nameSlug": "miguel-gonzalez-456068"
+      },
+      "toTeam": {
+        "id": 145,
+        "name": "Chicago White Sox",
+        "link": "/api/v1/teams/145"
+      },
+      "date": "2018-10-29",
+      "effectiveDate": "2018-10-29",
+      "resolutionDate": "2018-10-29",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Chicago White Sox activated RHP Miguel Gonzalez from the 60-day disabled list."
     }
   ]
 }
