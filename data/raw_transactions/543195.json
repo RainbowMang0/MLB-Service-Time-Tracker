@@ -1,7 +1,7 @@
 {
   "player_id": 543195,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:4aff2387b48207a447a4d656705c8edff30b2b75c430dd8a9159b86cc49e301b",
+  "fetched_at": "2026-12-14T07:55:15Z",
+  "checksum": "sha256:fbd7dcf7935bc13bb3a37a43c563ca20bccb487d85213eb7b21751b92636ad26",
   "transactions": [
     {
       "id": 370727,
@@ -884,7 +884,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2016-01-27",
@@ -999,26 +999,6 @@
       "description": "Tampa Bay Rays selected the contract of RHP Eddie Gamboa from Durham Bulls."
     },
     {
-      "id": 297901,
-      "person": {
-        "id": 543195,
-        "fullName": "Eddie Gamboa",
-        "link": "/api/v1/people/543195",
-        "nameSlug": "eddie-gamboa-543195"
-      },
-      "toTeam": {
-        "id": 139,
-        "name": "Tampa Bay Rays",
-        "link": "/api/v1/teams/139"
-      },
-      "date": "2017-02-14",
-      "effectiveDate": "2017-02-14",
-      "resolutionDate": "2017-02-14",
-      "typeCode": "DES",
-      "typeDesc": "Designated for Assignment",
-      "description": "Tampa Bay Rays designated RHP Eddie Gamboa for assignment."
-    },
-    {
       "id": 297931,
       "person": {
         "id": 543195,
@@ -1041,6 +1021,26 @@
       "typeCode": "TR",
       "typeDesc": "Trade",
       "description": "Tampa Bay Rays traded RHP Eddie Gamboa to Texas Rangers for Player To Be Named Later."
+    },
+    {
+      "id": 297901,
+      "person": {
+        "id": 543195,
+        "fullName": "Eddie Gamboa",
+        "link": "/api/v1/people/543195",
+        "nameSlug": "eddie-gamboa-543195"
+      },
+      "toTeam": {
+        "id": 139,
+        "name": "Tampa Bay Rays",
+        "link": "/api/v1/teams/139"
+      },
+      "date": "2017-02-14",
+      "effectiveDate": "2017-02-14",
+      "resolutionDate": "2017-02-14",
+      "typeCode": "DES",
+      "typeDesc": "Designated for Assignment",
+      "description": "Tampa Bay Rays designated RHP Eddie Gamboa for assignment."
     },
     {
       "id": 301435,
@@ -1111,26 +1111,6 @@
       "description": "Texas Rangers sent RHP Eddie Gamboa outright to Round Rock Express."
     },
     {
-      "id": 321393,
-      "person": {
-        "id": 543195,
-        "fullName": "Eddie Gamboa",
-        "link": "/api/v1/people/543195",
-        "nameSlug": "eddie-gamboa-543195"
-      },
-      "toTeam": {
-        "id": 102,
-        "name": "Round Rock Express",
-        "link": "/api/v1/teams/102"
-      },
-      "date": "2017-06-30",
-      "effectiveDate": "2017-06-30",
-      "resolutionDate": "2017-06-30",
-      "typeCode": "DFA",
-      "typeDesc": "Declared Free Agency",
-      "description": "RHP Eddie Gamboa elected free agency."
-    },
-    {
       "id": 323348,
       "person": {
         "id": 543195,
@@ -1149,6 +1129,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Los Angeles Dodgers signed free agent RHP Eddie Gamboa to a minor league contract."
+    },
+    {
+      "id": 321393,
+      "person": {
+        "id": 543195,
+        "fullName": "Eddie Gamboa",
+        "link": "/api/v1/people/543195",
+        "nameSlug": "eddie-gamboa-543195"
+      },
+      "toTeam": {
+        "id": 102,
+        "name": "Round Rock Express",
+        "link": "/api/v1/teams/102"
+      },
+      "date": "2017-06-30",
+      "effectiveDate": "2017-06-30",
+      "resolutionDate": "2017-06-30",
+      "typeCode": "DFA",
+      "typeDesc": "Declared Free Agency",
+      "description": "RHP Eddie Gamboa elected free agency."
     },
     {
       "id": 323349,
@@ -1738,7 +1738,7 @@
       "description": "RHP Eddie Gamboa loaned to Mariachis de Guadalajara from Sultanes de Monterrey."
     },
     {
-      "id": 690003,
+      "id": 637526,
       "person": {
         "id": 543195,
         "fullName": "Eddie Gamboa",
@@ -1758,7 +1758,7 @@
       "description": "Mariachis de Guadalajara placed RHP Eddie Gamboa on the reserve list."
     },
     {
-      "id": 637526,
+      "id": 690003,
       "person": {
         "id": 543195,
         "fullName": "Eddie Gamboa",

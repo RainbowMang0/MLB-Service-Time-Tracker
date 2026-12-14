@@ -1,7 +1,7 @@
 {
   "player_id": 519345,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:e0ffa9e985835fbf648cd5220db7700c9a16a466460be92421897ce48ce38fce",
+  "fetched_at": "2026-12-14T07:55:15Z",
+  "checksum": "sha256:49d64d96e74b7cf42c9dfbdb61df8e2d4171a9624fea2b3fd9eda56af9cea7cc",
   "transactions": [
     {
       "id": 55809,
@@ -1436,7 +1436,7 @@
       "description": "Bravos de Leon placed 1B Joey Terdoslavich on the reserve list."
     },
     {
-      "id": 685937,
+      "id": 509682,
       "person": {
         "id": 519345,
         "fullName": "Joey Terdoslavich",
@@ -1456,7 +1456,7 @@
       "description": "Bravos de Leon activated 1B Joey Terdoslavich from the reserve list."
     },
     {
-      "id": 509682,
+      "id": 685937,
       "person": {
         "id": 519345,
         "fullName": "Joey Terdoslavich",
@@ -1516,26 +1516,6 @@
       "description": "1B Joey Terdoslavich assigned to Algodoneros de Guasave."
     },
     {
-      "id": 667096,
-      "person": {
-        "id": 519345,
-        "fullName": "Joey Terdoslavich",
-        "link": "/api/v1/people/519345",
-        "nameSlug": "joey-terdoslavich-519345"
-      },
-      "toTeam": {
-        "id": 1192,
-        "name": "Mexico Rojo",
-        "link": "/api/v1/teams/1192"
-      },
-      "date": "2023-01-29",
-      "effectiveDate": "2023-01-29",
-      "resolutionDate": "2023-01-29",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "1B Joey Terdoslavich assigned to Mexico."
-    },
-    {
       "id": 673719,
       "person": {
         "id": 519345,
@@ -1545,7 +1525,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2023-01-29",
@@ -1554,6 +1534,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Mexico activated 1B Joey Terdoslavich."
+    },
+    {
+      "id": 667096,
+      "person": {
+        "id": 519345,
+        "fullName": "Joey Terdoslavich",
+        "link": "/api/v1/people/519345",
+        "nameSlug": "joey-terdoslavich-519345"
+      },
+      "toTeam": {
+        "id": 1192,
+        "name": "Mexico",
+        "link": "/api/v1/teams/1192"
+      },
+      "date": "2023-01-29",
+      "effectiveDate": "2023-01-29",
+      "resolutionDate": "2023-01-29",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "1B Joey Terdoslavich assigned to Mexico."
     },
     {
       "id": 692441,

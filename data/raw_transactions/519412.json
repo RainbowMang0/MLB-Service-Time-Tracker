@@ -1,7 +1,7 @@
 {
   "player_id": 519412,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:7eb60639a87e837241ad32ebc9be35f7ad200692e00bcaa30b026f8428118010",
+  "fetched_at": "2026-12-14T07:55:15Z",
+  "checksum": "sha256:cc738155002cf5a35a262c93f9be516ba7656a4279cd90d2d2807beafb8bdd56",
   "transactions": [
     {
       "id": 1295,
@@ -264,31 +264,6 @@
       "description": "Milwaukee Brewers optioned 3B Zelous Wheeler to Nashville Sounds."
     },
     {
-      "id": 111509,
-      "person": {
-        "id": 519412,
-        "fullName": "Zelous Wheeler",
-        "link": "/api/v1/people/519412",
-        "nameSlug": "zelous-wheeler-519412"
-      },
-      "fromTeam": {
-        "id": 110,
-        "name": "Baltimore Orioles",
-        "link": "/api/v1/teams/110"
-      },
-      "toTeam": {
-        "id": 568,
-        "name": "Norfolk Tides",
-        "link": "/api/v1/teams/568"
-      },
-      "date": "2012-03-29",
-      "effectiveDate": "2012-03-29",
-      "resolutionDate": "2012-03-29",
-      "typeCode": "OPT",
-      "typeDesc": "Optioned",
-      "description": "Baltimore Orioles optioned Zelous Wheeler to Norfolk Tides."
-    },
-    {
       "id": 111478,
       "person": {
         "id": 519412,
@@ -312,6 +287,31 @@
       "typeCode": "CLW",
       "typeDesc": "Claimed Off Waivers",
       "description": "Baltimore Orioles claimed 3B Zelous Wheeler off waivers from Milwaukee Brewers."
+    },
+    {
+      "id": 111509,
+      "person": {
+        "id": 519412,
+        "fullName": "Zelous Wheeler",
+        "link": "/api/v1/people/519412",
+        "nameSlug": "zelous-wheeler-519412"
+      },
+      "fromTeam": {
+        "id": 110,
+        "name": "Baltimore Orioles",
+        "link": "/api/v1/teams/110"
+      },
+      "toTeam": {
+        "id": 568,
+        "name": "Norfolk Tides",
+        "link": "/api/v1/teams/568"
+      },
+      "date": "2012-03-29",
+      "effectiveDate": "2012-03-29",
+      "resolutionDate": "2012-03-29",
+      "typeCode": "OPT",
+      "typeDesc": "Optioned",
+      "description": "Baltimore Orioles optioned Zelous Wheeler to Norfolk Tides."
     },
     {
       "id": 115044,
@@ -611,7 +611,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2014-01-30",

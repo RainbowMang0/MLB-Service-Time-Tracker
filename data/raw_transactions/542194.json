@@ -1,7 +1,7 @@
 {
   "player_id": 542194,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:ab915b0ee5282796878e8c5b24f71b6a9d4e3d18fea7ee7a94a70a128e30c312",
+  "fetched_at": "2026-12-14T07:55:15Z",
+  "checksum": "sha256:105a7c3c65fb8234697e8f43326669c9e154d4ffcd3706f1ed98f25e14e37e10",
   "transactions": [
     {
       "id": 370841,
@@ -401,6 +401,26 @@
       "description": "Atlanta Braves optioned C Christian Bethancourt to Mississippi Braves."
     },
     {
+      "id": 151181,
+      "person": {
+        "id": 542194,
+        "fullName": "Christian Bethancourt",
+        "link": "/api/v1/people/542194",
+        "nameSlug": "christian-bethancourt-542194"
+      },
+      "toTeam": {
+        "id": 430,
+        "name": "Mississippi Mud Monsters",
+        "link": "/api/v1/teams/430"
+      },
+      "date": "2013-05-01",
+      "effectiveDate": "2013-04-25",
+      "resolutionDate": "2013-04-25",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Christian Bethancourt roster status changed by Mississippi Braves."
+    },
+    {
       "id": 151184,
       "person": {
         "id": 542194,
@@ -439,26 +459,6 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Mississippi Braves placed C Christian Bethancourt on the 7-day disabled list retroactive to April 25, 2013."
-    },
-    {
-      "id": 151181,
-      "person": {
-        "id": 542194,
-        "fullName": "Christian Bethancourt",
-        "link": "/api/v1/people/542194",
-        "nameSlug": "christian-bethancourt-542194"
-      },
-      "toTeam": {
-        "id": 430,
-        "name": "Mississippi Mud Monsters",
-        "link": "/api/v1/teams/430"
-      },
-      "date": "2013-05-01",
-      "effectiveDate": "2013-04-25",
-      "resolutionDate": "2013-04-25",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Christian Bethancourt roster status changed by Mississippi Braves."
     },
     {
       "id": 152149,
@@ -565,26 +565,6 @@
       "description": "Christian Bethancourt roster status changed by Atlanta Braves."
     },
     {
-      "id": 173110,
-      "person": {
-        "id": 542194,
-        "fullName": "Christian Bethancourt",
-        "link": "/api/v1/people/542194",
-        "nameSlug": "christian-bethancourt-542194"
-      },
-      "toTeam": {
-        "id": 672,
-        "name": "Tigres del Licey",
-        "link": "/api/v1/teams/672"
-      },
-      "date": "2013-10-18",
-      "effectiveDate": "2013-10-18",
-      "resolutionDate": "2013-10-18",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Christian Bethancourt roster status changed by Tigres del Licey."
-    },
-    {
       "id": 173038,
       "person": {
         "id": 542194,
@@ -603,6 +583,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "C Christian Bethancourt assigned to Tigres del Licey."
+    },
+    {
+      "id": 173110,
+      "person": {
+        "id": 542194,
+        "fullName": "Christian Bethancourt",
+        "link": "/api/v1/people/542194",
+        "nameSlug": "christian-bethancourt-542194"
+      },
+      "toTeam": {
+        "id": 672,
+        "name": "Tigres del Licey",
+        "link": "/api/v1/teams/672"
+      },
+      "date": "2013-10-18",
+      "effectiveDate": "2013-10-18",
+      "resolutionDate": "2013-10-18",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Christian Bethancourt roster status changed by Tigres del Licey."
     },
     {
       "id": 181392,
@@ -1241,26 +1241,6 @@
       "description": "C Christian Bethancourt elected free agency."
     },
     {
-      "id": 455459,
-      "person": {
-        "id": 542194,
-        "fullName": "Christian Bethancourt",
-        "link": "/api/v1/people/542194",
-        "nameSlug": "christian-bethancourt-542194"
-      },
-      "toTeam": {
-        "id": 669,
-        "name": "Estrellas Orientales",
-        "link": "/api/v1/teams/669"
-      },
-      "date": "2020-11-15",
-      "effectiveDate": "2020-11-15",
-      "resolutionDate": "2020-11-15",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "C Christian Bethancourt assigned to Estrellas Orientales."
-    },
-    {
       "id": 471341,
       "person": {
         "id": 542194,
@@ -1279,6 +1259,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "C Christian Bethancourt and  assigned to Estrellas Orientales."
+    },
+    {
+      "id": 455459,
+      "person": {
+        "id": 542194,
+        "fullName": "Christian Bethancourt",
+        "link": "/api/v1/people/542194",
+        "nameSlug": "christian-bethancourt-542194"
+      },
+      "toTeam": {
+        "id": 669,
+        "name": "Estrellas Orientales",
+        "link": "/api/v1/teams/669"
+      },
+      "date": "2020-11-15",
+      "effectiveDate": "2020-11-15",
+      "resolutionDate": "2020-11-15",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "C Christian Bethancourt assigned to Estrellas Orientales."
     },
     {
       "id": 459347,
@@ -1361,46 +1361,6 @@
       "description": "Philadelphia Phillies released C Christian Bethancourt."
     },
     {
-      "id": 489071,
-      "person": {
-        "id": 542194,
-        "fullName": "Christian Bethancourt",
-        "link": "/api/v1/people/542194",
-        "nameSlug": "christian-bethancourt-542194"
-      },
-      "toTeam": {
-        "id": 484,
-        "name": "Indianapolis Indians",
-        "link": "/api/v1/teams/484"
-      },
-      "date": "2021-05-01",
-      "effectiveDate": "2021-05-01",
-      "resolutionDate": "2021-05-01",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "C Christian Bethancourt assigned to Indianapolis Indians."
-    },
-    {
-      "id": 482883,
-      "person": {
-        "id": 542194,
-        "fullName": "Christian Bethancourt",
-        "link": "/api/v1/people/542194",
-        "nameSlug": "christian-bethancourt-542194"
-      },
-      "toTeam": {
-        "id": 484,
-        "name": "Indianapolis Indians",
-        "link": "/api/v1/teams/484"
-      },
-      "date": "2021-05-01",
-      "effectiveDate": "2021-05-01",
-      "resolutionDate": "2021-05-01",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "C Christian Bethancourt assigned to Indianapolis Indians."
-    },
-    {
       "id": 482882,
       "person": {
         "id": 542194,
@@ -1422,6 +1382,46 @@
     },
     {
       "id": 489910,
+      "person": {
+        "id": 542194,
+        "fullName": "Christian Bethancourt",
+        "link": "/api/v1/people/542194",
+        "nameSlug": "christian-bethancourt-542194"
+      },
+      "toTeam": {
+        "id": 484,
+        "name": "Indianapolis Indians",
+        "link": "/api/v1/teams/484"
+      },
+      "date": "2021-05-01",
+      "effectiveDate": "2021-05-01",
+      "resolutionDate": "2021-05-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "C Christian Bethancourt assigned to Indianapolis Indians."
+    },
+    {
+      "id": 489071,
+      "person": {
+        "id": 542194,
+        "fullName": "Christian Bethancourt",
+        "link": "/api/v1/people/542194",
+        "nameSlug": "christian-bethancourt-542194"
+      },
+      "toTeam": {
+        "id": 484,
+        "name": "Indianapolis Indians",
+        "link": "/api/v1/teams/484"
+      },
+      "date": "2021-05-01",
+      "effectiveDate": "2021-05-01",
+      "resolutionDate": "2021-05-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "C Christian Bethancourt assigned to Indianapolis Indians."
+    },
+    {
+      "id": 482883,
       "person": {
         "id": 542194,
         "fullName": "Christian Bethancourt",
@@ -1501,26 +1501,6 @@
       "description": "C Christian Bethancourt elected free agency."
     },
     {
-      "id": 600978,
-      "person": {
-        "id": 542194,
-        "fullName": "Christian Bethancourt",
-        "link": "/api/v1/people/542194",
-        "nameSlug": "christian-bethancourt-542194"
-      },
-      "toTeam": {
-        "id": 400,
-        "name": "Las Vegas Aviators",
-        "link": "/api/v1/teams/400"
-      },
-      "date": "2021-11-25",
-      "effectiveDate": "2021-11-25",
-      "resolutionDate": "2021-11-25",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "C Christian Bethancourt assigned to Las Vegas Aviators."
-    },
-    {
       "id": 600979,
       "person": {
         "id": 542194,
@@ -1541,6 +1521,26 @@
       "description": "Oakland Athletics signed free agent C Christian Bethancourt to a minor league contract."
     },
     {
+      "id": 600978,
+      "person": {
+        "id": 542194,
+        "fullName": "Christian Bethancourt",
+        "link": "/api/v1/people/542194",
+        "nameSlug": "christian-bethancourt-542194"
+      },
+      "toTeam": {
+        "id": 400,
+        "name": "Las Vegas Aviators",
+        "link": "/api/v1/teams/400"
+      },
+      "date": "2021-11-25",
+      "effectiveDate": "2021-11-25",
+      "resolutionDate": "2021-11-25",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "C Christian Bethancourt assigned to Las Vegas Aviators."
+    },
+    {
       "id": 602694,
       "person": {
         "id": 542194,
@@ -1550,7 +1550,6 @@
       },
       "toTeam": {
         "id": 5440,
-        "name": "Panama",
         "link": "/api/v1/teams/5440"
       },
       "date": "2022-01-22",
@@ -1688,26 +1687,6 @@
       "description": "Tampa Bay Rays activated C Christian Bethancourt."
     },
     {
-      "id": 670850,
-      "person": {
-        "id": 542194,
-        "fullName": "Christian Bethancourt",
-        "link": "/api/v1/people/542194",
-        "nameSlug": "christian-bethancourt-542194"
-      },
-      "toTeam": {
-        "id": 669,
-        "name": "Estrellas Orientales",
-        "link": "/api/v1/teams/669"
-      },
-      "date": "2022-11-20",
-      "effectiveDate": "2022-11-20",
-      "resolutionDate": "2022-11-20",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Estrellas Orientales activated C Christian Bethancourt."
-    },
-    {
       "id": 661291,
       "person": {
         "id": 542194,
@@ -1726,6 +1705,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "C Christian Bethancourt assigned to Estrellas Orientales."
+    },
+    {
+      "id": 670850,
+      "person": {
+        "id": 542194,
+        "fullName": "Christian Bethancourt",
+        "link": "/api/v1/people/542194",
+        "nameSlug": "christian-bethancourt-542194"
+      },
+      "toTeam": {
+        "id": 669,
+        "name": "Estrellas Orientales",
+        "link": "/api/v1/teams/669"
+      },
+      "date": "2022-11-20",
+      "effectiveDate": "2022-11-20",
+      "resolutionDate": "2022-11-20",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Estrellas Orientales activated C Christian Bethancourt."
     },
     {
       "id": 668984,
@@ -1805,7 +1804,6 @@
       },
       "toTeam": {
         "id": 5440,
-        "name": "Panama",
         "link": "/api/v1/teams/5440"
       },
       "date": "2024-02-01",
@@ -1985,26 +1983,6 @@
       "description": "Jacksonville Jumbo Shrimp released C Christian Bethancourt."
     },
     {
-      "id": 785286,
-      "person": {
-        "id": 542194,
-        "fullName": "Christian Bethancourt",
-        "link": "/api/v1/people/542194",
-        "nameSlug": "christian-bethancourt-542194"
-      },
-      "toTeam": {
-        "id": 112,
-        "name": "Chicago Cubs",
-        "link": "/api/v1/teams/112"
-      },
-      "date": "2024-07-05",
-      "effectiveDate": "2024-07-05",
-      "resolutionDate": "2024-07-05",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Chicago Cubs signed free agent C Christian Bethancourt to a minor league contract."
-    },
-    {
       "id": 785287,
       "person": {
         "id": 542194,
@@ -2023,6 +2001,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "C Christian Bethancourt assigned to Iowa Cubs."
+    },
+    {
+      "id": 785286,
+      "person": {
+        "id": 542194,
+        "fullName": "Christian Bethancourt",
+        "link": "/api/v1/people/542194",
+        "nameSlug": "christian-bethancourt-542194"
+      },
+      "toTeam": {
+        "id": 112,
+        "name": "Chicago Cubs",
+        "link": "/api/v1/teams/112"
+      },
+      "date": "2024-07-05",
+      "effectiveDate": "2024-07-05",
+      "resolutionDate": "2024-07-05",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Chicago Cubs signed free agent C Christian Bethancourt to a minor league contract."
     },
     {
       "id": 790021,
@@ -2089,26 +2087,6 @@
       "description": "C Christian Bethancourt elected free agency."
     },
     {
-      "id": 809208,
-      "person": {
-        "id": 542194,
-        "fullName": "Christian Bethancourt",
-        "link": "/api/v1/people/542194",
-        "nameSlug": "christian-bethancourt-542194"
-      },
-      "toTeam": {
-        "id": 667,
-        "name": "Aguilas Cibaenas",
-        "link": "/api/v1/teams/667"
-      },
-      "date": "2024-12-27",
-      "effectiveDate": "2024-12-27",
-      "resolutionDate": "2024-12-27",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "C Christian Bethancourt assigned to Aguilas Cibaenas."
-    },
-    {
       "id": 809546,
       "person": {
         "id": 542194,
@@ -2127,6 +2105,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Aguilas Cibaenas activated C Christian Bethancourt."
+    },
+    {
+      "id": 809208,
+      "person": {
+        "id": 542194,
+        "fullName": "Christian Bethancourt",
+        "link": "/api/v1/people/542194",
+        "nameSlug": "christian-bethancourt-542194"
+      },
+      "toTeam": {
+        "id": 667,
+        "name": "Aguilas Cibaenas",
+        "link": "/api/v1/teams/667"
+      },
+      "date": "2024-12-27",
+      "effectiveDate": "2024-12-27",
+      "resolutionDate": "2024-12-27",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "C Christian Bethancourt assigned to Aguilas Cibaenas."
     },
     {
       "id": 811361,
@@ -2169,26 +2167,6 @@
       "description": "C Christian Bethancourt assigned to Buffalo Bisons."
     },
     {
-      "id": 821791,
-      "person": {
-        "id": 542194,
-        "fullName": "Christian Bethancourt",
-        "link": "/api/v1/people/542194",
-        "nameSlug": "christian-bethancourt-542194"
-      },
-      "toTeam": {
-        "id": 141,
-        "name": "Toronto Blue Jays",
-        "link": "/api/v1/teams/141"
-      },
-      "date": "2025-01-22",
-      "effectiveDate": "2025-01-22",
-      "resolutionDate": "2025-01-22",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "C Christian Bethancourt roster status changed by Toronto Blue Jays."
-    },
-    {
       "id": 811362,
       "person": {
         "id": 542194,
@@ -2209,7 +2187,27 @@
       "description": "Toronto Blue Jays signed free agent C Christian Bethancourt to a minor league contract and invited him to spring training."
     },
     {
-      "id": 821792,
+      "id": 821791,
+      "person": {
+        "id": 542194,
+        "fullName": "Christian Bethancourt",
+        "link": "/api/v1/people/542194",
+        "nameSlug": "christian-bethancourt-542194"
+      },
+      "toTeam": {
+        "id": 141,
+        "name": "Toronto Blue Jays",
+        "link": "/api/v1/teams/141"
+      },
+      "date": "2025-01-22",
+      "effectiveDate": "2025-01-22",
+      "resolutionDate": "2025-01-22",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "C Christian Bethancourt roster status changed by Toronto Blue Jays."
+    },
+    {
+      "id": 822134,
       "person": {
         "id": 542194,
         "fullName": "Christian Bethancourt",
@@ -2229,7 +2227,7 @@
       "description": "Buffalo Bisons activated C Christian Bethancourt."
     },
     {
-      "id": 822134,
+      "id": 821792,
       "person": {
         "id": 542194,
         "fullName": "Christian Bethancourt",
@@ -2349,6 +2347,26 @@
       "description": "Iowa Cubs activated 1B Christian Bethancourt."
     },
     {
+      "id": 885528,
+      "person": {
+        "id": 542194,
+        "fullName": "Christian Bethancourt",
+        "link": "/api/v1/people/542194",
+        "nameSlug": "christian-bethancourt-542194"
+      },
+      "toTeam": {
+        "id": 112,
+        "name": "Chicago Cubs",
+        "link": "/api/v1/teams/112"
+      },
+      "date": "2025-12-31",
+      "effectiveDate": "2025-12-31",
+      "resolutionDate": "2025-12-31",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "1B Christian Bethancourt roster status changed by Chicago Cubs."
+    },
+    {
       "id": 882016,
       "person": {
         "id": 542194,
@@ -2389,26 +2407,6 @@
       "description": "1B Christian Bethancourt assigned to Iowa Cubs."
     },
     {
-      "id": 885528,
-      "person": {
-        "id": 542194,
-        "fullName": "Christian Bethancourt",
-        "link": "/api/v1/people/542194",
-        "nameSlug": "christian-bethancourt-542194"
-      },
-      "toTeam": {
-        "id": 112,
-        "name": "Chicago Cubs",
-        "link": "/api/v1/teams/112"
-      },
-      "date": "2025-12-31",
-      "effectiveDate": "2025-12-31",
-      "resolutionDate": "2025-12-31",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "1B Christian Bethancourt roster status changed by Chicago Cubs."
-    },
-    {
       "id": 881830,
       "person": {
         "id": 542194,
@@ -2418,7 +2416,6 @@
       },
       "toTeam": {
         "id": 5440,
-        "name": "Panama",
         "link": "/api/v1/teams/5440"
       },
       "date": "2026-01-17",
@@ -2427,26 +2424,6 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "C Christian Bethancourt assigned to Panama."
-    },
-    {
-      "id": 885098,
-      "person": {
-        "id": 542194,
-        "fullName": "Christian Bethancourt",
-        "link": "/api/v1/people/542194",
-        "nameSlug": "christian-bethancourt-542194"
-      },
-      "toTeam": {
-        "id": 890,
-        "name": "Panama",
-        "link": "/api/v1/teams/890"
-      },
-      "date": "2026-02-05",
-      "effectiveDate": "2026-02-05",
-      "resolutionDate": "2026-02-05",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Panama activated 1B Christian Bethancourt."
     },
     {
       "id": 938422,
@@ -2467,6 +2444,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Panama activated C Christian Bethancourt."
+    },
+    {
+      "id": 885098,
+      "person": {
+        "id": 542194,
+        "fullName": "Christian Bethancourt",
+        "link": "/api/v1/people/542194",
+        "nameSlug": "christian-bethancourt-542194"
+      },
+      "toTeam": {
+        "id": 890,
+        "name": "Panama",
+        "link": "/api/v1/teams/890"
+      },
+      "date": "2026-02-05",
+      "effectiveDate": "2026-02-05",
+      "resolutionDate": "2026-02-05",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Panama activated 1B Christian Bethancourt."
     },
     {
       "id": 907136,
@@ -2529,26 +2526,6 @@
       "description": "Iowa Cubs released 1B Christian Bethancourt."
     },
     {
-      "id": 931999,
-      "person": {
-        "id": 542194,
-        "fullName": "Christian Bethancourt",
-        "link": "/api/v1/people/542194",
-        "nameSlug": "christian-bethancourt-542194"
-      },
-      "toTeam": {
-        "id": 147,
-        "name": "New York Yankees",
-        "link": "/api/v1/teams/147"
-      },
-      "date": "2026-07-28",
-      "effectiveDate": "2026-07-28",
-      "resolutionDate": "2026-07-28",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "New York Yankees signed free agent C Christian Bethancourt to a minor league contract."
-    },
-    {
       "id": 932000,
       "person": {
         "id": 542194,
@@ -2567,6 +2544,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "C Christian Bethancourt assigned to Scranton/Wilkes-Barre RailRiders."
+    },
+    {
+      "id": 931999,
+      "person": {
+        "id": 542194,
+        "fullName": "Christian Bethancourt",
+        "link": "/api/v1/people/542194",
+        "nameSlug": "christian-bethancourt-542194"
+      },
+      "toTeam": {
+        "id": 147,
+        "name": "New York Yankees",
+        "link": "/api/v1/teams/147"
+      },
+      "date": "2026-07-28",
+      "effectiveDate": "2026-07-28",
+      "resolutionDate": "2026-07-28",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "New York Yankees signed free agent C Christian Bethancourt to a minor league contract."
     },
     {
       "id": 938406,

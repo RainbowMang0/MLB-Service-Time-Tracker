@@ -1,7 +1,7 @@
 {
   "player_id": 544365,
-  "fetched_at": "2026-12-13T03:59:52Z",
-  "checksum": "sha256:0b62096525176160a734a2449581d2ad6c3681a56a7c9584cb834426a4f6918f",
+  "fetched_at": "2026-12-14T07:55:15Z",
+  "checksum": "sha256:2809a04c1ed199eb473712680b7475759c4eaf2882df044c244ea686ca574a75",
   "transactions": [
     {
       "id": 371042,
@@ -493,26 +493,6 @@
       "description": "New York Yankees selected the contract of Manny Banuelos from Scranton/Wilkes-Barre Yankees."
     },
     {
-      "id": 150599,
-      "person": {
-        "id": 544365,
-        "fullName": "Manny Banuelos",
-        "link": "/api/v1/people/544365",
-        "nameSlug": "manny-banuelos-544365"
-      },
-      "toTeam": {
-        "id": 531,
-        "name": "Scranton/Wilkes-Barre Highlanders",
-        "link": "/api/v1/teams/531"
-      },
-      "date": "2013-03-11",
-      "effectiveDate": "2013-03-11",
-      "resolutionDate": "2013-03-11",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Scranton/Wilkes-Barre RailRiders activated LHP Manny Banuelos."
-    },
-    {
       "id": 144701,
       "person": {
         "id": 544365,
@@ -535,6 +515,26 @@
       "typeCode": "OPT",
       "typeDesc": "Optioned",
       "description": "New York Yankees optioned Manny Banuelos to Trenton Thunder."
+    },
+    {
+      "id": 150599,
+      "person": {
+        "id": 544365,
+        "fullName": "Manny Banuelos",
+        "link": "/api/v1/people/544365",
+        "nameSlug": "manny-banuelos-544365"
+      },
+      "toTeam": {
+        "id": 531,
+        "name": "Scranton/Wilkes-Barre Highlanders",
+        "link": "/api/v1/teams/531"
+      },
+      "date": "2013-03-11",
+      "effectiveDate": "2013-03-11",
+      "resolutionDate": "2013-03-11",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Scranton/Wilkes-Barre RailRiders activated LHP Manny Banuelos."
     },
     {
       "id": 150600,
@@ -1603,7 +1603,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2020-02-01",
@@ -1754,26 +1754,6 @@
       "description": "LHP Manny Banuelos,  and  assigned to Tomateros de Culiacan."
     },
     {
-      "id": 605823,
-      "person": {
-        "id": 544365,
-        "fullName": "Manny Banuelos",
-        "link": "/api/v1/people/544365",
-        "nameSlug": "manny-banuelos-544365"
-      },
-      "toTeam": {
-        "id": 147,
-        "name": "New York Yankees",
-        "link": "/api/v1/teams/147"
-      },
-      "date": "2022-03-13",
-      "effectiveDate": "2022-03-13",
-      "resolutionDate": "2022-03-13",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "New York Yankees signed free agent LHP Manny Banuelos to a minor league contract and invited him to spring training."
-    },
-    {
       "id": 611927,
       "person": {
         "id": 544365,
@@ -1792,6 +1772,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "LHP Manny Banuelos roster status changed by New York Yankees."
+    },
+    {
+      "id": 605823,
+      "person": {
+        "id": 544365,
+        "fullName": "Manny Banuelos",
+        "link": "/api/v1/people/544365",
+        "nameSlug": "manny-banuelos-544365"
+      },
+      "toTeam": {
+        "id": 147,
+        "name": "New York Yankees",
+        "link": "/api/v1/teams/147"
+      },
+      "date": "2022-03-13",
+      "effectiveDate": "2022-03-13",
+      "resolutionDate": "2022-03-13",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "New York Yankees signed free agent LHP Manny Banuelos to a minor league contract and invited him to spring training."
     },
     {
       "id": 610923,
@@ -2153,7 +2153,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2025-01-29",
@@ -2264,7 +2264,7 @@
       "description": "Sultanes de Monterrey activated LHP Manny Bañuelos from the reserve list."
     },
     {
-      "id": 893081,
+      "id": 900866,
       "person": {
         "id": 544365,
         "fullName": "Manny Banuelos",
@@ -2284,7 +2284,7 @@
       "description": "Sultanes de Monterrey activated LHP Manny Banuelos from the reserve list."
     },
     {
-      "id": 900866,
+      "id": 893081,
       "person": {
         "id": 544365,
         "fullName": "Manny Banuelos",
@@ -2333,7 +2333,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2026-01-27",

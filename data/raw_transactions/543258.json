@@ -1,7 +1,7 @@
 {
   "player_id": 543258,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:a504de9478791cb82ae66eb3d789faa91bd7bd1535c3218ed78086f5756e2a57",
+  "fetched_at": "2026-12-14T07:55:15Z",
+  "checksum": "sha256:bd60ae4f9c148f07a9f6133c03603fd232832d6854430254fffa322da8b6f1f2",
   "transactions": [
     {
       "id": 10099,
@@ -1757,7 +1757,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2020-03-27",
@@ -1797,7 +1797,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2020-11-02",
@@ -1806,26 +1806,6 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Preston Guilmet elected free agency."
-    },
-    {
-      "id": 478858,
-      "person": {
-        "id": 543258,
-        "fullName": "Preston Guilmet",
-        "link": "/api/v1/people/543258",
-        "nameSlug": "preston-guilmet-543258"
-      },
-      "toTeam": {
-        "id": 146,
-        "name": "Miami Marlins",
-        "link": "/api/v1/teams/146"
-      },
-      "date": "2021-04-12",
-      "effectiveDate": "2021-04-12",
-      "resolutionDate": "2021-04-12",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Miami Marlins signed free agent RHP Preston Guilmet to a minor league contract."
     },
     {
       "id": 478859,
@@ -1846,6 +1826,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Preston Guilmet assigned to Pensacola Blue Wahoos."
+    },
+    {
+      "id": 478858,
+      "person": {
+        "id": 543258,
+        "fullName": "Preston Guilmet",
+        "link": "/api/v1/people/543258",
+        "nameSlug": "preston-guilmet-543258"
+      },
+      "toTeam": {
+        "id": 146,
+        "name": "Miami Marlins",
+        "link": "/api/v1/teams/146"
+      },
+      "date": "2021-04-12",
+      "effectiveDate": "2021-04-12",
+      "resolutionDate": "2021-04-12",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Miami Marlins signed free agent RHP Preston Guilmet to a minor league contract."
     },
     {
       "id": 481986,
