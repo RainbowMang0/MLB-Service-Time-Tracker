@@ -1,7 +1,7 @@
 {
   "player_id": 605507,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:5934d4d45558925989d7f195d19251b6bb3244691249b632f61b7d352bdfe6ab",
+  "fetched_at": "2026-12-14T08:10:54Z",
+  "checksum": "sha256:ca9aa63c5024d42458b15afc538a860c4041412281a50a5b803b0d19fc86aadc",
   "transactions": [
     {
       "id": 193008,
@@ -288,6 +288,26 @@
       "description": "RHP Zach Thompson elected free agency."
     },
     {
+      "id": 457882,
+      "person": {
+        "id": 605507,
+        "fullName": "Zach Thompson",
+        "link": "/api/v1/people/605507",
+        "nameSlug": "zach-thompson-605507"
+      },
+      "toTeam": {
+        "id": 3898,
+        "name": "Wichita Turbo Tubs",
+        "link": "/api/v1/teams/3898"
+      },
+      "date": "2020-11-23",
+      "effectiveDate": "2020-11-23",
+      "resolutionDate": "2020-11-23",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Zach Thompson assigned to Wichita Wind Surge."
+    },
+    {
       "id": 457881,
       "person": {
         "id": 605507,
@@ -317,27 +337,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
-        "link": "/api/v1/teams/3898"
-      },
-      "date": "2020-11-23",
-      "effectiveDate": "2020-11-23",
-      "resolutionDate": "2020-11-23",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Zach Thompson assigned to Wichita Wind Surge."
-    },
-    {
-      "id": 457882,
-      "person": {
-        "id": 605507,
-        "fullName": "Zach Thompson",
-        "link": "/api/v1/people/605507",
-        "nameSlug": "zach-thompson-605507"
-      },
-      "toTeam": {
-        "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2020-11-23",
@@ -388,7 +388,7 @@
       "description": "Miami Marlins signed free agent P Zach Thompson."
     },
     {
-      "id": 469144,
+      "id": 466881,
       "person": {
         "id": 605507,
         "fullName": "Zach Thompson",
@@ -408,7 +408,7 @@
       "description": "RHP Zach Thompson assigned to Jacksonville Jumbo Shrimp."
     },
     {
-      "id": 466881,
+      "id": 469144,
       "person": {
         "id": 605507,
         "fullName": "Zach Thompson",
@@ -476,7 +476,7 @@
       "description": "Miami Marlins selected the contract of RHP Zach Thompson from Jacksonville Jumbo Shrimp."
     },
     {
-      "id": 615437,
+      "id": 614902,
       "person": {
         "id": 605507,
         "fullName": "Zach Thompson",
@@ -496,7 +496,7 @@
       "description": "Pittsburgh Pirates activated RHP Zach Thompson."
     },
     {
-      "id": 614902,
+      "id": 615437,
       "person": {
         "id": 605507,
         "fullName": "Zach Thompson",
@@ -1152,26 +1152,6 @@
       "description": "Atlanta Braves designated RHP Zach Thompson for assignment."
     },
     {
-      "id": 832987,
-      "person": {
-        "id": 605507,
-        "fullName": "Zach Thompson",
-        "link": "/api/v1/people/605507",
-        "nameSlug": "zach-thompson-605507"
-      },
-      "toTeam": {
-        "id": 431,
-        "name": "Gwinnett Stripers",
-        "link": "/api/v1/teams/431"
-      },
-      "date": "2025-04-30",
-      "effectiveDate": "2025-04-30",
-      "resolutionDate": "2025-04-30",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Gwinnett Stripers activated RHP Zach Thompson."
-    },
-    {
       "id": 832986,
       "person": {
         "id": 605507,
@@ -1190,6 +1170,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Zach Thompson elected free agency."
+    },
+    {
+      "id": 832987,
+      "person": {
+        "id": 605507,
+        "fullName": "Zach Thompson",
+        "link": "/api/v1/people/605507",
+        "nameSlug": "zach-thompson-605507"
+      },
+      "toTeam": {
+        "id": 431,
+        "name": "Gwinnett Stripers",
+        "link": "/api/v1/teams/431"
+      },
+      "date": "2025-04-30",
+      "effectiveDate": "2025-04-30",
+      "resolutionDate": "2025-04-30",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Gwinnett Stripers activated RHP Zach Thompson."
     },
     {
       "id": 832985,

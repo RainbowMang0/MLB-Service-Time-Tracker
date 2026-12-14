@@ -1,7 +1,7 @@
 {
   "player_id": 606019,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:4b4c7ea17f73cdd320731744d7639093e00e583fa01673427776f64dd4c25a89",
+  "fetched_at": "2026-12-14T08:10:54Z",
+  "checksum": "sha256:9fa50998797bf2e25283ded80f6af146167f14374543009605720666d8c9de07",
   "transactions": [
     {
       "id": 87024,
@@ -144,26 +144,6 @@
       "description": "Tigres de Quintana Roo activated SS Esteban Quiroz."
     },
     {
-      "id": 291955,
-      "person": {
-        "id": 606019,
-        "fullName": "Esteban Quiroz",
-        "link": "/api/v1/people/606019",
-        "nameSlug": "esteban-quiroz-606019"
-      },
-      "toTeam": {
-        "id": 679,
-        "name": "Venados de Mazatlan",
-        "link": "/api/v1/teams/679"
-      },
-      "date": "2015-10-07",
-      "effectiveDate": "2015-10-07",
-      "resolutionDate": "2015-10-07",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Venados de Mazatlan placed SS Esteban Quiroz on the reserve list."
-    },
-    {
       "id": 246915,
       "person": {
         "id": 606019,
@@ -184,6 +164,26 @@
       "description": "SS Esteban Quiroz assigned to Venados de Mazatlan."
     },
     {
+      "id": 291955,
+      "person": {
+        "id": 606019,
+        "fullName": "Esteban Quiroz",
+        "link": "/api/v1/people/606019",
+        "nameSlug": "esteban-quiroz-606019"
+      },
+      "toTeam": {
+        "id": 679,
+        "name": "Venados de Mazatlan",
+        "link": "/api/v1/teams/679"
+      },
+      "date": "2015-10-07",
+      "effectiveDate": "2015-10-07",
+      "resolutionDate": "2015-10-07",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Venados de Mazatlan placed SS Esteban Quiroz on the reserve list."
+    },
+    {
       "id": 254124,
       "person": {
         "id": 606019,
@@ -193,7 +193,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2016-01-27",
@@ -517,26 +517,6 @@
       "description": "2B Esteban Quiroz assigned to Mesa Solar Sox."
     },
     {
-      "id": 383683,
-      "person": {
-        "id": 606019,
-        "fullName": "Esteban Quiroz",
-        "link": "/api/v1/people/606019",
-        "nameSlug": "esteban-quiroz-606019"
-      },
-      "toTeam": {
-        "id": 5368,
-        "name": "Amarillo Sod Poodles",
-        "link": "/api/v1/teams/5368"
-      },
-      "date": "2018-11-20",
-      "effectiveDate": "2018-11-20",
-      "resolutionDate": "2018-11-20",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "2B Esteban Quiroz assigned to Amarillo Sod Poodles."
-    },
-    {
       "id": 383612,
       "person": {
         "id": 606019,
@@ -559,6 +539,26 @@
       "typeCode": "TR",
       "typeDesc": "Trade",
       "description": "San Diego Padres traded RHP Colten Brewer to Boston Red Sox for 2B Esteban Quiroz."
+    },
+    {
+      "id": 383683,
+      "person": {
+        "id": 606019,
+        "fullName": "Esteban Quiroz",
+        "link": "/api/v1/people/606019",
+        "nameSlug": "esteban-quiroz-606019"
+      },
+      "toTeam": {
+        "id": 5368,
+        "name": "Amarillo Sod Poodles",
+        "link": "/api/v1/teams/5368"
+      },
+      "date": "2018-11-20",
+      "effectiveDate": "2018-11-20",
+      "resolutionDate": "2018-11-20",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "2B Esteban Quiroz assigned to Amarillo Sod Poodles."
     },
     {
       "id": 383952,
@@ -1249,7 +1249,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2022-01-24",
@@ -1260,7 +1260,7 @@
       "description": "3B Esteban Quiroz assigned to Mexico."
     },
     {
-      "id": 608482,
+      "id": 606742,
       "person": {
         "id": 606019,
         "fullName": "Esteban Quiroz",
@@ -1275,9 +1275,9 @@
       "date": "2022-03-18",
       "effectiveDate": "2022-03-18",
       "resolutionDate": "2022-03-18",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "3B Esteban Quiroz roster status changed by Tampa Bay Rays."
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "3B Esteban Quiroz assigned to Tampa Bay Rays."
     },
     {
       "id": 608271,
@@ -1300,7 +1300,7 @@
       "description": "3B Esteban Quiroz roster status changed by Tampa Bay Rays."
     },
     {
-      "id": 606742,
+      "id": 608482,
       "person": {
         "id": 606019,
         "fullName": "Esteban Quiroz",
@@ -1315,9 +1315,9 @@
       "date": "2022-03-18",
       "effectiveDate": "2022-03-18",
       "resolutionDate": "2022-03-18",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "3B Esteban Quiroz assigned to Tampa Bay Rays."
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "3B Esteban Quiroz roster status changed by Tampa Bay Rays."
     },
     {
       "id": 608517,
@@ -1680,26 +1680,6 @@
       "description": "Algodoneros de Guasave placed 3B Esteban Quiroz on the reserve list."
     },
     {
-      "id": 753084,
-      "person": {
-        "id": 606019,
-        "fullName": "Esteban Quiroz",
-        "link": "/api/v1/people/606019",
-        "nameSlug": "esteban-quiroz-606019"
-      },
-      "toTeam": {
-        "id": 143,
-        "name": "Philadelphia Phillies",
-        "link": "/api/v1/teams/143"
-      },
-      "date": "2024-03-03",
-      "effectiveDate": "2024-03-03",
-      "resolutionDate": "2024-03-03",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "3B Esteban Quiroz roster status changed by Philadelphia Phillies."
-    },
-    {
       "id": 753026,
       "person": {
         "id": 606019,
@@ -1718,6 +1698,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "3B Esteban Quiroz assigned to Philadelphia Phillies."
+    },
+    {
+      "id": 753084,
+      "person": {
+        "id": 606019,
+        "fullName": "Esteban Quiroz",
+        "link": "/api/v1/people/606019",
+        "nameSlug": "esteban-quiroz-606019"
+      },
+      "toTeam": {
+        "id": 143,
+        "name": "Philadelphia Phillies",
+        "link": "/api/v1/teams/143"
+      },
+      "date": "2024-03-03",
+      "effectiveDate": "2024-03-03",
+      "resolutionDate": "2024-03-03",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "3B Esteban Quiroz roster status changed by Philadelphia Phillies."
     },
     {
       "id": 758088,
