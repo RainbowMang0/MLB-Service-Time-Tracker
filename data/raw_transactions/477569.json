@@ -1,7 +1,7 @@
 {
   "player_id": 477569,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:60e1f448cc34e768f58174d72e227f15f8c75d36660474b75440ece6a3fb3478",
+  "fetched_at": "2026-12-14T07:47:23Z",
+  "checksum": "sha256:c38849a0ab49d08741632e7ea837a104d0c24fa62ee5deea66e877cf1eca5278",
   "transactions": [
     {
       "id": 370676,
@@ -208,7 +208,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2010-02-01",
@@ -1264,26 +1264,6 @@
       "description": "Arizona Diamondbacks released RHP Fernando Salas."
     },
     {
-      "id": 369195,
-      "person": {
-        "id": 477569,
-        "fullName": "Fernando Salas",
-        "link": "/api/v1/people/477569",
-        "nameSlug": "fernando-salas-477569"
-      },
-      "toTeam": {
-        "id": 144,
-        "name": "Atlanta Braves",
-        "link": "/api/v1/teams/144"
-      },
-      "date": "2018-07-16",
-      "effectiveDate": "2018-07-16",
-      "resolutionDate": "2018-07-16",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Atlanta Braves signed free agent RHP Fernando Salas to a minor league contract."
-    },
-    {
       "id": 369196,
       "person": {
         "id": 477569,
@@ -1302,6 +1282,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Fernando Salas assigned to Gwinnett Stripers."
+    },
+    {
+      "id": 369195,
+      "person": {
+        "id": 477569,
+        "fullName": "Fernando Salas",
+        "link": "/api/v1/people/477569",
+        "nameSlug": "fernando-salas-477569"
+      },
+      "toTeam": {
+        "id": 144,
+        "name": "Atlanta Braves",
+        "link": "/api/v1/teams/144"
+      },
+      "date": "2018-07-16",
+      "effectiveDate": "2018-07-16",
+      "resolutionDate": "2018-07-16",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Atlanta Braves signed free agent RHP Fernando Salas to a minor league contract."
     },
     {
       "id": 374466,
@@ -1384,26 +1384,6 @@
       "description": "RHP Fernando Salas elected free agency."
     },
     {
-      "id": 407841,
-      "person": {
-        "id": 477569,
-        "fullName": "Fernando Salas",
-        "link": "/api/v1/people/477569",
-        "nameSlug": "fernando-salas-477569"
-      },
-      "toTeam": {
-        "id": 560,
-        "name": "Acereros del Norte",
-        "link": "/api/v1/teams/560"
-      },
-      "date": "2019-06-08",
-      "effectiveDate": "2019-06-08",
-      "resolutionDate": "2019-06-08",
-      "typeCode": "REL",
-      "typeDesc": "Released",
-      "description": "Acereros del Norte released RHP Fernando Salas."
-    },
-    {
       "id": 406702,
       "person": {
         "id": 477569,
@@ -1424,7 +1404,7 @@
       "description": "Acereros del Norte placed RHP Fernando Salas on the reserve list."
     },
     {
-      "id": 408193,
+      "id": 407841,
       "person": {
         "id": 477569,
         "fullName": "Fernando Salas",
@@ -1432,16 +1412,16 @@
         "nameSlug": "fernando-salas-477569"
       },
       "toTeam": {
-        "id": 1410,
-        "name": "Lehigh Valley IronPigs",
-        "link": "/api/v1/teams/1410"
+        "id": 560,
+        "name": "Acereros del Norte",
+        "link": "/api/v1/teams/560"
       },
-      "date": "2019-06-13",
-      "effectiveDate": "2019-06-13",
-      "resolutionDate": "2019-06-13",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Fernando Salas assigned to Lehigh Valley IronPigs."
+      "date": "2019-06-08",
+      "effectiveDate": "2019-06-08",
+      "resolutionDate": "2019-06-08",
+      "typeCode": "REL",
+      "typeDesc": "Released",
+      "description": "Acereros del Norte released RHP Fernando Salas."
     },
     {
       "id": 408192,
@@ -1462,6 +1442,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Philadelphia Phillies signed free agent RHP Fernando Salas to a minor league contract."
+    },
+    {
+      "id": 408193,
+      "person": {
+        "id": 477569,
+        "fullName": "Fernando Salas",
+        "link": "/api/v1/people/477569",
+        "nameSlug": "fernando-salas-477569"
+      },
+      "toTeam": {
+        "id": 1410,
+        "name": "Lehigh Valley IronPigs",
+        "link": "/api/v1/teams/1410"
+      },
+      "date": "2019-06-13",
+      "effectiveDate": "2019-06-13",
+      "resolutionDate": "2019-06-13",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Fernando Salas assigned to Lehigh Valley IronPigs."
     },
     {
       "id": 412905,
@@ -1769,7 +1769,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2021-01-31",
@@ -2089,7 +2089,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2024-02-01",

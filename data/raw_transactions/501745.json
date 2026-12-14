@@ -1,7 +1,7 @@
 {
   "player_id": 501745,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:6617f22006b945c3fee5a2caa531204ecd330e1bf3812af66a6663d701aaf9e4",
+  "fetched_at": "2026-12-14T07:47:23Z",
+  "checksum": "sha256:f58e1a2ccff8c74c2b7a49d9020be8a305bbb9c27173c5cf88199feeec43f171",
   "transactions": [
     {
       "id": 15149,
@@ -591,6 +591,26 @@
       "description": "San Diego Padres reassigned RHP Fautino De Los Santos to the minor leagues."
     },
     {
+      "id": 144783,
+      "person": {
+        "id": 501745,
+        "fullName": "Fautino De Los Santos",
+        "link": "/api/v1/people/501745",
+        "nameSlug": "fautino-de-los-santos-501745"
+      },
+      "toTeam": {
+        "id": 549,
+        "name": "Tucson Padres",
+        "link": "/api/v1/teams/549"
+      },
+      "date": "2013-03-12",
+      "effectiveDate": "2013-03-12",
+      "resolutionDate": "2013-03-12",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Tucson Padres activated RHP Fautino De Los Santos."
+    },
+    {
       "id": 144781,
       "person": {
         "id": 501745,
@@ -613,26 +633,6 @@
       "typeCode": "OPT",
       "typeDesc": "Optioned",
       "description": "San Diego Padres optioned Fautino De Los Santos to Tucson Padres."
-    },
-    {
-      "id": 144783,
-      "person": {
-        "id": 501745,
-        "fullName": "Fautino De Los Santos",
-        "link": "/api/v1/people/501745",
-        "nameSlug": "fautino-de-los-santos-501745"
-      },
-      "toTeam": {
-        "id": 549,
-        "name": "Tucson Padres",
-        "link": "/api/v1/teams/549"
-      },
-      "date": "2013-03-12",
-      "effectiveDate": "2013-03-12",
-      "resolutionDate": "2013-03-12",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Tucson Padres activated RHP Fautino De Los Santos."
     },
     {
       "id": 149414,
@@ -824,7 +824,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2017-01-29",
