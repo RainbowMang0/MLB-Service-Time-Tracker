@@ -1,7 +1,7 @@
 {
   "player_id": 656820,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:8f827fd2accce8ffd0792bfc9bbe526436fde9ad008ba7fb9090552d9deeceff",
+  "fetched_at": "2026-12-16T20:51:11Z",
+  "checksum": "sha256:ad4b34ff6dccd02b0da331ae5e67fa055af2b6abd8cb18a1b6a832d14462af96",
   "transactions": [
     {
       "id": 250757,
@@ -1725,6 +1725,26 @@
       "date": "2025-12-22",
       "effectiveDate": "2025-12-22",
       "resolutionDate": "2025-12-22",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Nicholas Padilla assigned to Criollos de Caguas."
+    },
+    {
+      "id": 952708,
+      "person": {
+        "id": 656820,
+        "fullName": "Nicholas Padilla",
+        "link": "/api/v1/people/656820",
+        "nameSlug": "nicholas-padilla-656820"
+      },
+      "toTeam": {
+        "id": 686,
+        "name": "Criollos de Caguas",
+        "link": "/api/v1/teams/686"
+      },
+      "date": "2026-12-14",
+      "effectiveDate": "2026-12-14",
+      "resolutionDate": "2026-12-14",
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Nicholas Padilla assigned to Criollos de Caguas."

@@ -1,7 +1,7 @@
 {
   "player_id": 683618,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:4abbe27140c9ee210efb5a392383142e1acd937082d90630ed4b767470f7dd49",
+  "fetched_at": "2026-12-16T20:51:11Z",
+  "checksum": "sha256:c1d4e907cfb4e5f0b46d41ea1947b5d93926596b3ea3834e6761235da4f56c3a",
   "transactions": [
     {
       "id": 378952,
@@ -816,6 +816,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Los Angeles Dodgers activated RHP Edgardo Henriquez from the 15-day injured list."
+    },
+    {
+      "id": 952718,
+      "person": {
+        "id": 683618,
+        "fullName": "Edgardo Henriquez",
+        "link": "/api/v1/people/683618",
+        "nameSlug": "edgardo-henriquez-683618"
+      },
+      "toTeam": {
+        "id": 698,
+        "name": "Tiburones de La Guaira",
+        "link": "/api/v1/teams/698"
+      },
+      "date": "2026-12-15",
+      "effectiveDate": "2026-12-15",
+      "resolutionDate": "2026-12-15",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Edgardo Henriquez assigned to Tiburones de La Guaira."
     }
   ]
 }

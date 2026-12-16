@@ -1,7 +1,7 @@
 {
   "player_id": 657053,
-  "fetched_at": "2026-12-13T03:59:52Z",
-  "checksum": "sha256:f42922fcba60723d79642daa40f7e7a0f28b387b1c253961770de17a013f6cae",
+  "fetched_at": "2026-12-16T20:51:11Z",
+  "checksum": "sha256:71e14a10b29b5a9f557cc1c57393bb4c4f3868d4919454377ba70a5d46cf2820",
   "transactions": [
     {
       "id": 196523,
@@ -2039,6 +2039,46 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Aguilas de Mexicali placed RHP Touki Toussaint on the reserve list."
+    },
+    {
+      "id": 952815,
+      "person": {
+        "id": 657053,
+        "fullName": "Touki Toussaint",
+        "link": "/api/v1/people/657053",
+        "nameSlug": "touki-toussaint-657053"
+      },
+      "toTeam": {
+        "id": 680,
+        "name": "Yaquis de Obregon",
+        "link": "/api/v1/teams/680"
+      },
+      "date": "2026-12-15",
+      "effectiveDate": "2026-12-15",
+      "resolutionDate": "2026-12-15",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Touki Toussaint assigned to Yaquis de Obregon."
+    },
+    {
+      "id": 952816,
+      "person": {
+        "id": 657053,
+        "fullName": "Touki Toussaint",
+        "link": "/api/v1/people/657053",
+        "nameSlug": "touki-toussaint-657053"
+      },
+      "toTeam": {
+        "id": 680,
+        "name": "Yaquis de Obregon",
+        "link": "/api/v1/teams/680"
+      },
+      "date": "2026-12-15",
+      "effectiveDate": "2026-12-15",
+      "resolutionDate": "2026-12-15",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Touki Toussaint assigned to Yaquis de Obregon."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 689520,
-  "fetched_at": "2026-12-14T08:57:13Z",
-  "checksum": "sha256:c46248683a23159cc1d9fc111b58eb88844646a9e53ffddb3ff0b033f519507e",
+  "fetched_at": "2026-12-16T20:51:11Z",
+  "checksum": "sha256:232c2da039055832bcdaaf790053e456f4c5fd7d8426f31a52d7a4167d091ecd",
   "transactions": [
     {
       "id": 410518,
@@ -1174,6 +1174,86 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Cody Laweryson elected free agency."
+    },
+    {
+      "id": 952701,
+      "person": {
+        "id": 689520,
+        "fullName": "Cody Laweryson",
+        "link": "/api/v1/people/689520",
+        "nameSlug": "cody-laweryson-689520"
+      },
+      "toTeam": {
+        "id": 158,
+        "name": "Milwaukee Brewers",
+        "link": "/api/v1/teams/158"
+      },
+      "date": "2026-12-14",
+      "effectiveDate": "2026-12-14",
+      "resolutionDate": "2026-12-14",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Milwaukee Brewers signed free agent RHP Cody Laweryson to a minor league contract and invited him to spring training."
+    },
+    {
+      "id": 952702,
+      "person": {
+        "id": 689520,
+        "fullName": "Cody Laweryson",
+        "link": "/api/v1/people/689520",
+        "nameSlug": "cody-laweryson-689520"
+      },
+      "toTeam": {
+        "id": 556,
+        "name": "Nashville Sounds",
+        "link": "/api/v1/teams/556"
+      },
+      "date": "2026-12-14",
+      "effectiveDate": "2026-12-14",
+      "resolutionDate": "2026-12-14",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Cody Laweryson assigned to Nashville Sounds."
+    },
+    {
+      "id": 952775,
+      "person": {
+        "id": 689520,
+        "fullName": "Cody Laweryson",
+        "link": "/api/v1/people/689520",
+        "nameSlug": "cody-laweryson-689520"
+      },
+      "toTeam": {
+        "id": 158,
+        "name": "Milwaukee Brewers",
+        "link": "/api/v1/teams/158"
+      },
+      "date": "2026-12-14",
+      "effectiveDate": "2026-12-14",
+      "resolutionDate": "2026-12-14",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Milwaukee Brewers signed free agent RHP Cody Laweryson to a minor league contract."
+    },
+    {
+      "id": 952776,
+      "person": {
+        "id": 689520,
+        "fullName": "Cody Laweryson",
+        "link": "/api/v1/people/689520",
+        "nameSlug": "cody-laweryson-689520"
+      },
+      "toTeam": {
+        "id": 158,
+        "name": "Milwaukee Brewers",
+        "link": "/api/v1/teams/158"
+      },
+      "date": "2026-12-15",
+      "effectiveDate": "2026-12-15",
+      "resolutionDate": "2026-12-15",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "Milwaukee Brewers invited non-roster RHP Cody Laweryson to spring training."
     }
   ]
 }

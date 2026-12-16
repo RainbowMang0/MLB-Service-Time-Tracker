@@ -1,6 +1,6 @@
 {
   "player_id": 608577,
-  "fetched_at": "2026-12-14T03:25:06Z",
+  "fetched_at": "2026-12-16T20:51:11Z",
   "checksum": "sha256:d8d80f589c2743f3d91d9a60f5c07850c4aed046857bad9621213a19aa5433e3",
   "transactions": [
     {
@@ -280,26 +280,6 @@
       "description": "Texas Rangers selected the contract of Nomar Mazara from Round Rock Express."
     },
     {
-      "id": 257631,
-      "person": {
-        "id": 608577,
-        "fullName": "Nomar Mazara",
-        "link": "/api/v1/people/608577",
-        "nameSlug": "nomar-mazara-608577"
-      },
-      "toTeam": {
-        "id": 379,
-        "name": "Texas Rangers Prospects",
-        "link": "/api/v1/teams/379"
-      },
-      "date": "2016-03-21",
-      "effectiveDate": "2016-03-21",
-      "resolutionDate": "2016-03-21",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "OF Nomar Mazara assigned to Texas Rangers Futures."
-    },
-    {
       "id": 257571,
       "person": {
         "id": 608577,
@@ -322,6 +302,26 @@
       "typeCode": "OPT",
       "typeDesc": "Optioned",
       "description": "Texas Rangers optioned RF Nomar Mazara to Round Rock Express."
+    },
+    {
+      "id": 257631,
+      "person": {
+        "id": 608577,
+        "fullName": "Nomar Mazara",
+        "link": "/api/v1/people/608577",
+        "nameSlug": "nomar-mazara-608577"
+      },
+      "toTeam": {
+        "id": 379,
+        "name": "Texas Rangers Prospects",
+        "link": "/api/v1/teams/379"
+      },
+      "date": "2016-03-21",
+      "effectiveDate": "2016-03-21",
+      "resolutionDate": "2016-03-21",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "OF Nomar Mazara assigned to Texas Rangers Futures."
     },
     {
       "id": 261653,
@@ -582,7 +582,7 @@
       "description": "RF Nomar Mazara elected free agency."
     },
     {
-      "id": 469195,
+      "id": 477372,
       "person": {
         "id": 608577,
         "fullName": "Nomar Mazara",
@@ -602,7 +602,7 @@
       "description": "Detroit Tigers signed free agent RF Nomar Mazara."
     },
     {
-      "id": 477372,
+      "id": 469195,
       "person": {
         "id": 608577,
         "fullName": "Nomar Mazara",
@@ -767,26 +767,6 @@
       "description": "Tigres del Licey activated RF Nomar Mazara."
     },
     {
-      "id": 605971,
-      "person": {
-        "id": 608577,
-        "fullName": "Nomar Mazara",
-        "link": "/api/v1/people/608577",
-        "nameSlug": "nomar-mazara-608577"
-      },
-      "toTeam": {
-        "id": 135,
-        "name": "San Diego Padres",
-        "link": "/api/v1/teams/135"
-      },
-      "date": "2022-03-13",
-      "effectiveDate": "2022-03-13",
-      "resolutionDate": "2022-03-13",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "San Diego Padres signed free agent RF Nomar Mazara to a minor league contract and invited him to spring training."
-    },
-    {
       "id": 611782,
       "person": {
         "id": 608577,
@@ -805,6 +785,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "RF Nomar Mazara roster status changed by San Diego Padres."
+    },
+    {
+      "id": 605971,
+      "person": {
+        "id": 608577,
+        "fullName": "Nomar Mazara",
+        "link": "/api/v1/people/608577",
+        "nameSlug": "nomar-mazara-608577"
+      },
+      "toTeam": {
+        "id": 135,
+        "name": "San Diego Padres",
+        "link": "/api/v1/teams/135"
+      },
+      "date": "2022-03-13",
+      "effectiveDate": "2022-03-13",
+      "resolutionDate": "2022-03-13",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "San Diego Padres signed free agent RF Nomar Mazara to a minor league contract and invited him to spring training."
     },
     {
       "id": 611046,
@@ -950,6 +950,46 @@
       "description": "Tigres del Licey activated RF Nomar Mazara."
     },
     {
+      "id": 662576,
+      "person": {
+        "id": 608577,
+        "fullName": "Nomar Mazara",
+        "link": "/api/v1/people/608577",
+        "nameSlug": "nomar-mazara-608577"
+      },
+      "toTeam": {
+        "id": 110,
+        "name": "Baltimore Orioles",
+        "link": "/api/v1/teams/110"
+      },
+      "date": "2022-12-06",
+      "effectiveDate": "2022-12-06",
+      "resolutionDate": "2022-12-06",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Baltimore Orioles signed free agent RF Nomar Mazara to a minor league contract."
+    },
+    {
+      "id": 667672,
+      "person": {
+        "id": 608577,
+        "fullName": "Nomar Mazara",
+        "link": "/api/v1/people/608577",
+        "nameSlug": "nomar-mazara-608577"
+      },
+      "toTeam": {
+        "id": 110,
+        "name": "Baltimore Orioles",
+        "link": "/api/v1/teams/110"
+      },
+      "date": "2022-12-06",
+      "effectiveDate": "2022-12-06",
+      "resolutionDate": "2022-12-06",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "RF Nomar Mazara roster status changed by Baltimore Orioles."
+    },
+    {
       "id": 662577,
       "person": {
         "id": 608577,
@@ -988,46 +1028,6 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Norfolk Tides activated RF Nomar Mazara."
-    },
-    {
-      "id": 667672,
-      "person": {
-        "id": 608577,
-        "fullName": "Nomar Mazara",
-        "link": "/api/v1/people/608577",
-        "nameSlug": "nomar-mazara-608577"
-      },
-      "toTeam": {
-        "id": 110,
-        "name": "Baltimore Orioles",
-        "link": "/api/v1/teams/110"
-      },
-      "date": "2022-12-06",
-      "effectiveDate": "2022-12-06",
-      "resolutionDate": "2022-12-06",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "RF Nomar Mazara roster status changed by Baltimore Orioles."
-    },
-    {
-      "id": 662576,
-      "person": {
-        "id": 608577,
-        "fullName": "Nomar Mazara",
-        "link": "/api/v1/people/608577",
-        "nameSlug": "nomar-mazara-608577"
-      },
-      "toTeam": {
-        "id": 110,
-        "name": "Baltimore Orioles",
-        "link": "/api/v1/teams/110"
-      },
-      "date": "2022-12-06",
-      "effectiveDate": "2022-12-06",
-      "resolutionDate": "2022-12-06",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Baltimore Orioles signed free agent RF Nomar Mazara to a minor league contract."
     },
     {
       "id": 677544,
@@ -1070,26 +1070,6 @@
       "description": "RF Nomar Mazara assigned to Rochester Red Wings."
     },
     {
-      "id": 709602,
-      "person": {
-        "id": 608577,
-        "fullName": "Nomar Mazara",
-        "link": "/api/v1/people/608577",
-        "nameSlug": "nomar-mazara-608577"
-      },
-      "toTeam": {
-        "id": 534,
-        "name": "Rochester Red Wings",
-        "link": "/api/v1/teams/534"
-      },
-      "date": "2023-04-14",
-      "effectiveDate": "2023-07-06",
-      "resolutionDate": "2023-07-06",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Rochester Red Wings placed RF Nomar Mazara on the 7-day injured list."
-    },
-    {
       "id": 684597,
       "person": {
         "id": 608577,
@@ -1108,6 +1088,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Washington Nationals signed free agent RF Nomar Mazara to a minor league contract."
+    },
+    {
+      "id": 709602,
+      "person": {
+        "id": 608577,
+        "fullName": "Nomar Mazara",
+        "link": "/api/v1/people/608577",
+        "nameSlug": "nomar-mazara-608577"
+      },
+      "toTeam": {
+        "id": 534,
+        "name": "Rochester Red Wings",
+        "link": "/api/v1/teams/534"
+      },
+      "date": "2023-04-14",
+      "effectiveDate": "2023-07-06",
+      "resolutionDate": "2023-07-06",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Rochester Red Wings placed RF Nomar Mazara on the 7-day injured list."
     },
     {
       "id": 714204,

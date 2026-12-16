@@ -1,7 +1,7 @@
 {
   "player_id": 665489,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:1d31dbeaff01fafe307226997169fec7a2be229f90321ad4601fff193fadb0e9",
+  "fetched_at": "2026-12-16T20:51:11Z",
+  "checksum": "sha256:66f6b5a0fb2b63297be66ebfa7f6b9c6c5db4e44a91a7a36f0de11b1783fa973",
   "transactions": [
     {
       "id": 235870,
@@ -933,6 +933,26 @@
       "typeCode": "NUM",
       "typeDesc": "Number Change",
       "description": "1B Vladimir Guerrero Jr. changed number to 27."
+    },
+    {
+      "id": 952732,
+      "person": {
+        "id": 665489,
+        "fullName": "Vladimir Guerrero Jr.",
+        "link": "/api/v1/people/665489",
+        "nameSlug": "vladimir-guerrero-jr-665489"
+      },
+      "toTeam": {
+        "id": 672,
+        "name": "Tigres del Licey",
+        "link": "/api/v1/teams/672"
+      },
+      "date": "2026-12-15",
+      "effectiveDate": "2026-12-15",
+      "resolutionDate": "2026-12-15",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "1B Vladimir Guerrero Jr. assigned to Tigres del Licey."
     }
   ]
 }

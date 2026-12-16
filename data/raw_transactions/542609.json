@@ -1,7 +1,7 @@
 {
   "player_id": 542609,
-  "fetched_at": "2026-12-14T07:55:15Z",
-  "checksum": "sha256:42436afec454914c3c4af4f08b3da640d077e1318de86e3fcb6976d6d31a3642",
+  "fetched_at": "2026-12-16T20:51:11Z",
+  "checksum": "sha256:4f590b086713d7864bcc63fcd5047459bd0f407c8b0f15da3f1459c61702ed08",
   "transactions": [
     {
       "id": 6247,
@@ -1927,6 +1927,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Enrique Burgos assigned to Tomateros de Culiacan."
+    },
+    {
+      "id": 952850,
+      "person": {
+        "id": 542609,
+        "fullName": "Enrique Burgos",
+        "link": "/api/v1/people/542609",
+        "nameSlug": "enrique-burgos-542609"
+      },
+      "toTeam": {
+        "id": 678,
+        "name": "Tomateros de Culiacan",
+        "link": "/api/v1/teams/678"
+      },
+      "date": "2026-12-15",
+      "effectiveDate": "2026-12-15",
+      "resolutionDate": "2026-12-15",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Tomateros de Culiacan placed RHP Enrique Burgos on the reserve list."
     }
   ]
 }

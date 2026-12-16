@@ -1,7 +1,7 @@
 {
   "player_id": 664747,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:e653e11e3414dfa7a0712e3dc36145f9ff667719a7be9f40954e0a2211989760",
+  "fetched_at": "2026-12-16T20:51:11Z",
+  "checksum": "sha256:59e2e53228090e2a30609f284ce8d4acf999f1712aea9d991132a39602c36848",
   "transactions": [
     {
       "id": 234210,
@@ -1351,6 +1351,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Alexis Díaz elected free agency."
+    },
+    {
+      "id": 952735,
+      "person": {
+        "id": 664747,
+        "fullName": "Alexis Díaz",
+        "link": "/api/v1/people/664747",
+        "nameSlug": "alexis-diaz-664747"
+      },
+      "toTeam": {
+        "id": 111,
+        "name": "Boston Red Sox",
+        "link": "/api/v1/teams/111"
+      },
+      "date": "2026-12-15",
+      "effectiveDate": "2026-12-15",
+      "resolutionDate": "2026-12-15",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Boston Red Sox signed free agent RHP Alexis Díaz to a minor league contract."
+    },
+    {
+      "id": 952738,
+      "person": {
+        "id": 664747,
+        "fullName": "Alexis Díaz",
+        "link": "/api/v1/people/664747",
+        "nameSlug": "alexis-diaz-664747"
+      },
+      "toTeam": {
+        "id": 533,
+        "name": "Worcester Red Sox",
+        "link": "/api/v1/teams/533"
+      },
+      "date": "2026-12-15",
+      "effectiveDate": "2026-12-15",
+      "resolutionDate": "2026-12-15",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Alexis Díaz assigned to Worcester Red Sox."
     }
   ]
 }

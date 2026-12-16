@@ -1,7 +1,7 @@
 {
   "player_id": 593604,
-  "fetched_at": "2026-12-14T08:10:54Z",
-  "checksum": "sha256:0093ce390cd9103e43df7029dd7b0f5082fc40b6656674eb415edb223866863b",
+  "fetched_at": "2026-12-16T20:51:11Z",
+  "checksum": "sha256:75cd3b7120271d10fdba53e554ac3a8096deebc86d43a5f4ec3a12c09acaa8b7",
   "transactions": [
     {
       "id": 47406,
@@ -1341,6 +1341,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Panama activated LHP Alberto Baldonado."
+    },
+    {
+      "id": 952851,
+      "person": {
+        "id": 593604,
+        "fullName": "Alberto Baldonado",
+        "link": "/api/v1/people/593604",
+        "nameSlug": "alberto-baldonado-593604"
+      },
+      "toTeam": {
+        "id": 678,
+        "name": "Tomateros de Culiacan",
+        "link": "/api/v1/teams/678"
+      },
+      "date": "2026-12-15",
+      "effectiveDate": "2026-12-15",
+      "resolutionDate": "2026-12-15",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Alberto Baldonado assigned to Tomateros de Culiacan."
     }
   ]
 }

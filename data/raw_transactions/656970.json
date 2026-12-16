@@ -1,7 +1,7 @@
 {
   "player_id": 656970,
-  "fetched_at": "2026-12-03T14:38:22Z",
-  "checksum": "sha256:54274551254f3eabe924ad245b578cc04bdd7b279e27c80291c2c8ade30dfc16",
+  "fetched_at": "2026-12-16T20:51:11Z",
+  "checksum": "sha256:e3e50bef5aef6abe489f8ce46cda5afbcf234bf360ecfefd45f34d9b548791b9",
   "transactions": [
     {
       "id": 277594,
@@ -2148,6 +2148,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "LHP Devin Smeltzer assigned to Toros del Este."
+    },
+    {
+      "id": 952722,
+      "person": {
+        "id": 656970,
+        "fullName": "Devin Smeltzer",
+        "link": "/api/v1/people/656970",
+        "nameSlug": "devin-smeltzer-656970"
+      },
+      "toTeam": {
+        "id": 667,
+        "name": "Aguilas Cibaenas",
+        "link": "/api/v1/teams/667"
+      },
+      "date": "2026-12-15",
+      "effectiveDate": "2026-12-15",
+      "resolutionDate": "2026-12-15",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Devin Smeltzer assigned to Aguilas Cibaenas."
     }
   ]
 }

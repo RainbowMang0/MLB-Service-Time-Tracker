@@ -1,7 +1,7 @@
 {
   "player_id": 665896,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:67e83f39bd526a8602b2c2c543db1519a8f633afa10d18d834ce946311c6adc1",
+  "fetched_at": "2026-12-16T20:51:11Z",
+  "checksum": "sha256:2071823f27184fec63fe9ecee9884e20082334a7a42267c0eaca97f613d72075",
   "transactions": [
     {
       "id": 248892,
@@ -1510,6 +1510,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP José Marte elected free agency."
+    },
+    {
+      "id": 952727,
+      "person": {
+        "id": 665896,
+        "fullName": "José Marte",
+        "link": "/api/v1/people/665896",
+        "nameSlug": "jose-marte-665896"
+      },
+      "toTeam": {
+        "id": 672,
+        "name": "Tigres del Licey",
+        "link": "/api/v1/teams/672"
+      },
+      "date": "2026-12-15",
+      "effectiveDate": "2026-12-15",
+      "resolutionDate": "2026-12-15",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP José Marte assigned to Tigres del Licey."
     }
   ]
 }

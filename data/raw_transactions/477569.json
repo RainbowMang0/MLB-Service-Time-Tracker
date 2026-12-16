@@ -1,7 +1,7 @@
 {
   "player_id": 477569,
-  "fetched_at": "2026-12-14T07:47:23Z",
-  "checksum": "sha256:c38849a0ab49d08741632e7ea837a104d0c24fa62ee5deea66e877cf1eca5278",
+  "fetched_at": "2026-12-16T20:51:11Z",
+  "checksum": "sha256:f5bb091f6d735af2ac900737155dc41bb0f520ceb2d6b1f2e02781c949f37c64",
   "transactions": [
     {
       "id": 370676,
@@ -2298,6 +2298,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Fernando Salas assigned to Naranjeros de Hermosillo."
+    },
+    {
+      "id": 952834,
+      "person": {
+        "id": 477569,
+        "fullName": "Fernando Salas",
+        "link": "/api/v1/people/477569",
+        "nameSlug": "fernando-salas-477569"
+      },
+      "toTeam": {
+        "id": 677,
+        "name": "Naranjeros de Hermosillo",
+        "link": "/api/v1/teams/677"
+      },
+      "date": "2026-12-15",
+      "effectiveDate": "2026-12-15",
+      "resolutionDate": "2026-12-15",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Naranjeros de Hermosillo activated RHP Fernando Salas from the reserve list."
     }
   ]
 }

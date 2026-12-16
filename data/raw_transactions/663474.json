@@ -1,7 +1,7 @@
 {
   "player_id": 663474,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:d063eda6dc90ba13e616f7c9ffc9c4be2d9b9fbc2c20d1653df1d5be4ef979c3",
+  "fetched_at": "2026-12-16T20:51:11Z",
+  "checksum": "sha256:5317a3230c23ce7674d524e496e26efd8255889ebb39659a2ef3f5461559d60c",
   "transactions": [
     {
       "id": 235420,
@@ -1294,6 +1294,26 @@
       "typeCode": "REL",
       "typeDesc": "Released",
       "description": "El Paso Chihuahuas released RHP Triston McKenzie."
+    },
+    {
+      "id": 952711,
+      "person": {
+        "id": 663474,
+        "fullName": "Triston McKenzie",
+        "link": "/api/v1/people/663474",
+        "nameSlug": "triston-mckenzie-663474"
+      },
+      "toTeam": {
+        "id": 698,
+        "name": "Tiburones de La Guaira",
+        "link": "/api/v1/teams/698"
+      },
+      "date": "2026-12-15",
+      "effectiveDate": "2026-12-15",
+      "resolutionDate": "2026-12-15",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Triston McKenzie assigned to Tiburones de La Guaira."
     }
   ]
 }

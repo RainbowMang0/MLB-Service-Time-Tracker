@@ -1,7 +1,7 @@
 {
   "player_id": 660636,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:d88a660adb34277e0daa9b060ab955d0fc18922a62fb5bd42671a6249165a2f9",
+  "fetched_at": "2026-12-16T20:51:11Z",
+  "checksum": "sha256:6b280c65f40093fe6fc976bd8fd6a2b24cf260c3e44fafcab765d711731807b5",
   "transactions": [
     {
       "id": 369944,
@@ -1902,6 +1902,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "SS Diego Castillo elected free agency."
+    },
+    {
+      "id": 952705,
+      "person": {
+        "id": 660636,
+        "fullName": "Diego Castillo",
+        "link": "/api/v1/people/660636",
+        "nameSlug": "diego-castillo-660636"
+      },
+      "toTeam": {
+        "id": 686,
+        "name": "Criollos de Caguas",
+        "link": "/api/v1/teams/686"
+      },
+      "date": "2026-12-14",
+      "effectiveDate": "2026-12-14",
+      "resolutionDate": "2026-12-14",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS Diego Castillo assigned to Criollos de Caguas."
     }
   ]
 }

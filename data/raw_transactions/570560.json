@@ -1,7 +1,7 @@
 {
   "player_id": 570560,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:e20b3c5f95a86c7ce62a237194af58a0db248867556898a8cf6cbcec01f28881",
+  "fetched_at": "2026-12-16T20:51:11Z",
+  "checksum": "sha256:7507b23a9a808ee824b923f64cdd09663582ab3ab12e7a2f5ceb68d670f1dda0",
   "transactions": [
     {
       "id": 7247,
@@ -1701,6 +1701,30 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "3B Yolmer Sánchez elected free agency."
+    },
+    {
+      "id": 952819,
+      "person": {
+        "id": 570560,
+        "fullName": "Yolmer Sánchez",
+        "link": "/api/v1/people/570560",
+        "nameSlug": "yolmer-sanchez-570560"
+      },
+      "fromTeam": {
+        "id": 699,
+        "name": "Tigres de Aragua",
+        "link": "/api/v1/teams/699"
+      },
+      "toTeam": {
+        "id": 697,
+        "name": "Bravos de Margarita",
+        "link": "/api/v1/teams/697"
+      },
+      "date": "2026-12-15",
+      "effectiveDate": "2026-12-15",
+      "typeCode": "TR",
+      "typeDesc": "Trade",
+      "description": "Tigres de Aragua traded 3B Yolmer Sánchez to Bravos de Margarita for RF Ramón Flores."
     }
   ]
 }

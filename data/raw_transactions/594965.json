@@ -1,7 +1,7 @@
 {
   "player_id": 594965,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:2227b3d407285b6c39c2eead8cfd90d4883fe90cc332372a3f8be922b94a9fc7",
+  "fetched_at": "2026-12-16T20:51:11Z",
+  "checksum": "sha256:e5e399c50e9dc96fcb87c06efe7b8feda2d3412497acc7ae34244f5706b33686",
   "transactions": [
     {
       "id": 193052,
@@ -1857,6 +1857,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Daniel Ponce de Leon assigned to Yaquis de Obregon."
+    },
+    {
+      "id": 952832,
+      "person": {
+        "id": 594965,
+        "fullName": "Daniel Ponce de Leon",
+        "link": "/api/v1/people/594965",
+        "nameSlug": "daniel-ponce-de-leon-594965"
+      },
+      "toTeam": {
+        "id": 680,
+        "name": "Yaquis de Obregon",
+        "link": "/api/v1/teams/680"
+      },
+      "date": "2026-12-15",
+      "effectiveDate": "2026-12-15",
+      "resolutionDate": "2026-12-15",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Yaquis de Obregon placed RHP Daniel Ponce de Leon on the reserve list."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 659262,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:9a08bb2115ca367d8a893dd619e6d2377e940e19dc48dbbbb235a38feb323d42",
+  "fetched_at": "2026-12-16T20:51:11Z",
+  "checksum": "sha256:c88041a9348ff5ca51817f7b1bd1d49ecab96b581798587b250c519fd3356c74",
   "transactions": [
     {
       "id": 205091,
@@ -1479,6 +1479,26 @@
       "date": "2025-10-14",
       "effectiveDate": "2025-10-14",
       "resolutionDate": "2025-10-14",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Anderson Espinoza assigned to Cardenales de Lara."
+    },
+    {
+      "id": 952588,
+      "person": {
+        "id": 659262,
+        "fullName": "Anderson Espinoza",
+        "link": "/api/v1/people/659262",
+        "nameSlug": "anderson-espinoza-659262"
+      },
+      "toTeam": {
+        "id": 693,
+        "name": "Cardenales de Lara",
+        "link": "/api/v1/teams/693"
+      },
+      "date": "2026-12-14",
+      "effectiveDate": "2026-12-14",
+      "resolutionDate": "2026-12-14",
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Anderson Espinoza assigned to Cardenales de Lara."
