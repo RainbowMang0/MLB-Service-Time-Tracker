@@ -1,7 +1,7 @@
 {
   "player_id": 664977,
-  "fetched_at": "2026-12-07T01:03:21Z",
-  "checksum": "sha256:51da0241456b68fd19d9bca10a449977c63fc7c71f498d97aec53140ed8fc878",
+  "fetched_at": "2026-12-17T17:44:05Z",
+  "checksum": "sha256:43ed31a199a5e24b9e4ef247c96932bf6eae33f1e41fee33bbf9cd140946f1ec",
   "transactions": [
     {
       "id": 271164,
@@ -891,6 +891,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Naranjeros de Hermosillo placed RHP Blake Cederlind on the reserve list."
+    },
+    {
+      "id": 952894,
+      "person": {
+        "id": 664977,
+        "fullName": "Blake Cederlind",
+        "link": "/api/v1/people/664977",
+        "nameSlug": "blake-cederlind-664977"
+      },
+      "toTeam": {
+        "id": 677,
+        "name": "Naranjeros de Hermosillo",
+        "link": "/api/v1/teams/677"
+      },
+      "date": "2026-12-16",
+      "effectiveDate": "2026-12-16",
+      "resolutionDate": "2026-12-16",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Naranjeros de Hermosillo activated RHP Blake Cederlind from the reserve list."
     }
   ]
 }

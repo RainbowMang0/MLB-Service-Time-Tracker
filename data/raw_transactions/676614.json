@@ -1,7 +1,7 @@
 {
   "player_id": 676614,
-  "fetched_at": "2026-12-14T08:41:41Z",
-  "checksum": "sha256:15dcca6090f67e1e7cadfecb60e3f605ed24de321ca5ef15cc253414d568b0b3",
+  "fetched_at": "2026-12-17T17:44:05Z",
+  "checksum": "sha256:17c7a270a8f2d73cccaed79b44eb521a7635a932d9636d423d6b4647318b5763",
   "transactions": [
     {
       "id": 318342,
@@ -1205,6 +1205,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "LHP Bryan Sammons assigned to Naranjeros de Hermosillo."
+    },
+    {
+      "id": 952892,
+      "person": {
+        "id": 676614,
+        "fullName": "Bryan Sammons",
+        "link": "/api/v1/people/676614",
+        "nameSlug": "bryan-sammons-676614"
+      },
+      "toTeam": {
+        "id": 677,
+        "name": "Naranjeros de Hermosillo",
+        "link": "/api/v1/teams/677"
+      },
+      "date": "2026-12-16",
+      "effectiveDate": "2026-12-16",
+      "resolutionDate": "2026-12-16",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Naranjeros de Hermosillo placed LHP Bryan Sammons on the reserve list."
     }
   ]
 }
