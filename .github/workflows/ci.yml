@@ -221,6 +221,10 @@ jobs:
       - name: Header search suggestions
         run: node --test tests/typeahead.test.cjs
 
+      # Career Wrapped: Big League and Minor League stat lines stay apart.
+      - name: Career Wrapped stat cards
+        run: node --test tests/wrapped.test.cjs
+
       # The homepage paints from home.json. A fallback to the full database,
       # or a sample roster in app.js, would put a multi-megabyte download
       # back on the first screen.

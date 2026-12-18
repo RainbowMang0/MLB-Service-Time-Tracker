@@ -3363,7 +3363,7 @@ def _menu_sample_pages():
 
 _MENU_HAND_WRITTEN_PAGES = [
     "docs/index.html", "docs/contract.html", "docs/lockout.html",
-    "docs/about.html", "docs/privacy.html", "docs/neutrality.html",
+    "docs/about.html", "docs/privacy.html", "docs/neutrality.html", "docs/wrapped.html",
 ]
 
 
@@ -3608,7 +3608,7 @@ def test_the_footer_is_the_same_on_every_page():
         "", "t/", "arbitration-eligible.html", "super-two.html", "options.html",
         "free-agents.html", "non-tender-watch.html", "contract.html",
         f"{wpp.ALUMNI_DIR_NAME}/",
-        "lockout.html", "service-time.html", "send-a-player-down.html", "about.html", "neutrality.html", "privacy.html",
+        "lockout.html", "wrapped.html", "service-time.html", "send-a-player-down.html", "about.html", "neutrality.html", "privacy.html",
     }
 
     def check_block(label, html_text):

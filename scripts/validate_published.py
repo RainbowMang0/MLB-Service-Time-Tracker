@@ -187,7 +187,7 @@ def check_links() -> list[str]:
     site_root = f"{SITE_URL}/"
 
     # 1. Hand-edited files that carry an absolute URL of their own.
-    for name in ("index.html", "taxes.html", "contract.html", "neutrality.html"):
+    for name in ("index.html", "taxes.html", "contract.html", "neutrality.html", "wrapped.html"):
         page = docs / name
         if not page.exists():
             continue
@@ -215,7 +215,8 @@ def check_links() -> list[str]:
                   docs / "service-time.html",
                   docs / "rule-5.html", docs / "offseason.html",
                   docs / "changes.html", docs / "dfa-outcomes.html",
-                  docs / "rookie-status.html", docs / "debuts.html"]
+                  docs / "rookie-status.html", docs / "debuts.html",
+                  docs / "wrapped.html"]
                  + sorted(docs.glob("p/*.html")) + sorted(docs.glob("t/*.html")))
     generated = [p for p in generated if p.exists()]
     missing_targets: set[str] = set()
