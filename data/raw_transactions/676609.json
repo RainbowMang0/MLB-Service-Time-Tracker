@@ -1,7 +1,7 @@
 {
   "player_id": 676609,
-  "fetched_at": "2026-12-07T01:11:10Z",
-  "checksum": "sha256:779c16ebc354bf73a71db789604b3f2e45022a471b0f202b1b82b53a3db0b6a9",
+  "fetched_at": "2026-12-14T08:41:41Z",
+  "checksum": "sha256:339b2e8ff00c12909bc8e9f59367d1d16830b7a76a9bc18bd0d6661157c9c209",
   "transactions": [
     {
       "id": 321582,
@@ -180,30 +180,6 @@
       "description": "Visalia Rawhide placed 2B Jose Caballero on the 7-day injured list."
     },
     {
-      "id": 421019,
-      "person": {
-        "id": 676609,
-        "fullName": "José Caballero",
-        "link": "/api/v1/people/676609",
-        "nameSlug": "jose-caballero-676609"
-      },
-      "fromTeam": {
-        "id": 109,
-        "name": "Arizona Diamondbacks",
-        "link": "/api/v1/teams/109"
-      },
-      "toTeam": {
-        "id": 136,
-        "name": "Seattle Mariners",
-        "link": "/api/v1/teams/136"
-      },
-      "date": "2019-07-31",
-      "effectiveDate": "2019-07-31",
-      "typeCode": "TR",
-      "typeDesc": "Trade",
-      "description": "Seattle Mariners traded RHP Mike Leake and cash to Arizona Diamondbacks for 2B Jose Caballero."
-    },
-    {
       "id": 420946,
       "person": {
         "id": 676609,
@@ -227,6 +203,30 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "Visalia Rawhide sent 2B Jose Caballero on a rehab assignment to AZL D-backs."
+    },
+    {
+      "id": 421019,
+      "person": {
+        "id": 676609,
+        "fullName": "José Caballero",
+        "link": "/api/v1/people/676609",
+        "nameSlug": "jose-caballero-676609"
+      },
+      "fromTeam": {
+        "id": 109,
+        "name": "Arizona Diamondbacks",
+        "link": "/api/v1/teams/109"
+      },
+      "toTeam": {
+        "id": 136,
+        "name": "Seattle Mariners",
+        "link": "/api/v1/teams/136"
+      },
+      "date": "2019-07-31",
+      "effectiveDate": "2019-07-31",
+      "typeCode": "TR",
+      "typeDesc": "Trade",
+      "description": "Seattle Mariners traded RHP Mike Leake and cash to Arizona Diamondbacks for 2B Jose Caballero."
     },
     {
       "id": 421369,
@@ -547,7 +547,6 @@
       },
       "toTeam": {
         "id": 5440,
-        "name": "Panama",
         "link": "/api/v1/teams/5440"
       },
       "date": "2022-01-22",
@@ -658,26 +657,6 @@
       "description": "Arkansas Travelers placed SS Jose Caballero on the 7-day injured list."
     },
     {
-      "id": 648900,
-      "person": {
-        "id": 676609,
-        "fullName": "José Caballero",
-        "link": "/api/v1/people/676609",
-        "nameSlug": "jose-caballero-676609"
-      },
-      "toTeam": {
-        "id": 409,
-        "name": "ACL Mariners",
-        "link": "/api/v1/teams/409"
-      },
-      "date": "2022-08-08",
-      "effectiveDate": "2022-08-08",
-      "resolutionDate": "2022-08-08",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "sent SS Jose Caballero on a rehab assignment to ACL Mariners."
-    },
-    {
       "id": 644379,
       "person": {
         "id": 676609,
@@ -723,7 +702,7 @@
       "description": "sent SS Jose Caballero on a rehab assignment to ACL Mariners."
     },
     {
-      "id": 648990,
+      "id": 648900,
       "person": {
         "id": 676609,
         "fullName": "José Caballero",
@@ -731,16 +710,16 @@
         "nameSlug": "jose-caballero-676609"
       },
       "toTeam": {
-        "id": 574,
-        "name": "Arkansas Travelers",
-        "link": "/api/v1/teams/574"
+        "id": 409,
+        "name": "ACL Mariners",
+        "link": "/api/v1/teams/409"
       },
-      "date": "2022-08-25",
-      "effectiveDate": "2022-08-25",
-      "resolutionDate": "2022-08-25",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Arkansas Travelers activated SS Jose Caballero from the 7-day injured list."
+      "date": "2022-08-08",
+      "effectiveDate": "2022-08-08",
+      "resolutionDate": "2022-08-08",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "sent SS Jose Caballero on a rehab assignment to ACL Mariners."
     },
     {
       "id": 648763,
@@ -763,7 +742,27 @@
       "description": "Arkansas Travelers activated SS Jose Caballero from the 7-day injured list."
     },
     {
-      "id": 652638,
+      "id": 648990,
+      "person": {
+        "id": 676609,
+        "fullName": "José Caballero",
+        "link": "/api/v1/people/676609",
+        "nameSlug": "jose-caballero-676609"
+      },
+      "toTeam": {
+        "id": 574,
+        "name": "Arkansas Travelers",
+        "link": "/api/v1/teams/574"
+      },
+      "date": "2022-08-25",
+      "effectiveDate": "2022-08-25",
+      "resolutionDate": "2022-08-25",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Arkansas Travelers activated SS Jose Caballero from the 7-day injured list."
+    },
+    {
+      "id": 670287,
       "person": {
         "id": 676609,
         "fullName": "José Caballero",
@@ -783,7 +782,7 @@
       "description": "Peoria Javelinas activated SS Jose Caballero."
     },
     {
-      "id": 670287,
+      "id": 652638,
       "person": {
         "id": 676609,
         "fullName": "José Caballero",
@@ -823,26 +822,6 @@
       "description": "SS Jose Caballero assigned to Panama."
     },
     {
-      "id": 678837,
-      "person": {
-        "id": 676609,
-        "fullName": "José Caballero",
-        "link": "/api/v1/people/676609",
-        "nameSlug": "jose-caballero-676609"
-      },
-      "toTeam": {
-        "id": 136,
-        "name": "Seattle Mariners",
-        "link": "/api/v1/teams/136"
-      },
-      "date": "2023-01-31",
-      "effectiveDate": "2023-01-31",
-      "resolutionDate": "2023-01-31",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "SS Jose Caballero roster status changed by Seattle Mariners."
-    },
-    {
       "id": 667397,
       "person": {
         "id": 676609,
@@ -861,6 +840,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "Seattle Mariners invited non-roster SS Jose Caballero to spring training."
+    },
+    {
+      "id": 678837,
+      "person": {
+        "id": 676609,
+        "fullName": "José Caballero",
+        "link": "/api/v1/people/676609",
+        "nameSlug": "jose-caballero-676609"
+      },
+      "toTeam": {
+        "id": 136,
+        "name": "Seattle Mariners",
+        "link": "/api/v1/teams/136"
+      },
+      "date": "2023-01-31",
+      "effectiveDate": "2023-01-31",
+      "resolutionDate": "2023-01-31",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "SS Jose Caballero roster status changed by Seattle Mariners."
     },
     {
       "id": 668981,

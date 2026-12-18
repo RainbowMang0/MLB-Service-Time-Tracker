@@ -1,28 +1,8 @@
 {
   "player_id": 663978,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:a53d225c50429715d5bdf6dba8a1572b0d5ab05ff2a020caeffd51d8a3844bd3",
+  "fetched_at": "2026-12-14T08:34:06Z",
+  "checksum": "sha256:efd190fe5c8c59644b42ba93b312e124900fc4b8e4ba89869d717782be1bad8a",
   "transactions": [
-    {
-      "id": 233385,
-      "person": {
-        "id": 663978,
-        "fullName": "Chris Paddack",
-        "link": "/api/v1/people/663978",
-        "nameSlug": "chris-paddack-663978"
-      },
-      "toTeam": {
-        "id": 467,
-        "name": "FCL Marlins",
-        "link": "/api/v1/teams/467"
-      },
-      "date": "2015-06-22",
-      "effectiveDate": "2015-06-22",
-      "resolutionDate": "2015-06-22",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Chris Paddack assigned to GCL Marlins."
-    },
     {
       "id": 233384,
       "person": {
@@ -42,6 +22,26 @@
       "typeCode": "SGN",
       "typeDesc": "Signed",
       "description": "Miami Marlins signed Chris Paddack."
+    },
+    {
+      "id": 233385,
+      "person": {
+        "id": 663978,
+        "fullName": "Chris Paddack",
+        "link": "/api/v1/people/663978",
+        "nameSlug": "chris-paddack-663978"
+      },
+      "toTeam": {
+        "id": 467,
+        "name": "FCL Marlins",
+        "link": "/api/v1/teams/467"
+      },
+      "date": "2015-06-22",
+      "effectiveDate": "2015-06-22",
+      "resolutionDate": "2015-06-22",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Chris Paddack assigned to GCL Marlins."
     },
     {
       "id": 266421,
@@ -68,6 +68,26 @@
       "description": "RHP Chris Paddack assigned to Greensboro Grasshoppers from GCL Marlins."
     },
     {
+      "id": 276219,
+      "person": {
+        "id": 663978,
+        "fullName": "Chris Paddack",
+        "link": "/api/v1/people/663978",
+        "nameSlug": "chris-paddack-663978"
+      },
+      "toTeam": {
+        "id": 584,
+        "name": "Fort Wayne TinCaps",
+        "link": "/api/v1/teams/584"
+      },
+      "date": "2016-06-30",
+      "effectiveDate": "2016-06-30",
+      "resolutionDate": "2016-06-30",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Chris Paddack assigned to Fort Wayne TinCaps."
+    },
+    {
       "id": 276143,
       "person": {
         "id": 663978,
@@ -90,26 +110,6 @@
       "typeCode": "TR",
       "typeDesc": "Trade",
       "description": "San Diego Padres traded RHP Fernando Rodney to Miami Marlins for RHP Chris Paddack."
-    },
-    {
-      "id": 276219,
-      "person": {
-        "id": 663978,
-        "fullName": "Chris Paddack",
-        "link": "/api/v1/people/663978",
-        "nameSlug": "chris-paddack-663978"
-      },
-      "toTeam": {
-        "id": 584,
-        "name": "Fort Wayne TinCaps",
-        "link": "/api/v1/teams/584"
-      },
-      "date": "2016-06-30",
-      "effectiveDate": "2016-06-30",
-      "resolutionDate": "2016-06-30",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Chris Paddack assigned to Fort Wayne TinCaps."
     },
     {
       "id": 280768,
@@ -670,7 +670,7 @@
       "description": "Minnesota Twins placed RHP Chris Paddack on the 15-day injured list retroactive to May 9, 2022. Right elbow inflammation."
     },
     {
-      "id": 651715,
+      "id": 651714,
       "person": {
         "id": 663978,
         "fullName": "Chris Paddack",
@@ -690,7 +690,7 @@
       "description": "Minnesota Twins transferred RHP Chris Paddack from the 15-day injured list to the 60-day injured list."
     },
     {
-      "id": 651714,
+      "id": 651715,
       "person": {
         "id": 663978,
         "fullName": "Chris Paddack",
@@ -770,7 +770,7 @@
       "description": "Minnesota Twins placed RHP Chris Paddack on the 60-day injured list. Tommy John surgery."
     },
     {
-      "id": 724479,
+      "id": 723854,
       "person": {
         "id": 663978,
         "fullName": "Chris Paddack",
@@ -795,7 +795,7 @@
       "description": "Minnesota Twins sent RHP Chris Paddack on a rehab assignment to Fort Myers Mighty Mussels."
     },
     {
-      "id": 723854,
+      "id": 724479,
       "person": {
         "id": 663978,
         "fullName": "Chris Paddack",
@@ -834,7 +834,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2023-09-11",

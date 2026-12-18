@@ -1,7 +1,7 @@
 {
   "player_id": 689520,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:06eae365f0959dc7b5eac21b7c4d82b736cea36d0c2bb73507dddc08b379cca5",
+  "fetched_at": "2026-12-16T20:51:11Z",
+  "checksum": "sha256:232c2da039055832bcdaaf790053e456f4c5fd7d8426f31a52d7a4167d091ecd",
   "transactions": [
     {
       "id": 410518,
@@ -92,6 +92,26 @@
       "description": "RHP Cody Laweryson assigned to Elizabethton Twins from Cedar Rapids Kernels."
     },
     {
+      "id": 462358,
+      "person": {
+        "id": 689520,
+        "fullName": "Cody Laweryson",
+        "link": "/api/v1/people/689520",
+        "nameSlug": "cody-laweryson-689520"
+      },
+      "toTeam": {
+        "id": 492,
+        "name": "Cedar Rapids Kernels",
+        "link": "/api/v1/teams/492"
+      },
+      "date": "2019-09-16",
+      "effectiveDate": "2019-09-16",
+      "resolutionDate": "2019-09-16",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Cody Laweryson assigned to Cedar Rapids Kernels."
+    },
+    {
       "id": 442831,
       "person": {
         "id": 689520,
@@ -116,46 +136,6 @@
       "description": "RHP Cody Laweryson assigned to Cedar Rapids Kernels from Elizabethton Twins."
     },
     {
-      "id": 462358,
-      "person": {
-        "id": 689520,
-        "fullName": "Cody Laweryson",
-        "link": "/api/v1/people/689520",
-        "nameSlug": "cody-laweryson-689520"
-      },
-      "toTeam": {
-        "id": 492,
-        "name": "Cedar Rapids Kernels",
-        "link": "/api/v1/teams/492"
-      },
-      "date": "2019-09-16",
-      "effectiveDate": "2019-09-16",
-      "resolutionDate": "2019-09-16",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Cody Laweryson assigned to Cedar Rapids Kernels."
-    },
-    {
-      "id": 466967,
-      "person": {
-        "id": 689520,
-        "fullName": "Cody Laweryson",
-        "link": "/api/v1/people/689520",
-        "nameSlug": "cody-laweryson-689520"
-      },
-      "toTeam": {
-        "id": 509,
-        "name": "Fort Myers Mighty Mussels",
-        "link": "/api/v1/teams/509"
-      },
-      "date": "2021-02-12",
-      "effectiveDate": "2021-02-12",
-      "resolutionDate": "2021-02-12",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Cody Laweryson assigned to Fort Myers Mighty Mussels."
-    },
-    {
       "id": 481894,
       "person": {
         "id": 689520,
@@ -177,6 +157,26 @@
     },
     {
       "id": 464753,
+      "person": {
+        "id": 689520,
+        "fullName": "Cody Laweryson",
+        "link": "/api/v1/people/689520",
+        "nameSlug": "cody-laweryson-689520"
+      },
+      "toTeam": {
+        "id": 509,
+        "name": "Fort Myers Mighty Mussels",
+        "link": "/api/v1/teams/509"
+      },
+      "date": "2021-02-12",
+      "effectiveDate": "2021-02-12",
+      "resolutionDate": "2021-02-12",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Cody Laweryson assigned to Fort Myers Mighty Mussels."
+    },
+    {
+      "id": 466967,
       "person": {
         "id": 689520,
         "fullName": "Cody Laweryson",
@@ -276,26 +276,6 @@
       "description": "AFL East Fall Stars activated RHP Cody Laweryson."
     },
     {
-      "id": 609125,
-      "person": {
-        "id": 689520,
-        "fullName": "Cody Laweryson",
-        "link": "/api/v1/people/689520",
-        "nameSlug": "cody-laweryson-689520"
-      },
-      "toTeam": {
-        "id": 142,
-        "name": "Minnesota Twins",
-        "link": "/api/v1/teams/142"
-      },
-      "date": "2022-03-31",
-      "effectiveDate": "2022-03-31",
-      "resolutionDate": "2022-03-31",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Cody Laweryson assigned to Minnesota Twins."
-    },
-    {
       "id": 612061,
       "person": {
         "id": 689520,
@@ -316,6 +296,26 @@
       "description": "RHP Cody Laweryson roster status changed by Minnesota Twins."
     },
     {
+      "id": 609125,
+      "person": {
+        "id": 689520,
+        "fullName": "Cody Laweryson",
+        "link": "/api/v1/people/689520",
+        "nameSlug": "cody-laweryson-689520"
+      },
+      "toTeam": {
+        "id": 142,
+        "name": "Minnesota Twins",
+        "link": "/api/v1/teams/142"
+      },
+      "date": "2022-03-31",
+      "effectiveDate": "2022-03-31",
+      "resolutionDate": "2022-03-31",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Cody Laweryson assigned to Minnesota Twins."
+    },
+    {
       "id": 633064,
       "person": {
         "id": 689520,
@@ -325,7 +325,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2022-06-24",
@@ -350,33 +350,13 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2022-06-24",
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Cody Laweryson assigned to Wichita Wind Surge from Cedar Rapids Kernels."
-    },
-    {
-      "id": 665243,
-      "person": {
-        "id": 689520,
-        "fullName": "Cody Laweryson",
-        "link": "/api/v1/people/689520",
-        "nameSlug": "cody-laweryson-689520"
-      },
-      "toTeam": {
-        "id": 142,
-        "name": "Minnesota Twins",
-        "link": "/api/v1/teams/142"
-      },
-      "date": "2023-01-13",
-      "effectiveDate": "2023-01-13",
-      "resolutionDate": "2023-01-13",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "Minnesota Twins invited non-roster RHP Cody Laweryson to spring training."
     },
     {
       "id": 678996,
@@ -399,6 +379,26 @@
       "description": "RHP Cody Laweryson roster status changed by Minnesota Twins."
     },
     {
+      "id": 665243,
+      "person": {
+        "id": 689520,
+        "fullName": "Cody Laweryson",
+        "link": "/api/v1/people/689520",
+        "nameSlug": "cody-laweryson-689520"
+      },
+      "toTeam": {
+        "id": 142,
+        "name": "Minnesota Twins",
+        "link": "/api/v1/teams/142"
+      },
+      "date": "2023-01-13",
+      "effectiveDate": "2023-01-13",
+      "resolutionDate": "2023-01-13",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "Minnesota Twins invited non-roster RHP Cody Laweryson to spring training."
+    },
+    {
       "id": 680249,
       "person": {
         "id": 689520,
@@ -408,7 +408,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {
@@ -512,7 +512,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2024-04-02",
@@ -532,7 +532,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2024-04-10",
@@ -552,7 +552,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2024-05-30",
@@ -572,7 +572,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2024-08-13",
@@ -592,7 +592,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2024-08-22",
@@ -672,7 +672,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {
@@ -835,26 +835,6 @@
       "description": "Minnesota Twins signed free agent RHP Cody Laweryson to a minor league contract and invited him to spring training."
     },
     {
-      "id": 886544,
-      "person": {
-        "id": 689520,
-        "fullName": "Cody Laweryson",
-        "link": "/api/v1/people/689520",
-        "nameSlug": "cody-laweryson-689520"
-      },
-      "toTeam": {
-        "id": 142,
-        "name": "Minnesota Twins",
-        "link": "/api/v1/teams/142"
-      },
-      "date": "2026-02-14",
-      "effectiveDate": "2026-02-14",
-      "resolutionDate": "2026-02-14",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "RHP Cody Laweryson roster status changed by Minnesota Twins."
-    },
-    {
       "id": 886542,
       "person": {
         "id": 689520,
@@ -873,6 +853,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Cody Laweryson assigned to St. Paul Saints."
+    },
+    {
+      "id": 886544,
+      "person": {
+        "id": 689520,
+        "fullName": "Cody Laweryson",
+        "link": "/api/v1/people/689520",
+        "nameSlug": "cody-laweryson-689520"
+      },
+      "toTeam": {
+        "id": 142,
+        "name": "Minnesota Twins",
+        "link": "/api/v1/teams/142"
+      },
+      "date": "2026-02-14",
+      "effectiveDate": "2026-02-14",
+      "resolutionDate": "2026-02-14",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "RHP Cody Laweryson roster status changed by Minnesota Twins."
     },
     {
       "id": 893420,
@@ -1174,6 +1174,86 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Cody Laweryson elected free agency."
+    },
+    {
+      "id": 952701,
+      "person": {
+        "id": 689520,
+        "fullName": "Cody Laweryson",
+        "link": "/api/v1/people/689520",
+        "nameSlug": "cody-laweryson-689520"
+      },
+      "toTeam": {
+        "id": 158,
+        "name": "Milwaukee Brewers",
+        "link": "/api/v1/teams/158"
+      },
+      "date": "2026-12-14",
+      "effectiveDate": "2026-12-14",
+      "resolutionDate": "2026-12-14",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Milwaukee Brewers signed free agent RHP Cody Laweryson to a minor league contract and invited him to spring training."
+    },
+    {
+      "id": 952702,
+      "person": {
+        "id": 689520,
+        "fullName": "Cody Laweryson",
+        "link": "/api/v1/people/689520",
+        "nameSlug": "cody-laweryson-689520"
+      },
+      "toTeam": {
+        "id": 556,
+        "name": "Nashville Sounds",
+        "link": "/api/v1/teams/556"
+      },
+      "date": "2026-12-14",
+      "effectiveDate": "2026-12-14",
+      "resolutionDate": "2026-12-14",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Cody Laweryson assigned to Nashville Sounds."
+    },
+    {
+      "id": 952775,
+      "person": {
+        "id": 689520,
+        "fullName": "Cody Laweryson",
+        "link": "/api/v1/people/689520",
+        "nameSlug": "cody-laweryson-689520"
+      },
+      "toTeam": {
+        "id": 158,
+        "name": "Milwaukee Brewers",
+        "link": "/api/v1/teams/158"
+      },
+      "date": "2026-12-14",
+      "effectiveDate": "2026-12-14",
+      "resolutionDate": "2026-12-14",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Milwaukee Brewers signed free agent RHP Cody Laweryson to a minor league contract."
+    },
+    {
+      "id": 952776,
+      "person": {
+        "id": 689520,
+        "fullName": "Cody Laweryson",
+        "link": "/api/v1/people/689520",
+        "nameSlug": "cody-laweryson-689520"
+      },
+      "toTeam": {
+        "id": 158,
+        "name": "Milwaukee Brewers",
+        "link": "/api/v1/teams/158"
+      },
+      "date": "2026-12-15",
+      "effectiveDate": "2026-12-15",
+      "resolutionDate": "2026-12-15",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "Milwaukee Brewers invited non-roster RHP Cody Laweryson to spring training."
     }
   ]
 }

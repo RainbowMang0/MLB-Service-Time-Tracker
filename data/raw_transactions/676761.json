@@ -1,7 +1,7 @@
 {
   "player_id": 676761,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:877294f443e3bce61e520040c98527d0d453ddc49a2f83ee08653b61dcf263bb",
+  "fetched_at": "2026-12-14T08:41:41Z",
+  "checksum": "sha256:367518dd77afeacc40b204e1b3c250a8e1e4220c73b0216fbb046154e40b8082",
   "transactions": [
     {
       "id": 317391,
@@ -771,26 +771,6 @@
       "description": "2B Irving Lopez assigned to Springfield Cardinals from Memphis Redbirds."
     },
     {
-      "id": 655939,
-      "person": {
-        "id": 676761,
-        "fullName": "Irving Lopez",
-        "link": "/api/v1/people/676761",
-        "nameSlug": "irving-lopez-676761"
-      },
-      "toTeam": {
-        "id": 677,
-        "name": "Naranjeros de Hermosillo",
-        "link": "/api/v1/teams/677"
-      },
-      "date": "2022-10-12",
-      "effectiveDate": "2022-10-12",
-      "resolutionDate": "2022-10-12",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "2B Irving Lopez assigned to Naranjeros de Hermosillo."
-    },
-    {
       "id": 661118,
       "person": {
         "id": 676761,
@@ -811,7 +791,7 @@
       "description": "Naranjeros de Hermosillo activated 2B Irving Lopez."
     },
     {
-      "id": 673717,
+      "id": 655939,
       "person": {
         "id": 676761,
         "fullName": "Irving Lopez",
@@ -819,16 +799,16 @@
         "nameSlug": "irving-lopez-676761"
       },
       "toTeam": {
-        "id": 1192,
-        "name": "Mexico Rojo",
-        "link": "/api/v1/teams/1192"
+        "id": 677,
+        "name": "Naranjeros de Hermosillo",
+        "link": "/api/v1/teams/677"
       },
-      "date": "2023-01-29",
-      "effectiveDate": "2023-01-29",
-      "resolutionDate": "2023-01-29",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Mexico activated 2B Irving Lopez."
+      "date": "2022-10-12",
+      "effectiveDate": "2022-10-12",
+      "resolutionDate": "2022-10-12",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "2B Irving Lopez assigned to Naranjeros de Hermosillo."
     },
     {
       "id": 667098,
@@ -840,7 +820,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2023-01-29",
@@ -849,6 +829,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "2B Irving Lopez assigned to Mexico."
+    },
+    {
+      "id": 673717,
+      "person": {
+        "id": 676761,
+        "fullName": "Irving Lopez",
+        "link": "/api/v1/people/676761",
+        "nameSlug": "irving-lopez-676761"
+      },
+      "toTeam": {
+        "id": 1192,
+        "name": "Mexico",
+        "link": "/api/v1/teams/1192"
+      },
+      "date": "2023-01-29",
+      "effectiveDate": "2023-01-29",
+      "resolutionDate": "2023-01-29",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Mexico activated 2B Irving Lopez."
     },
     {
       "id": 675057,
@@ -1100,7 +1100,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2024-02-01",

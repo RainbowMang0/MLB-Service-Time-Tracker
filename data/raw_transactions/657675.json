@@ -1,7 +1,7 @@
 {
   "player_id": 657675,
-  "fetched_at": "2026-11-10T19:25:05Z",
-  "checksum": "sha256:79ef8e7c628643eaff6e000ad3feb9f320d4db98d8797376982de83b8b40b587",
+  "fetched_at": "2026-12-14T08:26:21Z",
+  "checksum": "sha256:8d7791f4e2bfe416f4a8c4267feb9b28c63fde2ec1c7e8687aa6c47e6b311adc",
   "transactions": [
     {
       "id": 203599,
@@ -756,26 +756,6 @@
       "description": "CF Rudy Martin assigned to Rochester Red Wings."
     },
     {
-      "id": 618656,
-      "person": {
-        "id": 657675,
-        "fullName": "Rudy Martin Jr.",
-        "link": "/api/v1/people/657675",
-        "nameSlug": "rudy-martin-jr-657675"
-      },
-      "toTeam": {
-        "id": 547,
-        "name": "Harrisburg Senators",
-        "link": "/api/v1/teams/547"
-      },
-      "date": "2022-04-08",
-      "effectiveDate": "2022-05-01",
-      "resolutionDate": "2022-05-01",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Harrisburg Senators placed CF Rudy Martin on the 7-day injured list."
-    },
-    {
       "id": 613724,
       "person": {
         "id": 657675,
@@ -794,6 +774,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "CF Rudy Martin assigned to Harrisburg Senators."
+    },
+    {
+      "id": 618656,
+      "person": {
+        "id": 657675,
+        "fullName": "Rudy Martin Jr.",
+        "link": "/api/v1/people/657675",
+        "nameSlug": "rudy-martin-jr-657675"
+      },
+      "toTeam": {
+        "id": 547,
+        "name": "Harrisburg Senators",
+        "link": "/api/v1/teams/547"
+      },
+      "date": "2022-04-08",
+      "effectiveDate": "2022-05-01",
+      "resolutionDate": "2022-05-01",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Harrisburg Senators placed CF Rudy Martin on the 7-day injured list."
     },
     {
       "id": 634313,
@@ -821,31 +821,6 @@
       "description": "Harrisburg Senators sent CF Rudy Martin on a rehab assignment to FCL Nationals."
     },
     {
-      "id": 636901,
-      "person": {
-        "id": 657675,
-        "fullName": "Rudy Martin Jr.",
-        "link": "/api/v1/people/657675",
-        "nameSlug": "rudy-martin-jr-657675"
-      },
-      "fromTeam": {
-        "id": 547,
-        "name": "Harrisburg Senators",
-        "link": "/api/v1/teams/547"
-      },
-      "toTeam": {
-        "id": 426,
-        "name": "Wilmington Blue Rocks",
-        "link": "/api/v1/teams/426"
-      },
-      "date": "2022-07-12",
-      "effectiveDate": "2022-07-12",
-      "resolutionDate": "2022-07-12",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "Harrisburg Senators sent CF Rudy Martin on a rehab assignment to Wilmington Blue Rocks."
-    },
-    {
       "id": 639149,
       "person": {
         "id": 657675,
@@ -871,7 +846,32 @@
       "description": "Harrisburg Senators sent CF Rudy Martin on a rehab assignment to Wilmington Blue Rocks."
     },
     {
-      "id": 639178,
+      "id": 636901,
+      "person": {
+        "id": 657675,
+        "fullName": "Rudy Martin Jr.",
+        "link": "/api/v1/people/657675",
+        "nameSlug": "rudy-martin-jr-657675"
+      },
+      "fromTeam": {
+        "id": 547,
+        "name": "Harrisburg Senators",
+        "link": "/api/v1/teams/547"
+      },
+      "toTeam": {
+        "id": 426,
+        "name": "Wilmington Blue Rocks",
+        "link": "/api/v1/teams/426"
+      },
+      "date": "2022-07-12",
+      "effectiveDate": "2022-07-12",
+      "resolutionDate": "2022-07-12",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "Harrisburg Senators sent CF Rudy Martin on a rehab assignment to Wilmington Blue Rocks."
+    },
+    {
+      "id": 639176,
       "person": {
         "id": 657675,
         "fullName": "Rudy Martin Jr.",
@@ -891,7 +891,7 @@
       "description": "Harrisburg Senators activated CF Rudy Martin from the 7-day injured list."
     },
     {
-      "id": 639176,
+      "id": 639178,
       "person": {
         "id": 657675,
         "fullName": "Rudy Martin Jr.",
@@ -960,7 +960,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2025-01-29",
@@ -1031,26 +1031,6 @@
       "description": "Toros de Tijuana released OF Rudy Martin."
     },
     {
-      "id": 835242,
-      "person": {
-        "id": 657675,
-        "fullName": "Rudy Martin Jr.",
-        "link": "/api/v1/people/657675",
-        "nameSlug": "rudy-martin-jr-657675"
-      },
-      "toTeam": {
-        "id": 1350,
-        "name": "Northwest Arkansas Naturals",
-        "link": "/api/v1/teams/1350"
-      },
-      "date": "2025-05-06",
-      "effectiveDate": "2025-05-06",
-      "resolutionDate": "2025-05-06",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RF Rudy Martin assigned to Northwest Arkansas Naturals."
-    },
-    {
       "id": 835241,
       "person": {
         "id": 657675,
@@ -1069,6 +1049,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Kansas City Royals signed free agent RF Rudy Martin to a minor league contract."
+    },
+    {
+      "id": 835242,
+      "person": {
+        "id": 657675,
+        "fullName": "Rudy Martin Jr.",
+        "link": "/api/v1/people/657675",
+        "nameSlug": "rudy-martin-jr-657675"
+      },
+      "toTeam": {
+        "id": 1350,
+        "name": "Northwest Arkansas Naturals",
+        "link": "/api/v1/teams/1350"
+      },
+      "date": "2025-05-06",
+      "effectiveDate": "2025-05-06",
+      "resolutionDate": "2025-05-06",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RF Rudy Martin assigned to Northwest Arkansas Naturals."
     },
     {
       "id": 858524,
@@ -1263,26 +1263,6 @@
       "description": "RF Rudy Martin Jr. assigned to Omaha Storm Chasers from Northwest Arkansas Naturals."
     },
     {
-      "id": 929138,
-      "person": {
-        "id": 657675,
-        "fullName": "Rudy Martin Jr.",
-        "link": "/api/v1/people/657675",
-        "nameSlug": "rudy-martin-jr-657675"
-      },
-      "toTeam": {
-        "id": 568,
-        "name": "Norfolk Tides",
-        "link": "/api/v1/teams/568"
-      },
-      "date": "2026-07-18",
-      "effectiveDate": "2026-07-18",
-      "resolutionDate": "2026-07-18",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Norfolk Tides activated RF Rudy Martin Jr.."
-    },
-    {
       "id": 928558,
       "person": {
         "id": 657675,
@@ -1301,6 +1281,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RF Rudy Martin Jr. assigned to Norfolk Tides."
+    },
+    {
+      "id": 929138,
+      "person": {
+        "id": 657675,
+        "fullName": "Rudy Martin Jr.",
+        "link": "/api/v1/people/657675",
+        "nameSlug": "rudy-martin-jr-657675"
+      },
+      "toTeam": {
+        "id": 568,
+        "name": "Norfolk Tides",
+        "link": "/api/v1/teams/568"
+      },
+      "date": "2026-07-18",
+      "effectiveDate": "2026-07-18",
+      "resolutionDate": "2026-07-18",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Norfolk Tides activated RF Rudy Martin Jr.."
     },
     {
       "id": 928557,
@@ -1347,30 +1347,6 @@
       "description": "Baltimore Orioles designated RF Rudy Martin Jr. for assignment."
     },
     {
-      "id": 930574,
-      "person": {
-        "id": 657675,
-        "fullName": "Rudy Martin Jr.",
-        "link": "/api/v1/people/657675",
-        "nameSlug": "rudy-martin-jr-657675"
-      },
-      "fromTeam": {
-        "id": 110,
-        "name": "Baltimore Orioles",
-        "link": "/api/v1/teams/110"
-      },
-      "toTeam": {
-        "id": 141,
-        "name": "Toronto Blue Jays",
-        "link": "/api/v1/teams/141"
-      },
-      "date": "2026-07-23",
-      "effectiveDate": "2026-07-23",
-      "typeCode": "CLW",
-      "typeDesc": "Claimed Off Waivers",
-      "description": "Toronto Blue Jays claimed RF Rudy Martin Jr. off waivers from Baltimore Orioles."
-    },
-    {
       "id": 930581,
       "person": {
         "id": 657675,
@@ -1393,6 +1369,30 @@
       "typeCode": "OPT",
       "typeDesc": "Optioned",
       "description": "Toronto Blue Jays optioned RF Rudy Martin Jr. to Buffalo Bisons."
+    },
+    {
+      "id": 930574,
+      "person": {
+        "id": 657675,
+        "fullName": "Rudy Martin Jr.",
+        "link": "/api/v1/people/657675",
+        "nameSlug": "rudy-martin-jr-657675"
+      },
+      "fromTeam": {
+        "id": 110,
+        "name": "Baltimore Orioles",
+        "link": "/api/v1/teams/110"
+      },
+      "toTeam": {
+        "id": 141,
+        "name": "Toronto Blue Jays",
+        "link": "/api/v1/teams/141"
+      },
+      "date": "2026-07-23",
+      "effectiveDate": "2026-07-23",
+      "typeCode": "CLW",
+      "typeDesc": "Claimed Off Waivers",
+      "description": "Toronto Blue Jays claimed RF Rudy Martin Jr. off waivers from Baltimore Orioles."
     },
     {
       "id": 930876,

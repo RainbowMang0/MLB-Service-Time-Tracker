@@ -1,7 +1,7 @@
 {
   "player_id": 681892,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:e7558150facb3e4961376a78ba2cae42114c804d81e57bcfbc13699ae0509fad",
+  "fetched_at": "2026-12-14T08:49:26Z",
+  "checksum": "sha256:a6e63a40f14ea943072c1fd058793e76930f14760d22f1c7df7a40ad82d2cb5b",
   "transactions": [
     {
       "id": 362726,
@@ -136,6 +136,26 @@
       "description": "Cedar Rapids Kernels placed LHP Kody Funderburk on the 7-day injured list. Right oblique strain."
     },
     {
+      "id": 418535,
+      "person": {
+        "id": 681892,
+        "fullName": "Kody Funderburk",
+        "link": "/api/v1/people/681892",
+        "nameSlug": "kody-funderburk-681892"
+      },
+      "toTeam": {
+        "id": 492,
+        "name": "Cedar Rapids Kernels",
+        "link": "/api/v1/teams/492"
+      },
+      "date": "2019-07-19",
+      "effectiveDate": "2019-07-19",
+      "resolutionDate": "2019-07-19",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Cedar Rapids Kernels activated LHP Kody Funderburk from the 7-day injured list."
+    },
+    {
       "id": 462844,
       "person": {
         "id": 681892,
@@ -176,27 +196,7 @@
       "description": "Cedar Rapids Kernels activated LHP Kody Funderburk from the 7-day injured list."
     },
     {
-      "id": 418535,
-      "person": {
-        "id": 681892,
-        "fullName": "Kody Funderburk",
-        "link": "/api/v1/people/681892",
-        "nameSlug": "kody-funderburk-681892"
-      },
-      "toTeam": {
-        "id": 492,
-        "name": "Cedar Rapids Kernels",
-        "link": "/api/v1/teams/492"
-      },
-      "date": "2019-07-19",
-      "effectiveDate": "2019-07-19",
-      "resolutionDate": "2019-07-19",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Cedar Rapids Kernels activated LHP Kody Funderburk from the 7-day injured list."
-    },
-    {
-      "id": 481889,
+      "id": 465241,
       "person": {
         "id": 681892,
         "fullName": "Kody Funderburk",
@@ -236,7 +236,7 @@
       "description": "Fort Myers Mighty Mussels activated LHP Kody Funderburk."
     },
     {
-      "id": 465241,
+      "id": 481889,
       "person": {
         "id": 681892,
         "fullName": "Kody Funderburk",
@@ -270,7 +270,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2021-07-13",
@@ -289,7 +289,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2021-07-25",
@@ -309,7 +309,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2021-08-22",
@@ -360,26 +360,6 @@
       "description": "LHP Kody Funderburk and  assigned to Minnesota Twins."
     },
     {
-      "id": 674540,
-      "person": {
-        "id": 681892,
-        "fullName": "Kody Funderburk",
-        "link": "/api/v1/people/681892",
-        "nameSlug": "kody-funderburk-681892"
-      },
-      "toTeam": {
-        "id": 142,
-        "name": "Minnesota Twins",
-        "link": "/api/v1/teams/142"
-      },
-      "date": "2023-02-25",
-      "effectiveDate": "2023-02-25",
-      "resolutionDate": "2023-02-25",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "LHP Kody Funderburk roster status changed by Minnesota Twins."
-    },
-    {
       "id": 673102,
       "person": {
         "id": 681892,
@@ -398,6 +378,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "LHP Kody Funderburk assigned to Minnesota Twins."
+    },
+    {
+      "id": 674540,
+      "person": {
+        "id": 681892,
+        "fullName": "Kody Funderburk",
+        "link": "/api/v1/people/681892",
+        "nameSlug": "kody-funderburk-681892"
+      },
+      "toTeam": {
+        "id": 142,
+        "name": "Minnesota Twins",
+        "link": "/api/v1/teams/142"
+      },
+      "date": "2023-02-25",
+      "effectiveDate": "2023-02-25",
+      "resolutionDate": "2023-02-25",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "LHP Kody Funderburk roster status changed by Minnesota Twins."
     },
     {
       "id": 687752,
@@ -429,7 +429,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {

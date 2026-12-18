@@ -1,7 +1,7 @@
 {
   "player_id": 518435,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:d89143cd67e909efe77d3b0befcf94423b3ac218935ae4a0b6eafdb2765f5485",
+  "fetched_at": "2026-12-14T07:47:23Z",
+  "checksum": "sha256:11f2bfcbee83f9d3e1c25390389a953afe5daaa540e66a3c163e207178f07d13",
   "transactions": [
     {
       "id": 12751,
@@ -144,26 +144,6 @@
       "description": "RHP Manny Barreda assigned to Atenienses de Manati."
     },
     {
-      "id": 141111,
-      "person": {
-        "id": 518435,
-        "fullName": "Manny Barreda",
-        "link": "/api/v1/people/518435",
-        "nameSlug": "manny-barreda-518435"
-      },
-      "toTeam": {
-        "id": 4705,
-        "name": "Equipo Importados",
-        "link": "/api/v1/teams/4705"
-      },
-      "date": "2012-12-08",
-      "effectiveDate": "2012-12-08",
-      "resolutionDate": "2012-12-08",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Manny Barreda assigned to Equipo Isla."
-    },
-    {
       "id": 212634,
       "person": {
         "id": 518435,
@@ -182,6 +162,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Equipo Isla placed RHP Manny Barreda on the reserve list."
+    },
+    {
+      "id": 141111,
+      "person": {
+        "id": 518435,
+        "fullName": "Manny Barreda",
+        "link": "/api/v1/people/518435",
+        "nameSlug": "manny-barreda-518435"
+      },
+      "toTeam": {
+        "id": 4705,
+        "name": "Equipo Importados",
+        "link": "/api/v1/teams/4705"
+      },
+      "date": "2012-12-08",
+      "effectiveDate": "2012-12-08",
+      "resolutionDate": "2012-12-08",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Manny Barreda assigned to Equipo Isla."
     },
     {
       "id": 168692,
@@ -356,26 +356,6 @@
       "description": "RHP Manny Barreda assigned to Trenton Thunder from Tampa Yankees."
     },
     {
-      "id": 201243,
-      "person": {
-        "id": 518435,
-        "fullName": "Manny Barreda",
-        "link": "/api/v1/people/518435",
-        "nameSlug": "manny-barreda-518435"
-      },
-      "toTeam": {
-        "id": 158,
-        "name": "Milwaukee Brewers",
-        "link": "/api/v1/teams/158"
-      },
-      "date": "2014-07-17",
-      "effectiveDate": "2014-07-17",
-      "resolutionDate": "2014-07-17",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Milwaukee Brewers signed free agent RHP Manny Barreda to a minor league contract."
-    },
-    {
       "id": 200827,
       "person": {
         "id": 518435,
@@ -394,6 +374,26 @@
       "typeCode": "REL",
       "typeDesc": "Released",
       "description": "Trenton Thunder released RHP Manny Barreda."
+    },
+    {
+      "id": 201243,
+      "person": {
+        "id": 518435,
+        "fullName": "Manny Barreda",
+        "link": "/api/v1/people/518435",
+        "nameSlug": "manny-barreda-518435"
+      },
+      "toTeam": {
+        "id": 158,
+        "name": "Milwaukee Brewers",
+        "link": "/api/v1/teams/158"
+      },
+      "date": "2014-07-17",
+      "effectiveDate": "2014-07-17",
+      "resolutionDate": "2014-07-17",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Milwaukee Brewers signed free agent RHP Manny Barreda to a minor league contract."
     },
     {
       "id": 201244,
@@ -445,7 +445,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2015-01-28",
@@ -749,7 +749,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2017-01-29",
@@ -1117,7 +1117,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2019-01-29",
@@ -1257,7 +1257,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2020-02-01",
@@ -1377,7 +1377,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2021-01-31",
@@ -1697,7 +1697,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2022-01-24",
@@ -1768,7 +1768,7 @@
       "description": "RHP Manny Barreda and  assigned to Caneros de los Mochis."
     },
     {
-      "id": 669819,
+      "id": 669087,
       "person": {
         "id": 518435,
         "fullName": "Manny Barreda",
@@ -1788,7 +1788,7 @@
       "description": "Mexico activated RHP Manny Barreda."
     },
     {
-      "id": 669087,
+      "id": 669819,
       "person": {
         "id": 518435,
         "fullName": "Manny Barreda",
@@ -1857,7 +1857,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2024-02-01",
@@ -1981,7 +1981,6 @@
       },
       "toTeam": {
         "id": 6487,
-        "name": "Mexico Verde",
         "link": "/api/v1/teams/6487"
       },
       "date": "2026-01-27",

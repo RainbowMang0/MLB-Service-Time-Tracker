@@ -1,7 +1,7 @@
 {
   "player_id": 444041,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:17ab7f2ca9f8fd5d2deea2e48947c4b974b453c0bb2c772e9d0a02486ee9f454",
+  "fetched_at": "2026-12-14T07:32:01Z",
+  "checksum": "sha256:bb073d2b7fea1f7abe6bdea989a25955e500db2c02744599508fea4685d0244f",
   "transactions": [
     {
       "id": 103469,
@@ -124,26 +124,6 @@
       "description": "Boston Red Sox optioned SS Gil Velazquez to Pawtucket Red Sox."
     },
     {
-      "id": 19958,
-      "person": {
-        "id": 444041,
-        "fullName": "Gil Velazquez",
-        "link": "/api/v1/people/444041",
-        "nameSlug": "gil-velazquez-444041"
-      },
-      "toTeam": {
-        "id": 111,
-        "name": "Boston Red Sox",
-        "link": "/api/v1/teams/111"
-      },
-      "date": "2009-08-05",
-      "effectiveDate": "2009-08-05",
-      "resolutionDate": "2009-08-05",
-      "typeCode": "DES",
-      "typeDesc": "Designated for Assignment",
-      "description": "Boston Red Sox designated SS Gil Velazquez for assignment."
-    },
-    {
       "id": 19959,
       "person": {
         "id": 444041,
@@ -162,6 +142,26 @@
       "typeCode": "DES",
       "typeDesc": "Designated for Assignment",
       "description": "Pawtucket Red Sox designated SS Gil Velazquez for assignment."
+    },
+    {
+      "id": 19958,
+      "person": {
+        "id": 444041,
+        "fullName": "Gil Velazquez",
+        "link": "/api/v1/people/444041",
+        "nameSlug": "gil-velazquez-444041"
+      },
+      "toTeam": {
+        "id": 111,
+        "name": "Boston Red Sox",
+        "link": "/api/v1/teams/111"
+      },
+      "date": "2009-08-05",
+      "effectiveDate": "2009-08-05",
+      "resolutionDate": "2009-08-05",
+      "typeCode": "DES",
+      "typeDesc": "Designated for Assignment",
+      "description": "Boston Red Sox designated SS Gil Velazquez for assignment."
     },
     {
       "id": 20675,
@@ -928,7 +928,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2014-01-30",

@@ -1,7 +1,7 @@
 {
   "player_id": 650668,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:8e3718011574ef23cd725d9c0daff0ba1a249d74e3372f65354ce448d94c99e3",
+  "fetched_at": "2026-12-14T08:26:21Z",
+  "checksum": "sha256:431ffde8f7f17f95bdb23f2d009d1351ecefd3d40fac500a647c7566c2e71d04",
   "transactions": [
     {
       "id": 179474,
@@ -915,26 +915,6 @@
       "description": "Mariachis de Guadalajara activated RHP Humberto Mejia."
     },
     {
-      "id": 686419,
-      "person": {
-        "id": 650668,
-        "fullName": "Humberto Mejía",
-        "link": "/api/v1/people/650668",
-        "nameSlug": "humberto-mejia-650668"
-      },
-      "toTeam": {
-        "id": 5010,
-        "name": "Toros de Tijuana",
-        "link": "/api/v1/teams/5010"
-      },
-      "date": "2022-08-02",
-      "effectiveDate": "2022-08-02",
-      "resolutionDate": "2022-08-02",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Toros de Tijuana activated RHP Humberto Mejía."
-    },
-    {
       "id": 642603,
       "person": {
         "id": 650668,
@@ -953,6 +933,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Toros de Tijuana signed free agent RHP Humberto Mejia."
+    },
+    {
+      "id": 686419,
+      "person": {
+        "id": 650668,
+        "fullName": "Humberto Mejía",
+        "link": "/api/v1/people/650668",
+        "nameSlug": "humberto-mejia-650668"
+      },
+      "toTeam": {
+        "id": 5010,
+        "name": "Toros de Tijuana",
+        "link": "/api/v1/teams/5010"
+      },
+      "date": "2022-08-02",
+      "effectiveDate": "2022-08-02",
+      "resolutionDate": "2022-08-02",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Toros de Tijuana activated RHP Humberto Mejía."
     },
     {
       "id": 654089,
@@ -1124,7 +1124,6 @@
       },
       "toTeam": {
         "id": 5440,
-        "name": "Panama",
         "link": "/api/v1/teams/5440"
       },
       "date": "2026-01-17",

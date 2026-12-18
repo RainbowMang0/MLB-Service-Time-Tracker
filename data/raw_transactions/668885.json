@@ -1,7 +1,7 @@
 {
   "player_id": 668885,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:17e22912245ebb46b1b1ec4ee40118ebb13d0dee14d8fb2b15459c5201fb6148",
+  "fetched_at": "2026-12-14T08:34:06Z",
+  "checksum": "sha256:ccb7d3d8695dfb180b5237b15a8c0cfb975b9192ede6f2615bfd89c5a4b49db6",
   "transactions": [
     {
       "id": 342289,
@@ -152,6 +152,26 @@
       "description": "SS Austin Martin assigned to GCL Blue Jays from Blue Jays Alternate Training Site."
     },
     {
+      "id": 461892,
+      "person": {
+        "id": 668885,
+        "fullName": "Austin Martin",
+        "link": "/api/v1/people/668885",
+        "nameSlug": "austin-martin-668885"
+      },
+      "toTeam": {
+        "id": 4644,
+        "name": "Atenienses de Manati",
+        "link": "/api/v1/teams/4644"
+      },
+      "date": "2020-12-09",
+      "effectiveDate": "2020-12-09",
+      "resolutionDate": "2020-12-09",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS Austin Martin assigned to Atenienses de Manati."
+    },
+    {
       "id": 457951,
       "person": {
         "id": 668885,
@@ -192,7 +212,7 @@
       "description": "SS Austin Martin assigned to Atenienses de Manati."
     },
     {
-      "id": 461892,
+      "id": 474507,
       "person": {
         "id": 668885,
         "fullName": "Austin Martin",
@@ -200,16 +220,16 @@
         "nameSlug": "austin-martin-668885"
       },
       "toTeam": {
-        "id": 4644,
-        "name": "Atenienses de Manati",
-        "link": "/api/v1/teams/4644"
+        "id": 141,
+        "name": "Toronto Blue Jays",
+        "link": "/api/v1/teams/141"
       },
-      "date": "2020-12-09",
-      "effectiveDate": "2020-12-09",
-      "resolutionDate": "2020-12-09",
+      "date": "2021-02-12",
+      "effectiveDate": "2021-02-12",
+      "resolutionDate": "2021-02-12",
       "typeCode": "ASG",
       "typeDesc": "Assigned",
-      "description": "SS Austin Martin assigned to Atenienses de Manati."
+      "description": "SS Austin Martin assigned to Toronto Blue Jays ."
     },
     {
       "id": 469405,
@@ -232,27 +252,7 @@
       "description": "Toronto Blue Jays invited non-roster SS Austin Martin to spring training."
     },
     {
-      "id": 474507,
-      "person": {
-        "id": 668885,
-        "fullName": "Austin Martin",
-        "link": "/api/v1/people/668885",
-        "nameSlug": "austin-martin-668885"
-      },
-      "toTeam": {
-        "id": 141,
-        "name": "Toronto Blue Jays",
-        "link": "/api/v1/teams/141"
-      },
-      "date": "2021-02-12",
-      "effectiveDate": "2021-02-12",
-      "resolutionDate": "2021-02-12",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "SS Austin Martin assigned to Toronto Blue Jays ."
-    },
-    {
-      "id": 489523,
+      "id": 488684,
       "person": {
         "id": 668885,
         "fullName": "Austin Martin",
@@ -272,7 +272,7 @@
       "description": "SS Austin Martin assigned to New Hampshire Fisher Cats."
     },
     {
-      "id": 488684,
+      "id": 489523,
       "person": {
         "id": 668885,
         "fullName": "Austin Martin",
@@ -356,26 +356,6 @@
       "description": "New Hampshire Fisher Cats activated SS Austin Martin from the 7-day injured list."
     },
     {
-      "id": 500201,
-      "person": {
-        "id": 668885,
-        "fullName": "Austin Martin",
-        "link": "/api/v1/people/668885",
-        "nameSlug": "austin-martin-668885"
-      },
-      "toTeam": {
-        "id": 320,
-        "name": "American League Futures",
-        "link": "/api/v1/teams/320"
-      },
-      "date": "2021-07-10",
-      "effectiveDate": "2021-07-10",
-      "resolutionDate": "2021-07-10",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "American League Futures activated SS Austin Martin from the 7-day injured list."
-    },
-    {
       "id": 503216,
       "person": {
         "id": 668885,
@@ -396,6 +376,26 @@
       "description": "New Hampshire Fisher Cats placed SS Austin Martin on the temporarily inactive list."
     },
     {
+      "id": 500201,
+      "person": {
+        "id": 668885,
+        "fullName": "Austin Martin",
+        "link": "/api/v1/people/668885",
+        "nameSlug": "austin-martin-668885"
+      },
+      "toTeam": {
+        "id": 320,
+        "name": "American League Futures",
+        "link": "/api/v1/teams/320"
+      },
+      "date": "2021-07-10",
+      "effectiveDate": "2021-07-10",
+      "resolutionDate": "2021-07-10",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "American League Futures activated SS Austin Martin from the 7-day injured list."
+    },
+    {
       "id": 504283,
       "person": {
         "id": 668885,
@@ -414,26 +414,6 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "New Hampshire Fisher Cats activated SS Austin Martin."
-    },
-    {
-      "id": 508098,
-      "person": {
-        "id": 668885,
-        "fullName": "Austin Martin",
-        "link": "/api/v1/people/668885",
-        "nameSlug": "austin-martin-668885"
-      },
-      "toTeam": {
-        "id": 3898,
-        "name": "Wichita Wind Surge",
-        "link": "/api/v1/teams/3898"
-      },
-      "date": "2021-07-30",
-      "effectiveDate": "2021-07-30",
-      "resolutionDate": "2021-07-30",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "SS Austin Martin assigned to Wichita Wind Surge."
     },
     {
       "id": 508097,
@@ -460,6 +440,26 @@
       "description": "Minnesota Twins traded RHP Jose Berrios to Toronto Blue Jays for SS Austin Martin and RHP Simeon Woods Richardson."
     },
     {
+      "id": 508098,
+      "person": {
+        "id": 668885,
+        "fullName": "Austin Martin",
+        "link": "/api/v1/people/668885",
+        "nameSlug": "austin-martin-668885"
+      },
+      "toTeam": {
+        "id": 3898,
+        "name": "Wichita Turbo Tubs",
+        "link": "/api/v1/teams/3898"
+      },
+      "date": "2021-07-30",
+      "effectiveDate": "2021-07-30",
+      "resolutionDate": "2021-07-30",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS Austin Martin assigned to Wichita Wind Surge."
+    },
+    {
       "id": 509315,
       "person": {
         "id": 668885,
@@ -469,7 +469,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2021-08-03",
@@ -529,7 +529,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2022-07-05",
@@ -569,7 +569,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {
@@ -594,7 +594,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2022-08-17",
@@ -645,26 +645,6 @@
       "description": "Glendale Desert Dogs activated SS Austin Martin."
     },
     {
-      "id": 678995,
-      "person": {
-        "id": 668885,
-        "fullName": "Austin Martin",
-        "link": "/api/v1/people/668885",
-        "nameSlug": "austin-martin-668885"
-      },
-      "toTeam": {
-        "id": 142,
-        "name": "Minnesota Twins",
-        "link": "/api/v1/teams/142"
-      },
-      "date": "2023-01-13",
-      "effectiveDate": "2023-01-13",
-      "resolutionDate": "2023-01-13",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "SS Austin Martin roster status changed by Minnesota Twins."
-    },
-    {
       "id": 665258,
       "person": {
         "id": 668885,
@@ -685,6 +665,26 @@
       "description": "Minnesota Twins invited non-roster SS Austin Martin to spring training."
     },
     {
+      "id": 678995,
+      "person": {
+        "id": 668885,
+        "fullName": "Austin Martin",
+        "link": "/api/v1/people/668885",
+        "nameSlug": "austin-martin-668885"
+      },
+      "toTeam": {
+        "id": 142,
+        "name": "Minnesota Twins",
+        "link": "/api/v1/teams/142"
+      },
+      "date": "2023-01-13",
+      "effectiveDate": "2023-01-13",
+      "resolutionDate": "2023-01-13",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "SS Austin Martin roster status changed by Minnesota Twins."
+    },
+    {
       "id": 680251,
       "person": {
         "id": 668885,
@@ -694,7 +694,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {
@@ -707,31 +707,6 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "SS Austin Martin assigned to St. Paul Saints from Wichita Wind Surge."
-    },
-    {
-      "id": 700559,
-      "person": {
-        "id": 668885,
-        "fullName": "Austin Martin",
-        "link": "/api/v1/people/668885",
-        "nameSlug": "austin-martin-668885"
-      },
-      "fromTeam": {
-        "id": 1960,
-        "name": "St. Paul Saints",
-        "link": "/api/v1/teams/1960"
-      },
-      "toTeam": {
-        "id": 474,
-        "name": "FCL Twins",
-        "link": "/api/v1/teams/474"
-      },
-      "date": "2023-06-05",
-      "effectiveDate": "2023-06-05",
-      "resolutionDate": "2023-06-05",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "St. Paul Saints sent SS Austin Martin on a rehab assignment to FCL Twins."
     },
     {
       "id": 701417,
@@ -759,7 +734,7 @@
       "description": "St. Paul Saints sent SS Austin Martin on a rehab assignment to FCL Twins."
     },
     {
-      "id": 701534,
+      "id": 700559,
       "person": {
         "id": 668885,
         "fullName": "Austin Martin",
@@ -772,16 +747,16 @@
         "link": "/api/v1/teams/1960"
       },
       "toTeam": {
-        "id": 509,
-        "name": "Fort Myers Mighty Mussels",
-        "link": "/api/v1/teams/509"
+        "id": 474,
+        "name": "FCL Twins",
+        "link": "/api/v1/teams/474"
       },
-      "date": "2023-06-06",
-      "effectiveDate": "2023-06-06",
-      "resolutionDate": "2023-06-06",
+      "date": "2023-06-05",
+      "effectiveDate": "2023-06-05",
+      "resolutionDate": "2023-06-05",
       "typeCode": "ASG",
       "typeDesc": "Assigned",
-      "description": "St. Paul Saints sent SS Austin Martin on a rehab assignment to Fort Myers Mighty Mussels."
+      "description": "St. Paul Saints sent SS Austin Martin on a rehab assignment to FCL Twins."
     },
     {
       "id": 705852,
@@ -809,7 +784,32 @@
       "description": "St. Paul Saints sent SS Austin Martin on a rehab assignment to Fort Myers Mighty Mussels."
     },
     {
-      "id": 706770,
+      "id": 701534,
+      "person": {
+        "id": 668885,
+        "fullName": "Austin Martin",
+        "link": "/api/v1/people/668885",
+        "nameSlug": "austin-martin-668885"
+      },
+      "fromTeam": {
+        "id": 1960,
+        "name": "St. Paul Saints",
+        "link": "/api/v1/teams/1960"
+      },
+      "toTeam": {
+        "id": 509,
+        "name": "Fort Myers Mighty Mussels",
+        "link": "/api/v1/teams/509"
+      },
+      "date": "2023-06-06",
+      "effectiveDate": "2023-06-06",
+      "resolutionDate": "2023-06-06",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "St. Paul Saints sent SS Austin Martin on a rehab assignment to Fort Myers Mighty Mussels."
+    },
+    {
+      "id": 707706,
       "person": {
         "id": 668885,
         "fullName": "Austin Martin",
@@ -834,7 +834,7 @@
       "description": "St. Paul Saints sent SS Austin Martin on a rehab assignment to FCL Twins."
     },
     {
-      "id": 707706,
+      "id": 706770,
       "person": {
         "id": 668885,
         "fullName": "Austin Martin",
@@ -1349,7 +1349,7 @@
       "description": "St. Paul Saints placed CF Austin Martin on the 7-day injured list."
     },
     {
-      "id": 849478,
+      "id": 850659,
       "person": {
         "id": 668885,
         "fullName": "Austin Martin",
@@ -1374,7 +1374,7 @@
       "description": "St. Paul Saints sent CF Austin Martin on a rehab assignment to FCL Twins."
     },
     {
-      "id": 850659,
+      "id": 849478,
       "person": {
         "id": 668885,
         "fullName": "Austin Martin",
@@ -1568,26 +1568,6 @@
       "description": "RF Austin Martin changed number to 21."
     },
     {
-      "id": 942959,
-      "person": {
-        "id": 668885,
-        "fullName": "Austin Martin",
-        "link": "/api/v1/people/668885",
-        "nameSlug": "austin-martin-668885"
-      },
-      "toTeam": {
-        "id": 142,
-        "name": "Minnesota Twins",
-        "link": "/api/v1/teams/142"
-      },
-      "date": "2026-09-16",
-      "effectiveDate": "2026-09-16",
-      "resolutionDate": "2026-09-16",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Minnesota Twins activated RF Austin Martin."
-    },
-    {
       "id": 942905,
       "person": {
         "id": 668885,
@@ -1606,6 +1586,26 @@
       "typeCode": "NUM",
       "typeDesc": "Number Change",
       "description": "RF Austin Martin changed number to 16."
+    },
+    {
+      "id": 942959,
+      "person": {
+        "id": 668885,
+        "fullName": "Austin Martin",
+        "link": "/api/v1/people/668885",
+        "nameSlug": "austin-martin-668885"
+      },
+      "toTeam": {
+        "id": 142,
+        "name": "Minnesota Twins",
+        "link": "/api/v1/teams/142"
+      },
+      "date": "2026-09-16",
+      "effectiveDate": "2026-09-16",
+      "resolutionDate": "2026-09-16",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Minnesota Twins activated RF Austin Martin."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 502202,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:cba811b50296d1df8e40d28c973bcb070d75be70abcf9e22874fb6a1f42fab93",
+  "fetched_at": "2026-12-14T07:47:23Z",
+  "checksum": "sha256:d2cd090ecb95456d1e02b61654e5152c671b86c37b16301040c6faf106882b4b",
   "transactions": [
     {
       "id": 26135,
@@ -134,31 +134,6 @@
       "description": "Brad Boxberger assigned to Louisville Bats from Carolina Mudcats."
     },
     {
-      "id": 107710,
-      "person": {
-        "id": 502202,
-        "fullName": "Brad Boxberger",
-        "link": "/api/v1/people/502202",
-        "nameSlug": "brad-boxberger-502202"
-      },
-      "fromTeam": {
-        "id": 113,
-        "name": "Cincinnati Reds",
-        "link": "/api/v1/teams/113"
-      },
-      "toTeam": {
-        "id": 135,
-        "name": "San Diego Padres",
-        "link": "/api/v1/teams/135"
-      },
-      "date": "2011-12-17",
-      "effectiveDate": "2011-12-17",
-      "resolutionDate": "2011-12-17",
-      "typeCode": "TR",
-      "typeDesc": "Trade",
-      "description": "Cincinnati Reds traded Brad Boxberger, RHP Edinson Volquez, C Yasmani Grandal and 1B Yonder Alonso to San Diego Padres for RHP Mat Latos."
-    },
-    {
       "id": 107712,
       "person": {
         "id": 502202,
@@ -182,6 +157,31 @@
       "typeCode": "TR",
       "typeDesc": "Trade",
       "description": "Louisville Bats traded RHP Brad Boxberger to Tucson Padres."
+    },
+    {
+      "id": 107710,
+      "person": {
+        "id": 502202,
+        "fullName": "Brad Boxberger",
+        "link": "/api/v1/people/502202",
+        "nameSlug": "brad-boxberger-502202"
+      },
+      "fromTeam": {
+        "id": 113,
+        "name": "Cincinnati Reds",
+        "link": "/api/v1/teams/113"
+      },
+      "toTeam": {
+        "id": 135,
+        "name": "San Diego Padres",
+        "link": "/api/v1/teams/135"
+      },
+      "date": "2011-12-17",
+      "effectiveDate": "2011-12-17",
+      "resolutionDate": "2011-12-17",
+      "typeCode": "TR",
+      "typeDesc": "Trade",
+      "description": "Cincinnati Reds traded Brad Boxberger, RHP Edinson Volquez, C Yasmani Grandal and 1B Yonder Alonso to San Diego Padres for RHP Mat Latos."
     },
     {
       "id": 107790,
@@ -1102,6 +1102,26 @@
       "description": "Tampa Bay Rays activated RHP Brad Boxberger from the 60-day disabled list."
     },
     {
+      "id": 339751,
+      "person": {
+        "id": 502202,
+        "fullName": "Brad Boxberger",
+        "link": "/api/v1/people/502202",
+        "nameSlug": "brad-boxberger-502202"
+      },
+      "toTeam": {
+        "id": 109,
+        "name": "Arizona Diamondbacks",
+        "link": "/api/v1/teams/109"
+      },
+      "date": "2017-11-30",
+      "effectiveDate": "2017-11-30",
+      "resolutionDate": "2017-11-30",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Arizona Diamondbacks activated RHP Brad Boxberger."
+    },
+    {
       "id": 337904,
       "person": {
         "id": 502202,
@@ -1124,26 +1144,6 @@
       "typeCode": "TR",
       "typeDesc": "Trade",
       "description": "Arizona Diamondbacks traded RHP Curtis Taylor to Tampa Bay Rays for RHP Brad Boxberger."
-    },
-    {
-      "id": 339751,
-      "person": {
-        "id": 502202,
-        "fullName": "Brad Boxberger",
-        "link": "/api/v1/people/502202",
-        "nameSlug": "brad-boxberger-502202"
-      },
-      "toTeam": {
-        "id": 109,
-        "name": "Arizona Diamondbacks",
-        "link": "/api/v1/teams/109"
-      },
-      "date": "2017-11-30",
-      "effectiveDate": "2017-11-30",
-      "resolutionDate": "2017-11-30",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Arizona Diamondbacks activated RHP Brad Boxberger."
     },
     {
       "id": 384268,
@@ -1226,26 +1226,6 @@
       "description": "Kansas City Royals released RHP Brad Boxberger."
     },
     {
-      "id": 416995,
-      "person": {
-        "id": 502202,
-        "fullName": "Brad Boxberger",
-        "link": "/api/v1/people/502202",
-        "nameSlug": "brad-boxberger-502202"
-      },
-      "toTeam": {
-        "id": 120,
-        "name": "Washington Nationals",
-        "link": "/api/v1/teams/120"
-      },
-      "date": "2019-07-12",
-      "effectiveDate": "2019-07-12",
-      "resolutionDate": "2019-07-12",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Washington Nationals signed free agent RHP Brad Boxberger to a minor league contract."
-    },
-    {
       "id": 416996,
       "person": {
         "id": 502202,
@@ -1264,6 +1244,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Brad Boxberger assigned to Harrisburg Senators."
+    },
+    {
+      "id": 416995,
+      "person": {
+        "id": 502202,
+        "fullName": "Brad Boxberger",
+        "link": "/api/v1/people/502202",
+        "nameSlug": "brad-boxberger-502202"
+      },
+      "toTeam": {
+        "id": 120,
+        "name": "Washington Nationals",
+        "link": "/api/v1/teams/120"
+      },
+      "date": "2019-07-12",
+      "effectiveDate": "2019-07-12",
+      "resolutionDate": "2019-07-12",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Washington Nationals signed free agent RHP Brad Boxberger to a minor league contract."
     },
     {
       "id": 421915,
@@ -1375,7 +1375,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2020-03-27",
@@ -1395,7 +1395,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {
@@ -1494,6 +1494,26 @@
       "description": "Milwaukee Brewers released P Brad Boxberger."
     },
     {
+      "id": 474315,
+      "person": {
+        "id": 502202,
+        "fullName": "Brad Boxberger",
+        "link": "/api/v1/people/502202",
+        "nameSlug": "brad-boxberger-502202"
+      },
+      "toTeam": {
+        "id": 158,
+        "name": "Milwaukee Brewers",
+        "link": "/api/v1/teams/158"
+      },
+      "date": "2021-03-29",
+      "effectiveDate": "2021-03-29",
+      "resolutionDate": "2021-03-29",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "P Brad Boxberger assigned to Milwaukee Brewers ."
+    },
+    {
       "id": 474949,
       "person": {
         "id": 502202,
@@ -1534,27 +1554,7 @@
       "description": "P Brad Boxberger assigned to Nashville Sounds ."
     },
     {
-      "id": 474315,
-      "person": {
-        "id": 502202,
-        "fullName": "Brad Boxberger",
-        "link": "/api/v1/people/502202",
-        "nameSlug": "brad-boxberger-502202"
-      },
-      "toTeam": {
-        "id": 158,
-        "name": "Milwaukee Brewers",
-        "link": "/api/v1/teams/158"
-      },
-      "date": "2021-03-29",
-      "effectiveDate": "2021-03-29",
-      "resolutionDate": "2021-03-29",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "P Brad Boxberger assigned to Milwaukee Brewers ."
-    },
-    {
-      "id": 477822,
+      "id": 478538,
       "person": {
         "id": 502202,
         "fullName": "Brad Boxberger",
@@ -1571,7 +1571,7 @@
       "resolutionDate": "2021-04-06",
       "typeCode": "SE",
       "typeDesc": "Selected",
-      "description": "Milwaukee Brewers selected the contract of P Brad Boxberger."
+      "description": "Milwaukee Brewers selected the contract of RHP Brad Boxberger."
     },
     {
       "id": 476495,
@@ -1598,7 +1598,7 @@
       "description": "Milwaukee Brewers selected the contract of P Brad Boxberger from Brewers Alternate Training Site."
     },
     {
-      "id": 478538,
+      "id": 477822,
       "person": {
         "id": 502202,
         "fullName": "Brad Boxberger",
@@ -1615,7 +1615,7 @@
       "resolutionDate": "2021-04-06",
       "typeCode": "SE",
       "typeDesc": "Selected",
-      "description": "Milwaukee Brewers selected the contract of RHP Brad Boxberger."
+      "description": "Milwaukee Brewers selected the contract of P Brad Boxberger."
     },
     {
       "id": 523135,
@@ -1678,26 +1678,6 @@
       "description": "RHP Brad Boxberger elected free agency."
     },
     {
-      "id": 663306,
-      "person": {
-        "id": 502202,
-        "fullName": "Brad Boxberger",
-        "link": "/api/v1/people/502202",
-        "nameSlug": "brad-boxberger-502202"
-      },
-      "toTeam": {
-        "id": 112,
-        "name": "Chicago Cubs",
-        "link": "/api/v1/teams/112"
-      },
-      "date": "2022-12-15",
-      "effectiveDate": "2022-12-15",
-      "resolutionDate": "2022-12-15",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Chicago Cubs signed free agent RHP Brad Boxberger."
-    },
-    {
       "id": 684778,
       "person": {
         "id": 502202,
@@ -1736,6 +1716,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Chicago Cubs activated RHP Brad Boxberger."
+    },
+    {
+      "id": 663306,
+      "person": {
+        "id": 502202,
+        "fullName": "Brad Boxberger",
+        "link": "/api/v1/people/502202",
+        "nameSlug": "brad-boxberger-502202"
+      },
+      "toTeam": {
+        "id": 112,
+        "name": "Chicago Cubs",
+        "link": "/api/v1/teams/112"
+      },
+      "date": "2022-12-15",
+      "effectiveDate": "2022-12-15",
+      "resolutionDate": "2022-12-15",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Chicago Cubs signed free agent RHP Brad Boxberger."
     },
     {
       "id": 708898,
@@ -1803,7 +1803,7 @@
       "description": "Chicago Cubs sent RHP Brad Boxberger on a rehab assignment to ACL Cubs."
     },
     {
-      "id": 720866,
+      "id": 724058,
       "person": {
         "id": 502202,
         "fullName": "Brad Boxberger",
@@ -1828,7 +1828,7 @@
       "description": "Chicago Cubs sent RHP Brad Boxberger on a rehab assignment to Iowa Cubs."
     },
     {
-      "id": 724058,
+      "id": 720866,
       "person": {
         "id": 502202,
         "fullName": "Brad Boxberger",

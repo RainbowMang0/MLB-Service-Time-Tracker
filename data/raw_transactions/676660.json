@@ -1,7 +1,7 @@
 {
   "player_id": 676660,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:9dca41f4e501c3929481cece28f2c5073bbe9d35f4bafddbee8be0ab45ef1ee2",
+  "fetched_at": "2026-12-14T08:41:41Z",
+  "checksum": "sha256:0f0dee22eb237ab8c40d3a3e4b5c474ccca8b7ef6990450db9832f55631986f0",
   "transactions": [
     {
       "id": 319531,
@@ -550,7 +550,7 @@
       "description": "Cincinnati Reds optioned RHP Jared Solomon to Louisville Bats."
     },
     {
-      "id": 634508,
+      "id": 635616,
       "person": {
         "id": 676660,
         "fullName": "Jared Solomon",
@@ -570,7 +570,7 @@
       "description": "Louisville Bats activated RHP Jared Solomon."
     },
     {
-      "id": 635616,
+      "id": 634508,
       "person": {
         "id": 676660,
         "fullName": "Jared Solomon",
@@ -702,6 +702,46 @@
       "description": "RHP Jared Solomon elected free agency."
     },
     {
+      "id": 679129,
+      "person": {
+        "id": 676660,
+        "fullName": "Jared Solomon",
+        "link": "/api/v1/people/676660",
+        "nameSlug": "jared-solomon-676660"
+      },
+      "toTeam": {
+        "id": 113,
+        "name": "Cincinnati Reds",
+        "link": "/api/v1/teams/113"
+      },
+      "date": "2022-12-06",
+      "effectiveDate": "2022-12-06",
+      "resolutionDate": "2022-12-06",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "RHP Jared Solomon roster status changed by Cincinnati Reds."
+    },
+    {
+      "id": 662523,
+      "person": {
+        "id": 676660,
+        "fullName": "Jared Solomon",
+        "link": "/api/v1/people/676660",
+        "nameSlug": "jared-solomon-676660"
+      },
+      "toTeam": {
+        "id": 416,
+        "name": "Louisville Bats",
+        "link": "/api/v1/teams/416"
+      },
+      "date": "2022-12-06",
+      "effectiveDate": "2022-12-06",
+      "resolutionDate": "2022-12-06",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Jared Solomon assigned to Louisville Bats."
+    },
+    {
       "id": 662522,
       "person": {
         "id": 676660,
@@ -740,46 +780,6 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Louisville Bats activated RHP Jared Solomon."
-    },
-    {
-      "id": 662523,
-      "person": {
-        "id": 676660,
-        "fullName": "Jared Solomon",
-        "link": "/api/v1/people/676660",
-        "nameSlug": "jared-solomon-676660"
-      },
-      "toTeam": {
-        "id": 416,
-        "name": "Louisville Bats",
-        "link": "/api/v1/teams/416"
-      },
-      "date": "2022-12-06",
-      "effectiveDate": "2022-12-06",
-      "resolutionDate": "2022-12-06",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Jared Solomon assigned to Louisville Bats."
-    },
-    {
-      "id": 679129,
-      "person": {
-        "id": 676660,
-        "fullName": "Jared Solomon",
-        "link": "/api/v1/people/676660",
-        "nameSlug": "jared-solomon-676660"
-      },
-      "toTeam": {
-        "id": 113,
-        "name": "Cincinnati Reds",
-        "link": "/api/v1/teams/113"
-      },
-      "date": "2022-12-06",
-      "effectiveDate": "2022-12-06",
-      "resolutionDate": "2022-12-06",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "RHP Jared Solomon roster status changed by Cincinnati Reds."
     },
     {
       "id": 686840,
@@ -822,26 +822,6 @@
       "description": "Louisville Bats released RHP Jared Solomon."
     },
     {
-      "id": 737716,
-      "person": {
-        "id": 676660,
-        "fullName": "Jared Solomon",
-        "link": "/api/v1/people/676660",
-        "nameSlug": "jared-solomon-676660"
-      },
-      "toTeam": {
-        "id": 1960,
-        "name": "St. Paul Saints",
-        "link": "/api/v1/teams/1960"
-      },
-      "date": "2024-01-17",
-      "effectiveDate": "2024-01-17",
-      "resolutionDate": "2024-01-17",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Jared Solomon assigned to St. Paul Saints."
-    },
-    {
       "id": 752973,
       "person": {
         "id": 676660,
@@ -882,6 +862,26 @@
       "description": "RHP Jared Solomon roster status changed by Minnesota Twins."
     },
     {
+      "id": 737716,
+      "person": {
+        "id": 676660,
+        "fullName": "Jared Solomon",
+        "link": "/api/v1/people/676660",
+        "nameSlug": "jared-solomon-676660"
+      },
+      "toTeam": {
+        "id": 1960,
+        "name": "St. Paul Saints",
+        "link": "/api/v1/teams/1960"
+      },
+      "date": "2024-01-17",
+      "effectiveDate": "2024-01-17",
+      "resolutionDate": "2024-01-17",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Jared Solomon assigned to St. Paul Saints."
+    },
+    {
       "id": 737717,
       "person": {
         "id": 676660,
@@ -911,7 +911,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2024-04-02",
@@ -931,7 +931,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2024-07-31",

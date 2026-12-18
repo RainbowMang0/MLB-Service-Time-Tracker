@@ -1,7 +1,7 @@
 {
   "player_id": 547007,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:d2ed178fe5c90da7eda266100c2cbb12da1d476830ccf7d4f7ff9d0d3680b395",
+  "fetched_at": "2026-12-14T07:55:15Z",
+  "checksum": "sha256:85bc05dfd896b639991f33899981d995cb43a6ff36b84b34b821e7ef249c3331",
   "transactions": [
     {
       "id": 123985,
@@ -482,6 +482,26 @@
       "description": "Seattle Mariners placed RHP Rob Whalen on the 10-day disabled list. Right shoulder inflammation."
     },
     {
+      "id": 307869,
+      "person": {
+        "id": 547007,
+        "fullName": "Rob Whalen",
+        "link": "/api/v1/people/547007",
+        "nameSlug": "rob-whalen-547007"
+      },
+      "toTeam": {
+        "id": 136,
+        "name": "Seattle Mariners",
+        "link": "/api/v1/teams/136"
+      },
+      "date": "2017-04-27",
+      "effectiveDate": "2017-04-27",
+      "resolutionDate": "2017-04-27",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Seattle Mariners reassigned RHP Rob Whalen to the minor leagues."
+    },
+    {
       "id": 307870,
       "person": {
         "id": 547007,
@@ -504,26 +524,6 @@
       "typeCode": "OPT",
       "typeDesc": "Optioned",
       "description": "Seattle Mariners optioned RHP Rob Whalen to Tacoma Rainiers."
-    },
-    {
-      "id": 307869,
-      "person": {
-        "id": 547007,
-        "fullName": "Rob Whalen",
-        "link": "/api/v1/people/547007",
-        "nameSlug": "rob-whalen-547007"
-      },
-      "toTeam": {
-        "id": 136,
-        "name": "Seattle Mariners",
-        "link": "/api/v1/teams/136"
-      },
-      "date": "2017-04-27",
-      "effectiveDate": "2017-04-27",
-      "resolutionDate": "2017-04-27",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Seattle Mariners reassigned RHP Rob Whalen to the minor leagues."
     },
     {
       "id": 309324,
@@ -1186,7 +1186,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2021-05-04",
@@ -1206,7 +1206,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2021-05-15",
@@ -1226,7 +1226,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {
@@ -1301,26 +1301,6 @@
       "description": "Acereros del Norte signed free agent RHP Rob Whalen."
     },
     {
-      "id": 673777,
-      "person": {
-        "id": 547007,
-        "fullName": "Rob Whalen",
-        "link": "/api/v1/people/547007",
-        "nameSlug": "rob-whalen-547007"
-      },
-      "toTeam": {
-        "id": 690,
-        "name": "Puerto Rico",
-        "link": "/api/v1/teams/690"
-      },
-      "date": "2023-01-27",
-      "effectiveDate": "2023-01-27",
-      "resolutionDate": "2023-01-27",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Puerto Rico activated RHP Rob Whalen from the reserve list."
-    },
-    {
       "id": 666909,
       "person": {
         "id": 547007,
@@ -1339,6 +1319,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Rob Whalen assigned to Puerto Rico."
+    },
+    {
+      "id": 673777,
+      "person": {
+        "id": 547007,
+        "fullName": "Rob Whalen",
+        "link": "/api/v1/people/547007",
+        "nameSlug": "rob-whalen-547007"
+      },
+      "toTeam": {
+        "id": 690,
+        "name": "Puerto Rico",
+        "link": "/api/v1/teams/690"
+      },
+      "date": "2023-01-27",
+      "effectiveDate": "2023-01-27",
+      "resolutionDate": "2023-01-27",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Puerto Rico activated RHP Rob Whalen from the reserve list."
     }
   ]
 }

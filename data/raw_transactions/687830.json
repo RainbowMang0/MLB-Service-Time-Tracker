@@ -1,7 +1,7 @@
 {
   "player_id": 687830,
-  "fetched_at": "2026-11-17T20:33:14Z",
-  "checksum": "sha256:a7550f82699cf3ead109e75447ddf0b59857a18e7096ca0ed878ea0008b7fc2b",
+  "fetched_at": "2026-12-14T08:49:26Z",
+  "checksum": "sha256:80bbcd3efc66655f68cdc3c32efb7e1fb92086864e662553057b875450eb2f65",
   "transactions": [
     {
       "id": 412558,
@@ -190,13 +190,33 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2022-06-13",
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Sawyer Gipson-Long assigned to Wichita Wind Surge from Cedar Rapids Kernels."
+    },
+    {
+      "id": 643238,
+      "person": {
+        "id": 687830,
+        "fullName": "Sawyer Gipson-Long",
+        "link": "/api/v1/people/687830",
+        "nameSlug": "sawyer-gipson-long-687830"
+      },
+      "toTeam": {
+        "id": 106,
+        "name": "Erie SeaWolves",
+        "link": "/api/v1/teams/106"
+      },
+      "date": "2022-08-02",
+      "effectiveDate": "2022-08-02",
+      "resolutionDate": "2022-08-02",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Erie SeaWolves activated RHP Sawyer Gipson-Long."
     },
     {
       "id": 642469,
@@ -237,26 +257,6 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "RHP Sawyer Gipson-Long roster status changed by Detroit Tigers."
-    },
-    {
-      "id": 643238,
-      "person": {
-        "id": 687830,
-        "fullName": "Sawyer Gipson-Long",
-        "link": "/api/v1/people/687830",
-        "nameSlug": "sawyer-gipson-long-687830"
-      },
-      "toTeam": {
-        "id": 106,
-        "name": "Erie SeaWolves",
-        "link": "/api/v1/teams/106"
-      },
-      "date": "2022-08-02",
-      "effectiveDate": "2022-08-02",
-      "resolutionDate": "2022-08-02",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Erie SeaWolves activated RHP Sawyer Gipson-Long."
     },
     {
       "id": 642464,
@@ -957,31 +957,6 @@
       "description": "Detroit Tigers placed RHP Sawyer Gipson-Long on the 15-day injured list retroactive to March 22, 2026. Left oblique strain."
     },
     {
-      "id": 897407,
-      "person": {
-        "id": 687830,
-        "fullName": "Sawyer Gipson-Long",
-        "link": "/api/v1/people/687830",
-        "nameSlug": "sawyer-gipson-long-687830"
-      },
-      "fromTeam": {
-        "id": 116,
-        "name": "Detroit Tigers",
-        "link": "/api/v1/teams/116"
-      },
-      "toTeam": {
-        "id": 570,
-        "name": "Lakeland Flying Tigers",
-        "link": "/api/v1/teams/570"
-      },
-      "date": "2026-04-03",
-      "effectiveDate": "2026-04-03",
-      "resolutionDate": "2026-04-03",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "Detroit Tigers sent RHP Sawyer Gipson-Long on a rehab assignment to Lakeland Flying Tigers."
-    },
-    {
       "id": 896977,
       "person": {
         "id": 687830,
@@ -1007,24 +982,29 @@
       "description": "Detroit Tigers sent RHP Sawyer Gipson-Long on a rehab assignment to Lakeland Flying Tigers."
     },
     {
-      "id": 897517,
+      "id": 897407,
       "person": {
         "id": 687830,
         "fullName": "Sawyer Gipson-Long",
         "link": "/api/v1/people/687830",
         "nameSlug": "sawyer-gipson-long-687830"
       },
-      "toTeam": {
-        "id": 512,
-        "name": "Toledo Mud Hens",
-        "link": "/api/v1/teams/512"
+      "fromTeam": {
+        "id": 116,
+        "name": "Detroit Tigers",
+        "link": "/api/v1/teams/116"
       },
-      "date": "2026-04-06",
-      "effectiveDate": "2026-04-06",
-      "resolutionDate": "2026-04-06",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Toledo Mud Hens activated RHP Sawyer Gipson-Long."
+      "toTeam": {
+        "id": 570,
+        "name": "Lakeland Flying Tigers",
+        "link": "/api/v1/teams/570"
+      },
+      "date": "2026-04-03",
+      "effectiveDate": "2026-04-03",
+      "resolutionDate": "2026-04-03",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "Detroit Tigers sent RHP Sawyer Gipson-Long on a rehab assignment to Lakeland Flying Tigers."
     },
     {
       "id": 897408,
@@ -1045,6 +1025,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Detroit Tigers activated RHP Sawyer Gipson-Long from the 15-day injured list."
+    },
+    {
+      "id": 897517,
+      "person": {
+        "id": 687830,
+        "fullName": "Sawyer Gipson-Long",
+        "link": "/api/v1/people/687830",
+        "nameSlug": "sawyer-gipson-long-687830"
+      },
+      "toTeam": {
+        "id": 512,
+        "name": "Toledo Mud Hens",
+        "link": "/api/v1/teams/512"
+      },
+      "date": "2026-04-06",
+      "effectiveDate": "2026-04-06",
+      "resolutionDate": "2026-04-06",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Toledo Mud Hens activated RHP Sawyer Gipson-Long."
     },
     {
       "id": 897409,

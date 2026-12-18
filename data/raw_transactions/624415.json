@@ -1,7 +1,7 @@
 {
   "player_id": 624415,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:36a872d932b084d3b4635a387a3c894af716b8bb3157a9c33e70082f01215e91",
+  "fetched_at": "2026-12-13T03:59:52Z",
+  "checksum": "sha256:bc23f194d86c7251e7f585bf762e05947ae644529c63e7eac033bcc16da309a4",
   "transactions": [
     {
       "id": 127089,
@@ -1301,6 +1301,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "1B Cavan Biggio elected free agency."
+    },
+    {
+      "id": 952455,
+      "person": {
+        "id": 624415,
+        "fullName": "Cavan Biggio",
+        "link": "/api/v1/people/624415",
+        "nameSlug": "cavan-biggio-624415"
+      },
+      "toTeam": {
+        "id": 667,
+        "name": "Aguilas Cibaenas",
+        "link": "/api/v1/teams/667"
+      },
+      "date": "2026-12-11",
+      "effectiveDate": "2026-12-11",
+      "resolutionDate": "2026-12-11",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "1B Cavan Biggio assigned to Aguilas Cibaenas."
     }
   ]
 }

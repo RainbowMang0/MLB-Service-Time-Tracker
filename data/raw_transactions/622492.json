@@ -1,7 +1,7 @@
 {
   "player_id": 622492,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:2506a1cab515a0eeed912924d45fd9b9fcc44d8677b4847311c9c4dbc2d46267",
+  "fetched_at": "2026-12-17T17:44:05Z",
+  "checksum": "sha256:5cbd121282529a3d0c7f99e91eedcb5919e01402a463001db69b41ed85d68ef5",
   "transactions": [
     {
       "id": 120262,
@@ -1583,6 +1583,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Keury Mella assigned to Leones del Escogido."
+    },
+    {
+      "id": 952877,
+      "person": {
+        "id": 622492,
+        "fullName": "Keury Mella",
+        "link": "/api/v1/people/622492",
+        "nameSlug": "keury-mella-622492"
+      },
+      "toTeam": {
+        "id": 688,
+        "name": "Indios de Mayaguez",
+        "link": "/api/v1/teams/688"
+      },
+      "date": "2026-12-16",
+      "effectiveDate": "2026-12-16",
+      "resolutionDate": "2026-12-16",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Keury Mella assigned to Indios de Mayaguez."
     }
   ]
 }

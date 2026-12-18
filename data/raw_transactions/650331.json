@@ -1,7 +1,7 @@
 {
   "player_id": 650331,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:89376151df3d23073757a61bfce5dbf1b8a9d20d1026d13d4ea19aafe317b811",
+  "fetched_at": "2026-12-14T08:26:21Z",
+  "checksum": "sha256:978900b9006082fa999fd5d14f5998a846735531023e72f1da5a8bb88965b5ad",
   "transactions": [
     {
       "id": 178893,
@@ -240,26 +240,6 @@
       "description": "1B Lewin Diaz assigned to Pensacola Blue Wahoos from Fort Myers Miracle."
     },
     {
-      "id": 420312,
-      "person": {
-        "id": 650331,
-        "fullName": "Lewin Díaz",
-        "link": "/api/v1/people/650331",
-        "nameSlug": "lewin-diaz-650331"
-      },
-      "toTeam": {
-        "id": 564,
-        "name": "Jacksonville Jumbo Shrimp",
-        "link": "/api/v1/teams/564"
-      },
-      "date": "2019-07-27",
-      "effectiveDate": "2019-07-27",
-      "resolutionDate": "2019-07-27",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "1B Lewin Diaz assigned to Jacksonville Jumbo Shrimp."
-    },
-    {
       "id": 420304,
       "person": {
         "id": 650331,
@@ -282,6 +262,26 @@
       "typeCode": "TR",
       "typeDesc": "Trade",
       "description": "Miami Marlins traded RHP Sergio Romo, RHP Chris Vallimont and Player To Be Named Later to Minnesota Twins for 1B Lewin Diaz."
+    },
+    {
+      "id": 420312,
+      "person": {
+        "id": 650331,
+        "fullName": "Lewin Díaz",
+        "link": "/api/v1/people/650331",
+        "nameSlug": "lewin-diaz-650331"
+      },
+      "toTeam": {
+        "id": 564,
+        "name": "Jacksonville Jumbo Shrimp",
+        "link": "/api/v1/teams/564"
+      },
+      "date": "2019-07-27",
+      "effectiveDate": "2019-07-27",
+      "resolutionDate": "2019-07-27",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "1B Lewin Diaz assigned to Jacksonville Jumbo Shrimp."
     },
     {
       "id": 420534,
@@ -382,7 +382,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2020-03-10",
@@ -1022,6 +1022,46 @@
       "description": "Miami Marlins recalled 1B Lewin Diaz from Jacksonville Jumbo Shrimp."
     },
     {
+      "id": 661487,
+      "person": {
+        "id": 650331,
+        "fullName": "Lewin Díaz",
+        "link": "/api/v1/people/650331",
+        "nameSlug": "lewin-diaz-650331"
+      },
+      "toTeam": {
+        "id": 669,
+        "name": "Estrellas Orientales",
+        "link": "/api/v1/teams/669"
+      },
+      "date": "2022-11-15",
+      "effectiveDate": "2022-11-15",
+      "resolutionDate": "2022-11-15",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Estrellas Orientales activated 1B Lewin Diaz."
+    },
+    {
+      "id": 663802,
+      "person": {
+        "id": 650331,
+        "fullName": "Lewin Díaz",
+        "link": "/api/v1/people/650331",
+        "nameSlug": "lewin-diaz-650331"
+      },
+      "toTeam": {
+        "id": 669,
+        "name": "Estrellas Orientales",
+        "link": "/api/v1/teams/669"
+      },
+      "date": "2022-11-15",
+      "effectiveDate": "2022-11-15",
+      "resolutionDate": "2022-11-15",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Estrellas Orientales activated 1B Lewin Díaz."
+    },
+    {
       "id": 670858,
       "person": {
         "id": 650331,
@@ -1080,46 +1120,6 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "1B Lewin Diaz assigned to Estrellas Orientales."
-    },
-    {
-      "id": 661487,
-      "person": {
-        "id": 650331,
-        "fullName": "Lewin Díaz",
-        "link": "/api/v1/people/650331",
-        "nameSlug": "lewin-diaz-650331"
-      },
-      "toTeam": {
-        "id": 669,
-        "name": "Estrellas Orientales",
-        "link": "/api/v1/teams/669"
-      },
-      "date": "2022-11-15",
-      "effectiveDate": "2022-11-15",
-      "resolutionDate": "2022-11-15",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Estrellas Orientales activated 1B Lewin Diaz."
-    },
-    {
-      "id": 663802,
-      "person": {
-        "id": 650331,
-        "fullName": "Lewin Díaz",
-        "link": "/api/v1/people/650331",
-        "nameSlug": "lewin-diaz-650331"
-      },
-      "toTeam": {
-        "id": 669,
-        "name": "Estrellas Orientales",
-        "link": "/api/v1/teams/669"
-      },
-      "date": "2022-11-15",
-      "effectiveDate": "2022-11-15",
-      "resolutionDate": "2022-11-15",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Estrellas Orientales activated 1B Lewin Díaz."
     },
     {
       "id": 661488,

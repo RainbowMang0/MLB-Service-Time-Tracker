@@ -1,7 +1,7 @@
 {
   "player_id": 701581,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:2a41ecb243154ff6360f232ae57e11240eb777b872fedc840e3d0e33f2c2901f",
+  "fetched_at": "2026-12-14T08:57:13Z",
+  "checksum": "sha256:14f1d526be35e367855f69246a0ec48687278569cb5923b330d41dba10b1e35c",
   "transactions": [
     {
       "id": 514434,
@@ -120,7 +120,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2023-04-04",
@@ -160,7 +160,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2023-07-07",
@@ -180,7 +180,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2023-07-11",
@@ -200,7 +200,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2023-08-18",
@@ -220,7 +220,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2023-08-21",
@@ -260,7 +260,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {
@@ -655,6 +655,31 @@
       "description": "Minnesota Twins placed RHP David Festa on the 15-day injured list retroactive to July 22, 2025. Right shoulder inflammation."
     },
     {
+      "id": 868202,
+      "person": {
+        "id": 701581,
+        "fullName": "David Festa",
+        "link": "/api/v1/people/701581",
+        "nameSlug": "david-festa-701581"
+      },
+      "fromTeam": {
+        "id": 142,
+        "name": "Minnesota Twins",
+        "link": "/api/v1/teams/142"
+      },
+      "toTeam": {
+        "id": 1960,
+        "name": "St. Paul Saints",
+        "link": "/api/v1/teams/1960"
+      },
+      "date": "2025-08-28",
+      "effectiveDate": "2025-08-28",
+      "resolutionDate": "2025-08-28",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "Minnesota Twins sent RHP David Festa on a rehab assignment to St. Paul Saints."
+    },
+    {
       "id": 868133,
       "person": {
         "id": 701581,
@@ -681,31 +706,6 @@
     },
     {
       "id": 866813,
-      "person": {
-        "id": 701581,
-        "fullName": "David Festa",
-        "link": "/api/v1/people/701581",
-        "nameSlug": "david-festa-701581"
-      },
-      "fromTeam": {
-        "id": 142,
-        "name": "Minnesota Twins",
-        "link": "/api/v1/teams/142"
-      },
-      "toTeam": {
-        "id": 1960,
-        "name": "St. Paul Saints",
-        "link": "/api/v1/teams/1960"
-      },
-      "date": "2025-08-28",
-      "effectiveDate": "2025-08-28",
-      "resolutionDate": "2025-08-28",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "Minnesota Twins sent RHP David Festa on a rehab assignment to St. Paul Saints."
-    },
-    {
-      "id": 868202,
       "person": {
         "id": 701581,
         "fullName": "David Festa",

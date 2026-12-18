@@ -1,7 +1,7 @@
 {
   "player_id": 672695,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:d38d8a0fe536d14556e0ca18919b61f943f47bdd8b921b43d3383bf8f41a7b2d",
+  "fetched_at": "2026-12-16T20:51:11Z",
+  "checksum": "sha256:267c05c82934f8aee721580a3196ea670d1677b83732f01e109ff115b40b7287",
   "transactions": [
     {
       "id": 290517,
@@ -813,6 +813,26 @@
       "typeCode": "NUM",
       "typeDesc": "Number Change",
       "description": "SS Geraldo Perdomo changed number to 2."
+    },
+    {
+      "id": 952730,
+      "person": {
+        "id": 672695,
+        "fullName": "Geraldo Perdomo",
+        "link": "/api/v1/people/672695",
+        "nameSlug": "geraldo-perdomo-672695"
+      },
+      "toTeam": {
+        "id": 667,
+        "name": "Aguilas Cibaenas",
+        "link": "/api/v1/teams/667"
+      },
+      "date": "2026-12-15",
+      "effectiveDate": "2026-12-15",
+      "resolutionDate": "2026-12-15",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS Geraldo Perdomo assigned to Aguilas Cibaenas."
     }
   ]
 }

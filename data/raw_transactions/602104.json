@@ -1,7 +1,7 @@
 {
   "player_id": 602104,
-  "fetched_at": "2026-11-21T18:47:39Z",
-  "checksum": "sha256:743cfecf993e3571f3cbe890c29a2a2097f9af07a44b17814e77ea65760d37c5",
+  "fetched_at": "2026-12-14T08:10:54Z",
+  "checksum": "sha256:a4b6a17037dad0df8d7cd4320657c1ac7a351d2dc91f8ec584281efe3bfc33da",
   "transactions": [
     {
       "id": 78308,
@@ -217,7 +217,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2016-01-27",
@@ -372,26 +372,6 @@
       "description": "2B Ramon Urias assigned to Mexican League Norte All-Stars."
     },
     {
-      "id": 338962,
-      "person": {
-        "id": 602104,
-        "fullName": "Ramón Urías",
-        "link": "/api/v1/people/602104",
-        "nameSlug": "ramon-urias-602104"
-      },
-      "toTeam": {
-        "id": 675,
-        "name": "Caneros de los Mochis",
-        "link": "/api/v1/teams/675"
-      },
-      "date": "2017-10-04",
-      "effectiveDate": "2017-10-04",
-      "resolutionDate": "2017-10-04",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Caneros de los Mochis placed 2B Ramon Urias on the reserve list."
-    },
-    {
       "id": 333569,
       "person": {
         "id": 602104,
@@ -410,6 +390,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Caneros de los Mochis activated 2B Ramon Urias."
+    },
+    {
+      "id": 338962,
+      "person": {
+        "id": 602104,
+        "fullName": "Ramón Urías",
+        "link": "/api/v1/people/602104",
+        "nameSlug": "ramon-urias-602104"
+      },
+      "toTeam": {
+        "id": 675,
+        "name": "Caneros de los Mochis",
+        "link": "/api/v1/teams/675"
+      },
+      "date": "2017-10-04",
+      "effectiveDate": "2017-10-04",
+      "resolutionDate": "2017-10-04",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Caneros de los Mochis placed 2B Ramon Urias on the reserve list."
     },
     {
       "id": 339279,
@@ -1296,26 +1296,6 @@
       "description": "2B Ramon Urias changed number to 29."
     },
     {
-      "id": 477509,
-      "person": {
-        "id": 602104,
-        "fullName": "Ramón Urías",
-        "link": "/api/v1/people/602104",
-        "nameSlug": "ramon-urias-602104"
-      },
-      "toTeam": {
-        "id": 110,
-        "name": "Baltimore Orioles",
-        "link": "/api/v1/teams/110"
-      },
-      "date": "2021-02-17",
-      "effectiveDate": "2021-02-17",
-      "resolutionDate": "2021-02-17",
-      "typeCode": "NUM",
-      "typeDesc": "Number Change",
-      "description": "2B Ramon Urias changed number to 42."
-    },
-    {
       "id": 478215,
       "person": {
         "id": 602104,
@@ -1334,6 +1314,26 @@
       "typeCode": "NUM",
       "typeDesc": "Number Change",
       "description": "2B Ramon Urias changed number to 29."
+    },
+    {
+      "id": 477509,
+      "person": {
+        "id": 602104,
+        "fullName": "Ramón Urías",
+        "link": "/api/v1/people/602104",
+        "nameSlug": "ramon-urias-602104"
+      },
+      "toTeam": {
+        "id": 110,
+        "name": "Baltimore Orioles",
+        "link": "/api/v1/teams/110"
+      },
+      "date": "2021-02-17",
+      "effectiveDate": "2021-02-17",
+      "resolutionDate": "2021-02-17",
+      "typeCode": "NUM",
+      "typeDesc": "Number Change",
+      "description": "2B Ramon Urias changed number to 42."
     },
     {
       "id": 486898,
@@ -1642,26 +1642,6 @@
       "description": "Baltimore Orioles sent 2B Ramón Urías on a rehab assignment to Aberdeen IronBirds."
     },
     {
-      "id": 797269,
-      "person": {
-        "id": 602104,
-        "fullName": "Ramón Urías",
-        "link": "/api/v1/people/602104",
-        "nameSlug": "ramon-urias-602104"
-      },
-      "toTeam": {
-        "id": 110,
-        "name": "Baltimore Orioles",
-        "link": "/api/v1/teams/110"
-      },
-      "date": "2023-05-26",
-      "effectiveDate": "2024-09-01",
-      "resolutionDate": "2024-09-01",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Baltimore Orioles placed 2B Ramón Urías on the 10-day injured list. Right ankle sprain."
-    },
-    {
       "id": 696206,
       "person": {
         "id": 602104,
@@ -1680,6 +1660,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Baltimore Orioles activated 2B Ramón Urías from the 10-day injured list."
+    },
+    {
+      "id": 797269,
+      "person": {
+        "id": 602104,
+        "fullName": "Ramón Urías",
+        "link": "/api/v1/people/602104",
+        "nameSlug": "ramon-urias-602104"
+      },
+      "toTeam": {
+        "id": 110,
+        "name": "Baltimore Orioles",
+        "link": "/api/v1/teams/110"
+      },
+      "date": "2023-05-26",
+      "effectiveDate": "2024-09-01",
+      "resolutionDate": "2024-09-01",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Baltimore Orioles placed 2B Ramón Urías on the 10-day injured list. Right ankle sprain."
     },
     {
       "id": 799479,
@@ -2124,7 +2124,7 @@
       "description": "St. Louis Cardinals sent 3B Ramón Urías on a rehab assignment to Memphis Redbirds."
     },
     {
-      "id": 935348,
+      "id": 935710,
       "person": {
         "id": 602104,
         "fullName": "Ramón Urías",
@@ -2149,7 +2149,7 @@
       "description": "St. Louis Cardinals sent 3B Ramón Urías on a rehab assignment to Memphis Redbirds."
     },
     {
-      "id": 935710,
+      "id": 935348,
       "person": {
         "id": 602104,
         "fullName": "Ramón Urías",

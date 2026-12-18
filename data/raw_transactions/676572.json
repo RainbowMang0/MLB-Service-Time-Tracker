@@ -1,28 +1,8 @@
 {
   "player_id": 676572,
-  "fetched_at": "2026-12-10T02:32:30Z",
+  "fetched_at": "2026-12-18T17:28:13Z",
   "checksum": "sha256:99b4663ddf0098be0bb0dc67934f3ca7c8ac92813a17370d9cfc37a1505b67b6",
   "transactions": [
-    {
-      "id": 369001,
-      "person": {
-        "id": 676572,
-        "fullName": "Eric Wagaman",
-        "link": "/api/v1/people/676572",
-        "nameSlug": "eric-wagaman-676572"
-      },
-      "toTeam": {
-        "id": 147,
-        "name": "New York Yankees",
-        "link": "/api/v1/teams/147"
-      },
-      "date": "2017-06-14",
-      "effectiveDate": "2017-06-14",
-      "resolutionDate": "2017-06-14",
-      "typeCode": "SGN",
-      "typeDesc": "Signed",
-      "description": "New York Yankees signed 1B Eric Wagaman."
-    },
     {
       "id": 318566,
       "person": {
@@ -42,6 +22,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "1B Eric Wagaman assigned to New York Yankees."
+    },
+    {
+      "id": 369001,
+      "person": {
+        "id": 676572,
+        "fullName": "Eric Wagaman",
+        "link": "/api/v1/people/676572",
+        "nameSlug": "eric-wagaman-676572"
+      },
+      "toTeam": {
+        "id": 147,
+        "name": "New York Yankees",
+        "link": "/api/v1/teams/147"
+      },
+      "date": "2017-06-14",
+      "effectiveDate": "2017-06-14",
+      "resolutionDate": "2017-06-14",
+      "typeCode": "SGN",
+      "typeDesc": "Signed",
+      "description": "New York Yankees signed 1B Eric Wagaman."
     },
     {
       "id": 318567,
@@ -232,26 +232,6 @@
       "description": "Charleston RiverDogs sent 1B Eric Wagaman on a rehab assignment to GCL Yankees West."
     },
     {
-      "id": 415215,
-      "person": {
-        "id": 676572,
-        "fullName": "Eric Wagaman",
-        "link": "/api/v1/people/676572",
-        "nameSlug": "eric-wagaman-676572"
-      },
-      "toTeam": {
-        "id": 233,
-        "name": "Charleston RiverDogs",
-        "link": "/api/v1/teams/233"
-      },
-      "date": "2019-07-04",
-      "effectiveDate": "2019-07-04",
-      "resolutionDate": "2019-07-04",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Charleston RiverDogs activated 1B Eric Wagaman from the 7-day injured list."
-    },
-    {
       "id": 463325,
       "person": {
         "id": 676572,
@@ -272,7 +252,27 @@
       "description": "Charleston RiverDogs activated 1B Eric Wagaman from the 7-day injured list."
     },
     {
-      "id": 467932,
+      "id": 415215,
+      "person": {
+        "id": 676572,
+        "fullName": "Eric Wagaman",
+        "link": "/api/v1/people/676572",
+        "nameSlug": "eric-wagaman-676572"
+      },
+      "toTeam": {
+        "id": 233,
+        "name": "Charleston RiverDogs",
+        "link": "/api/v1/teams/233"
+      },
+      "date": "2019-07-04",
+      "effectiveDate": "2019-07-04",
+      "resolutionDate": "2019-07-04",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Charleston RiverDogs activated 1B Eric Wagaman from the 7-day injured list."
+    },
+    {
+      "id": 465669,
       "person": {
         "id": 676572,
         "fullName": "Eric Wagaman",
@@ -292,7 +292,7 @@
       "description": "Tampa Tarpons activated 1B Eric Wagaman."
     },
     {
-      "id": 465669,
+      "id": 467932,
       "person": {
         "id": 676572,
         "fullName": "Eric Wagaman",
@@ -507,7 +507,7 @@
       "description": "1B Eric Wagaman assigned to Somerset Patriots from Hudson Valley Renegades."
     },
     {
-      "id": 614156,
+      "id": 614259,
       "person": {
         "id": 676572,
         "fullName": "Eric Wagaman",
@@ -527,7 +527,7 @@
       "description": "Somerset Patriots transferred 1B Eric Wagaman to the Development List."
     },
     {
-      "id": 614259,
+      "id": 614156,
       "person": {
         "id": 676572,
         "fullName": "Eric Wagaman",
@@ -634,6 +634,26 @@
       "description": "1B Eric Wagaman assigned to New York Yankees."
     },
     {
+      "id": 677363,
+      "person": {
+        "id": 676572,
+        "fullName": "Eric Wagaman",
+        "link": "/api/v1/people/676572",
+        "nameSlug": "eric-wagaman-676572"
+      },
+      "toTeam": {
+        "id": 147,
+        "name": "New York Yankees",
+        "link": "/api/v1/teams/147"
+      },
+      "date": "2023-03-10",
+      "effectiveDate": "2023-03-10",
+      "resolutionDate": "2023-03-10",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "1B Eric Wagaman roster status changed by New York Yankees."
+    },
+    {
       "id": 675831,
       "person": {
         "id": 676572,
@@ -654,7 +674,7 @@
       "description": "1B Eric Wagaman roster status changed by New York Yankees."
     },
     {
-      "id": 677363,
+      "id": 714173,
       "person": {
         "id": 676572,
         "fullName": "Eric Wagaman",
@@ -662,16 +682,15 @@
         "nameSlug": "eric-wagaman-676572"
       },
       "toTeam": {
-        "id": 147,
-        "name": "New York Yankees",
-        "link": "/api/v1/teams/147"
+        "id": 1956,
+        "name": "Somerset Patriots",
+        "link": "/api/v1/teams/1956"
       },
-      "date": "2023-03-10",
-      "effectiveDate": "2023-03-10",
-      "resolutionDate": "2023-03-10",
+      "date": "2023-07-24",
+      "effectiveDate": "2023-07-24",
+      "resolutionDate": "2023-07-24",
       "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "1B Eric Wagaman roster status changed by New York Yankees."
+      "typeDesc": "Status Change"
     },
     {
       "id": 719903,
@@ -694,25 +713,6 @@
       "description": "Somerset Patriots placed 1B Eric Wagaman on the 7-day injured list."
     },
     {
-      "id": 714173,
-      "person": {
-        "id": 676572,
-        "fullName": "Eric Wagaman",
-        "link": "/api/v1/people/676572",
-        "nameSlug": "eric-wagaman-676572"
-      },
-      "toTeam": {
-        "id": 1956,
-        "name": "Somerset Patriots",
-        "link": "/api/v1/teams/1956"
-      },
-      "date": "2023-07-24",
-      "effectiveDate": "2023-07-24",
-      "resolutionDate": "2023-07-24",
-      "typeCode": "SC",
-      "typeDesc": "Status Change"
-    },
-    {
       "id": 728131,
       "person": {
         "id": 676572,
@@ -733,26 +733,6 @@
       "description": "Somerset Patriots activated 1B Eric Wagaman from the 7-day injured list."
     },
     {
-      "id": 751893,
-      "person": {
-        "id": 676572,
-        "fullName": "Eric Wagaman",
-        "link": "/api/v1/people/676572",
-        "nameSlug": "eric-wagaman-676572"
-      },
-      "toTeam": {
-        "id": 108,
-        "name": "Los Angeles Angels",
-        "link": "/api/v1/teams/108"
-      },
-      "date": "2023-12-06",
-      "effectiveDate": "2023-12-06",
-      "resolutionDate": "2023-12-06",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "1B Eric Wagaman roster status changed by Los Angeles Angels."
-    },
-    {
       "id": 751493,
       "person": {
         "id": 676572,
@@ -771,6 +751,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "1B Eric Wagaman assigned to Los Angeles Angels."
+    },
+    {
+      "id": 751893,
+      "person": {
+        "id": 676572,
+        "fullName": "Eric Wagaman",
+        "link": "/api/v1/people/676572",
+        "nameSlug": "eric-wagaman-676572"
+      },
+      "toTeam": {
+        "id": 108,
+        "name": "Los Angeles Angels",
+        "link": "/api/v1/teams/108"
+      },
+      "date": "2023-12-06",
+      "effectiveDate": "2023-12-06",
+      "resolutionDate": "2023-12-06",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "1B Eric Wagaman roster status changed by Los Angeles Angels."
     },
     {
       "id": 752705,

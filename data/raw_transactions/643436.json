@@ -1,7 +1,7 @@
 {
   "player_id": 643436,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:aabdf5590aa06f93b26f49f43832fa562f739442a016bc377eb7cd22a665bba6",
+  "fetched_at": "2026-12-14T08:26:21Z",
+  "checksum": "sha256:5dffe5b0c8866a72dabba331d2b8539d852e6db84f11cdd2e63bc58299ca2207",
   "transactions": [
     {
       "id": 193385,
@@ -264,6 +264,26 @@
       "description": "1B Ryan McBroom assigned to New Hampshire Fisher Cats from Dunedin Blue Jays."
     },
     {
+      "id": 325628,
+      "person": {
+        "id": 643436,
+        "fullName": "Ryan McBroom",
+        "link": "/api/v1/people/643436",
+        "nameSlug": "ryan-mcbroom-643436"
+      },
+      "toTeam": {
+        "id": 567,
+        "name": "Trenton Thunder",
+        "link": "/api/v1/teams/567"
+      },
+      "date": "2017-07-23",
+      "effectiveDate": "2017-07-23",
+      "resolutionDate": "2017-07-23",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "1B Ryan McBroom assigned to Trenton Thunder."
+    },
+    {
       "id": 325627,
       "person": {
         "id": 643436,
@@ -286,26 +306,6 @@
       "typeCode": "TR",
       "typeDesc": "Trade",
       "description": "Toronto Blue Jays traded 1B Ryan McBroom to New York Yankees for 1B Rob Refsnyder."
-    },
-    {
-      "id": 325628,
-      "person": {
-        "id": 643436,
-        "fullName": "Ryan McBroom",
-        "link": "/api/v1/people/643436",
-        "nameSlug": "ryan-mcbroom-643436"
-      },
-      "toTeam": {
-        "id": 567,
-        "name": "Trenton Thunder",
-        "link": "/api/v1/teams/567"
-      },
-      "date": "2017-07-23",
-      "effectiveDate": "2017-07-23",
-      "resolutionDate": "2017-07-23",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "1B Ryan McBroom assigned to Trenton Thunder."
     },
     {
       "id": 337713,
@@ -357,7 +357,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2018-01-30",

@@ -1,7 +1,7 @@
 {
   "player_id": 657193,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:8a2d70ea778b048c6157337da023a3090320930e1b3b73e8a25878ed10c3d57d",
+  "fetched_at": "2026-12-14T08:26:21Z",
+  "checksum": "sha256:7342620206c3f266d7f860849890717b0f5166d4100a0ff9e44d4bc157ad80f2",
   "transactions": [
     {
       "id": 196185,
@@ -489,7 +489,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2019-11-20",
@@ -529,7 +529,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {
@@ -761,7 +761,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2020-09-29",
@@ -786,7 +786,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2020-09-29",
@@ -794,26 +794,6 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "SS Eddy Alvarez assigned to Wichita Wind Surge from Marlins Alternate Training Site."
-    },
-    {
-      "id": 474955,
-      "person": {
-        "id": 657193,
-        "fullName": "Eddy Alvarez",
-        "link": "/api/v1/people/657193",
-        "nameSlug": "eddy-alvarez-657193"
-      },
-      "toTeam": {
-        "id": 146,
-        "name": "Miami Marlins",
-        "link": "/api/v1/teams/146"
-      },
-      "date": "2021-01-03",
-      "effectiveDate": "2021-01-03",
-      "resolutionDate": "2021-01-03",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "SS Eddy Alvarez assigned to Miami Marlins ."
     },
     {
       "id": 459291,
@@ -856,7 +836,7 @@
       "description": "Miami Marlins invited non-roster SS Eddy Alvarez to spring training."
     },
     {
-      "id": 468966,
+      "id": 474955,
       "person": {
         "id": 657193,
         "fullName": "Eddy Alvarez",
@@ -864,16 +844,16 @@
         "nameSlug": "eddy-alvarez-657193"
       },
       "toTeam": {
-        "id": 564,
-        "name": "Jacksonville Jumbo Shrimp",
-        "link": "/api/v1/teams/564"
+        "id": 146,
+        "name": "Miami Marlins",
+        "link": "/api/v1/teams/146"
       },
-      "date": "2021-02-12",
-      "effectiveDate": "2021-02-12",
-      "resolutionDate": "2021-02-12",
+      "date": "2021-01-03",
+      "effectiveDate": "2021-01-03",
+      "resolutionDate": "2021-01-03",
       "typeCode": "ASG",
       "typeDesc": "Assigned",
-      "description": "SS Eddy Alvarez assigned to Jacksonville Jumbo Shrimp."
+      "description": "SS Eddy Alvarez assigned to Miami Marlins ."
     },
     {
       "id": 466706,
@@ -896,7 +876,27 @@
       "description": "SS Eddy Alvarez assigned to Jacksonville Jumbo Shrimp."
     },
     {
-      "id": 489696,
+      "id": 468966,
+      "person": {
+        "id": 657193,
+        "fullName": "Eddy Alvarez",
+        "link": "/api/v1/people/657193",
+        "nameSlug": "eddy-alvarez-657193"
+      },
+      "toTeam": {
+        "id": 564,
+        "name": "Jacksonville Jumbo Shrimp",
+        "link": "/api/v1/teams/564"
+      },
+      "date": "2021-02-12",
+      "effectiveDate": "2021-02-12",
+      "resolutionDate": "2021-02-12",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS Eddy Alvarez assigned to Jacksonville Jumbo Shrimp."
+    },
+    {
+      "id": 488859,
       "person": {
         "id": 657193,
         "fullName": "Eddy Alvarez",
@@ -916,7 +916,7 @@
       "description": "SS Eddy Alvarez assigned to Jacksonville Jumbo Shrimp."
     },
     {
-      "id": 488859,
+      "id": 489696,
       "person": {
         "id": 657193,
         "fullName": "Eddy Alvarez",
@@ -1365,7 +1365,7 @@
       "description": "Los Angeles Dodgers released SS Eddy Alvarez."
     },
     {
-      "id": 663709,
+      "id": 679056,
       "person": {
         "id": 657193,
         "fullName": "Eddy Alvarez",
@@ -1380,9 +1380,9 @@
       "date": "2022-12-20",
       "effectiveDate": "2022-12-20",
       "resolutionDate": "2022-12-20",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Milwaukee Brewers signed free agent SS Eddy Alvarez to a minor league contract and invited him to spring training."
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "SS Eddy Alvarez roster status changed by Milwaukee Brewers."
     },
     {
       "id": 663711,
@@ -1405,7 +1405,7 @@
       "description": "SS Eddy Alvarez assigned to Nashville Sounds."
     },
     {
-      "id": 663710,
+      "id": 663709,
       "person": {
         "id": 657193,
         "fullName": "Eddy Alvarez",
@@ -1420,12 +1420,12 @@
       "date": "2022-12-20",
       "effectiveDate": "2022-12-20",
       "resolutionDate": "2022-12-20",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "SS Eddy Alvarez roster status changed by Milwaukee Brewers."
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Milwaukee Brewers signed free agent SS Eddy Alvarez to a minor league contract and invited him to spring training."
     },
     {
-      "id": 679056,
+      "id": 663710,
       "person": {
         "id": 657193,
         "fullName": "Eddy Alvarez",
@@ -1505,26 +1505,6 @@
       "description": "Nashville Sounds released SS Eddy Alvarez."
     },
     {
-      "id": 714645,
-      "person": {
-        "id": 657193,
-        "fullName": "Eddy Alvarez",
-        "link": "/api/v1/people/657193",
-        "nameSlug": "eddy-alvarez-657193"
-      },
-      "toTeam": {
-        "id": 533,
-        "name": "Worcester Red Sox",
-        "link": "/api/v1/teams/533"
-      },
-      "date": "2023-07-26",
-      "effectiveDate": "2023-07-26",
-      "resolutionDate": "2023-07-26",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "SS Eddy Alvarez assigned to Worcester Red Sox."
-    },
-    {
       "id": 714644,
       "person": {
         "id": 657193,
@@ -1543,6 +1523,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Boston Red Sox signed free agent SS Eddy Alvarez to a minor league contract."
+    },
+    {
+      "id": 714645,
+      "person": {
+        "id": 657193,
+        "fullName": "Eddy Alvarez",
+        "link": "/api/v1/people/657193",
+        "nameSlug": "eddy-alvarez-657193"
+      },
+      "toTeam": {
+        "id": 533,
+        "name": "Worcester Red Sox",
+        "link": "/api/v1/teams/533"
+      },
+      "date": "2023-07-26",
+      "effectiveDate": "2023-07-26",
+      "resolutionDate": "2023-07-26",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS Eddy Alvarez assigned to Worcester Red Sox."
     },
     {
       "id": 715605,
@@ -1757,7 +1757,7 @@
       "description": "2B Eddy Alvarez elected free agency."
     },
     {
-      "id": 805829,
+      "id": 809604,
       "person": {
         "id": 657193,
         "fullName": "Eddy Alvarez",
@@ -1797,7 +1797,7 @@
       "description": "2B Eddy Alvarez assigned to Criollos de Caguas."
     },
     {
-      "id": 809604,
+      "id": 805829,
       "person": {
         "id": 657193,
         "fullName": "Eddy Alvarez",
@@ -1837,26 +1837,6 @@
       "description": "Atlanta Braves signed free agent 2B Eddy Alvarez to a minor league contract."
     },
     {
-      "id": 836362,
-      "person": {
-        "id": 657193,
-        "fullName": "Eddy Alvarez",
-        "link": "/api/v1/people/657193",
-        "nameSlug": "eddy-alvarez-657193"
-      },
-      "toTeam": {
-        "id": 431,
-        "name": "Gwinnett Stripers",
-        "link": "/api/v1/teams/431"
-      },
-      "date": "2025-01-07",
-      "effectiveDate": "2025-05-12",
-      "resolutionDate": "2025-05-12",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Gwinnett Stripers placed 2B Eddy Alvarez on the 7-day injured list."
-    },
-    {
       "id": 809603,
       "person": {
         "id": 657193,
@@ -1875,6 +1855,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "2B Eddy Alvarez assigned to Gwinnett Stripers."
+    },
+    {
+      "id": 836362,
+      "person": {
+        "id": 657193,
+        "fullName": "Eddy Alvarez",
+        "link": "/api/v1/people/657193",
+        "nameSlug": "eddy-alvarez-657193"
+      },
+      "toTeam": {
+        "id": 431,
+        "name": "Gwinnett Stripers",
+        "link": "/api/v1/teams/431"
+      },
+      "date": "2025-01-07",
+      "effectiveDate": "2025-05-12",
+      "resolutionDate": "2025-05-12",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Gwinnett Stripers placed 2B Eddy Alvarez on the 7-day injured list."
     },
     {
       "id": 815243,

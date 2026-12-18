@@ -1,7 +1,7 @@
 {
   "player_id": 668904,
-  "fetched_at": "2026-11-30T00:48:59Z",
-  "checksum": "sha256:b8e91902dffe54426df36a90428cd9b1994178623bc283e41047815a31e93061",
+  "fetched_at": "2026-12-14T08:34:06Z",
+  "checksum": "sha256:1713014ef16e88098968c24b81fe13abca2d9ae6a36f36d2cf9c9cf7938d48a4",
   "transactions": [
     {
       "id": 279992,
@@ -360,6 +360,26 @@
       "description": "SS Royce Lewis assigned to Twins Alternate Training Site from Pensacola Blue Wahoos."
     },
     {
+      "id": 463831,
+      "person": {
+        "id": 668904,
+        "fullName": "Royce Lewis",
+        "link": "/api/v1/people/668904",
+        "nameSlug": "royce-lewis-668904"
+      },
+      "toTeam": {
+        "id": 4124,
+        "name": "Pensacola Blue Wahoos",
+        "link": "/api/v1/teams/4124"
+      },
+      "date": "2020-10-02",
+      "effectiveDate": "2020-10-02",
+      "resolutionDate": "2020-10-02",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS Royce Lewis assigned to Pensacola Blue Wahoos."
+    },
+    {
       "id": 452794,
       "person": {
         "id": 668904,
@@ -384,26 +404,6 @@
       "description": "SS Royce Lewis assigned to Pensacola Blue Wahoos from Twins Alternate Training Site."
     },
     {
-      "id": 463831,
-      "person": {
-        "id": 668904,
-        "fullName": "Royce Lewis",
-        "link": "/api/v1/people/668904",
-        "nameSlug": "royce-lewis-668904"
-      },
-      "toTeam": {
-        "id": 4124,
-        "name": "Pensacola Blue Wahoos",
-        "link": "/api/v1/teams/4124"
-      },
-      "date": "2020-10-02",
-      "effectiveDate": "2020-10-02",
-      "resolutionDate": "2020-10-02",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "SS Royce Lewis assigned to Pensacola Blue Wahoos."
-    },
-    {
       "id": 468440,
       "person": {
         "id": 668904,
@@ -413,7 +413,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2021-02-12",
@@ -433,7 +433,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2021-02-12",
@@ -444,7 +444,7 @@
       "description": "SS Royce Lewis assigned to Wichita Wind Surge."
     },
     {
-      "id": 469856,
+      "id": 469526,
       "person": {
         "id": 668904,
         "fullName": "Royce Lewis",
@@ -484,7 +484,7 @@
       "description": "SS Royce Lewis assigned to Minnesota Twins ."
     },
     {
-      "id": 469526,
+      "id": 469856,
       "person": {
         "id": 668904,
         "fullName": "Royce Lewis",
@@ -513,7 +513,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {
@@ -542,7 +542,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2021-05-04",
@@ -561,7 +561,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2021-11-06",
@@ -581,7 +581,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {
@@ -803,7 +803,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2023-05-11",
@@ -964,26 +964,6 @@
       "description": "Minnesota Twins placed SS Royce Lewis on the 10-day injured list. Right quad strain."
     },
     {
-      "id": 727398,
-      "person": {
-        "id": 668904,
-        "fullName": "Royce Lewis",
-        "link": "/api/v1/people/668904",
-        "nameSlug": "royce-lewis-668904"
-      },
-      "toTeam": {
-        "id": 142,
-        "name": "Minnesota Twins",
-        "link": "/api/v1/teams/142"
-      },
-      "date": "2023-10-02",
-      "effectiveDate": "2023-10-02",
-      "resolutionDate": "2023-10-02",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Minnesota Twins activated SS Royce Lewis from the 10-day injured list."
-    },
-    {
       "id": 727411,
       "person": {
         "id": 668904,
@@ -1002,6 +982,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "SS Royce Lewis roster status changed by Minnesota Twins."
+    },
+    {
+      "id": 727398,
+      "person": {
+        "id": 668904,
+        "fullName": "Royce Lewis",
+        "link": "/api/v1/people/668904",
+        "nameSlug": "royce-lewis-668904"
+      },
+      "toTeam": {
+        "id": 142,
+        "name": "Minnesota Twins",
+        "link": "/api/v1/teams/142"
+      },
+      "date": "2023-10-02",
+      "effectiveDate": "2023-10-02",
+      "resolutionDate": "2023-10-02",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Minnesota Twins activated SS Royce Lewis from the 10-day injured list."
     },
     {
       "id": 758162,
@@ -1194,7 +1194,7 @@
       "description": "Minnesota Twins placed 3B Royce Lewis on the 10-day injured list retroactive to March 24, 2025. Left hamstring strain."
     },
     {
-      "id": 901947,
+      "id": 901945,
       "person": {
         "id": 668904,
         "fullName": "Royce Lewis",
@@ -1214,7 +1214,7 @@
       "description": "Minnesota Twins placed 3B Royce Lewis on the 10-day injured list. Left knee sprain."
     },
     {
-      "id": 901945,
+      "id": 901947,
       "person": {
         "id": 668904,
         "fullName": "Royce Lewis",
@@ -1319,7 +1319,7 @@
       "description": "Minnesota Twins placed 3B Royce Lewis on the 10-day injured list retroactive to June 14, 2025. Left hamstring strain."
     },
     {
-      "id": 851740,
+      "id": 851014,
       "person": {
         "id": 668904,
         "fullName": "Royce Lewis",
@@ -1344,7 +1344,7 @@
       "description": "Minnesota Twins sent 3B Royce Lewis on a rehab assignment to St. Paul Saints."
     },
     {
-      "id": 851014,
+      "id": 851740,
       "person": {
         "id": 668904,
         "fullName": "Royce Lewis",
@@ -1389,7 +1389,7 @@
       "description": "3B Royce Lewis assigned to Minnesota Twins."
     },
     {
-      "id": 851742,
+      "id": 901976,
       "person": {
         "id": 668904,
         "fullName": "Royce Lewis",
@@ -1409,7 +1409,7 @@
       "description": "Minnesota Twins activated 3B Royce Lewis from the 10-day injured list."
     },
     {
-      "id": 901976,
+      "id": 851742,
       "person": {
         "id": 668904,
         "fullName": "Royce Lewis",
@@ -1449,7 +1449,7 @@
       "description": "Minnesota Twins placed 3B Royce Lewis on the 10-day injured list retroactive to April 10, 2025. Left knee sprain."
     },
     {
-      "id": 901941,
+      "id": 901555,
       "person": {
         "id": 668904,
         "fullName": "Royce Lewis",
@@ -1474,7 +1474,7 @@
       "description": "Minnesota Twins sent 3B Royce Lewis on a rehab assignment to St. Paul Saints."
     },
     {
-      "id": 901555,
+      "id": 901941,
       "person": {
         "id": 668904,
         "fullName": "Royce Lewis",

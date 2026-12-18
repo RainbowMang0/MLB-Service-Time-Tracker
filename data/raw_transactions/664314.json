@@ -1,7 +1,7 @@
 {
   "player_id": 664314,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:12220614092097b579d27734b63e516f0ed5acc3d8a0a8e7476fb1b136d7df63",
+  "fetched_at": "2026-12-14T08:34:06Z",
+  "checksum": "sha256:e4e5857cacaf63920e9d7ee44dcb79b026e3db40f09ada1bc1b79677b04f03f7",
   "transactions": [
     {
       "id": 368037,
@@ -377,31 +377,6 @@
       "description": "Tampa Tarpons sent OF Estevan Florial on a rehab assignment to GCL Yankees West."
     },
     {
-      "id": 367508,
-      "person": {
-        "id": 664314,
-        "fullName": "Estevan Florial",
-        "link": "/api/v1/people/664314",
-        "nameSlug": "estevan-florial-664314"
-      },
-      "fromTeam": {
-        "id": 587,
-        "name": "Tampa Tarpons",
-        "link": "/api/v1/teams/587"
-      },
-      "toTeam": {
-        "id": 4725,
-        "name": "GCL Yankees West",
-        "link": "/api/v1/teams/4725"
-      },
-      "date": "2018-07-10",
-      "effectiveDate": "2018-07-10",
-      "resolutionDate": "2018-07-10",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "Tampa Tarpons sent OF Estevan Florial on a rehab assignment to GCL Yankees West."
-    },
-    {
       "id": 367509,
       "person": {
         "id": 664314,
@@ -427,7 +402,7 @@
       "description": "Tampa Tarpons sent OF Estevan Florial on a rehab assignment to GCL Yankees East."
     },
     {
-      "id": 368090,
+      "id": 367508,
       "person": {
         "id": 664314,
         "fullName": "Estevan Florial",
@@ -440,16 +415,16 @@
         "link": "/api/v1/teams/587"
       },
       "toTeam": {
-        "id": 475,
-        "name": "FCL Yankees",
-        "link": "/api/v1/teams/475"
+        "id": 4725,
+        "name": "GCL Yankees West",
+        "link": "/api/v1/teams/4725"
       },
-      "date": "2018-07-12",
-      "effectiveDate": "2018-07-12",
-      "resolutionDate": "2018-07-12",
+      "date": "2018-07-10",
+      "effectiveDate": "2018-07-10",
+      "resolutionDate": "2018-07-10",
       "typeCode": "ASG",
       "typeDesc": "Assigned",
-      "description": "Tampa Tarpons sent OF Estevan Florial on a rehab assignment to GCL Yankees East."
+      "description": "Tampa Tarpons sent OF Estevan Florial on a rehab assignment to GCL Yankees West."
     },
     {
       "id": 368103,
@@ -475,6 +450,31 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "Tampa Tarpons sent OF Estevan Florial on a rehab assignment to GCL Yankees West."
+    },
+    {
+      "id": 368090,
+      "person": {
+        "id": 664314,
+        "fullName": "Estevan Florial",
+        "link": "/api/v1/people/664314",
+        "nameSlug": "estevan-florial-664314"
+      },
+      "fromTeam": {
+        "id": 587,
+        "name": "Tampa Tarpons",
+        "link": "/api/v1/teams/587"
+      },
+      "toTeam": {
+        "id": 475,
+        "name": "FCL Yankees",
+        "link": "/api/v1/teams/475"
+      },
+      "date": "2018-07-12",
+      "effectiveDate": "2018-07-12",
+      "resolutionDate": "2018-07-12",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "Tampa Tarpons sent OF Estevan Florial on a rehab assignment to GCL Yankees East."
     },
     {
       "id": 368296,
@@ -1333,7 +1333,7 @@
       "description": "New York Yankees activated CF Estevan Florial."
     },
     {
-      "id": 601335,
+      "id": 604125,
       "person": {
         "id": 664314,
         "fullName": "Estevan Florial",
@@ -1373,7 +1373,7 @@
       "description": "Leones del Escogido activated CF Estevan Florial."
     },
     {
-      "id": 604125,
+      "id": 601335,
       "person": {
         "id": 664314,
         "fullName": "Estevan Florial",
@@ -1954,26 +1954,6 @@
       "description": "LF Estevan Florial elected free agency."
     },
     {
-      "id": 881844,
-      "person": {
-        "id": 664314,
-        "fullName": "Estevan Florial",
-        "link": "/api/v1/people/664314",
-        "nameSlug": "estevan-florial-664314"
-      },
-      "toTeam": {
-        "id": 673,
-        "name": "Aguilas de Mexicali",
-        "link": "/api/v1/teams/673"
-      },
-      "date": "2025-10-26",
-      "effectiveDate": "2025-10-26",
-      "resolutionDate": "2025-10-26",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Aguilas de Mexicali activated LF Estevan Florial."
-    },
-    {
       "id": 873935,
       "person": {
         "id": 664314,
@@ -1992,6 +1972,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "LF Estevan Florial assigned to Aguilas de Mexicali."
+    },
+    {
+      "id": 881844,
+      "person": {
+        "id": 664314,
+        "fullName": "Estevan Florial",
+        "link": "/api/v1/people/664314",
+        "nameSlug": "estevan-florial-664314"
+      },
+      "toTeam": {
+        "id": 673,
+        "name": "Aguilas de Mexicali",
+        "link": "/api/v1/teams/673"
+      },
+      "date": "2025-10-26",
+      "effectiveDate": "2025-10-26",
+      "resolutionDate": "2025-10-26",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Aguilas de Mexicali activated LF Estevan Florial."
     },
     {
       "id": 881843,
@@ -2023,7 +2023,6 @@
       },
       "toTeam": {
         "id": 6487,
-        "name": "Mexico Verde",
         "link": "/api/v1/teams/6487"
       },
       "date": "2026-01-27",

@@ -1,7 +1,7 @@
 {
   "player_id": 645848,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:d57bd8fbd6f486bcabb436b14b9cddb2a48da77b0b5bab0fa5f704c6adf69293",
+  "fetched_at": "2026-12-14T08:26:21Z",
+  "checksum": "sha256:2264aff337c2f43225ed02e9ec92fbb7841500729fabfbaebbd2fe4a27fad8d8",
   "transactions": [
     {
       "id": 165567,
@@ -604,26 +604,6 @@
       "description": "RHP Dariel Alvarez assigned to Delmarva Shorebirds from Norfolk Tides."
     },
     {
-      "id": 304691,
-      "person": {
-        "id": 645848,
-        "fullName": "Dariel Álvarez",
-        "link": "/api/v1/people/645848",
-        "nameSlug": "dariel-alvarez-645848"
-      },
-      "toTeam": {
-        "id": 110,
-        "name": "Baltimore Orioles",
-        "link": "/api/v1/teams/110"
-      },
-      "date": "2017-04-06",
-      "effectiveDate": "2017-04-06",
-      "resolutionDate": "2017-04-06",
-      "typeCode": "REL",
-      "typeDesc": "Released",
-      "description": "Baltimore Orioles released RF Dariel Alvarez."
-    },
-    {
       "id": 304681,
       "person": {
         "id": 645848,
@@ -646,6 +626,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Dariel Alvarez assigned to Orioles Ext. Spring Training from Delmarva Shorebirds."
+    },
+    {
+      "id": 304691,
+      "person": {
+        "id": 645848,
+        "fullName": "Dariel Álvarez",
+        "link": "/api/v1/people/645848",
+        "nameSlug": "dariel-alvarez-645848"
+      },
+      "toTeam": {
+        "id": 110,
+        "name": "Baltimore Orioles",
+        "link": "/api/v1/teams/110"
+      },
+      "date": "2017-04-06",
+      "effectiveDate": "2017-04-06",
+      "resolutionDate": "2017-04-06",
+      "typeCode": "REL",
+      "typeDesc": "Released",
+      "description": "Baltimore Orioles released RF Dariel Alvarez."
     },
     {
       "id": 314796,
@@ -881,7 +881,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2019-01-29",
@@ -989,7 +989,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2020-02-01",
@@ -1020,7 +1020,7 @@
       "description": "OF Dariel Alvarez assigned to Charros de Jalisco."
     },
     {
-      "id": 459618,
+      "id": 471585,
       "person": {
         "id": 645848,
         "fullName": "Dariel Álvarez",
@@ -1040,7 +1040,7 @@
       "description": "OF Dariel Alvarez assigned to Yaquis de Obregon."
     },
     {
-      "id": 471585,
+      "id": 459618,
       "person": {
         "id": 645848,
         "fullName": "Dariel Álvarez",
@@ -1109,7 +1109,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2022-01-24",

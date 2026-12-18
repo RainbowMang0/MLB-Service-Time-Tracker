@@ -1,7 +1,7 @@
 {
   "player_id": 621016,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:e8802356bdebcbda440df37b272f5beaa80b0a54a5bbf62b20bf3668c07d1103",
+  "fetched_at": "2026-12-16T20:51:11Z",
+  "checksum": "sha256:54b10e5994233630f457b736c44c8713019b62f9d24f3483a43dad48cf1424c5",
   "transactions": [
     {
       "id": 231398,
@@ -1869,6 +1869,26 @@
       "typeCode": "CU",
       "typeDesc": "Recalled",
       "description": "Kansas City Royals recalled RHP Jose Cuas from Omaha Storm Chasers."
+    },
+    {
+      "id": 952721,
+      "person": {
+        "id": 621016,
+        "fullName": "Jose Cuas",
+        "link": "/api/v1/people/621016",
+        "nameSlug": "jose-cuas-621016"
+      },
+      "toTeam": {
+        "id": 667,
+        "name": "Aguilas Cibaenas",
+        "link": "/api/v1/teams/667"
+      },
+      "date": "2026-12-15",
+      "effectiveDate": "2026-12-15",
+      "resolutionDate": "2026-12-15",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Jose Cuas assigned to Aguilas Cibaenas."
     }
   ]
 }

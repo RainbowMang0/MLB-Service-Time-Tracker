@@ -1,7 +1,7 @@
 {
   "player_id": 642545,
-  "fetched_at": "2026-12-03T14:38:22Z",
-  "checksum": "sha256:8aceca1fa60e8558212e31fe46656d5d5164759785a5b2295352332b8b4eb26c",
+  "fetched_at": "2026-12-14T08:26:21Z",
+  "checksum": "sha256:a282c29754bf31de070dcc2b0e650b0f25e2c10f44fa9821beaf4a6558903c13",
   "transactions": [
     {
       "id": 369514,
@@ -1185,7 +1185,6 @@
       },
       "toTeam": {
         "id": 5440,
-        "name": "Panama",
         "link": "/api/v1/teams/5440"
       },
       "date": "2021-01-25",
@@ -1452,26 +1451,6 @@
       "description": "Los Angeles Angels activated RHP Jaime Barría from the 10-day injured list."
     },
     {
-      "id": 668985,
-      "person": {
-        "id": 642545,
-        "fullName": "Jaime Barria",
-        "link": "/api/v1/people/642545",
-        "nameSlug": "jaime-barria-642545"
-      },
-      "toTeam": {
-        "id": 890,
-        "name": "Panama",
-        "link": "/api/v1/teams/890"
-      },
-      "date": "2023-02-09",
-      "effectiveDate": "2023-02-09",
-      "resolutionDate": "2023-02-09",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Panama activated RHP Jaime Barría."
-    },
-    {
       "id": 728865,
       "person": {
         "id": 642545,
@@ -1490,6 +1469,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Panama activated RHP Jaime Barria."
+    },
+    {
+      "id": 668985,
+      "person": {
+        "id": 642545,
+        "fullName": "Jaime Barria",
+        "link": "/api/v1/people/642545",
+        "nameSlug": "jaime-barria-642545"
+      },
+      "toTeam": {
+        "id": 890,
+        "name": "Panama",
+        "link": "/api/v1/teams/890"
+      },
+      "date": "2023-02-09",
+      "effectiveDate": "2023-02-09",
+      "resolutionDate": "2023-02-09",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Panama activated RHP Jaime Barría."
     },
     {
       "id": 724039,
@@ -1596,26 +1595,6 @@
       "description": "RHP Jaime Barria assigned to Columbus Clippers."
     },
     {
-      "id": 734372,
-      "person": {
-        "id": 642545,
-        "fullName": "Jaime Barria",
-        "link": "/api/v1/people/642545",
-        "nameSlug": "jaime-barria-642545"
-      },
-      "toTeam": {
-        "id": 114,
-        "name": "Cleveland Guardians",
-        "link": "/api/v1/teams/114"
-      },
-      "date": "2023-12-01",
-      "effectiveDate": "2023-12-01",
-      "resolutionDate": "2023-12-01",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Cleveland Guardians signed free agent RHP Jaime Barria to a minor league contract and invited him to spring training."
-    },
-    {
       "id": 737546,
       "person": {
         "id": 642545,
@@ -1634,6 +1613,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "RHP Jaime Barria roster status changed by Cleveland Guardians."
+    },
+    {
+      "id": 734372,
+      "person": {
+        "id": 642545,
+        "fullName": "Jaime Barria",
+        "link": "/api/v1/people/642545",
+        "nameSlug": "jaime-barria-642545"
+      },
+      "toTeam": {
+        "id": 114,
+        "name": "Cleveland Guardians",
+        "link": "/api/v1/teams/114"
+      },
+      "date": "2023-12-01",
+      "effectiveDate": "2023-12-01",
+      "resolutionDate": "2023-12-01",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Cleveland Guardians signed free agent RHP Jaime Barria to a minor league contract and invited him to spring training."
     },
     {
       "id": 773746,

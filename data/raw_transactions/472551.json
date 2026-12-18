@@ -1,7 +1,7 @@
 {
   "player_id": 472551,
-  "fetched_at": "2026-11-29T23:53:09Z",
-  "checksum": "sha256:5012e265b457cf406cade19a3dbe3086725ffe6fcebfe3b9ad5cb197c0805c5e",
+  "fetched_at": "2026-12-16T20:51:11Z",
+  "checksum": "sha256:75a75195aaf0f392e074f7bdac7f7d08b22714e206c82ae97c3f292e7d457170",
   "transactions": [
     {
       "id": 1319,
@@ -3056,6 +3056,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "LHP Fernando Abad assigned to Estrellas Orientales."
+    },
+    {
+      "id": 952855,
+      "person": {
+        "id": 472551,
+        "fullName": "Fernando Abad",
+        "link": "/api/v1/people/472551",
+        "nameSlug": "fernando-abad-472551"
+      },
+      "toTeam": {
+        "id": 688,
+        "name": "Indios de Mayaguez",
+        "link": "/api/v1/teams/688"
+      },
+      "date": "2026-12-15",
+      "effectiveDate": "2026-12-15",
+      "resolutionDate": "2026-12-15",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Fernando Abad assigned to Indios de Mayaguez."
     }
   ]
 }

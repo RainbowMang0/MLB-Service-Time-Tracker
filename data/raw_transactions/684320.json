@@ -1,7 +1,7 @@
 {
   "player_id": 684320,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:cea6daad603ebcf2b550975c33ef36815b025d88867f8bd7a1ddeedc888f8016",
+  "fetched_at": "2026-12-14T08:49:26Z",
+  "checksum": "sha256:6e314f188d123aa2a64d7087ad923607f4ae974574f69909288d981e2f07c50f",
   "transactions": [
     {
       "id": 386661,
@@ -44,7 +44,7 @@
       "description": "Cuba activated RHP Yariel Rodriguez."
     },
     {
-      "id": 669893,
+      "id": 669332,
       "person": {
         "id": 684320,
         "fullName": "Yariel Rodríguez",
@@ -64,7 +64,7 @@
       "description": "Cuba activated RHP Yariel Rodriguez."
     },
     {
-      "id": 669332,
+      "id": 669893,
       "person": {
         "id": 684320,
         "fullName": "Yariel Rodríguez",
@@ -707,6 +707,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Yariel Rodríguez assigned to Indios de Mayaguez."
+    },
+    {
+      "id": 952140,
+      "person": {
+        "id": 684320,
+        "fullName": "Yariel Rodríguez",
+        "link": "/api/v1/people/684320",
+        "nameSlug": "yariel-rodriguez-684320"
+      },
+      "toTeam": {
+        "id": 688,
+        "name": "Indios de Mayaguez",
+        "link": "/api/v1/teams/688"
+      },
+      "date": "2026-11-04",
+      "effectiveDate": "2026-11-04",
+      "resolutionDate": "2026-11-04",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Indios de Mayaguez activated RHP Yariel Rodríguez."
     }
   ]
 }

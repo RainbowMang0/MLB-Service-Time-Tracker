@@ -1,7 +1,7 @@
 {
   "player_id": 457786,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:61612a7e4892a8e5df7f9c836d5210300a432d38a1d830aa4b535b85aa049867",
+  "fetched_at": "2026-12-14T07:39:33Z",
+  "checksum": "sha256:07ff323cb91826d05e40298e5262c30402243cc85cb93e69f22dc7cab3c88167",
   "transactions": [
     {
       "id": 12679,
@@ -692,7 +692,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2015-01-28",
@@ -1099,26 +1099,6 @@
       "description": "LHP Anthony Vasquez elected free agency."
     },
     {
-      "id": 296329,
-      "person": {
-        "id": 457786,
-        "fullName": "Anthony Vasquez",
-        "link": "/api/v1/people/457786",
-        "nameSlug": "anthony-vasquez-457786"
-      },
-      "toTeam": {
-        "id": 116,
-        "name": "Detroit Tigers",
-        "link": "/api/v1/teams/116"
-      },
-      "date": "2017-01-10",
-      "effectiveDate": "2017-01-10",
-      "resolutionDate": "2017-01-10",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Detroit Tigers signed free agent LHP Anthony Vasquez to a minor league contract."
-    },
-    {
       "id": 296318,
       "person": {
         "id": 457786,
@@ -1137,6 +1117,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "LHP Anthony Vasquez assigned to Toledo Mud Hens."
+    },
+    {
+      "id": 296329,
+      "person": {
+        "id": 457786,
+        "fullName": "Anthony Vasquez",
+        "link": "/api/v1/people/457786",
+        "nameSlug": "anthony-vasquez-457786"
+      },
+      "toTeam": {
+        "id": 116,
+        "name": "Detroit Tigers",
+        "link": "/api/v1/teams/116"
+      },
+      "date": "2017-01-10",
+      "effectiveDate": "2017-01-10",
+      "resolutionDate": "2017-01-10",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Detroit Tigers signed free agent LHP Anthony Vasquez to a minor league contract."
     },
     {
       "id": 299284,
@@ -1900,7 +1900,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2020-02-01",
@@ -2031,26 +2031,6 @@
       "description": "Tomateros de Culiacan placed LHP Anthony Vasquez on the reserve list."
     },
     {
-      "id": 600111,
-      "person": {
-        "id": 457786,
-        "fullName": "Anthony Vasquez",
-        "link": "/api/v1/people/457786",
-        "nameSlug": "anthony-vasquez-457786"
-      },
-      "toTeam": {
-        "id": 678,
-        "name": "Tomateros de Culiacan",
-        "link": "/api/v1/teams/678"
-      },
-      "date": "2020-12-27",
-      "effectiveDate": "2020-12-27",
-      "resolutionDate": "2020-12-27",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Tomateros de Culiacan placed LHP Anthony Vasquez on the reserve list."
-    },
-    {
       "id": 459036,
       "person": {
         "id": 457786,
@@ -2071,6 +2051,26 @@
       "description": "Tomateros de Culiacan activated LHP Anthony Vasquez."
     },
     {
+      "id": 600111,
+      "person": {
+        "id": 457786,
+        "fullName": "Anthony Vasquez",
+        "link": "/api/v1/people/457786",
+        "nameSlug": "anthony-vasquez-457786"
+      },
+      "toTeam": {
+        "id": 678,
+        "name": "Tomateros de Culiacan",
+        "link": "/api/v1/teams/678"
+      },
+      "date": "2020-12-27",
+      "effectiveDate": "2020-12-27",
+      "resolutionDate": "2020-12-27",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Tomateros de Culiacan placed LHP Anthony Vasquez on the reserve list."
+    },
+    {
       "id": 461103,
       "person": {
         "id": 457786,
@@ -2080,7 +2080,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2021-01-31",

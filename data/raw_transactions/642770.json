@@ -1,7 +1,7 @@
 {
   "player_id": 642770,
-  "fetched_at": "2026-12-07T00:55:10Z",
-  "checksum": "sha256:ad344b9e69e643f7a5e734af1df442d4ab560f6d4833d44e9a12b4965fd36f2d",
+  "fetched_at": "2026-12-14T08:26:21Z",
+  "checksum": "sha256:f6822ce9d3e2500f3a6b07c43aeda76a121a92f7f5f6f2bb58fffb4e77440fc5",
   "transactions": [
     {
       "id": 155019,
@@ -565,7 +565,6 @@
       },
       "toTeam": {
         "id": 5440,
-        "name": "Panama",
         "link": "/api/v1/teams/5440"
       },
       "date": "2019-02-03",
@@ -1183,26 +1182,6 @@
       "description": "Tampa Bay Rays selected the contract of RHP Javy Guerra from Durham Bulls."
     },
     {
-      "id": 657162,
-      "person": {
-        "id": 642770,
-        "fullName": "Javy Guerra",
-        "link": "/api/v1/people/642770",
-        "nameSlug": "javy-guerra-642770"
-      },
-      "toTeam": {
-        "id": 671,
-        "name": "Leones del Escogido",
-        "link": "/api/v1/teams/671"
-      },
-      "date": "2022-10-24",
-      "effectiveDate": "2022-10-24",
-      "resolutionDate": "2022-10-24",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Leones del Escogido activated RHP Javy Guerra."
-    },
-    {
       "id": 657017,
       "person": {
         "id": 642770,
@@ -1221,6 +1200,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Javy Guerra assigned to Leones del Escogido."
+    },
+    {
+      "id": 657162,
+      "person": {
+        "id": 642770,
+        "fullName": "Javy Guerra",
+        "link": "/api/v1/people/642770",
+        "nameSlug": "javy-guerra-642770"
+      },
+      "toTeam": {
+        "id": 671,
+        "name": "Leones del Escogido",
+        "link": "/api/v1/teams/671"
+      },
+      "date": "2022-10-24",
+      "effectiveDate": "2022-10-24",
+      "resolutionDate": "2022-10-24",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Leones del Escogido activated RHP Javy Guerra."
     },
     {
       "id": 660379,
@@ -1243,7 +1242,7 @@
       "description": "Tampa Bay Rays designated RHP Javy Guerra for assignment."
     },
     {
-      "id": 684737,
+      "id": 685007,
       "person": {
         "id": 642770,
         "fullName": "Javy Guerra",
@@ -1263,7 +1262,7 @@
       "description": "Milwaukee Brewers activated RHP Javy Guerra."
     },
     {
-      "id": 685007,
+      "id": 684737,
       "person": {
         "id": 642770,
         "fullName": "Javy Guerra",
@@ -1347,7 +1346,7 @@
       "description": "Milwaukee Brewers designated RHP Javy Guerra for assignment."
     },
     {
-      "id": 687952,
+      "id": 687953,
       "person": {
         "id": 642770,
         "fullName": "Javy Guerra",
@@ -1371,7 +1370,7 @@
       "description": "Milwaukee Brewers traded RHP Javy Guerra to Tampa Bay Rays for Player To Be Named Later."
     },
     {
-      "id": 687953,
+      "id": 687952,
       "person": {
         "id": 642770,
         "fullName": "Javy Guerra",
@@ -1567,26 +1566,6 @@
       "description": "Hanshin Tigers activated RHP Javy Guerra."
     },
     {
-      "id": 877883,
-      "person": {
-        "id": 642770,
-        "fullName": "Javy Guerra",
-        "link": "/api/v1/people/642770",
-        "nameSlug": "javy-guerra-642770"
-      },
-      "toTeam": {
-        "id": 669,
-        "name": "Estrellas Orientales",
-        "link": "/api/v1/teams/669"
-      },
-      "date": "2025-11-28",
-      "effectiveDate": "2025-11-28",
-      "resolutionDate": "2025-11-28",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Estrellas Orientales activated RHP Javy Guerra."
-    },
-    {
       "id": 877881,
       "person": {
         "id": 642770,
@@ -1627,7 +1606,7 @@
       "description": "Estrellas Orientales activated RHP Javy Guerra."
     },
     {
-      "id": 884105,
+      "id": 877883,
       "person": {
         "id": 642770,
         "fullName": "Javy Guerra",
@@ -1635,16 +1614,16 @@
         "nameSlug": "javy-guerra-642770"
       },
       "toTeam": {
-        "id": 144,
-        "name": "Atlanta Braves",
-        "link": "/api/v1/teams/144"
+        "id": 669,
+        "name": "Estrellas Orientales",
+        "link": "/api/v1/teams/669"
       },
-      "date": "2026-01-02",
-      "effectiveDate": "2026-01-02",
-      "resolutionDate": "2026-01-02",
+      "date": "2025-11-28",
+      "effectiveDate": "2025-11-28",
+      "resolutionDate": "2025-11-28",
       "typeCode": "SC",
       "typeDesc": "Status Change",
-      "description": "RHP Javy Guerra roster status changed by Atlanta Braves."
+      "description": "Estrellas Orientales activated RHP Javy Guerra."
     },
     {
       "id": 880607,
@@ -1665,6 +1644,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Atlanta Braves signed free agent RHP Javy Guerra to a minor league contract."
+    },
+    {
+      "id": 884105,
+      "person": {
+        "id": 642770,
+        "fullName": "Javy Guerra",
+        "link": "/api/v1/people/642770",
+        "nameSlug": "javy-guerra-642770"
+      },
+      "toTeam": {
+        "id": 144,
+        "name": "Atlanta Braves",
+        "link": "/api/v1/teams/144"
+      },
+      "date": "2026-01-02",
+      "effectiveDate": "2026-01-02",
+      "resolutionDate": "2026-01-02",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "RHP Javy Guerra roster status changed by Atlanta Braves."
     },
     {
       "id": 885103,
@@ -1807,26 +1806,6 @@
       "description": "Gwinnett Stripers released RHP Javy Guerra."
     },
     {
-      "id": 918264,
-      "person": {
-        "id": 642770,
-        "fullName": "Javy Guerra",
-        "link": "/api/v1/people/642770",
-        "nameSlug": "javy-guerra-642770"
-      },
-      "toTeam": {
-        "id": 145,
-        "name": "Chicago White Sox",
-        "link": "/api/v1/teams/145"
-      },
-      "date": "2026-06-13",
-      "effectiveDate": "2026-06-13",
-      "resolutionDate": "2026-06-13",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Chicago White Sox signed free agent RHP Javy Guerra to a minor league contract."
-    },
-    {
       "id": 918265,
       "person": {
         "id": 642770,
@@ -1845,6 +1824,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Javy Guerra assigned to Charlotte Knights."
+    },
+    {
+      "id": 918264,
+      "person": {
+        "id": 642770,
+        "fullName": "Javy Guerra",
+        "link": "/api/v1/people/642770",
+        "nameSlug": "javy-guerra-642770"
+      },
+      "toTeam": {
+        "id": 145,
+        "name": "Chicago White Sox",
+        "link": "/api/v1/teams/145"
+      },
+      "date": "2026-06-13",
+      "effectiveDate": "2026-06-13",
+      "resolutionDate": "2026-06-13",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Chicago White Sox signed free agent RHP Javy Guerra to a minor league contract."
     },
     {
       "id": 933206,

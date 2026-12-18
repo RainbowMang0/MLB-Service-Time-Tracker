@@ -1,7 +1,7 @@
 {
   "player_id": 429440,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:e9e24cbca7232a670b6d2c13b0f74637aa5c0c3582cdee87709e0b8b69f16336",
+  "fetched_at": "2026-12-14T07:24:29Z",
+  "checksum": "sha256:ac96dad57401aeb36e63fb28610f357cc51d13b86af080f70cd57f3903f8cc48",
   "transactions": [
     {
       "id": 1595,
@@ -588,7 +588,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2012-02-01",
@@ -931,7 +931,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2013-01-31",
@@ -1142,26 +1142,6 @@
       "description": "Toronto Blue Jays sent Edgar Gonzalez outright to Buffalo Bisons."
     },
     {
-      "id": 152512,
-      "person": {
-        "id": 429440,
-        "fullName": "Édgar González",
-        "link": "/api/v1/people/429440",
-        "nameSlug": "edgar-gonzalez-429440"
-      },
-      "toTeam": {
-        "id": 141,
-        "name": "Toronto Blue Jays",
-        "link": "/api/v1/teams/141"
-      },
-      "date": "2013-05-12",
-      "effectiveDate": "2013-05-12",
-      "resolutionDate": "2013-05-12",
-      "typeCode": "DFA",
-      "typeDesc": "Declared Free Agency",
-      "description": "RHP Edgar Gonzalez elected free agency."
-    },
-    {
       "id": 152553,
       "person": {
         "id": 429440,
@@ -1180,6 +1160,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Houston Astros signed free agent RHP Edgar Gonzalez."
+    },
+    {
+      "id": 152512,
+      "person": {
+        "id": 429440,
+        "fullName": "Édgar González",
+        "link": "/api/v1/people/429440",
+        "nameSlug": "edgar-gonzalez-429440"
+      },
+      "toTeam": {
+        "id": 141,
+        "name": "Toronto Blue Jays",
+        "link": "/api/v1/teams/141"
+      },
+      "date": "2013-05-12",
+      "effectiveDate": "2013-05-12",
+      "resolutionDate": "2013-05-12",
+      "typeCode": "DFA",
+      "typeDesc": "Declared Free Agency",
+      "description": "RHP Edgar Gonzalez elected free agency."
     },
     {
       "id": 154690,
@@ -1644,7 +1644,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2018-01-30",
@@ -1884,7 +1884,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2021-01-31",
@@ -2083,26 +2083,6 @@
       "description": "Sultanes de Monterrey placed RHP Edgar Gonzalez on the reserve list."
     },
     {
-      "id": 523239,
-      "person": {
-        "id": 429440,
-        "fullName": "Édgar González",
-        "link": "/api/v1/people/429440",
-        "nameSlug": "edgar-gonzalez-429440"
-      },
-      "toTeam": {
-        "id": 675,
-        "name": "Caneros de los Mochis",
-        "link": "/api/v1/teams/675"
-      },
-      "date": "2021-11-03",
-      "effectiveDate": "2021-11-03",
-      "resolutionDate": "2021-11-03",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Edgar Gonzalez assigned to Caneros de los Mochis."
-    },
-    {
       "id": 603932,
       "person": {
         "id": 429440,
@@ -2121,6 +2101,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Caneros de los Mochis activated RHP Edgar Gonzalez from the reserve list."
+    },
+    {
+      "id": 523239,
+      "person": {
+        "id": 429440,
+        "fullName": "Édgar González",
+        "link": "/api/v1/people/429440",
+        "nameSlug": "edgar-gonzalez-429440"
+      },
+      "toTeam": {
+        "id": 675,
+        "name": "Caneros de los Mochis",
+        "link": "/api/v1/teams/675"
+      },
+      "date": "2021-11-03",
+      "effectiveDate": "2021-11-03",
+      "resolutionDate": "2021-11-03",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Edgar Gonzalez assigned to Caneros de los Mochis."
     },
     {
       "id": 616411,
@@ -2183,7 +2183,7 @@
       "description": "Caneros de los Mochis placed RHP Edgar Gonzalez on the reserve list."
     },
     {
-      "id": 660578,
+      "id": 661279,
       "person": {
         "id": 429440,
         "fullName": "Édgar González",
@@ -2203,7 +2203,7 @@
       "description": "Tomateros de Culiacan activated RHP Edgar Gonzalez."
     },
     {
-      "id": 661279,
+      "id": 660578,
       "person": {
         "id": 429440,
         "fullName": "Édgar González",
@@ -2287,26 +2287,6 @@
       "description": "Saraperos de Saltillo released RHP Edgar Gonzalez."
     },
     {
-      "id": 685923,
-      "person": {
-        "id": 429440,
-        "fullName": "Édgar González",
-        "link": "/api/v1/people/429440",
-        "nameSlug": "edgar-gonzalez-429440"
-      },
-      "toTeam": {
-        "id": 528,
-        "name": "Rieleros de Aguascalientes",
-        "link": "/api/v1/teams/528"
-      },
-      "date": "2023-03-30",
-      "effectiveDate": "2023-03-30",
-      "resolutionDate": "2023-03-30",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Rieleros de Aguascalientes activated RHP Edgar Gonzalez."
-    },
-    {
       "id": 679651,
       "person": {
         "id": 429440,
@@ -2325,6 +2305,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Rieleros de Aguascalientes signed free agent RHP Edgar Gonzalez."
+    },
+    {
+      "id": 685923,
+      "person": {
+        "id": 429440,
+        "fullName": "Édgar González",
+        "link": "/api/v1/people/429440",
+        "nameSlug": "edgar-gonzalez-429440"
+      },
+      "toTeam": {
+        "id": 528,
+        "name": "Rieleros de Aguascalientes",
+        "link": "/api/v1/teams/528"
+      },
+      "date": "2023-03-30",
+      "effectiveDate": "2023-03-30",
+      "resolutionDate": "2023-03-30",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Rieleros de Aguascalientes activated RHP Edgar Gonzalez."
     },
     {
       "id": 689246,

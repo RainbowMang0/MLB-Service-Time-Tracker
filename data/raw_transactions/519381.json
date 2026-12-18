@@ -1,7 +1,7 @@
 {
   "player_id": 519381,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:afde1cef43c47f87b4f00a4baa6f19cb7acd9550167b6f118096f2abdac33b0e",
+  "fetched_at": "2026-12-14T07:55:15Z",
+  "checksum": "sha256:11a4c26268243fa41620a5e0b8addbd211c259420f5aa9e0f16774200ac10b73",
   "transactions": [
     {
       "id": 371050,
@@ -1075,30 +1075,6 @@
       "description": "Toronto Blue Jays optioned LHP Pat Venditte to Buffalo Bisons."
     },
     {
-      "id": 282761,
-      "person": {
-        "id": 519381,
-        "fullName": "Pat Venditte",
-        "link": "/api/v1/people/519381",
-        "nameSlug": "pat-venditte-519381"
-      },
-      "fromTeam": {
-        "id": 141,
-        "name": "Toronto Blue Jays",
-        "link": "/api/v1/teams/141"
-      },
-      "toTeam": {
-        "id": 136,
-        "name": "Seattle Mariners",
-        "link": "/api/v1/teams/136"
-      },
-      "date": "2016-08-06",
-      "effectiveDate": "2016-08-06",
-      "typeCode": "TR",
-      "typeDesc": "Trade",
-      "description": "Toronto Blue Jays traded LHP Pat Venditte to Seattle Mariners for Player To Be Named Later."
-    },
-    {
       "id": 282783,
       "person": {
         "id": 519381,
@@ -1121,6 +1097,30 @@
       "typeCode": "OPT",
       "typeDesc": "Optioned",
       "description": "Seattle Mariners optioned LHP Pat Venditte to Tacoma Rainiers."
+    },
+    {
+      "id": 282761,
+      "person": {
+        "id": 519381,
+        "fullName": "Pat Venditte",
+        "link": "/api/v1/people/519381",
+        "nameSlug": "pat-venditte-519381"
+      },
+      "fromTeam": {
+        "id": 141,
+        "name": "Toronto Blue Jays",
+        "link": "/api/v1/teams/141"
+      },
+      "toTeam": {
+        "id": 136,
+        "name": "Seattle Mariners",
+        "link": "/api/v1/teams/136"
+      },
+      "date": "2016-08-06",
+      "effectiveDate": "2016-08-06",
+      "typeCode": "TR",
+      "typeDesc": "Trade",
+      "description": "Toronto Blue Jays traded LHP Pat Venditte to Seattle Mariners for Player To Be Named Later."
     },
     {
       "id": 285448,
@@ -1920,7 +1920,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2020-01-21",
@@ -1940,7 +1940,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2020-07-14",
@@ -2055,30 +2055,6 @@
       "description": "Miami Marlins transferred SHP Pat Venditte from the 10-day injured list to the 60-day injured list. Right oblique strain."
     },
     {
-      "id": 454417,
-      "person": {
-        "id": 519381,
-        "fullName": "Pat Venditte",
-        "link": "/api/v1/people/519381",
-        "nameSlug": "pat-venditte-519381"
-      },
-      "fromTeam": {
-        "id": 146,
-        "name": "Miami Marlins",
-        "link": "/api/v1/teams/146"
-      },
-      "toTeam": {
-        "id": 3898,
-        "name": "Wichita Wind Surge",
-        "link": "/api/v1/teams/3898"
-      },
-      "date": "2020-10-28",
-      "effectiveDate": "2020-10-28",
-      "typeCode": "OUT",
-      "typeDesc": "Outrighted",
-      "description": "Miami Marlins sent SHP Pat Venditte outright to Wichita Wind Surge."
-    },
-    {
       "id": 454411,
       "person": {
         "id": 519381,
@@ -2099,6 +2075,30 @@
       "description": "SHP Pat Venditte roster status changed by Miami Marlins."
     },
     {
+      "id": 454417,
+      "person": {
+        "id": 519381,
+        "fullName": "Pat Venditte",
+        "link": "/api/v1/people/519381",
+        "nameSlug": "pat-venditte-519381"
+      },
+      "fromTeam": {
+        "id": 146,
+        "name": "Miami Marlins",
+        "link": "/api/v1/teams/146"
+      },
+      "toTeam": {
+        "id": 3898,
+        "name": "Wichita Turbo Tubs",
+        "link": "/api/v1/teams/3898"
+      },
+      "date": "2020-10-28",
+      "effectiveDate": "2020-10-28",
+      "typeCode": "OUT",
+      "typeDesc": "Outrighted",
+      "description": "Miami Marlins sent SHP Pat Venditte outright to Wichita Wind Surge."
+    },
+    {
       "id": 454471,
       "person": {
         "id": 519381,
@@ -2108,7 +2108,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2020-10-29",

@@ -1,7 +1,7 @@
 {
   "player_id": 666277,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:185414cbd75631085f0727f3281262fda47a0828f06d7e8ea2916a8169b3d847",
+  "fetched_at": "2026-12-14T08:34:06Z",
+  "checksum": "sha256:5c7a7f0e8feeb6d4655093d37898e657b2c3fdc491ec9d3bcb3c8f2a562cb809",
   "transactions": [
     {
       "id": 243296,
@@ -152,6 +152,26 @@
       "description": "Clinton LumberKings activated RHP George Soriano from the 7-day injured list."
     },
     {
+      "id": 469223,
+      "person": {
+        "id": 666277,
+        "fullName": "George Soriano",
+        "link": "/api/v1/people/666277",
+        "nameSlug": "george-soriano-666277"
+      },
+      "toTeam": {
+        "id": 3898,
+        "name": "Wichita Turbo Tubs",
+        "link": "/api/v1/teams/3898"
+      },
+      "date": "2019-11-19",
+      "effectiveDate": "2019-11-19",
+      "resolutionDate": "2019-11-19",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP George Soriano assigned to Wichita Wind Surge."
+    },
+    {
       "id": 441870,
       "person": {
         "id": 666277,
@@ -166,7 +186,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2019-11-19",
@@ -174,26 +194,6 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP George Soriano assigned to Wichita Wind Surge from Clinton LumberKings."
-    },
-    {
-      "id": 469223,
-      "person": {
-        "id": 666277,
-        "fullName": "George Soriano",
-        "link": "/api/v1/people/666277",
-        "nameSlug": "george-soriano-666277"
-      },
-      "toTeam": {
-        "id": 3898,
-        "name": "Wichita Wind Surge",
-        "link": "/api/v1/teams/3898"
-      },
-      "date": "2019-11-19",
-      "effectiveDate": "2019-11-19",
-      "resolutionDate": "2019-11-19",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP George Soriano assigned to Wichita Wind Surge."
     },
     {
       "id": 481962,

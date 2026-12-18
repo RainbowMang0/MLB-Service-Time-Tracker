@@ -1,7 +1,7 @@
 {
   "player_id": 660821,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:26843e1fe94e53500c98b0af965005968fb1739c040a9712cb0969a636c9304f",
+  "fetched_at": "2026-12-14T08:26:21Z",
+  "checksum": "sha256:d3a3a219d28b4216437233ecd796507aba823079c7e755256b7d65165e185610",
   "transactions": [
     {
       "id": 369923,
@@ -396,30 +396,6 @@
       "description": "RF Jesus Sanchez assigned to Durham Bulls from Montgomery Biscuits."
     },
     {
-      "id": 421024,
-      "person": {
-        "id": 660821,
-        "fullName": "Jesús Sánchez",
-        "link": "/api/v1/people/660821",
-        "nameSlug": "jesus-sanchez-660821"
-      },
-      "fromTeam": {
-        "id": 139,
-        "name": "Tampa Bay Rays",
-        "link": "/api/v1/teams/139"
-      },
-      "toTeam": {
-        "id": 146,
-        "name": "Miami Marlins",
-        "link": "/api/v1/teams/146"
-      },
-      "date": "2019-07-31",
-      "effectiveDate": "2019-07-31",
-      "typeCode": "TR",
-      "typeDesc": "Trade",
-      "description": "Miami Marlins traded RHP Nick Anderson and RHP Trevor Richards to Tampa Bay Rays for RF Jesus Sanchez and RHP Ryne Stanek."
-    },
-    {
       "id": 421062,
       "person": {
         "id": 660821,
@@ -442,6 +418,30 @@
       "typeCode": "OPT",
       "typeDesc": "Optioned",
       "description": "Miami Marlins optioned RF Jesus Sanchez to New Orleans Baby Cakes."
+    },
+    {
+      "id": 421024,
+      "person": {
+        "id": 660821,
+        "fullName": "Jesús Sánchez",
+        "link": "/api/v1/people/660821",
+        "nameSlug": "jesus-sanchez-660821"
+      },
+      "fromTeam": {
+        "id": 139,
+        "name": "Tampa Bay Rays",
+        "link": "/api/v1/teams/139"
+      },
+      "toTeam": {
+        "id": 146,
+        "name": "Miami Marlins",
+        "link": "/api/v1/teams/146"
+      },
+      "date": "2019-07-31",
+      "effectiveDate": "2019-07-31",
+      "typeCode": "TR",
+      "typeDesc": "Trade",
+      "description": "Miami Marlins traded RHP Nick Anderson and RHP Trevor Richards to Tampa Bay Rays for RF Jesus Sanchez and RHP Ryne Stanek."
     },
     {
       "id": 428907,
@@ -482,7 +482,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2020-03-10",
@@ -663,6 +663,26 @@
       "description": "CF Jesus Sanchez assigned to Miami Marlins."
     },
     {
+      "id": 478990,
+      "person": {
+        "id": 660821,
+        "fullName": "Jesús Sánchez",
+        "link": "/api/v1/people/660821",
+        "nameSlug": "jesus-sanchez-660821"
+      },
+      "toTeam": {
+        "id": 146,
+        "name": "Miami Marlins",
+        "link": "/api/v1/teams/146"
+      },
+      "date": "2021-04-20",
+      "effectiveDate": "2021-04-20",
+      "resolutionDate": "2021-04-20",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Miami Marlins activated CF Jesus Sanchez from the 10-day injured list."
+    },
+    {
       "id": 478991,
       "person": {
         "id": 660821,
@@ -687,26 +707,6 @@
       "description": "Miami Marlins optioned CF Jesus Sanchez to Marlins Alternate Training Site."
     },
     {
-      "id": 478990,
-      "person": {
-        "id": 660821,
-        "fullName": "Jesús Sánchez",
-        "link": "/api/v1/people/660821",
-        "nameSlug": "jesus-sanchez-660821"
-      },
-      "toTeam": {
-        "id": 146,
-        "name": "Miami Marlins",
-        "link": "/api/v1/teams/146"
-      },
-      "date": "2021-04-20",
-      "effectiveDate": "2021-04-20",
-      "resolutionDate": "2021-04-20",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Miami Marlins activated CF Jesus Sanchez from the 10-day injured list."
-    },
-    {
       "id": 479772,
       "person": {
         "id": 660821,
@@ -727,7 +727,7 @@
       "description": "Marlins Organization activated CF Jesus Sanchez. ABS test."
     },
     {
-      "id": 489668,
+      "id": 482016,
       "person": {
         "id": 660821,
         "fullName": "Jesús Sánchez",
@@ -747,7 +747,7 @@
       "description": "CF Jesus Sanchez assigned to Jacksonville Jumbo Shrimp."
     },
     {
-      "id": 482016,
+      "id": 489668,
       "person": {
         "id": 660821,
         "fullName": "Jesús Sánchez",
@@ -1089,7 +1089,7 @@
       "description": "Miami Marlins sent CF Jesús Sánchez on a rehab assignment to Jacksonville Jumbo Shrimp."
     },
     {
-      "id": 696404,
+      "id": 696447,
       "person": {
         "id": 660821,
         "fullName": "Jesús Sánchez",
@@ -1114,7 +1114,7 @@
       "description": "Miami Marlins sent CF Jesús Sánchez on a rehab assignment to Jacksonville Jumbo Shrimp."
     },
     {
-      "id": 696447,
+      "id": 696404,
       "person": {
         "id": 660821,
         "fullName": "Jesús Sánchez",
@@ -1218,6 +1218,31 @@
       "description": "Miami Marlins placed RF Jesús Sánchez on the 10-day injured list retroactive to March 24, 2025. Left oblique strain."
     },
     {
+      "id": 828843,
+      "person": {
+        "id": 660821,
+        "fullName": "Jesús Sánchez",
+        "link": "/api/v1/people/660821",
+        "nameSlug": "jesus-sanchez-660821"
+      },
+      "fromTeam": {
+        "id": 146,
+        "name": "Miami Marlins",
+        "link": "/api/v1/teams/146"
+      },
+      "toTeam": {
+        "id": 564,
+        "name": "Jacksonville Jumbo Shrimp",
+        "link": "/api/v1/teams/564"
+      },
+      "date": "2025-04-10",
+      "effectiveDate": "2025-04-10",
+      "resolutionDate": "2025-04-10",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "Miami Marlins sent RF Jesús Sánchez on a rehab assignment to Jacksonville Jumbo Shrimp."
+    },
+    {
       "id": 827473,
       "person": {
         "id": 660821,
@@ -1244,31 +1269,6 @@
     },
     {
       "id": 827457,
-      "person": {
-        "id": 660821,
-        "fullName": "Jesús Sánchez",
-        "link": "/api/v1/people/660821",
-        "nameSlug": "jesus-sanchez-660821"
-      },
-      "fromTeam": {
-        "id": 146,
-        "name": "Miami Marlins",
-        "link": "/api/v1/teams/146"
-      },
-      "toTeam": {
-        "id": 564,
-        "name": "Jacksonville Jumbo Shrimp",
-        "link": "/api/v1/teams/564"
-      },
-      "date": "2025-04-10",
-      "effectiveDate": "2025-04-10",
-      "resolutionDate": "2025-04-10",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "Miami Marlins sent RF Jesús Sánchez on a rehab assignment to Jacksonville Jumbo Shrimp."
-    },
-    {
-      "id": 828843,
       "person": {
         "id": 660821,
         "fullName": "Jesús Sánchez",
@@ -1536,7 +1536,7 @@
       "description": "Toronto Blue Jays sent RF Jesús Sánchez on a rehab assignment to Dunedin Blue Jays."
     },
     {
-      "id": 931989,
+      "id": 933646,
       "person": {
         "id": 660821,
         "fullName": "Jesús Sánchez",
@@ -1561,7 +1561,7 @@
       "description": "Toronto Blue Jays sent RF Jesús Sánchez on a rehab assignment to Buffalo Bisons."
     },
     {
-      "id": 933646,
+      "id": 931989,
       "person": {
         "id": 660821,
         "fullName": "Jesús Sánchez",

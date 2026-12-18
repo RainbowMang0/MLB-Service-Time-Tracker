@@ -1,28 +1,8 @@
 {
   "player_id": 592865,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:6626e53e8ab85891ed92c5f0ff7750caaf6126291e38293d45dbd490088acf3a",
+  "fetched_at": "2026-12-14T08:03:03Z",
+  "checksum": "sha256:323ace6fd54ddc623db40026b62f3b68db62785cb7ac733f03edc839f2cec891",
   "transactions": [
-    {
-      "id": 158548,
-      "person": {
-        "id": 592865,
-        "fullName": "Taylor Williams",
-        "link": "/api/v1/people/592865",
-        "nameSlug": "taylor-williams-592865"
-      },
-      "toTeam": {
-        "id": 158,
-        "name": "Milwaukee Brewers",
-        "link": "/api/v1/teams/158"
-      },
-      "date": "2013-06-17",
-      "effectiveDate": "2013-06-17",
-      "resolutionDate": "2013-06-17",
-      "typeCode": "SGN",
-      "typeDesc": "Signed",
-      "description": "Milwaukee Brewers signed RHP Taylor Williams."
-    },
     {
       "id": 158549,
       "person": {
@@ -42,6 +22,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Taylor Williams assigned to Helena Brewers."
+    },
+    {
+      "id": 158548,
+      "person": {
+        "id": 592865,
+        "fullName": "Taylor Williams",
+        "link": "/api/v1/people/592865",
+        "nameSlug": "taylor-williams-592865"
+      },
+      "toTeam": {
+        "id": 158,
+        "name": "Milwaukee Brewers",
+        "link": "/api/v1/teams/158"
+      },
+      "date": "2013-06-17",
+      "effectiveDate": "2013-06-17",
+      "resolutionDate": "2013-06-17",
+      "typeCode": "SGN",
+      "typeDesc": "Signed",
+      "description": "Milwaukee Brewers signed RHP Taylor Williams."
     },
     {
       "id": 183181,
@@ -1296,26 +1296,6 @@
       "description": "RHP Taylor Williams assigned to Sacramento River Cats."
     },
     {
-      "id": 611744,
-      "person": {
-        "id": 592865,
-        "fullName": "Taylor Williams",
-        "link": "/api/v1/people/592865",
-        "nameSlug": "taylor-williams-592865"
-      },
-      "toTeam": {
-        "id": 137,
-        "name": "San Francisco Giants",
-        "link": "/api/v1/teams/137"
-      },
-      "date": "2022-03-27",
-      "effectiveDate": "2022-03-27",
-      "resolutionDate": "2022-03-27",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "RHP Taylor Williams roster status changed by San Francisco Giants."
-    },
-    {
       "id": 608653,
       "person": {
         "id": 592865,
@@ -1334,6 +1314,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Taylor Williams assigned to San Francisco Giants."
+    },
+    {
+      "id": 611744,
+      "person": {
+        "id": 592865,
+        "fullName": "Taylor Williams",
+        "link": "/api/v1/people/592865",
+        "nameSlug": "taylor-williams-592865"
+      },
+      "toTeam": {
+        "id": 137,
+        "name": "San Francisco Giants",
+        "link": "/api/v1/teams/137"
+      },
+      "date": "2022-03-27",
+      "effectiveDate": "2022-03-27",
+      "resolutionDate": "2022-03-27",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "RHP Taylor Williams roster status changed by San Francisco Giants."
     },
     {
       "id": 638167,
@@ -1625,7 +1625,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2024-02-01",

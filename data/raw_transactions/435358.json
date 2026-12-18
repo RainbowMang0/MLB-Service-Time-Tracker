@@ -1,7 +1,7 @@
 {
   "player_id": 435358,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:eb3e827920b34d353932868caefba379361c4eb4ba74eb3172c7360f63cb9879",
+  "fetched_at": "2026-12-14T07:24:29Z",
+  "checksum": "sha256:f1cb2f80e42e3a8c22aab11defaee96690fe7e9ef5837967a90fda50f0ce9b1b",
   "transactions": [
     {
       "id": 13618,
@@ -503,7 +503,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2016-01-27",
@@ -534,26 +534,6 @@
       "description": "1B Yuniesky Betancourt assigned to Estrellas de Norte."
     },
     {
-      "id": 297314,
-      "person": {
-        "id": 435358,
-        "fullName": "Yuniesky Betancourt",
-        "link": "/api/v1/people/435358",
-        "nameSlug": "yuniesky-betancourt-435358"
-      },
-      "toTeam": {
-        "id": 1192,
-        "name": "Mexico Rojo",
-        "link": "/api/v1/teams/1192"
-      },
-      "date": "2017-01-29",
-      "effectiveDate": "2017-01-29",
-      "resolutionDate": "2017-01-29",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "SS Yuniesky Betancourt assigned to Mexico."
-    },
-    {
       "id": 297289,
       "person": {
         "id": 435358,
@@ -572,6 +552,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "1B Yuniesky Betancourt assigned to Mexico."
+    },
+    {
+      "id": 297314,
+      "person": {
+        "id": 435358,
+        "fullName": "Yuniesky Betancourt",
+        "link": "/api/v1/people/435358",
+        "nameSlug": "yuniesky-betancourt-435358"
+      },
+      "toTeam": {
+        "id": 1192,
+        "name": "Mexico",
+        "link": "/api/v1/teams/1192"
+      },
+      "date": "2017-01-29",
+      "effectiveDate": "2017-01-29",
+      "resolutionDate": "2017-01-29",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS Yuniesky Betancourt assigned to Mexico."
     },
     {
       "id": 301782,

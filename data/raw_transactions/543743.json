@@ -1,7 +1,7 @@
 {
   "player_id": 543743,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:78c13d217efd81c018faf8c925dc5ff5336855cf043cd819b71b87ec2b360785",
+  "fetched_at": "2026-12-14T07:55:15Z",
+  "checksum": "sha256:b55091197fa48a038f2a275a856de9f5381f28c175c1f0c3b543bf8a17098bfd",
   "transactions": [
     {
       "id": 14842,
@@ -717,7 +717,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2015-01-28",
@@ -788,26 +788,6 @@
       "description": "OF Dave Sappelt assigned to Mexican League Sur All-Stars."
     },
     {
-      "id": 229468,
-      "person": {
-        "id": 543743,
-        "fullName": "Dave Sappelt",
-        "link": "/api/v1/people/543743",
-        "nameSlug": "dave-sappelt-543743"
-      },
-      "toTeam": {
-        "id": 523,
-        "name": "Piratas de Campeche",
-        "link": "/api/v1/teams/523"
-      },
-      "date": "2015-06-09",
-      "effectiveDate": "2015-06-09",
-      "resolutionDate": "2015-06-09",
-      "typeCode": "REL",
-      "typeDesc": "Released",
-      "description": "Piratas de Campeche released OF Dave Sappelt."
-    },
-    {
       "id": 229810,
       "person": {
         "id": 543743,
@@ -826,6 +806,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Boston Red Sox signed free agent OF Dave Sappelt to a minor league contract."
+    },
+    {
+      "id": 229468,
+      "person": {
+        "id": 543743,
+        "fullName": "Dave Sappelt",
+        "link": "/api/v1/people/543743",
+        "nameSlug": "dave-sappelt-543743"
+      },
+      "toTeam": {
+        "id": 523,
+        "name": "Piratas de Campeche",
+        "link": "/api/v1/teams/523"
+      },
+      "date": "2015-06-09",
+      "effectiveDate": "2015-06-09",
+      "resolutionDate": "2015-06-09",
+      "typeCode": "REL",
+      "typeDesc": "Released",
+      "description": "Piratas de Campeche released OF Dave Sappelt."
     },
     {
       "id": 229811,

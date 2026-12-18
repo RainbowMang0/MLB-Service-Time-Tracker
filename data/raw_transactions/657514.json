@@ -1,7 +1,7 @@
 {
   "player_id": 657514,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:9937ce43ba89cb30cbbb3280c642d330199cfdd5330a70c82837e2e567124c7f",
+  "fetched_at": "2026-12-14T08:26:21Z",
+  "checksum": "sha256:cd5b8d0534b8251ed19f467b2307c6af5b645a3aa2465338b65f5ad78047034b",
   "transactions": [
     {
       "id": 194069,
@@ -616,6 +616,26 @@
       "description": "LHP Brennan Bernardino assigned to Tigres del Licey."
     },
     {
+      "id": 471544,
+      "person": {
+        "id": 657514,
+        "fullName": "Brennan Bernardino",
+        "link": "/api/v1/people/657514",
+        "nameSlug": "brennan-bernardino-657514"
+      },
+      "toTeam": {
+        "id": 674,
+        "name": "Charros de Jalisco",
+        "link": "/api/v1/teams/674"
+      },
+      "date": "2020-11-17",
+      "effectiveDate": "2020-11-17",
+      "resolutionDate": "2020-11-17",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Brennan Bernardino assigned to Charros de Jalisco."
+    },
+    {
       "id": 471734,
       "person": {
         "id": 657514,
@@ -637,26 +657,6 @@
     },
     {
       "id": 455732,
-      "person": {
-        "id": 657514,
-        "fullName": "Brennan Bernardino",
-        "link": "/api/v1/people/657514",
-        "nameSlug": "brennan-bernardino-657514"
-      },
-      "toTeam": {
-        "id": 674,
-        "name": "Charros de Jalisco",
-        "link": "/api/v1/teams/674"
-      },
-      "date": "2020-11-17",
-      "effectiveDate": "2020-11-17",
-      "resolutionDate": "2020-11-17",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "LHP Brennan Bernardino assigned to Charros de Jalisco."
-    },
-    {
-      "id": 471544,
       "person": {
         "id": 657514,
         "fullName": "Brennan Bernardino",
@@ -765,7 +765,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2022-01-24",
@@ -1728,7 +1728,7 @@
       "description": "Boston Red Sox activated LHP Brennan Bernardino from the bereavement list."
     },
     {
-      "id": 862602,
+      "id": 862130,
       "person": {
         "id": 657514,
         "fullName": "Brennan Bernardino",
@@ -1748,7 +1748,7 @@
       "description": "Worcester Red Sox activated LHP Brennan Bernardino."
     },
     {
-      "id": 862130,
+      "id": 862602,
       "person": {
         "id": 657514,
         "fullName": "Brennan Bernardino",

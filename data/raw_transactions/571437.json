@@ -1,7 +1,7 @@
 {
   "player_id": 571437,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:61884835dbad80ea97bd62c978bfbe3a09b97a943144fb651f0674fcafba15df",
+  "fetched_at": "2026-12-14T08:03:03Z",
+  "checksum": "sha256:d262a3ab581c5111dedeae670e14e4b32b907ad4ac4f3f6f6c35ac14a3d5959b",
   "transactions": [
     {
       "id": 15610,
@@ -1323,7 +1323,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2024-02-01",
@@ -1434,26 +1434,6 @@
       "description": "Algodoneros Union Laguna activated RF Aaron Altherr from the reserve list."
     },
     {
-      "id": 830412,
-      "person": {
-        "id": 571437,
-        "fullName": "Aaron Altherr",
-        "link": "/api/v1/people/571437",
-        "nameSlug": "aaron-altherr-571437"
-      },
-      "toTeam": {
-        "id": 447,
-        "name": "Algodoneros Union Laguna",
-        "link": "/api/v1/teams/447"
-      },
-      "date": "2024-08-17",
-      "effectiveDate": "2024-08-17",
-      "resolutionDate": "2024-08-17",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Vaqueros Union Laguna placed RF Aaron Altherr on the reserve list."
-    },
-    {
       "id": 795096,
       "person": {
         "id": 571437,
@@ -1472,6 +1452,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Algodoneros Union Laguna placed RF Aaron Altherr on the reserve list."
+    },
+    {
+      "id": 830412,
+      "person": {
+        "id": 571437,
+        "fullName": "Aaron Altherr",
+        "link": "/api/v1/people/571437",
+        "nameSlug": "aaron-altherr-571437"
+      },
+      "toTeam": {
+        "id": 447,
+        "name": "Algodoneros Union Laguna",
+        "link": "/api/v1/teams/447"
+      },
+      "date": "2024-08-17",
+      "effectiveDate": "2024-08-17",
+      "resolutionDate": "2024-08-17",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Vaqueros Union Laguna placed RF Aaron Altherr on the reserve list."
     }
   ]
 }

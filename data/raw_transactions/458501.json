@@ -1,7 +1,7 @@
 {
   "player_id": 458501,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:c88e6b107dc70ccd6e52518a2cb3472473ef5520627bfff261d68f54c8a1a314",
+  "fetched_at": "2026-12-14T07:39:33Z",
+  "checksum": "sha256:b89b6b68e37f9bd3e38a50c32e708d5b1cd286dbbde15dc1ba8cb167ec8d1258",
   "transactions": [
     {
       "id": 153986,
@@ -128,7 +128,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2010-02-01",
@@ -829,26 +829,6 @@
       "description": "Toros de Tijuana activated SS Luis Alfonso Cruz."
     },
     {
-      "id": 471689,
-      "person": {
-        "id": 458501,
-        "fullName": "Luis Alfonso Cruz",
-        "link": "/api/v1/people/458501",
-        "nameSlug": "luis-alfonso-cruz-458501"
-      },
-      "toTeam": {
-        "id": 677,
-        "name": "Naranjeros de Hermosillo",
-        "link": "/api/v1/teams/677"
-      },
-      "date": "2019-10-29",
-      "effectiveDate": "2019-10-29",
-      "resolutionDate": "2019-10-29",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "3B Luis Alfonso Cruz and  assigned to Naranjeros de Hermosillo."
-    },
-    {
       "id": 431528,
       "person": {
         "id": 458501,
@@ -867,6 +847,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "SS Luis Alfonso Cruz assigned to Naranjeros de Hermosillo."
+    },
+    {
+      "id": 471689,
+      "person": {
+        "id": 458501,
+        "fullName": "Luis Alfonso Cruz",
+        "link": "/api/v1/people/458501",
+        "nameSlug": "luis-alfonso-cruz-458501"
+      },
+      "toTeam": {
+        "id": 677,
+        "name": "Naranjeros de Hermosillo",
+        "link": "/api/v1/teams/677"
+      },
+      "date": "2019-10-29",
+      "effectiveDate": "2019-10-29",
+      "resolutionDate": "2019-10-29",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "3B Luis Alfonso Cruz and  assigned to Naranjeros de Hermosillo."
     },
     {
       "id": 471499,

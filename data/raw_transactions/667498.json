@@ -1,7 +1,7 @@
 {
   "player_id": 667498,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:88cb54483a2f0fd9f373a1644d16f3b5176d2fb3af9d7bebd0c653fb8fc7ea48",
+  "fetched_at": "2026-12-13T03:59:52Z",
+  "checksum": "sha256:efd290e58f1ca8c5ffa810a693fa0e2ac964d74e925560f4068cd2b992e7f6fd",
   "transactions": [
     {
       "id": 255162,
@@ -2021,6 +2021,26 @@
       "typeCode": "REL",
       "typeDesc": "Released",
       "description": "Guerreros de Oaxaca released RHP Robert Dugger."
+    },
+    {
+      "id": 952534,
+      "person": {
+        "id": 667498,
+        "fullName": "Robert Dugger",
+        "link": "/api/v1/people/667498",
+        "nameSlug": "robert-dugger-667498"
+      },
+      "toTeam": {
+        "id": 6483,
+        "name": "Jaguares de Nayarit",
+        "link": "/api/v1/teams/6483"
+      },
+      "date": "2026-12-12",
+      "effectiveDate": "2026-12-12",
+      "resolutionDate": "2026-12-12",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Robert Dugger assigned to Jaguares de Nayarit."
     }
   ]
 }

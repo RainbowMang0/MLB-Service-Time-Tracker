@@ -1,7 +1,7 @@
 {
   "player_id": 678316,
-  "fetched_at": "2026-11-23T00:26:03Z",
-  "checksum": "sha256:6ab68677914be8e3e39c5d88eee6f8e7584098be29a914562d2d16e087b2d1fa",
+  "fetched_at": "2026-12-14T08:49:26Z",
+  "checksum": "sha256:f041fcd1005e857ac8226329acbf064fd5918674f2d2a7d9e9de42d2f8b78b78",
   "transactions": [
     {
       "id": 334973,
@@ -68,7 +68,7 @@
       "description": "LHP Omar Cruz assigned to Tri-City Dust Devils from AZL Padres 1."
     },
     {
-      "id": 470500,
+      "id": 378836,
       "person": {
         "id": 678316,
         "fullName": "Omar Cruz",
@@ -88,7 +88,7 @@
       "description": "LHP Omar Cruz assigned to San Diego Padres Futures."
     },
     {
-      "id": 378836,
+      "id": 470500,
       "person": {
         "id": 678316,
         "fullName": "Omar Cruz",
@@ -172,7 +172,7 @@
       "description": "Fort Wayne TinCaps activated LHP Omar Cruz from the 7-day injured list."
     },
     {
-      "id": 470499,
+      "id": 428635,
       "person": {
         "id": 678316,
         "fullName": "Omar Cruz",
@@ -192,7 +192,7 @@
       "description": "LHP Omar Cruz assigned to San Diego Padres Futures."
     },
     {
-      "id": 428635,
+      "id": 470499,
       "person": {
         "id": 678316,
         "fullName": "Omar Cruz",
@@ -837,7 +837,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2024-02-01",
@@ -1308,26 +1308,6 @@
       "description": "Naranjeros de Hermosillo placed LHP Omar Cruz on the reserve list."
     },
     {
-      "id": 884140,
-      "person": {
-        "id": 678316,
-        "fullName": "Omar Cruz",
-        "link": "/api/v1/people/678316",
-        "nameSlug": "omar-cruz-678316"
-      },
-      "toTeam": {
-        "id": 677,
-        "name": "Naranjeros de Hermosillo",
-        "link": "/api/v1/teams/677"
-      },
-      "date": "2025-12-27",
-      "effectiveDate": "2025-12-27",
-      "resolutionDate": "2025-12-27",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Naranjeros de Hermosillo activated LHP Omar Cruz from the reserve list."
-    },
-    {
       "id": 879769,
       "person": {
         "id": 678316,
@@ -1348,7 +1328,27 @@
       "description": "Naranjeros de Hermosillo activated LHP Omar Cruz from the reserve list."
     },
     {
-      "id": 884139,
+      "id": 884140,
+      "person": {
+        "id": 678316,
+        "fullName": "Omar Cruz",
+        "link": "/api/v1/people/678316",
+        "nameSlug": "omar-cruz-678316"
+      },
+      "toTeam": {
+        "id": 677,
+        "name": "Naranjeros de Hermosillo",
+        "link": "/api/v1/teams/677"
+      },
+      "date": "2025-12-27",
+      "effectiveDate": "2025-12-27",
+      "resolutionDate": "2025-12-27",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Naranjeros de Hermosillo activated LHP Omar Cruz from the reserve list."
+    },
+    {
+      "id": 894483,
       "person": {
         "id": 678316,
         "fullName": "Omar Cruz",
@@ -1363,9 +1363,9 @@
       "date": "2026-02-04",
       "effectiveDate": "2026-02-04",
       "resolutionDate": "2026-02-04",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "LHP Omar Cruz assigned to El Paso Chihuahuas."
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "El Paso Chihuahuas activated LHP Omar Cruz."
     },
     {
       "id": 884138,
@@ -1388,7 +1388,7 @@
       "description": "San Diego Padres signed free agent LHP Omar Cruz to a minor league contract and invited him to spring training."
     },
     {
-      "id": 894483,
+      "id": 884139,
       "person": {
         "id": 678316,
         "fullName": "Omar Cruz",
@@ -1403,9 +1403,9 @@
       "date": "2026-02-04",
       "effectiveDate": "2026-02-04",
       "resolutionDate": "2026-02-04",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "El Paso Chihuahuas activated LHP Omar Cruz."
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Omar Cruz assigned to El Paso Chihuahuas."
     },
     {
       "id": 903057,
@@ -1452,26 +1452,6 @@
       "description": "San Antonio Missions placed LHP Omar Cruz on the 7-day injured list."
     },
     {
-      "id": 927776,
-      "person": {
-        "id": 678316,
-        "fullName": "Omar Cruz",
-        "link": "/api/v1/people/678316",
-        "nameSlug": "omar-cruz-678316"
-      },
-      "toTeam": {
-        "id": 510,
-        "name": "San Antonio Missions",
-        "link": "/api/v1/teams/510"
-      },
-      "date": "2026-07-15",
-      "effectiveDate": "2026-07-15",
-      "resolutionDate": "2026-07-15",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "San Antonio Missions placed LHP Omar Cruz on the full-season injured list."
-    },
-    {
       "id": 927781,
       "person": {
         "id": 678316,
@@ -1492,7 +1472,7 @@
       "description": "San Antonio Missions placed LHP Omar Cruz on the full-season injured list."
     },
     {
-      "id": 949546,
+      "id": 927776,
       "person": {
         "id": 678316,
         "fullName": "Omar Cruz",
@@ -1504,12 +1484,12 @@
         "name": "San Antonio Missions",
         "link": "/api/v1/teams/510"
       },
-      "date": "2026-11-02",
-      "effectiveDate": "2026-11-02",
-      "resolutionDate": "2026-11-02",
-      "typeCode": "DFA",
-      "typeDesc": "Declared Free Agency",
-      "description": "LHP Omar Cruz elected free agency."
+      "date": "2026-07-15",
+      "effectiveDate": "2026-07-15",
+      "resolutionDate": "2026-07-15",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "San Antonio Missions placed LHP Omar Cruz on the full-season injured list."
     },
     {
       "id": 948122,
@@ -1530,6 +1510,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "San Antonio Missions activated LHP Omar Cruz from the full-season injured list."
+    },
+    {
+      "id": 949546,
+      "person": {
+        "id": 678316,
+        "fullName": "Omar Cruz",
+        "link": "/api/v1/people/678316",
+        "nameSlug": "omar-cruz-678316"
+      },
+      "toTeam": {
+        "id": 510,
+        "name": "San Antonio Missions",
+        "link": "/api/v1/teams/510"
+      },
+      "date": "2026-11-02",
+      "effectiveDate": "2026-11-02",
+      "resolutionDate": "2026-11-02",
+      "typeCode": "DFA",
+      "typeDesc": "Declared Free Agency",
+      "description": "LHP Omar Cruz elected free agency."
     },
     {
       "id": 950882,

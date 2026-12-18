@@ -1,7 +1,7 @@
 {
   "player_id": 593604,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:1e2492d7b0cea1f1bfc5a33621255385dc845cb5dd863f21fd1d7b7ffeedda7e",
+  "fetched_at": "2026-12-16T20:51:11Z",
+  "checksum": "sha256:75cd3b7120271d10fdba53e554ac3a8096deebc86d43a5f4ec3a12c09acaa8b7",
   "transactions": [
     {
       "id": 47406,
@@ -776,7 +776,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2020-02-01",
@@ -916,7 +916,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2021-01-31",
@@ -947,7 +947,7 @@
       "description": "Nationals Organization activated LHP Alberto Baldonado. ABS test."
     },
     {
-      "id": 483244,
+      "id": 483161,
       "person": {
         "id": 593604,
         "fullName": "Alberto Baldonado",
@@ -967,7 +967,7 @@
       "description": "LHP Alberto Baldonado assigned to Rochester Red Wings."
     },
     {
-      "id": 483161,
+      "id": 483244,
       "person": {
         "id": 593604,
         "fullName": "Alberto Baldonado",
@@ -1123,26 +1123,6 @@
       "description": "LHP Alberto Baldonado assigned to Tomateros de Culiacan."
     },
     {
-      "id": 605989,
-      "person": {
-        "id": 593604,
-        "fullName": "Alberto Baldonado",
-        "link": "/api/v1/people/593604",
-        "nameSlug": "alberto-baldonado-593604"
-      },
-      "toTeam": {
-        "id": 120,
-        "name": "Washington Nationals",
-        "link": "/api/v1/teams/120"
-      },
-      "date": "2022-03-14",
-      "effectiveDate": "2022-03-14",
-      "resolutionDate": "2022-03-14",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "Washington Nationals invited non-roster LHP Alberto Baldonado to spring training."
-    },
-    {
       "id": 611527,
       "person": {
         "id": 593604,
@@ -1163,7 +1143,7 @@
       "description": "LHP Alberto Baldonado roster status changed by Washington Nationals."
     },
     {
-      "id": 671250,
+      "id": 605989,
       "person": {
         "id": 593604,
         "fullName": "Alberto Baldonado",
@@ -1171,16 +1151,16 @@
         "nameSlug": "alberto-baldonado-593604"
       },
       "toTeam": {
-        "id": 890,
-        "name": "Panama",
-        "link": "/api/v1/teams/890"
+        "id": 120,
+        "name": "Washington Nationals",
+        "link": "/api/v1/teams/120"
       },
-      "date": "2022-09-27",
-      "effectiveDate": "2022-09-27",
-      "resolutionDate": "2022-09-27",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Panama activated LHP Alberto Baldonado."
+      "date": "2022-03-14",
+      "effectiveDate": "2022-03-14",
+      "resolutionDate": "2022-03-14",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "Washington Nationals invited non-roster LHP Alberto Baldonado to spring training."
     },
     {
       "id": 654080,
@@ -1201,6 +1181,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "LHP Alberto Baldonado assigned to Panama."
+    },
+    {
+      "id": 671250,
+      "person": {
+        "id": 593604,
+        "fullName": "Alberto Baldonado",
+        "link": "/api/v1/people/593604",
+        "nameSlug": "alberto-baldonado-593604"
+      },
+      "toTeam": {
+        "id": 890,
+        "name": "Panama",
+        "link": "/api/v1/teams/890"
+      },
+      "date": "2022-09-27",
+      "effectiveDate": "2022-09-27",
+      "resolutionDate": "2022-09-27",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Panama activated LHP Alberto Baldonado."
     },
     {
       "id": 661493,
@@ -1243,26 +1243,6 @@
       "description": "Panama activated LHP Alberto Baldonado."
     },
     {
-      "id": 678664,
-      "person": {
-        "id": 593604,
-        "fullName": "Alberto Baldonado",
-        "link": "/api/v1/people/593604",
-        "nameSlug": "alberto-baldonado-593604"
-      },
-      "toTeam": {
-        "id": 120,
-        "name": "Washington Nationals",
-        "link": "/api/v1/teams/120"
-      },
-      "date": "2023-02-15",
-      "effectiveDate": "2023-02-15",
-      "resolutionDate": "2023-02-15",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "LHP Alberto Baldonado roster status changed by Washington Nationals."
-    },
-    {
       "id": 671249,
       "person": {
         "id": 593604,
@@ -1281,6 +1261,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "Washington Nationals invited non-roster LHP Alberto Baldonado to spring training."
+    },
+    {
+      "id": 678664,
+      "person": {
+        "id": 593604,
+        "fullName": "Alberto Baldonado",
+        "link": "/api/v1/people/593604",
+        "nameSlug": "alberto-baldonado-593604"
+      },
+      "toTeam": {
+        "id": 120,
+        "name": "Washington Nationals",
+        "link": "/api/v1/teams/120"
+      },
+      "date": "2023-02-15",
+      "effectiveDate": "2023-02-15",
+      "resolutionDate": "2023-02-15",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "LHP Alberto Baldonado roster status changed by Washington Nationals."
     },
     {
       "id": 705345,
@@ -1341,6 +1341,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Panama activated LHP Alberto Baldonado."
+    },
+    {
+      "id": 952851,
+      "person": {
+        "id": 593604,
+        "fullName": "Alberto Baldonado",
+        "link": "/api/v1/people/593604",
+        "nameSlug": "alberto-baldonado-593604"
+      },
+      "toTeam": {
+        "id": 678,
+        "name": "Tomateros de Culiacan",
+        "link": "/api/v1/teams/678"
+      },
+      "date": "2026-12-15",
+      "effectiveDate": "2026-12-15",
+      "resolutionDate": "2026-12-15",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Alberto Baldonado assigned to Tomateros de Culiacan."
     }
   ]
 }

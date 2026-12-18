@@ -1,7 +1,7 @@
 {
   "player_id": 466918,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:8b164e1d2482880160ae1bc57136f0dc9de3e22867fc7f32908f40f61654b53a",
+  "fetched_at": "2026-12-14T07:39:33Z",
+  "checksum": "sha256:128923bbfcfa3b01cab5bb6f0ba3e2442d16a397a9ba631ea595e4d8a27092c4",
   "transactions": [
     {
       "id": 11480,
@@ -229,26 +229,6 @@
       "description": "Colorado Rockies released RHP Manny Corpas."
     },
     {
-      "id": 85799,
-      "person": {
-        "id": 466918,
-        "fullName": "Manny Corpas",
-        "link": "/api/v1/people/466918",
-        "nameSlug": "manny-corpas-466918"
-      },
-      "toTeam": {
-        "id": 140,
-        "name": "Texas Rangers",
-        "link": "/api/v1/teams/140"
-      },
-      "date": "2011-05-03",
-      "effectiveDate": "2011-05-03",
-      "resolutionDate": "2011-05-03",
-      "typeCode": "SGN",
-      "typeDesc": "Signed",
-      "description": "Texas Rangers signed RHP Manny Corpas."
-    },
-    {
       "id": 85800,
       "person": {
         "id": 466918,
@@ -267,6 +247,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Manny Corpas assigned to Round Rock Express."
+    },
+    {
+      "id": 85799,
+      "person": {
+        "id": 466918,
+        "fullName": "Manny Corpas",
+        "link": "/api/v1/people/466918",
+        "nameSlug": "manny-corpas-466918"
+      },
+      "toTeam": {
+        "id": 140,
+        "name": "Texas Rangers",
+        "link": "/api/v1/teams/140"
+      },
+      "date": "2011-05-03",
+      "effectiveDate": "2011-05-03",
+      "resolutionDate": "2011-05-03",
+      "typeCode": "SGN",
+      "typeDesc": "Signed",
+      "description": "Texas Rangers signed RHP Manny Corpas."
     },
     {
       "id": 103729,
@@ -924,7 +924,6 @@
       },
       "toTeam": {
         "id": 5440,
-        "name": "Panama",
         "link": "/api/v1/teams/5440"
       },
       "date": "2019-02-03",

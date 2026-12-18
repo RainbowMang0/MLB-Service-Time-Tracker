@@ -1,7 +1,7 @@
 {
   "player_id": 660853,
-  "fetched_at": "2026-12-03T14:38:22Z",
-  "checksum": "sha256:bf6b58d343524c0db886db2150b8b356696983088fda7ebac76745fc804df66e",
+  "fetched_at": "2026-12-16T20:51:11Z",
+  "checksum": "sha256:3d0e79ca3d82117dd41dc413a318cd44625ceb6fb2336e0f9f4370020ec8759a",
   "transactions": [
     {
       "id": 370707,
@@ -2395,6 +2395,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Cincinnati Reds signed free agent RHP Enyel De Los Santos."
+    },
+    {
+      "id": 952726,
+      "person": {
+        "id": 660853,
+        "fullName": "Enyel De Los Santos",
+        "link": "/api/v1/people/660853",
+        "nameSlug": "enyel-de-los-santos-660853"
+      },
+      "toTeam": {
+        "id": 672,
+        "name": "Tigres del Licey",
+        "link": "/api/v1/teams/672"
+      },
+      "date": "2026-12-15",
+      "effectiveDate": "2026-12-15",
+      "resolutionDate": "2026-12-15",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Enyel De Los Santos assigned to Tigres del Licey."
     }
   ]
 }

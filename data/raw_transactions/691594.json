@@ -1,7 +1,7 @@
 {
   "player_id": 691594,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:03761dccc191d8b4923264279c46b7e9f1f7822d9d1ea31abca00932cb4db1d7",
+  "fetched_at": "2026-12-13T03:59:52Z",
+  "checksum": "sha256:08f110f826096153dcae3fbdf88cc91c385e74320dc54de579392f13fc299e0b",
   "transactions": [
     {
       "id": 417618,
@@ -584,6 +584,26 @@
       "typeCode": "NUM",
       "typeDesc": "Number Change",
       "description": "2B Javier Sanoja changed number to 8."
+    },
+    {
+      "id": 952451,
+      "person": {
+        "id": 691594,
+        "fullName": "Javier Sanoja",
+        "link": "/api/v1/people/691594",
+        "nameSlug": "javier-sanoja-691594"
+      },
+      "toTeam": {
+        "id": 693,
+        "name": "Cardenales de Lara",
+        "link": "/api/v1/teams/693"
+      },
+      "date": "2026-12-11",
+      "effectiveDate": "2026-12-11",
+      "resolutionDate": "2026-12-11",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "3B Javier Sanoja assigned to Cardenales de Lara."
     }
   ]
 }

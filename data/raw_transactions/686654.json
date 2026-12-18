@@ -1,6 +1,6 @@
 {
   "player_id": 686654,
-  "fetched_at": "2026-12-10T02:32:30Z",
+  "fetched_at": "2026-12-18T17:28:13Z",
   "checksum": "sha256:bc84092500dd5c2273249566292caf682d56114c706e44c0f4401902595793c8",
   "transactions": [
     {
@@ -128,7 +128,7 @@
       "description": "RHP Ty Adcock assigned to West Virginia Power."
     },
     {
-      "id": 464985,
+      "id": 467202,
       "person": {
         "id": 686654,
         "fullName": "Ty Adcock",
@@ -148,7 +148,7 @@
       "description": "RHP Ty Adcock assigned to Modesto Nuts."
     },
     {
-      "id": 467202,
+      "id": 464985,
       "person": {
         "id": 686654,
         "fullName": "Ty Adcock",
@@ -279,6 +279,26 @@
       "description": "RHP Ty Adcock assigned to Everett AquaSox from Modesto Nuts."
     },
     {
+      "id": 648899,
+      "person": {
+        "id": 686654,
+        "fullName": "Ty Adcock",
+        "link": "/api/v1/people/686654",
+        "nameSlug": "ty-adcock-686654"
+      },
+      "toTeam": {
+        "id": 409,
+        "name": "ACL Mariners",
+        "link": "/api/v1/teams/409"
+      },
+      "date": "2022-08-16",
+      "effectiveDate": "2022-08-16",
+      "resolutionDate": "2022-08-16",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "sent RHP Ty Adcock on a rehab assignment to ACL Mariners."
+    },
+    {
       "id": 647013,
       "person": {
         "id": 686654,
@@ -302,26 +322,6 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "Everett AquaSox sent RHP Ty Adcock on a rehab assignment to ACL Mariners."
-    },
-    {
-      "id": 648899,
-      "person": {
-        "id": 686654,
-        "fullName": "Ty Adcock",
-        "link": "/api/v1/people/686654",
-        "nameSlug": "ty-adcock-686654"
-      },
-      "toTeam": {
-        "id": 409,
-        "name": "ACL Mariners",
-        "link": "/api/v1/teams/409"
-      },
-      "date": "2022-08-16",
-      "effectiveDate": "2022-08-16",
-      "resolutionDate": "2022-08-16",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "sent RHP Ty Adcock on a rehab assignment to ACL Mariners."
     },
     {
       "id": 648340,
@@ -739,7 +739,7 @@
       "description": "Toledo Mud Hens activated RHP Ty Adcock."
     },
     {
-      "id": 765118,
+      "id": 765125,
       "person": {
         "id": 686654,
         "fullName": "Ty Adcock",
@@ -759,7 +759,7 @@
       "description": "Toledo Mud Hens activated RHP Ty Adcock."
     },
     {
-      "id": 765125,
+      "id": 765118,
       "person": {
         "id": 686654,
         "fullName": "Ty Adcock",
@@ -839,30 +839,6 @@
       "description": "Syracuse Mets activated RHP Ty Adcock."
     },
     {
-      "id": 773549,
-      "person": {
-        "id": 686654,
-        "fullName": "Ty Adcock",
-        "link": "/api/v1/people/686654",
-        "nameSlug": "ty-adcock-686654"
-      },
-      "fromTeam": {
-        "id": 121,
-        "name": "New York Mets",
-        "link": "/api/v1/teams/121"
-      },
-      "toTeam": {
-        "id": 552,
-        "name": "Syracuse Mets",
-        "link": "/api/v1/teams/552"
-      },
-      "date": "2024-05-23",
-      "effectiveDate": "2024-05-23",
-      "typeCode": "OPT",
-      "typeDesc": "Optioned",
-      "description": "New York Mets optioned RHP Ty Adcock to Syracuse Mets."
-    },
-    {
       "id": 773548,
       "person": {
         "id": 686654,
@@ -885,6 +861,30 @@
       "typeCode": "CLW",
       "typeDesc": "Claimed Off Waivers",
       "description": "New York Mets claimed RHP Ty Adcock off waivers from Detroit Tigers."
+    },
+    {
+      "id": 773549,
+      "person": {
+        "id": 686654,
+        "fullName": "Ty Adcock",
+        "link": "/api/v1/people/686654",
+        "nameSlug": "ty-adcock-686654"
+      },
+      "fromTeam": {
+        "id": 121,
+        "name": "New York Mets",
+        "link": "/api/v1/teams/121"
+      },
+      "toTeam": {
+        "id": 552,
+        "name": "Syracuse Mets",
+        "link": "/api/v1/teams/552"
+      },
+      "date": "2024-05-23",
+      "effectiveDate": "2024-05-23",
+      "typeCode": "OPT",
+      "typeDesc": "Optioned",
+      "description": "New York Mets optioned RHP Ty Adcock to Syracuse Mets."
     },
     {
       "id": 783180,
@@ -975,26 +975,6 @@
       "description": "New York Mets released RHP Ty Adcock."
     },
     {
-      "id": 796014,
-      "person": {
-        "id": 686654,
-        "fullName": "Ty Adcock",
-        "link": "/api/v1/people/686654",
-        "nameSlug": "ty-adcock-686654"
-      },
-      "toTeam": {
-        "id": 121,
-        "name": "New York Mets",
-        "link": "/api/v1/teams/121"
-      },
-      "date": "2024-08-20",
-      "effectiveDate": "2024-08-20",
-      "resolutionDate": "2024-08-20",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "New York Mets signed free agent RHP Ty Adcock to a minor league contract."
-    },
-    {
       "id": 796015,
       "person": {
         "id": 686654,
@@ -1013,6 +993,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Ty Adcock assigned to Syracuse Mets."
+    },
+    {
+      "id": 796014,
+      "person": {
+        "id": 686654,
+        "fullName": "Ty Adcock",
+        "link": "/api/v1/people/686654",
+        "nameSlug": "ty-adcock-686654"
+      },
+      "toTeam": {
+        "id": 121,
+        "name": "New York Mets",
+        "link": "/api/v1/teams/121"
+      },
+      "date": "2024-08-20",
+      "effectiveDate": "2024-08-20",
+      "resolutionDate": "2024-08-20",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "New York Mets signed free agent RHP Ty Adcock to a minor league contract."
     },
     {
       "id": 797447,

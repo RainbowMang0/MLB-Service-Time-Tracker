@@ -1,7 +1,7 @@
 {
   "player_id": 477581,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:ae1e75c8a2078419de921de1614a11c634fb256de350ea7b75a1b34d5de769b3",
+  "fetched_at": "2026-12-14T07:47:23Z",
+  "checksum": "sha256:57789dc94f331bf7e75442dd38527954f0056266dafa722ac4233e766b9fde41",
   "transactions": [
     {
       "id": 658105,
@@ -233,7 +233,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2010-02-01",
@@ -938,26 +938,6 @@
       "description": "Toros de Tijuana placed RHP Walter Silva on the reserve list."
     },
     {
-      "id": 239886,
-      "person": {
-        "id": 477581,
-        "fullName": "Walter Silva",
-        "link": "/api/v1/people/477581",
-        "nameSlug": "walter-silva-477581"
-      },
-      "toTeam": {
-        "id": 5010,
-        "name": "Toros de Tijuana",
-        "link": "/api/v1/teams/5010"
-      },
-      "date": "2015-04-02",
-      "effectiveDate": "2015-04-02",
-      "resolutionDate": "2015-04-02",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Toros de Tijuana placed RHP Walter Silva on the reserve list."
-    },
-    {
       "id": 219029,
       "person": {
         "id": 477581,
@@ -976,6 +956,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Toros de Tijuana activated RHP Walter Silva."
+    },
+    {
+      "id": 239886,
+      "person": {
+        "id": 477581,
+        "fullName": "Walter Silva",
+        "link": "/api/v1/people/477581",
+        "nameSlug": "walter-silva-477581"
+      },
+      "toTeam": {
+        "id": 5010,
+        "name": "Toros de Tijuana",
+        "link": "/api/v1/teams/5010"
+      },
+      "date": "2015-04-02",
+      "effectiveDate": "2015-04-02",
+      "resolutionDate": "2015-04-02",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Toros de Tijuana placed RHP Walter Silva on the reserve list."
     },
     {
       "id": 241189,
@@ -1435,7 +1435,6 @@
       },
       "toTeam": {
         "id": 5440,
-        "name": "Panama",
         "link": "/api/v1/teams/5440"
       },
       "date": "2021-02-03",

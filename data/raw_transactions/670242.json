@@ -1,7 +1,7 @@
 {
   "player_id": 670242,
-  "fetched_at": "2026-11-21T18:47:39Z",
-  "checksum": "sha256:968cecc3a844f787d866c7f4181883134bfbeb38848de1fdb94678bccc7d9971",
+  "fetched_at": "2026-12-14T08:41:41Z",
+  "checksum": "sha256:bf02d91acec6fff809f2bff21c492ea22046495f978c02e06bc2241a30e70423",
   "transactions": [
     {
       "id": 410552,
@@ -44,6 +44,26 @@
       "description": "OF Matt Wallner assigned to Elizabethton Twins."
     },
     {
+      "id": 463663,
+      "person": {
+        "id": 670242,
+        "fullName": "Matt Wallner",
+        "link": "/api/v1/people/670242",
+        "nameSlug": "matt-wallner-670242"
+      },
+      "toTeam": {
+        "id": 492,
+        "name": "Cedar Rapids Kernels",
+        "link": "/api/v1/teams/492"
+      },
+      "date": "2019-08-21",
+      "effectiveDate": "2019-08-21",
+      "resolutionDate": "2019-08-21",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "OF Matt Wallner assigned to Cedar Rapids Kernels."
+    },
+    {
       "id": 424917,
       "person": {
         "id": 670242,
@@ -68,26 +88,6 @@
       "description": "OF Matt Wallner assigned to Cedar Rapids Kernels from Elizabethton Twins."
     },
     {
-      "id": 463663,
-      "person": {
-        "id": 670242,
-        "fullName": "Matt Wallner",
-        "link": "/api/v1/people/670242",
-        "nameSlug": "matt-wallner-670242"
-      },
-      "toTeam": {
-        "id": 492,
-        "name": "Cedar Rapids Kernels",
-        "link": "/api/v1/teams/492"
-      },
-      "date": "2019-08-21",
-      "effectiveDate": "2019-08-21",
-      "resolutionDate": "2019-08-21",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "OF Matt Wallner assigned to Cedar Rapids Kernels."
-    },
-    {
       "id": 439747,
       "person": {
         "id": 670242,
@@ -106,26 +106,6 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RF Matt Wallner assigned to Minnesota Twins."
-    },
-    {
-      "id": 468268,
-      "person": {
-        "id": 670242,
-        "fullName": "Matt Wallner",
-        "link": "/api/v1/people/670242",
-        "nameSlug": "matt-wallner-670242"
-      },
-      "toTeam": {
-        "id": 509,
-        "name": "Fort Myers Mighty Mussels",
-        "link": "/api/v1/teams/509"
-      },
-      "date": "2021-02-12",
-      "effectiveDate": "2021-02-12",
-      "resolutionDate": "2021-02-12",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "OF Matt Wallner assigned to Fort Myers Mighty Mussels."
     },
     {
       "id": 481863,
@@ -168,7 +148,47 @@
       "description": "OF Matt Wallner assigned to Fort Myers Mighty Mussels."
     },
     {
+      "id": 468268,
+      "person": {
+        "id": 670242,
+        "fullName": "Matt Wallner",
+        "link": "/api/v1/people/670242",
+        "nameSlug": "matt-wallner-670242"
+      },
+      "toTeam": {
+        "id": 509,
+        "name": "Fort Myers Mighty Mussels",
+        "link": "/api/v1/teams/509"
+      },
+      "date": "2021-02-12",
+      "effectiveDate": "2021-02-12",
+      "resolutionDate": "2021-02-12",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "OF Matt Wallner assigned to Fort Myers Mighty Mussels."
+    },
+    {
       "id": 482213,
+      "person": {
+        "id": 670242,
+        "fullName": "Matt Wallner",
+        "link": "/api/v1/people/670242",
+        "nameSlug": "matt-wallner-670242"
+      },
+      "toTeam": {
+        "id": 492,
+        "name": "Cedar Rapids Kernels",
+        "link": "/api/v1/teams/492"
+      },
+      "date": "2021-05-01",
+      "effectiveDate": "2021-05-01",
+      "resolutionDate": "2021-05-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RF Matt Wallner assigned to Cedar Rapids Kernels."
+    },
+    {
+      "id": 489462,
       "person": {
         "id": 670242,
         "fullName": "Matt Wallner",
@@ -213,26 +233,6 @@
     },
     {
       "id": 488625,
-      "person": {
-        "id": 670242,
-        "fullName": "Matt Wallner",
-        "link": "/api/v1/people/670242",
-        "nameSlug": "matt-wallner-670242"
-      },
-      "toTeam": {
-        "id": 492,
-        "name": "Cedar Rapids Kernels",
-        "link": "/api/v1/teams/492"
-      },
-      "date": "2021-05-01",
-      "effectiveDate": "2021-05-01",
-      "resolutionDate": "2021-05-01",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RF Matt Wallner assigned to Cedar Rapids Kernels."
-    },
-    {
-      "id": 489462,
       "person": {
         "id": 670242,
         "fullName": "Matt Wallner",
@@ -391,7 +391,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2022-04-04",
@@ -429,7 +429,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {

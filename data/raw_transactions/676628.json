@@ -1,7 +1,7 @@
 {
   "player_id": 676628,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:99c09df88107c39d50b3deb3ffb7ca67ba5670421172e202f4fc83eab4831365",
+  "fetched_at": "2026-12-14T08:41:41Z",
+  "checksum": "sha256:0c05529c81f7f35074d0e2fd5b62c1e9444230709ab6f5a58a41797f80104b7b",
   "transactions": [
     {
       "id": 318344,
@@ -188,6 +188,26 @@
       "description": "LF Mark Contreras assigned to Fort Myers Miracle from Pensacola Blue Wahoos."
     },
     {
+      "id": 463313,
+      "person": {
+        "id": 676628,
+        "fullName": "Mark Contreras",
+        "link": "/api/v1/people/676628",
+        "nameSlug": "mark-contreras-676628"
+      },
+      "toTeam": {
+        "id": 4124,
+        "name": "Pensacola Blue Wahoos",
+        "link": "/api/v1/teams/4124"
+      },
+      "date": "2019-06-20",
+      "effectiveDate": "2019-06-20",
+      "resolutionDate": "2019-06-20",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LF Mark Contreras assigned to Pensacola Blue Wahoos."
+    },
+    {
       "id": 411187,
       "person": {
         "id": 676628,
@@ -210,26 +230,6 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "LF Mark Contreras assigned to Pensacola Blue Wahoos from Fort Myers Miracle."
-    },
-    {
-      "id": 463313,
-      "person": {
-        "id": 676628,
-        "fullName": "Mark Contreras",
-        "link": "/api/v1/people/676628",
-        "nameSlug": "mark-contreras-676628"
-      },
-      "toTeam": {
-        "id": 4124,
-        "name": "Pensacola Blue Wahoos",
-        "link": "/api/v1/teams/4124"
-      },
-      "date": "2019-06-20",
-      "effectiveDate": "2019-06-20",
-      "resolutionDate": "2019-06-20",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "LF Mark Contreras assigned to Pensacola Blue Wahoos."
     },
     {
       "id": 438710,
@@ -261,7 +261,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2021-02-12",
@@ -281,7 +281,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2021-02-12",
@@ -301,7 +301,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {
@@ -330,7 +330,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2021-06-01",
@@ -349,7 +349,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {

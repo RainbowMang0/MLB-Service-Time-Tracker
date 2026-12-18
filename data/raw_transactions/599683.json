@@ -1,7 +1,7 @@
 {
   "player_id": 599683,
-  "fetched_at": "2026-12-10T02:32:30Z",
-  "checksum": "sha256:7eeda6a6c61f1be9b7ce7abe4bf919c1af1995ae6e9b69106e02e56d699498c3",
+  "fetched_at": "2026-12-17T17:44:05Z",
+  "checksum": "sha256:0078f0a1ecb11e64d690585b91b7d7e9160b95e37df6d9be2f8bc0c4582dc967",
   "transactions": [
     {
       "id": 72790,
@@ -1497,6 +1497,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Brisbane Bandits placed RHP Warwick Saupold on the temporarily inactive list."
+    },
+    {
+      "id": 952909,
+      "person": {
+        "id": 599683,
+        "fullName": "Warwick Saupold",
+        "link": "/api/v1/people/599683",
+        "nameSlug": "warwick-saupold-599683"
+      },
+      "toTeam": {
+        "id": 4065,
+        "name": "Brisbane Bandits",
+        "link": "/api/v1/teams/4065"
+      },
+      "date": "2026-12-16",
+      "effectiveDate": "2026-12-16",
+      "resolutionDate": "2026-12-16",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Brisbane Bandits activated RHP Warwick Saupold from the temporarily inactive list."
     }
   ]
 }

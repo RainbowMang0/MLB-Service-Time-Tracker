@@ -1,7 +1,7 @@
 {
   "player_id": 663558,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:cc8b4f151f64ad996356990c7cd9e6b6d0d143829cd3c9dc775f8f406968b009",
+  "fetched_at": "2026-12-14T08:34:06Z",
+  "checksum": "sha256:54ce4a313eb67aef8396dc9b63995eec2adc165d3d6dae78a4d37cd8c5019bbd",
   "transactions": [
     {
       "id": 237614,
@@ -333,7 +333,7 @@
       "description": "Pensacola Blue Wahoos sent LHP Jovani Moran on a rehab assignment to GCL Twins."
     },
     {
-      "id": 464214,
+      "id": 417505,
       "person": {
         "id": 663558,
         "fullName": "Jovani Morán",
@@ -353,7 +353,7 @@
       "description": "Pensacola Blue Wahoos activated LHP Jovani Moran from the 7-day injured list."
     },
     {
-      "id": 417505,
+      "id": 464214,
       "person": {
         "id": 663558,
         "fullName": "Jovani Morán",
@@ -422,7 +422,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2021-02-12",
@@ -442,7 +442,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2021-02-12",
@@ -462,7 +462,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {
@@ -475,6 +475,30 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "LHP Jovani Moran assigned to St. Paul Saints from Wichita Wind Surge."
+    },
+    {
+      "id": 516956,
+      "person": {
+        "id": 663558,
+        "fullName": "Jovani Morán",
+        "link": "/api/v1/people/663558",
+        "nameSlug": "jovani-moran-663558"
+      },
+      "fromTeam": {
+        "id": 1960,
+        "name": "St. Paul Saints",
+        "link": "/api/v1/teams/1960"
+      },
+      "toTeam": {
+        "id": 142,
+        "name": "Minnesota Twins",
+        "link": "/api/v1/teams/142"
+      },
+      "date": "2021-09-11",
+      "effectiveDate": "2021-09-11",
+      "typeCode": "SE",
+      "typeDesc": "Selected",
+      "description": "Minnesota Twins selected the contract of LHP Jovani Moran from St. Paul Saints."
     },
     {
       "id": 517737,
@@ -515,30 +539,6 @@
       "typeCode": "SE",
       "typeDesc": "Selected",
       "description": "Minnesota Twins selected the contract of LHP Jovani Moran."
-    },
-    {
-      "id": 516956,
-      "person": {
-        "id": 663558,
-        "fullName": "Jovani Morán",
-        "link": "/api/v1/people/663558",
-        "nameSlug": "jovani-moran-663558"
-      },
-      "fromTeam": {
-        "id": 1960,
-        "name": "St. Paul Saints",
-        "link": "/api/v1/teams/1960"
-      },
-      "toTeam": {
-        "id": 142,
-        "name": "Minnesota Twins",
-        "link": "/api/v1/teams/142"
-      },
-      "date": "2021-09-11",
-      "effectiveDate": "2021-09-11",
-      "typeCode": "SE",
-      "typeDesc": "Selected",
-      "description": "Minnesota Twins selected the contract of LHP Jovani Moran from St. Paul Saints."
     },
     {
       "id": 609859,
@@ -950,26 +950,6 @@
       "description": "LHP Jovani Moran elected free agency."
     },
     {
-      "id": 734194,
-      "person": {
-        "id": 663558,
-        "fullName": "Jovani Morán",
-        "link": "/api/v1/people/663558",
-        "nameSlug": "jovani-moran-663558"
-      },
-      "toTeam": {
-        "id": 1960,
-        "name": "St. Paul Saints",
-        "link": "/api/v1/teams/1960"
-      },
-      "date": "2023-11-20",
-      "effectiveDate": "2023-11-20",
-      "resolutionDate": "2023-11-20",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "LHP Jovani Moran assigned to St. Paul Saints."
-    },
-    {
       "id": 734193,
       "person": {
         "id": 663558,
@@ -988,6 +968,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Minnesota Twins signed free agent LHP Jovani Moran to a minor league contract."
+    },
+    {
+      "id": 734194,
+      "person": {
+        "id": 663558,
+        "fullName": "Jovani Morán",
+        "link": "/api/v1/people/663558",
+        "nameSlug": "jovani-moran-663558"
+      },
+      "toTeam": {
+        "id": 1960,
+        "name": "St. Paul Saints",
+        "link": "/api/v1/teams/1960"
+      },
+      "date": "2023-11-20",
+      "effectiveDate": "2023-11-20",
+      "resolutionDate": "2023-11-20",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Jovani Moran assigned to St. Paul Saints."
     },
     {
       "id": 740912,
@@ -1010,7 +1010,7 @@
       "description": "Minnesota Twins invited non-roster LHP Jovani Moran to spring training."
     },
     {
-      "id": 756114,
+      "id": 758415,
       "person": {
         "id": 663558,
         "fullName": "Jovani Morán",
@@ -1030,7 +1030,7 @@
       "description": "St. Paul Saints placed LHP Jovani Moran on the full-season injured list."
     },
     {
-      "id": 758415,
+      "id": 756114,
       "person": {
         "id": 663558,
         "fullName": "Jovani Morán",

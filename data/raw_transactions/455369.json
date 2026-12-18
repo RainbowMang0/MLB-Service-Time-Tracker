@@ -1,7 +1,7 @@
 {
   "player_id": 455369,
-  "fetched_at": "2026-12-03T14:38:22Z",
-  "checksum": "sha256:9d01a2c0b35d18909e832d91d979882634391df8145424a41b650743fe46712c",
+  "fetched_at": "2026-12-16T20:51:11Z",
+  "checksum": "sha256:ad1dba8d6d507f223ed08f4a40d3ed83833bf73c86a0ba25a37291c67794886c",
   "transactions": [
     {
       "id": 14622,
@@ -624,26 +624,6 @@
       "description": "New York Yankees optioned SS Ramiro Pena to Scranton/Wilkes-Barre Yankees."
     },
     {
-      "id": 134857,
-      "person": {
-        "id": 455369,
-        "fullName": "Ramiro Pena",
-        "link": "/api/v1/people/455369",
-        "nameSlug": "ramiro-pena-455369"
-      },
-      "toTeam": {
-        "id": 531,
-        "name": "Scranton/Wilkes-Barre Highlanders",
-        "link": "/api/v1/teams/531"
-      },
-      "date": "2012-09-01",
-      "effectiveDate": "2012-09-01",
-      "resolutionDate": "2012-09-01",
-      "typeCode": "DES",
-      "typeDesc": "Designated for Assignment",
-      "description": "Scranton/Wilkes-Barre Yankees designated Ramiro Pena for assignment."
-    },
-    {
       "id": 134862,
       "person": {
         "id": 455369,
@@ -662,6 +642,26 @@
       "typeCode": "DES",
       "typeDesc": "Designated for Assignment",
       "description": "New York Yankees designated Ramiro Pena for assignment."
+    },
+    {
+      "id": 134857,
+      "person": {
+        "id": 455369,
+        "fullName": "Ramiro Pena",
+        "link": "/api/v1/people/455369",
+        "nameSlug": "ramiro-pena-455369"
+      },
+      "toTeam": {
+        "id": 531,
+        "name": "Scranton/Wilkes-Barre Highlanders",
+        "link": "/api/v1/teams/531"
+      },
+      "date": "2012-09-01",
+      "effectiveDate": "2012-09-01",
+      "resolutionDate": "2012-09-01",
+      "typeCode": "DES",
+      "typeDesc": "Designated for Assignment",
+      "description": "Scranton/Wilkes-Barre Yankees designated Ramiro Pena for assignment."
     },
     {
       "id": 135351,
@@ -1410,7 +1410,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2020-02-01",
@@ -1461,7 +1461,7 @@
       "description": "Tomateros de Culiacan placed 2B Ramiro Pena on the reserve list."
     },
     {
-      "id": 655549,
+      "id": 455764,
       "person": {
         "id": 455369,
         "fullName": "Ramiro Pena",
@@ -1481,7 +1481,7 @@
       "description": "Tomateros de Culiacan activated 3B Ramiro Pena from the reserve list."
     },
     {
-      "id": 455764,
+      "id": 655549,
       "person": {
         "id": 455369,
         "fullName": "Ramiro Pena",
@@ -1510,7 +1510,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2021-01-31",
@@ -1630,7 +1630,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2024-02-01",
@@ -1661,26 +1661,6 @@
       "description": "3B Ramiro Pena assigned to Mexican League Norte All-Stars."
     },
     {
-      "id": 802110,
-      "person": {
-        "id": 455369,
-        "fullName": "Ramiro Pena",
-        "link": "/api/v1/people/455369",
-        "nameSlug": "ramiro-pena-455369"
-      },
-      "toTeam": {
-        "id": 679,
-        "name": "Venados de Mazatlan",
-        "link": "/api/v1/teams/679"
-      },
-      "date": "2024-10-12",
-      "effectiveDate": "2024-10-12",
-      "resolutionDate": "2024-10-12",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "2B Ramiro Pena assigned to Venados de Mazatlan."
-    },
-    {
       "id": 872710,
       "person": {
         "id": 455369,
@@ -1699,6 +1679,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Venados de Mazatlan activated 3B Ramiro Pena."
+    },
+    {
+      "id": 802110,
+      "person": {
+        "id": 455369,
+        "fullName": "Ramiro Pena",
+        "link": "/api/v1/people/455369",
+        "nameSlug": "ramiro-pena-455369"
+      },
+      "toTeam": {
+        "id": 679,
+        "name": "Venados de Mazatlan",
+        "link": "/api/v1/teams/679"
+      },
+      "date": "2024-10-12",
+      "effectiveDate": "2024-10-12",
+      "resolutionDate": "2024-10-12",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "2B Ramiro Pena assigned to Venados de Mazatlan."
     },
     {
       "id": 879980,
@@ -1876,6 +1876,46 @@
       "date": "2026-12-02",
       "effectiveDate": "2026-12-02",
       "resolutionDate": "2026-12-02",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Tomateros de Culiacan activated 3B Ramiro Pena from the reserve list."
+    },
+    {
+      "id": 952457,
+      "person": {
+        "id": 455369,
+        "fullName": "Ramiro Pena",
+        "link": "/api/v1/people/455369",
+        "nameSlug": "ramiro-pena-455369"
+      },
+      "toTeam": {
+        "id": 678,
+        "name": "Tomateros de Culiacan",
+        "link": "/api/v1/teams/678"
+      },
+      "date": "2026-12-11",
+      "effectiveDate": "2026-12-11",
+      "resolutionDate": "2026-12-11",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Tomateros de Culiacan placed 3B Ramiro Pena on the reserve list."
+    },
+    {
+      "id": 952849,
+      "person": {
+        "id": 455369,
+        "fullName": "Ramiro Pena",
+        "link": "/api/v1/people/455369",
+        "nameSlug": "ramiro-pena-455369"
+      },
+      "toTeam": {
+        "id": 678,
+        "name": "Tomateros de Culiacan",
+        "link": "/api/v1/teams/678"
+      },
+      "date": "2026-12-15",
+      "effectiveDate": "2026-12-15",
+      "resolutionDate": "2026-12-15",
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Tomateros de Culiacan activated 3B Ramiro Pena from the reserve list."

@@ -1,7 +1,7 @@
 {
   "player_id": 457477,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:3d6b466112fb762cf68b2ed941329789fd03729451b2cff397a1281db3ec33fe",
+  "fetched_at": "2026-12-14T07:39:33Z",
+  "checksum": "sha256:297df14b92ebf84c15fb80e9f9e6adf4773eeb2f360648f0de489ad4da5dad11",
   "transactions": [
     {
       "id": 1598,
@@ -741,26 +741,6 @@
       "description": "Washington Nationals signed LF Alejandro De Aza."
     },
     {
-      "id": 316059,
-      "person": {
-        "id": 457477,
-        "fullName": "Alejandro De Aza",
-        "link": "/api/v1/people/457477",
-        "nameSlug": "alejandro-de-aza-457477"
-      },
-      "toTeam": {
-        "id": 552,
-        "name": "Syracuse Mets",
-        "link": "/api/v1/teams/552"
-      },
-      "date": "2017-06-14",
-      "effectiveDate": "2017-06-14",
-      "resolutionDate": "2017-06-14",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "OF Alejandro De Aza assigned to Syracuse Chiefs."
-    },
-    {
       "id": 316058,
       "person": {
         "id": 457477,
@@ -779,6 +759,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Washington Nationals signed free agent OF Alejandro De Aza to a minor league contract."
+    },
+    {
+      "id": 316059,
+      "person": {
+        "id": 457477,
+        "fullName": "Alejandro De Aza",
+        "link": "/api/v1/people/457477",
+        "nameSlug": "alejandro-de-aza-457477"
+      },
+      "toTeam": {
+        "id": 552,
+        "name": "Syracuse Mets",
+        "link": "/api/v1/teams/552"
+      },
+      "date": "2017-06-14",
+      "effectiveDate": "2017-06-14",
+      "resolutionDate": "2017-06-14",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "OF Alejandro De Aza assigned to Syracuse Chiefs."
     },
     {
       "id": 329376,
@@ -1070,6 +1070,26 @@
       "description": "New Britain Bees signed free agent LF Alejandro De Aza."
     },
     {
+      "id": 418146,
+      "person": {
+        "id": 457477,
+        "fullName": "Alejandro De Aza",
+        "link": "/api/v1/people/457477",
+        "nameSlug": "alejandro-de-aza-457477"
+      },
+      "toTeam": {
+        "id": 534,
+        "name": "Rochester Red Wings",
+        "link": "/api/v1/teams/534"
+      },
+      "date": "2019-07-17",
+      "effectiveDate": "2019-07-17",
+      "resolutionDate": "2019-07-17",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "OF Alejandro De Aza assigned to Rochester Red Wings."
+    },
+    {
       "id": 418087,
       "person": {
         "id": 457477,
@@ -1092,26 +1112,6 @@
       "typeCode": "SE",
       "typeDesc": "Selected",
       "description": "Minnesota Twins selected the contract of LF Alejandro De Aza from New Britain Bees."
-    },
-    {
-      "id": 418146,
-      "person": {
-        "id": 457477,
-        "fullName": "Alejandro De Aza",
-        "link": "/api/v1/people/457477",
-        "nameSlug": "alejandro-de-aza-457477"
-      },
-      "toTeam": {
-        "id": 534,
-        "name": "Rochester Red Wings",
-        "link": "/api/v1/teams/534"
-      },
-      "date": "2019-07-17",
-      "effectiveDate": "2019-07-17",
-      "resolutionDate": "2019-07-17",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "OF Alejandro De Aza assigned to Rochester Red Wings."
     },
     {
       "id": 424371,
@@ -1291,7 +1291,6 @@
       },
       "toTeam": {
         "id": 5440,
-        "name": "Panama",
         "link": "/api/v1/teams/5440"
       },
       "date": "2021-01-25",

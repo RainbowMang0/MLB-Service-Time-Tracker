@@ -1,7 +1,7 @@
 {
   "player_id": 805346,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:c96dbe7310178c6d0db7f42f4fb585dcc9f877701b27dc5bd5cf375cc64a1a41",
+  "fetched_at": "2026-12-14T09:04:50Z",
+  "checksum": "sha256:7ff9a577cb27fa70a512df885ac0212c89d939ab3d31efdf370ff98688dcdf7a",
   "transactions": [
     {
       "id": 640448,
@@ -197,7 +197,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2023-09-04",
@@ -222,7 +222,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2023-09-04",
@@ -230,26 +230,6 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "SS Ben Ross assigned to Wichita Wind Surge from Cedar Rapids Kernels."
-    },
-    {
-      "id": 752974,
-      "person": {
-        "id": 805346,
-        "fullName": "Ben Ross",
-        "link": "/api/v1/people/805346",
-        "nameSlug": "ben-ross-805346"
-      },
-      "toTeam": {
-        "id": 142,
-        "name": "Minnesota Twins",
-        "link": "/api/v1/teams/142"
-      },
-      "date": "2024-03-03",
-      "effectiveDate": "2024-03-03",
-      "resolutionDate": "2024-03-03",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "SS Ben Ross roster status changed by Minnesota Twins."
     },
     {
       "id": 752935,
@@ -270,6 +250,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "SS Ben Ross assigned to Minnesota Twins."
+    },
+    {
+      "id": 752974,
+      "person": {
+        "id": 805346,
+        "fullName": "Ben Ross",
+        "link": "/api/v1/people/805346",
+        "nameSlug": "ben-ross-805346"
+      },
+      "toTeam": {
+        "id": 142,
+        "name": "Minnesota Twins",
+        "link": "/api/v1/teams/142"
+      },
+      "date": "2024-03-03",
+      "effectiveDate": "2024-03-03",
+      "resolutionDate": "2024-03-03",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "SS Ben Ross roster status changed by Minnesota Twins."
     },
     {
       "id": 753716,
@@ -312,26 +312,6 @@
       "description": "SS Ben Ross assigned to Salt River Rafters."
     },
     {
-      "id": 819083,
-      "person": {
-        "id": 805346,
-        "fullName": "Ben Ross",
-        "link": "/api/v1/people/805346",
-        "nameSlug": "ben-ross-805346"
-      },
-      "toTeam": {
-        "id": 142,
-        "name": "Minnesota Twins",
-        "link": "/api/v1/teams/142"
-      },
-      "date": "2025-03-07",
-      "effectiveDate": "2025-03-07",
-      "resolutionDate": "2025-03-07",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "SS Ben Ross assigned to Minnesota Twins."
-    },
-    {
       "id": 819084,
       "person": {
         "id": 805346,
@@ -352,7 +332,27 @@
       "description": "SS Ben Ross assigned to."
     },
     {
-      "id": 886951,
+      "id": 819083,
+      "person": {
+        "id": 805346,
+        "fullName": "Ben Ross",
+        "link": "/api/v1/people/805346",
+        "nameSlug": "ben-ross-805346"
+      },
+      "toTeam": {
+        "id": 142,
+        "name": "Minnesota Twins",
+        "link": "/api/v1/teams/142"
+      },
+      "date": "2025-03-07",
+      "effectiveDate": "2025-03-07",
+      "resolutionDate": "2025-03-07",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS Ben Ross assigned to Minnesota Twins."
+    },
+    {
+      "id": 886952,
       "person": {
         "id": 805346,
         "fullName": "Ben Ross",
@@ -392,7 +392,7 @@
       "description": "SS Ben Ross roster status changed by Minnesota Twins."
     },
     {
-      "id": 886952,
+      "id": 886951,
       "person": {
         "id": 805346,
         "fullName": "Ben Ross",
@@ -441,7 +441,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {

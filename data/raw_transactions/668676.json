@@ -1,7 +1,7 @@
 {
   "player_id": 668676,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:5b0b674f866d8111a25e04ccb0fa4eb8d539390e0664185adf5a748366da6910",
+  "fetched_at": "2026-12-16T20:51:11Z",
+  "checksum": "sha256:a22017311ec5cda91a9109b6770e62aefcf6ab1aed013b9f81a00359d849eb9f",
   "transactions": [
     {
       "id": 280416,
@@ -1136,6 +1136,26 @@
       "typeCode": "REL",
       "typeDesc": "Released",
       "description": "Charros de Jalisco released RHP Zach Plesac."
+    },
+    {
+      "id": 952731,
+      "person": {
+        "id": 668676,
+        "fullName": "Zach Plesac",
+        "link": "/api/v1/people/668676",
+        "nameSlug": "zach-plesac-668676"
+      },
+      "toTeam": {
+        "id": 671,
+        "name": "Leones del Escogido",
+        "link": "/api/v1/teams/671"
+      },
+      "date": "2026-12-15",
+      "effectiveDate": "2026-12-15",
+      "resolutionDate": "2026-12-15",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Zach Plesac assigned to Leones del Escogido."
     }
   ]
 }

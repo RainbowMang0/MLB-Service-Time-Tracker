@@ -1,6 +1,6 @@
 {
   "player_id": 543482,
-  "fetched_at": "2026-12-10T02:32:30Z",
+  "fetched_at": "2026-12-18T17:28:13Z",
   "checksum": "sha256:11496e6b7ecc6fbde9a639f5189ff4a6a205902e75dcf86fd8d28b83e6054730",
   "transactions": [
     {
@@ -1332,7 +1332,7 @@
       "description": "3B Drew Maggi elected free agency."
     },
     {
-      "id": 469870,
+      "id": 469540,
       "person": {
         "id": 543482,
         "fullName": "Drew Maggi",
@@ -1372,7 +1372,7 @@
       "description": "Minnesota Twins signed free agent SS Drew Maggi."
     },
     {
-      "id": 469540,
+      "id": 469870,
       "person": {
         "id": 543482,
         "fullName": "Drew Maggi",
@@ -1390,26 +1390,6 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Minnesota Twins signed free agent 3B Drew Maggi to a minor league contract."
-    },
-    {
-      "id": 469541,
-      "person": {
-        "id": 543482,
-        "fullName": "Drew Maggi",
-        "link": "/api/v1/people/543482",
-        "nameSlug": "drew-maggi-543482"
-      },
-      "toTeam": {
-        "id": 1960,
-        "name": "St. Paul Saints",
-        "link": "/api/v1/teams/1960"
-      },
-      "date": "2021-02-15",
-      "effectiveDate": "2021-02-15",
-      "resolutionDate": "2021-02-15",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "3B Drew Maggi assigned to St. Paul Saints."
     },
     {
       "id": 469542,
@@ -1430,6 +1410,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "3B Drew Maggi assigned to Minnesota Twins."
+    },
+    {
+      "id": 469541,
+      "person": {
+        "id": 543482,
+        "fullName": "Drew Maggi",
+        "link": "/api/v1/people/543482",
+        "nameSlug": "drew-maggi-543482"
+      },
+      "toTeam": {
+        "id": 1960,
+        "name": "St. Paul Saints",
+        "link": "/api/v1/teams/1960"
+      },
+      "date": "2021-02-15",
+      "effectiveDate": "2021-02-15",
+      "resolutionDate": "2021-02-15",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "3B Drew Maggi assigned to St. Paul Saints."
     },
     {
       "id": 483494,
@@ -1776,7 +1776,7 @@
       "description": "SS Drew Maggi elected free agency."
     },
     {
-      "id": 667704,
+      "id": 679060,
       "person": {
         "id": 543482,
         "fullName": "Drew Maggi",
@@ -1796,7 +1796,7 @@
       "description": "SS Drew Maggi roster status changed by Pittsburgh Pirates."
     },
     {
-      "id": 679060,
+      "id": 667704,
       "person": {
         "id": 543482,
         "fullName": "Drew Maggi",

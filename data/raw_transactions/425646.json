@@ -1,7 +1,7 @@
 {
   "player_id": 425646,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:1c4161d2a9e7f5197d98afedda0989b12fb4e78e9c5650cf1e44413826d82b0c",
+  "fetched_at": "2026-12-14T07:24:29Z",
+  "checksum": "sha256:2cba89afe5297b3a166eaf2eadc4d1642660a3ab3b58b2fb1710e238d1763572",
   "transactions": [
     {
       "id": 12363,
@@ -413,7 +413,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2011-02-01",
@@ -598,7 +598,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2012-02-01",
@@ -678,7 +678,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2013-01-31",
@@ -991,26 +991,6 @@
       "description": "Bowie Baysox released RHP Luis Ayala."
     },
     {
-      "id": 192285,
-      "person": {
-        "id": 425646,
-        "fullName": "Luis Ayala",
-        "link": "/api/v1/people/425646",
-        "nameSlug": "luis-ayala-425646"
-      },
-      "toTeam": {
-        "id": 141,
-        "name": "Toronto Blue Jays",
-        "link": "/api/v1/teams/141"
-      },
-      "date": "2014-06-08",
-      "effectiveDate": "2014-06-08",
-      "resolutionDate": "2014-06-08",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Toronto Blue Jays signed free agent RHP Luis Ayala to a minor league contract."
-    },
-    {
       "id": 192286,
       "person": {
         "id": 425646,
@@ -1029,6 +1009,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Luis Ayala assigned to Buffalo Bisons."
+    },
+    {
+      "id": 192285,
+      "person": {
+        "id": 425646,
+        "fullName": "Luis Ayala",
+        "link": "/api/v1/people/425646",
+        "nameSlug": "luis-ayala-425646"
+      },
+      "toTeam": {
+        "id": 141,
+        "name": "Toronto Blue Jays",
+        "link": "/api/v1/teams/141"
+      },
+      "date": "2014-06-08",
+      "effectiveDate": "2014-06-08",
+      "resolutionDate": "2014-06-08",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Toronto Blue Jays signed free agent RHP Luis Ayala to a minor league contract."
     },
     {
       "id": 198883,

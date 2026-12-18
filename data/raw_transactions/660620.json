@@ -1,7 +1,7 @@
 {
   "player_id": 660620,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:fe81c44e23f6513e6b20baa4369eda7628b1dac683163711550699e7183414d5",
+  "fetched_at": "2026-12-14T08:26:21Z",
+  "checksum": "sha256:b6fe4304947463c50a694a5a3566f4807e4696f94f77731896640430ecdc08bf",
   "transactions": [
     {
       "id": 369716,
@@ -386,7 +386,6 @@
       },
       "toTeam": {
         "id": 5440,
-        "name": "Panama",
         "link": "/api/v1/teams/5440"
       },
       "date": "2021-01-25",
@@ -993,26 +992,6 @@
       "description": "Baltimore Orioles sent SS Jonathan Arauz on a rehab assignment to Aberdeen IronBirds."
     },
     {
-      "id": 648019,
-      "person": {
-        "id": 660620,
-        "fullName": "Jonathan Araúz",
-        "link": "/api/v1/people/660620",
-        "nameSlug": "jonathan-arauz-660620"
-      },
-      "toTeam": {
-        "id": 110,
-        "name": "Baltimore Orioles",
-        "link": "/api/v1/teams/110"
-      },
-      "date": "2022-08-23",
-      "effectiveDate": "2022-08-23",
-      "resolutionDate": "2022-08-23",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Baltimore Orioles reassigned SS Jonathan Arauz to the minor leagues."
-    },
-    {
       "id": 649021,
       "person": {
         "id": 660620,
@@ -1051,6 +1030,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Baltimore Orioles activated SS Jonathan Arauz from the 10-day injured list."
+    },
+    {
+      "id": 648019,
+      "person": {
+        "id": 660620,
+        "fullName": "Jonathan Araúz",
+        "link": "/api/v1/people/660620",
+        "nameSlug": "jonathan-arauz-660620"
+      },
+      "toTeam": {
+        "id": 110,
+        "name": "Baltimore Orioles",
+        "link": "/api/v1/teams/110"
+      },
+      "date": "2022-08-23",
+      "effectiveDate": "2022-08-23",
+      "resolutionDate": "2022-08-23",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Baltimore Orioles reassigned SS Jonathan Arauz to the minor leagues."
     },
     {
       "id": 648017,
@@ -1102,7 +1101,7 @@
       "description": "Norfolk Tides placed SS Jonathan Arauz on the restricted list."
     },
     {
-      "id": 650926,
+      "id": 650925,
       "person": {
         "id": 660620,
         "fullName": "Jonathan Araúz",
@@ -1110,21 +1109,21 @@
         "nameSlug": "jonathan-arauz-660620"
       },
       "fromTeam": {
-        "id": 110,
-        "name": "Baltimore Orioles",
-        "link": "/api/v1/teams/110"
+        "id": 568,
+        "name": "Norfolk Tides",
+        "link": "/api/v1/teams/568"
       },
       "toTeam": {
-        "id": 110,
-        "name": "Baltimore Orioles",
-        "link": "/api/v1/teams/110"
+        "id": 568,
+        "name": "Norfolk Tides",
+        "link": "/api/v1/teams/568"
       },
       "date": "2022-09-05",
       "effectiveDate": "2022-09-05",
       "resolutionDate": "2022-09-05",
       "typeCode": "SC",
       "typeDesc": "Status Change",
-      "description": "Baltimore Orioles placed SS Jonathan Arauz on the restricted list."
+      "description": "Norfolk Tides placed SS Jonathan Arauz on the restricted list."
     },
     {
       "id": 650657,
@@ -1152,7 +1151,7 @@
       "description": "Baltimore Orioles placed SS Jonathan Arauz on the restricted list."
     },
     {
-      "id": 650925,
+      "id": 650926,
       "person": {
         "id": 660620,
         "fullName": "Jonathan Araúz",
@@ -1160,21 +1159,21 @@
         "nameSlug": "jonathan-arauz-660620"
       },
       "fromTeam": {
-        "id": 568,
-        "name": "Norfolk Tides",
-        "link": "/api/v1/teams/568"
+        "id": 110,
+        "name": "Baltimore Orioles",
+        "link": "/api/v1/teams/110"
       },
       "toTeam": {
-        "id": 568,
-        "name": "Norfolk Tides",
-        "link": "/api/v1/teams/568"
+        "id": 110,
+        "name": "Baltimore Orioles",
+        "link": "/api/v1/teams/110"
       },
       "date": "2022-09-05",
       "effectiveDate": "2022-09-05",
       "resolutionDate": "2022-09-05",
       "typeCode": "SC",
       "typeDesc": "Status Change",
-      "description": "Norfolk Tides placed SS Jonathan Arauz on the restricted list."
+      "description": "Baltimore Orioles placed SS Jonathan Arauz on the restricted list."
     },
     {
       "id": 650927,
@@ -1241,7 +1240,7 @@
       "description": "Baltimore Orioles sent SS Jonathan Arauz outright to Norfolk Tides."
     },
     {
-      "id": 653156,
+      "id": 653155,
       "person": {
         "id": 660620,
         "fullName": "Jonathan Araúz",
@@ -1261,7 +1260,7 @@
       "description": "Norfolk Tides placed SS Jonathan Arauz on the temporarily inactive list."
     },
     {
-      "id": 653155,
+      "id": 653156,
       "person": {
         "id": 660620,
         "fullName": "Jonathan Araúz",
@@ -1405,26 +1404,6 @@
       "description": "Gigantes del Cibao activated SS Jonathan Araúz."
     },
     {
-      "id": 678773,
-      "person": {
-        "id": 660620,
-        "fullName": "Jonathan Araúz",
-        "link": "/api/v1/people/660620",
-        "nameSlug": "jonathan-arauz-660620"
-      },
-      "toTeam": {
-        "id": 121,
-        "name": "New York Mets",
-        "link": "/api/v1/teams/121"
-      },
-      "date": "2023-02-03",
-      "effectiveDate": "2023-02-03",
-      "resolutionDate": "2023-02-03",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "SS Jonathan Araúz roster status changed by New York Mets."
-    },
-    {
       "id": 667733,
       "person": {
         "id": 660620,
@@ -1443,6 +1422,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "New York Mets invited non-roster SS Jonathan Araúz to spring training."
+    },
+    {
+      "id": 678773,
+      "person": {
+        "id": 660620,
+        "fullName": "Jonathan Araúz",
+        "link": "/api/v1/people/660620",
+        "nameSlug": "jonathan-arauz-660620"
+      },
+      "toTeam": {
+        "id": 121,
+        "name": "New York Mets",
+        "link": "/api/v1/teams/121"
+      },
+      "date": "2023-02-03",
+      "effectiveDate": "2023-02-03",
+      "resolutionDate": "2023-02-03",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "SS Jonathan Araúz roster status changed by New York Mets."
     },
     {
       "id": 668987,
@@ -1649,26 +1648,6 @@
       "description": "SS Jonathan Araúz assigned to Estrellas de Sur."
     },
     {
-      "id": 733433,
-      "person": {
-        "id": 660620,
-        "fullName": "Jonathan Araúz",
-        "link": "/api/v1/people/660620",
-        "nameSlug": "jonathan-arauz-660620"
-      },
-      "toTeam": {
-        "id": 669,
-        "name": "Estrellas Orientales",
-        "link": "/api/v1/teams/669"
-      },
-      "date": "2023-11-20",
-      "effectiveDate": "2023-11-20",
-      "resolutionDate": "2023-11-20",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "SS Jonathan Araúz assigned to Estrellas Orientales."
-    },
-    {
       "id": 735784,
       "person": {
         "id": 660620,
@@ -1687,6 +1666,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Estrellas Orientales activated SS Jonathan Araúz."
+    },
+    {
+      "id": 733433,
+      "person": {
+        "id": 660620,
+        "fullName": "Jonathan Araúz",
+        "link": "/api/v1/people/660620",
+        "nameSlug": "jonathan-arauz-660620"
+      },
+      "toTeam": {
+        "id": 669,
+        "name": "Estrellas Orientales",
+        "link": "/api/v1/teams/669"
+      },
+      "date": "2023-11-20",
+      "effectiveDate": "2023-11-20",
+      "resolutionDate": "2023-11-20",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS Jonathan Araúz assigned to Estrellas Orientales."
     },
     {
       "id": 735783,
@@ -1709,26 +1708,6 @@
       "description": "SS Jonathan Araúz assigned to Oklahoma City Baseball Club."
     },
     {
-      "id": 738167,
-      "person": {
-        "id": 660620,
-        "fullName": "Jonathan Araúz",
-        "link": "/api/v1/people/660620",
-        "nameSlug": "jonathan-arauz-660620"
-      },
-      "toTeam": {
-        "id": 119,
-        "name": "Los Angeles Dodgers",
-        "link": "/api/v1/teams/119"
-      },
-      "date": "2023-12-15",
-      "effectiveDate": "2023-12-15",
-      "resolutionDate": "2023-12-15",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "SS Jonathan Araúz roster status changed by Los Angeles Dodgers."
-    },
-    {
       "id": 735782,
       "person": {
         "id": 660620,
@@ -1747,6 +1726,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Los Angeles Dodgers signed free agent SS Jonathan Araúz to a minor league contract."
+    },
+    {
+      "id": 738167,
+      "person": {
+        "id": 660620,
+        "fullName": "Jonathan Araúz",
+        "link": "/api/v1/people/660620",
+        "nameSlug": "jonathan-arauz-660620"
+      },
+      "toTeam": {
+        "id": 119,
+        "name": "Los Angeles Dodgers",
+        "link": "/api/v1/teams/119"
+      },
+      "date": "2023-12-15",
+      "effectiveDate": "2023-12-15",
+      "resolutionDate": "2023-12-15",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "SS Jonathan Araúz roster status changed by Los Angeles Dodgers."
     },
     {
       "id": 784594,
@@ -1789,7 +1788,7 @@
       "description": "2B Jonathan Araúz assigned to Yaquis de Obregon."
     },
     {
-      "id": 808697,
+      "id": 804923,
       "person": {
         "id": 660620,
         "fullName": "Jonathan Araúz",
@@ -1809,7 +1808,7 @@
       "description": "Yaquis de Obregon placed 2B Jonathan Araúz on the reserve list."
     },
     {
-      "id": 804923,
+      "id": 808697,
       "person": {
         "id": 660620,
         "fullName": "Jonathan Araúz",

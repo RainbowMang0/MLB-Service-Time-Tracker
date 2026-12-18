@@ -1,7 +1,7 @@
 {
   "player_id": 686973,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:d73f9514edc04763c60dc2cd3ca39b564130e953720be432062882ad959ecdf8",
+  "fetched_at": "2026-12-14T08:49:26Z",
+  "checksum": "sha256:48d186ecf86417a9eb795fdae05cd8ecfc46998357f1334d3e37908becdb4043",
   "transactions": [
     {
       "id": 410533,
@@ -104,7 +104,7 @@
       "description": "Elizabethton Twins activated RHP Louie Varland from the 7-day injured list."
     },
     {
-      "id": 464936,
+      "id": 467156,
       "person": {
         "id": 686973,
         "fullName": "Louis Varland",
@@ -124,7 +124,7 @@
       "description": "Twins Organization activated RHP Louie Varland."
     },
     {
-      "id": 467156,
+      "id": 464936,
       "person": {
         "id": 686973,
         "fullName": "Louis Varland",
@@ -206,7 +206,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2022-04-04",
@@ -224,7 +224,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {
@@ -240,6 +240,26 @@
     },
     {
       "id": 650958,
+      "person": {
+        "id": 686973,
+        "fullName": "Louis Varland",
+        "link": "/api/v1/people/686973",
+        "nameSlug": "louis-varland-686973"
+      },
+      "toTeam": {
+        "id": 142,
+        "name": "Minnesota Twins",
+        "link": "/api/v1/teams/142"
+      },
+      "date": "2022-09-07",
+      "effectiveDate": "2022-09-07",
+      "resolutionDate": "2022-09-07",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Minnesota Twins activated RHP Louie Varland."
+    },
+    {
+      "id": 651156,
       "person": {
         "id": 686973,
         "fullName": "Louis Varland",
@@ -277,26 +297,6 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "RHP Louie Varland roster status changed by Minnesota Twins."
-    },
-    {
-      "id": 651156,
-      "person": {
-        "id": 686973,
-        "fullName": "Louis Varland",
-        "link": "/api/v1/people/686973",
-        "nameSlug": "louis-varland-686973"
-      },
-      "toTeam": {
-        "id": 142,
-        "name": "Minnesota Twins",
-        "link": "/api/v1/teams/142"
-      },
-      "date": "2022-09-07",
-      "effectiveDate": "2022-09-07",
-      "resolutionDate": "2022-09-07",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Minnesota Twins activated RHP Louie Varland."
     },
     {
       "id": 650954,
@@ -643,7 +643,7 @@
       "description": "St. Paul Saints activated RHP Louie Varland."
     },
     {
-      "id": 764928,
+      "id": 764924,
       "person": {
         "id": 686973,
         "fullName": "Louis Varland",
@@ -667,7 +667,7 @@
       "description": "Minnesota Twins optioned RHP Louie Varland to St. Paul Saints."
     },
     {
-      "id": 764924,
+      "id": 764928,
       "person": {
         "id": 686973,
         "fullName": "Louis Varland",

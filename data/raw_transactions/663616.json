@@ -1,7 +1,7 @@
 {
   "player_id": 663616,
-  "fetched_at": "2026-11-21T18:47:39Z",
-  "checksum": "sha256:7a02dbd82f15975d5dfaf7a6b628c38d0f4bf668c9b1bef670fc153ad6ac7de9",
+  "fetched_at": "2026-12-14T08:34:06Z",
+  "checksum": "sha256:74b25cf909eaa596532e05051cb9981bb341b331f53f0ac180446d2e0b2c6d02",
   "transactions": [
     {
       "id": 366577,
@@ -180,26 +180,6 @@
       "description": "RF Trevor Larnach assigned to Twins Alternate Training Site from Pensacola Blue Wahoos."
     },
     {
-      "id": 464206,
-      "person": {
-        "id": 663616,
-        "fullName": "Trevor Larnach",
-        "link": "/api/v1/people/663616",
-        "nameSlug": "trevor-larnach-663616"
-      },
-      "toTeam": {
-        "id": 4124,
-        "name": "Pensacola Blue Wahoos",
-        "link": "/api/v1/teams/4124"
-      },
-      "date": "2020-10-02",
-      "effectiveDate": "2020-10-02",
-      "resolutionDate": "2020-10-02",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RF Trevor Larnach assigned to Pensacola Blue Wahoos."
-    },
-    {
       "id": 452797,
       "person": {
         "id": 663616,
@@ -224,6 +204,26 @@
       "description": "RF Trevor Larnach assigned to Pensacola Blue Wahoos from Twins Alternate Training Site."
     },
     {
+      "id": 464206,
+      "person": {
+        "id": 663616,
+        "fullName": "Trevor Larnach",
+        "link": "/api/v1/people/663616",
+        "nameSlug": "trevor-larnach-663616"
+      },
+      "toTeam": {
+        "id": 4124,
+        "name": "Pensacola Blue Wahoos",
+        "link": "/api/v1/teams/4124"
+      },
+      "date": "2020-10-02",
+      "effectiveDate": "2020-10-02",
+      "resolutionDate": "2020-10-02",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RF Trevor Larnach assigned to Pensacola Blue Wahoos."
+    },
+    {
       "id": 468814,
       "person": {
         "id": 663616,
@@ -233,7 +233,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2021-02-12",
@@ -253,7 +253,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2021-02-12",
@@ -264,7 +264,7 @@
       "description": "RF Trevor Larnach assigned to Wichita Wind Surge."
     },
     {
-      "id": 469853,
+      "id": 469529,
       "person": {
         "id": 663616,
         "fullName": "Trevor Larnach",
@@ -304,7 +304,7 @@
       "description": "OF Trevor Larnach assigned to Minnesota Twins ."
     },
     {
-      "id": 469529,
+      "id": 469853,
       "person": {
         "id": 663616,
         "fullName": "Trevor Larnach",
@@ -348,6 +348,30 @@
       "description": "OF Trevor Larnach assigned to St. Paul Saints from Twins Alternate Training Site."
     },
     {
+      "id": 485534,
+      "person": {
+        "id": 663616,
+        "fullName": "Trevor Larnach",
+        "link": "/api/v1/people/663616",
+        "nameSlug": "trevor-larnach-663616"
+      },
+      "fromTeam": {
+        "id": 1960,
+        "name": "St. Paul Saints",
+        "link": "/api/v1/teams/1960"
+      },
+      "toTeam": {
+        "id": 142,
+        "name": "Minnesota Twins",
+        "link": "/api/v1/teams/142"
+      },
+      "date": "2021-05-07",
+      "effectiveDate": "2021-05-07",
+      "typeCode": "SE",
+      "typeDesc": "Selected",
+      "description": "Minnesota Twins selected the contract of OF Trevor Larnach from St. Paul Saints."
+    },
+    {
       "id": 489642,
       "person": {
         "id": 663616,
@@ -386,30 +410,6 @@
       "typeCode": "SE",
       "typeDesc": "Selected",
       "description": "Minnesota Twins selected the contract of OF Trevor Larnach."
-    },
-    {
-      "id": 485534,
-      "person": {
-        "id": 663616,
-        "fullName": "Trevor Larnach",
-        "link": "/api/v1/people/663616",
-        "nameSlug": "trevor-larnach-663616"
-      },
-      "fromTeam": {
-        "id": 1960,
-        "name": "St. Paul Saints",
-        "link": "/api/v1/teams/1960"
-      },
-      "toTeam": {
-        "id": 142,
-        "name": "Minnesota Twins",
-        "link": "/api/v1/teams/142"
-      },
-      "date": "2021-05-07",
-      "effectiveDate": "2021-05-07",
-      "typeCode": "SE",
-      "typeDesc": "Selected",
-      "description": "Minnesota Twins selected the contract of OF Trevor Larnach from St. Paul Saints."
     },
     {
       "id": 512212,
@@ -556,7 +556,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2022-05-19",
@@ -1030,6 +1030,26 @@
       "description": "St. Paul Saints placed OF Trevor Larnach on the 7-day injured list."
     },
     {
+      "id": 763563,
+      "person": {
+        "id": 663616,
+        "fullName": "Trevor Larnach",
+        "link": "/api/v1/people/663616",
+        "nameSlug": "trevor-larnach-663616"
+      },
+      "toTeam": {
+        "id": 509,
+        "name": "Fort Myers Mighty Mussels",
+        "link": "/api/v1/teams/509"
+      },
+      "date": "2024-04-11",
+      "effectiveDate": "2024-04-11",
+      "resolutionDate": "2024-04-11",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "sent OF Trevor Larnach on a rehab assignment to Fort Myers Mighty Mussels."
+    },
+    {
       "id": 762247,
       "person": {
         "id": 663616,
@@ -1053,26 +1073,6 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "St. Paul Saints sent OF Trevor Larnach on a rehab assignment to Fort Myers Mighty Mussels."
-    },
-    {
-      "id": 763563,
-      "person": {
-        "id": 663616,
-        "fullName": "Trevor Larnach",
-        "link": "/api/v1/people/663616",
-        "nameSlug": "trevor-larnach-663616"
-      },
-      "toTeam": {
-        "id": 509,
-        "name": "Fort Myers Mighty Mussels",
-        "link": "/api/v1/teams/509"
-      },
-      "date": "2024-04-11",
-      "effectiveDate": "2024-04-11",
-      "resolutionDate": "2024-04-11",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "sent OF Trevor Larnach on a rehab assignment to Fort Myers Mighty Mussels."
     },
     {
       "id": 763496,

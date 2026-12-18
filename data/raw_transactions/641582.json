@@ -1,7 +1,7 @@
 {
   "player_id": 641582,
-  "fetched_at": "2026-12-08T01:28:04Z",
-  "checksum": "sha256:acec11119ace65a1ea06d4345ac246f5c43737f2e9257dada3525ac1efe98a37",
+  "fetched_at": "2026-12-14T08:18:36Z",
+  "checksum": "sha256:8bc7bc6b995f22ff1add61fbfe5b03805c496e04b59614553cd4171edbe42caa",
   "transactions": [
     {
       "id": 272678,
@@ -1354,26 +1354,6 @@
       "description": "Algodoneros Union Laguna released RHP Matt Foster."
     },
     {
-      "id": 847129,
-      "person": {
-        "id": 641582,
-        "fullName": "Matt Foster",
-        "link": "/api/v1/people/641582",
-        "nameSlug": "matt-foster-641582"
-      },
-      "toTeam": {
-        "id": 2310,
-        "name": "Reno Aces",
-        "link": "/api/v1/teams/2310"
-      },
-      "date": "2025-06-14",
-      "effectiveDate": "2025-06-14",
-      "resolutionDate": "2025-06-14",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Matt Foster assigned to Reno Aces."
-    },
-    {
       "id": 847128,
       "person": {
         "id": 641582,
@@ -1392,6 +1372,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Arizona Diamondbacks signed free agent RHP Matt Foster to a minor league contract."
+    },
+    {
+      "id": 847129,
+      "person": {
+        "id": 641582,
+        "fullName": "Matt Foster",
+        "link": "/api/v1/people/641582",
+        "nameSlug": "matt-foster-641582"
+      },
+      "toTeam": {
+        "id": 2310,
+        "name": "Reno Aces",
+        "link": "/api/v1/teams/2310"
+      },
+      "date": "2025-06-14",
+      "effectiveDate": "2025-06-14",
+      "resolutionDate": "2025-06-14",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Matt Foster assigned to Reno Aces."
     },
     {
       "id": 860783,
@@ -1587,7 +1587,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2026-01-30",

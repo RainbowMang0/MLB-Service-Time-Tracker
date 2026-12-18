@@ -1,7 +1,7 @@
 {
   "player_id": 694224,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:7fd462d653239fadf933c331cd68be892a3c05881d6160620d99bab11025c15b",
+  "fetched_at": "2026-12-14T08:57:13Z",
+  "checksum": "sha256:7815a5575b11f27b843d1a314d2ed095ddad946c98c8edddb4084794ed054a0d",
   "transactions": [
     {
       "id": 461967,
@@ -44,26 +44,6 @@
       "description": "OF Gabriel Gonzalez assigned to DSL Mariners ."
     },
     {
-      "id": 609055,
-      "person": {
-        "id": 694224,
-        "fullName": "Gabriel Gonzalez",
-        "link": "/api/v1/people/694224",
-        "nameSlug": "gabriel-gonzalez-694224"
-      },
-      "toTeam": {
-        "id": 136,
-        "name": "Seattle Mariners",
-        "link": "/api/v1/teams/136"
-      },
-      "date": "2022-03-30",
-      "effectiveDate": "2022-03-30",
-      "resolutionDate": "2022-03-30",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "OF Gabriel Gonzalez assigned to Seattle Mariners."
-    },
-    {
       "id": 611712,
       "person": {
         "id": 694224,
@@ -82,6 +62,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "OF Gabriel Gonzalez roster status changed by Seattle Mariners."
+    },
+    {
+      "id": 609055,
+      "person": {
+        "id": 694224,
+        "fullName": "Gabriel Gonzalez",
+        "link": "/api/v1/people/694224",
+        "nameSlug": "gabriel-gonzalez-694224"
+      },
+      "toTeam": {
+        "id": 136,
+        "name": "Seattle Mariners",
+        "link": "/api/v1/teams/136"
+      },
+      "date": "2022-03-30",
+      "effectiveDate": "2022-03-30",
+      "resolutionDate": "2022-03-30",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "OF Gabriel Gonzalez assigned to Seattle Mariners."
     },
     {
       "id": 627474,
@@ -255,7 +255,7 @@
       "description": "Everett AquaSox transferred OF Gabriel Gonzalez to the Development List."
     },
     {
-      "id": 716236,
+      "id": 738621,
       "person": {
         "id": 694224,
         "fullName": "Gabriel Gonzalez",
@@ -275,7 +275,7 @@
       "description": "Everett AquaSox activated OF Gabriel Gonzalez."
     },
     {
-      "id": 738621,
+      "id": 716236,
       "person": {
         "id": 694224,
         "fullName": "Gabriel Gonzalez",
@@ -315,26 +315,6 @@
       "description": "Cedar Rapids Kernels activated OF Gabriel Gonzalez."
     },
     {
-      "id": 738623,
-      "person": {
-        "id": 694224,
-        "fullName": "Gabriel Gonzalez",
-        "link": "/api/v1/people/694224",
-        "nameSlug": "gabriel-gonzalez-694224"
-      },
-      "toTeam": {
-        "id": 492,
-        "name": "Cedar Rapids Kernels",
-        "link": "/api/v1/teams/492"
-      },
-      "date": "2024-01-29",
-      "effectiveDate": "2024-01-29",
-      "resolutionDate": "2024-01-29",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "OF Gabriel Gonzalez assigned to Cedar Rapids Kernels."
-    },
-    {
       "id": 738622,
       "person": {
         "id": 694224,
@@ -353,6 +333,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "OF Gabriel Gonzalez roster status changed by Minnesota Twins."
+    },
+    {
+      "id": 738623,
+      "person": {
+        "id": 694224,
+        "fullName": "Gabriel Gonzalez",
+        "link": "/api/v1/people/694224",
+        "nameSlug": "gabriel-gonzalez-694224"
+      },
+      "toTeam": {
+        "id": 492,
+        "name": "Cedar Rapids Kernels",
+        "link": "/api/v1/teams/492"
+      },
+      "date": "2024-01-29",
+      "effectiveDate": "2024-01-29",
+      "resolutionDate": "2024-01-29",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "OF Gabriel Gonzalez assigned to Cedar Rapids Kernels."
     },
     {
       "id": 738596,
@@ -439,7 +439,7 @@
       "description": "Cedar Rapids Kernels placed OF Gabriel Gonzalez on the 7-day injured list."
     },
     {
-      "id": 781710,
+      "id": 783224,
       "person": {
         "id": 694224,
         "fullName": "Gabriel Gonzalez",
@@ -464,7 +464,7 @@
       "description": "Cedar Rapids Kernels sent OF Gabriel Gonzalez on a rehab assignment to FCL Twins."
     },
     {
-      "id": 783224,
+      "id": 781710,
       "person": {
         "id": 694224,
         "fullName": "Gabriel Gonzalez",
@@ -583,7 +583,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2025-05-19",
@@ -622,7 +622,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {

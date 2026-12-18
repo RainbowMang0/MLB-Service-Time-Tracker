@@ -1,6 +1,6 @@
 {
   "player_id": 668952,
-  "fetched_at": "2026-12-10T02:32:30Z",
+  "fetched_at": "2026-12-18T17:28:13Z",
   "checksum": "sha256:81da9706feb2e3d200923db37e5f4974cd5c212ae4b65e493fdfae8e379f7f46",
   "transactions": [
     {
@@ -184,26 +184,6 @@
       "description": "3B Ryan Kreidler assigned to Tigers Organization."
     },
     {
-      "id": 473279,
-      "person": {
-        "id": 668952,
-        "fullName": "Ryan Kreidler",
-        "link": "/api/v1/people/668952",
-        "nameSlug": "ryan-kreidler-668952"
-      },
-      "toTeam": {
-        "id": 116,
-        "name": "Detroit Tigers",
-        "link": "/api/v1/teams/116"
-      },
-      "date": "2021-03-10",
-      "effectiveDate": "2021-03-10",
-      "resolutionDate": "2021-03-10",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "SS Ryan Kreidler assigned to Detroit Tigers ."
-    },
-    {
       "id": 475125,
       "person": {
         "id": 668952,
@@ -224,7 +204,27 @@
       "description": "SS Ryan Kreidler assigned to Detroit Tigers ."
     },
     {
-      "id": 489518,
+      "id": 473279,
+      "person": {
+        "id": 668952,
+        "fullName": "Ryan Kreidler",
+        "link": "/api/v1/people/668952",
+        "nameSlug": "ryan-kreidler-668952"
+      },
+      "toTeam": {
+        "id": 116,
+        "name": "Detroit Tigers",
+        "link": "/api/v1/teams/116"
+      },
+      "date": "2021-03-10",
+      "effectiveDate": "2021-03-10",
+      "resolutionDate": "2021-03-10",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS Ryan Kreidler assigned to Detroit Tigers ."
+    },
+    {
+      "id": 488679,
       "person": {
         "id": 668952,
         "fullName": "Ryan Kreidler",
@@ -244,7 +244,7 @@
       "description": "SS Ryan Kreidler assigned to Erie SeaWolves."
     },
     {
-      "id": 488679,
+      "id": 489518,
       "person": {
         "id": 668952,
         "fullName": "Ryan Kreidler",
@@ -332,26 +332,6 @@
       "description": "Salt River Rafters activated SS Ryan Kreidler."
     },
     {
-      "id": 612337,
-      "person": {
-        "id": 668952,
-        "fullName": "Ryan Kreidler",
-        "link": "/api/v1/people/668952",
-        "nameSlug": "ryan-kreidler-668952"
-      },
-      "toTeam": {
-        "id": 116,
-        "name": "Detroit Tigers",
-        "link": "/api/v1/teams/116"
-      },
-      "date": "2022-03-13",
-      "effectiveDate": "2022-03-13",
-      "resolutionDate": "2022-03-13",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "SS Ryan Kreidler roster status changed by Detroit Tigers."
-    },
-    {
       "id": 605805,
       "person": {
         "id": 668952,
@@ -370,6 +350,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "Detroit Tigers invited non-roster SS Ryan Kreidler to spring training."
+    },
+    {
+      "id": 612337,
+      "person": {
+        "id": 668952,
+        "fullName": "Ryan Kreidler",
+        "link": "/api/v1/people/668952",
+        "nameSlug": "ryan-kreidler-668952"
+      },
+      "toTeam": {
+        "id": 116,
+        "name": "Detroit Tigers",
+        "link": "/api/v1/teams/116"
+      },
+      "date": "2022-03-13",
+      "effectiveDate": "2022-03-13",
+      "resolutionDate": "2022-03-13",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "SS Ryan Kreidler roster status changed by Detroit Tigers."
     },
     {
       "id": 617747,
@@ -605,31 +605,6 @@
       "description": "Toledo Mud Hens placed SS Ryan Kreidler on the 7-day injured list."
     },
     {
-      "id": 699587,
-      "person": {
-        "id": 668952,
-        "fullName": "Ryan Kreidler",
-        "link": "/api/v1/people/668952",
-        "nameSlug": "ryan-kreidler-668952"
-      },
-      "fromTeam": {
-        "id": 512,
-        "name": "Toledo Mud Hens",
-        "link": "/api/v1/teams/512"
-      },
-      "toTeam": {
-        "id": 582,
-        "name": "West Michigan Whitecaps",
-        "link": "/api/v1/teams/582"
-      },
-      "date": "2023-05-26",
-      "effectiveDate": "2023-05-26",
-      "resolutionDate": "2023-05-26",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "Toledo Mud Hens sent SS Ryan Kreidler on a rehab assignment to West Michigan Whitecaps."
-    },
-    {
       "id": 696208,
       "person": {
         "id": 668952,
@@ -655,7 +630,7 @@
       "description": "Toledo Mud Hens sent SS Ryan Kreidler on a rehab assignment to West Michigan Whitecaps."
     },
     {
-      "id": 714190,
+      "id": 699587,
       "person": {
         "id": 668952,
         "fullName": "Ryan Kreidler",
@@ -668,15 +643,16 @@
         "link": "/api/v1/teams/512"
       },
       "toTeam": {
-        "id": 473,
-        "name": "FCL Tigers",
-        "link": "/api/v1/teams/473"
+        "id": 582,
+        "name": "West Michigan Whitecaps",
+        "link": "/api/v1/teams/582"
       },
-      "date": "2023-07-15",
-      "effectiveDate": "2023-07-15",
-      "resolutionDate": "2023-07-15",
+      "date": "2023-05-26",
+      "effectiveDate": "2023-05-26",
+      "resolutionDate": "2023-05-26",
       "typeCode": "ASG",
-      "typeDesc": "Assigned"
+      "typeDesc": "Assigned",
+      "description": "Toledo Mud Hens sent SS Ryan Kreidler on a rehab assignment to West Michigan Whitecaps."
     },
     {
       "id": 711424,
@@ -702,6 +678,30 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "Toledo Mud Hens sent SS Ryan Kreidler on a rehab assignment to FCL Tigers."
+    },
+    {
+      "id": 714190,
+      "person": {
+        "id": 668952,
+        "fullName": "Ryan Kreidler",
+        "link": "/api/v1/people/668952",
+        "nameSlug": "ryan-kreidler-668952"
+      },
+      "fromTeam": {
+        "id": 512,
+        "name": "Toledo Mud Hens",
+        "link": "/api/v1/teams/512"
+      },
+      "toTeam": {
+        "id": 473,
+        "name": "FCL Tigers",
+        "link": "/api/v1/teams/473"
+      },
+      "date": "2023-07-15",
+      "effectiveDate": "2023-07-15",
+      "resolutionDate": "2023-07-15",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned"
     },
     {
       "id": 714250,

@@ -1,7 +1,7 @@
 {
   "player_id": 456544,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:579f791739ab32fd2699b5097941b764e175aee5f66fc945d4af5488775bc7ac",
+  "fetched_at": "2026-12-14T07:39:33Z",
+  "checksum": "sha256:c7047820d551e7bfbc15bdb3fb90d486d009848318d673e65c30cb2a8bf89277",
   "transactions": [
     {
       "id": 1291,
@@ -655,7 +655,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2015-01-28",
@@ -664,26 +664,6 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "OF Eric Farris assigned to Mexico."
-    },
-    {
-      "id": 242708,
-      "person": {
-        "id": 456544,
-        "fullName": "Eric Farris",
-        "link": "/api/v1/people/456544",
-        "nameSlug": "eric-farris-456544"
-      },
-      "toTeam": {
-        "id": 534,
-        "name": "Rochester Red Wings",
-        "link": "/api/v1/teams/534"
-      },
-      "date": "2015-08-18",
-      "effectiveDate": "2015-08-18",
-      "resolutionDate": "2015-08-18",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Rochester Red Wings placed OF Eric Farris on the 7-day disabled list."
     },
     {
       "id": 242709,
@@ -704,6 +684,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Rochester Red Wings placed OF Eric Farris on the 7-day disabled list. left hamstring strain"
+    },
+    {
+      "id": 242708,
+      "person": {
+        "id": 456544,
+        "fullName": "Eric Farris",
+        "link": "/api/v1/people/456544",
+        "nameSlug": "eric-farris-456544"
+      },
+      "toTeam": {
+        "id": 534,
+        "name": "Rochester Red Wings",
+        "link": "/api/v1/teams/534"
+      },
+      "date": "2015-08-18",
+      "effectiveDate": "2015-08-18",
+      "resolutionDate": "2015-08-18",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Rochester Red Wings placed OF Eric Farris on the 7-day disabled list."
     },
     {
       "id": 244397,

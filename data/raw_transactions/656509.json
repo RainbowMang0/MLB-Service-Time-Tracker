@@ -1,7 +1,7 @@
 {
   "player_id": 656509,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:2e8bcccd8a1ac660aeda1ccc4a038b808df4becb2e015b4b056cddea54b99639",
+  "fetched_at": "2026-12-14T08:26:21Z",
+  "checksum": "sha256:7d298d6fa1fdaf952d7d83666875691b643decf82449afd0b4735520ad2b26a6",
   "transactions": [
     {
       "id": 194018,
@@ -400,6 +400,26 @@
       "description": "CF Monte Harrison assigned to Jacksonville Jumbo Shrimp."
     },
     {
+      "id": 340561,
+      "person": {
+        "id": 656509,
+        "fullName": "Monte Harrison",
+        "link": "/api/v1/people/656509",
+        "nameSlug": "monte-harrison-656509"
+      },
+      "toTeam": {
+        "id": 479,
+        "name": "Jupiter Hammerheads",
+        "link": "/api/v1/teams/479"
+      },
+      "date": "2018-01-25",
+      "effectiveDate": "2018-01-25",
+      "resolutionDate": "2018-01-25",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Jupiter Hammerheads activated CF Monte Harrison."
+    },
+    {
       "id": 340471,
       "person": {
         "id": 656509,
@@ -422,26 +442,6 @@
       "typeCode": "TR",
       "typeDesc": "Trade",
       "description": "Miami Marlins traded CF Christian Yelich to Milwaukee Brewers for CF Lewis Brinson, 2B Isan Diaz, CF Monte Harrison and RHP Jordan Yamamoto."
-    },
-    {
-      "id": 340561,
-      "person": {
-        "id": 656509,
-        "fullName": "Monte Harrison",
-        "link": "/api/v1/people/656509",
-        "nameSlug": "monte-harrison-656509"
-      },
-      "toTeam": {
-        "id": 479,
-        "name": "Jupiter Hammerheads",
-        "link": "/api/v1/teams/479"
-      },
-      "date": "2018-01-25",
-      "effectiveDate": "2018-01-25",
-      "resolutionDate": "2018-01-25",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Jupiter Hammerheads activated CF Monte Harrison."
     },
     {
       "id": 341307,
@@ -604,26 +604,6 @@
       "description": "CF Monte Harrison assigned to New Orleans Baby Cakes from Jupiter Hammerheads."
     },
     {
-      "id": 413749,
-      "person": {
-        "id": 656509,
-        "fullName": "Monte Harrison",
-        "link": "/api/v1/people/656509",
-        "nameSlug": "monte-harrison-656509"
-      },
-      "toTeam": {
-        "id": 319,
-        "name": "National League Futures",
-        "link": "/api/v1/teams/319"
-      },
-      "date": "2019-07-06",
-      "effectiveDate": "2019-07-06",
-      "resolutionDate": "2019-07-06",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "OF Monte Harrison assigned to National League Futures."
-    },
-    {
       "id": 415703,
       "person": {
         "id": 656509,
@@ -642,6 +622,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "New Orleans Baby Cakes placed CF Monte Harrison on the 7-day injured list retroactive to July 3, 2019."
+    },
+    {
+      "id": 413749,
+      "person": {
+        "id": 656509,
+        "fullName": "Monte Harrison",
+        "link": "/api/v1/people/656509",
+        "nameSlug": "monte-harrison-656509"
+      },
+      "toTeam": {
+        "id": 319,
+        "name": "National League Futures",
+        "link": "/api/v1/teams/319"
+      },
+      "date": "2019-07-06",
+      "effectiveDate": "2019-07-06",
+      "resolutionDate": "2019-07-06",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "OF Monte Harrison assigned to National League Futures."
     },
     {
       "id": 425518,
@@ -750,7 +750,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2020-03-20",

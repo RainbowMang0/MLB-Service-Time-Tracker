@@ -1,7 +1,7 @@
 {
   "player_id": 605335,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:b605465b4981c1fefcf06c7bf456a0b3cd42ee0085b3d608a9b731c759c31351",
+  "fetched_at": "2026-12-14T08:10:54Z",
+  "checksum": "sha256:6de2e4630ad201e05886978342f58d2aa52b355484d50b1498b8de13466debaf",
   "transactions": [
     {
       "id": 109315,
@@ -722,6 +722,26 @@
       "description": "Somerset Patriots signed free agent LHP Brandon Leibrandt."
     },
     {
+      "id": 449190,
+      "person": {
+        "id": 605335,
+        "fullName": "Brandon Leibrandt",
+        "link": "/api/v1/people/605335",
+        "nameSlug": "brandon-leibrandt-605335"
+      },
+      "toTeam": {
+        "id": 3276,
+        "name": "Marlins Alternate Training Site",
+        "link": "/api/v1/teams/3276"
+      },
+      "date": "2020-08-10",
+      "effectiveDate": "2020-08-10",
+      "resolutionDate": "2020-08-10",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Brandon Leibrandt assigned to Marlins Alternate Training Site."
+    },
+    {
       "id": 449653,
       "person": {
         "id": 605335,
@@ -744,26 +764,6 @@
       "typeCode": "SE",
       "typeDesc": "Selected",
       "description": "Miami Marlins selected the contract of LHP Brandon Leibrandt from Somerset Patriots."
-    },
-    {
-      "id": 449190,
-      "person": {
-        "id": 605335,
-        "fullName": "Brandon Leibrandt",
-        "link": "/api/v1/people/605335",
-        "nameSlug": "brandon-leibrandt-605335"
-      },
-      "toTeam": {
-        "id": 3276,
-        "name": "Marlins Alternate Training Site",
-        "link": "/api/v1/teams/3276"
-      },
-      "date": "2020-08-10",
-      "effectiveDate": "2020-08-10",
-      "resolutionDate": "2020-08-10",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "LHP Brandon Leibrandt assigned to Marlins Alternate Training Site."
     },
     {
       "id": 449600,
@@ -876,6 +876,30 @@
       "description": "Miami Marlins transferred LHP Brandon Leibrandt from the 10-day injured list to the 60-day injured list. Left elbow ulnar neuritis."
     },
     {
+      "id": 454416,
+      "person": {
+        "id": 605335,
+        "fullName": "Brandon Leibrandt",
+        "link": "/api/v1/people/605335",
+        "nameSlug": "brandon-leibrandt-605335"
+      },
+      "fromTeam": {
+        "id": 146,
+        "name": "Miami Marlins",
+        "link": "/api/v1/teams/146"
+      },
+      "toTeam": {
+        "id": 3898,
+        "name": "Wichita Turbo Tubs",
+        "link": "/api/v1/teams/3898"
+      },
+      "date": "2020-10-28",
+      "effectiveDate": "2020-10-28",
+      "typeCode": "OUT",
+      "typeDesc": "Outrighted",
+      "description": "Miami Marlins sent LHP Brandon Leibrandt outright to Wichita Wind Surge."
+    },
+    {
       "id": 454376,
       "person": {
         "id": 605335,
@@ -896,30 +920,6 @@
       "description": "LHP Brandon Leibrandt roster status changed by Miami Marlins."
     },
     {
-      "id": 454416,
-      "person": {
-        "id": 605335,
-        "fullName": "Brandon Leibrandt",
-        "link": "/api/v1/people/605335",
-        "nameSlug": "brandon-leibrandt-605335"
-      },
-      "fromTeam": {
-        "id": 146,
-        "name": "Miami Marlins",
-        "link": "/api/v1/teams/146"
-      },
-      "toTeam": {
-        "id": 3898,
-        "name": "Wichita Wind Surge",
-        "link": "/api/v1/teams/3898"
-      },
-      "date": "2020-10-28",
-      "effectiveDate": "2020-10-28",
-      "typeCode": "OUT",
-      "typeDesc": "Outrighted",
-      "description": "Miami Marlins sent LHP Brandon Leibrandt outright to Wichita Wind Surge."
-    },
-    {
       "id": 454914,
       "person": {
         "id": 605335,
@@ -929,7 +929,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2020-11-02",
@@ -1104,26 +1104,6 @@
       "description": "Chicago Cubs signed free agent LHP Brandon Leibrandt to a minor league contract."
     },
     {
-      "id": 606629,
-      "person": {
-        "id": 605335,
-        "fullName": "Brandon Leibrandt",
-        "link": "/api/v1/people/605335",
-        "nameSlug": "brandon-leibrandt-605335"
-      },
-      "toTeam": {
-        "id": 112,
-        "name": "Chicago Cubs",
-        "link": "/api/v1/teams/112"
-      },
-      "date": "2022-03-17",
-      "effectiveDate": "2022-03-17",
-      "resolutionDate": "2022-03-17",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "LHP Brandon Leibrandt assigned to Chicago Cubs."
-    },
-    {
       "id": 612545,
       "person": {
         "id": 605335,
@@ -1162,6 +1142,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "LHP Brandon Leibrandt assigned to Iowa Cubs."
+    },
+    {
+      "id": 606629,
+      "person": {
+        "id": 605335,
+        "fullName": "Brandon Leibrandt",
+        "link": "/api/v1/people/605335",
+        "nameSlug": "brandon-leibrandt-605335"
+      },
+      "toTeam": {
+        "id": 112,
+        "name": "Chicago Cubs",
+        "link": "/api/v1/teams/112"
+      },
+      "date": "2022-03-17",
+      "effectiveDate": "2022-03-17",
+      "resolutionDate": "2022-03-17",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Brandon Leibrandt assigned to Chicago Cubs."
     },
     {
       "id": 613429,
@@ -1482,7 +1482,7 @@
       "description": "Cincinnati Reds optioned LHP Brandon Leibrandt to Louisville Bats."
     },
     {
-      "id": 797762,
+      "id": 797761,
       "person": {
         "id": 605335,
         "fullName": "Brandon Leibrandt",
@@ -1502,7 +1502,7 @@
       "description": "Louisville Bats activated LHP Brandon Leibrandt."
     },
     {
-      "id": 797761,
+      "id": 797762,
       "person": {
         "id": 605335,
         "fullName": "Brandon Leibrandt",
@@ -1658,46 +1658,6 @@
       "description": "Cincinnati Reds sent LHP Brandon Leibrandt outright to Louisville Bats."
     },
     {
-      "id": 805787,
-      "person": {
-        "id": 605335,
-        "fullName": "Brandon Leibrandt",
-        "link": "/api/v1/people/605335",
-        "nameSlug": "brandon-leibrandt-605335"
-      },
-      "toTeam": {
-        "id": 531,
-        "name": "Scranton/Wilkes-Barre Highlanders",
-        "link": "/api/v1/teams/531"
-      },
-      "date": "2024-11-08",
-      "effectiveDate": "2024-11-08",
-      "resolutionDate": "2024-11-08",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "LHP Brandon Leibrandt assigned to Scranton/Wilkes-Barre RailRiders."
-    },
-    {
-      "id": 822819,
-      "person": {
-        "id": 605335,
-        "fullName": "Brandon Leibrandt",
-        "link": "/api/v1/people/605335",
-        "nameSlug": "brandon-leibrandt-605335"
-      },
-      "toTeam": {
-        "id": 531,
-        "name": "Scranton/Wilkes-Barre Highlanders",
-        "link": "/api/v1/teams/531"
-      },
-      "date": "2024-11-08",
-      "effectiveDate": "2024-11-08",
-      "resolutionDate": "2024-11-08",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Scranton/Wilkes-Barre RailRiders activated LHP Brandon Leibrandt."
-    },
-    {
       "id": 830910,
       "person": {
         "id": 605335,
@@ -1718,6 +1678,26 @@
       "description": "Scranton/Wilkes-Barre RailRiders placed LHP Brandon Leibrandt on the 7-day injured list."
     },
     {
+      "id": 805787,
+      "person": {
+        "id": 605335,
+        "fullName": "Brandon Leibrandt",
+        "link": "/api/v1/people/605335",
+        "nameSlug": "brandon-leibrandt-605335"
+      },
+      "toTeam": {
+        "id": 531,
+        "name": "Scranton/Wilkes-Barre Highlanders",
+        "link": "/api/v1/teams/531"
+      },
+      "date": "2024-11-08",
+      "effectiveDate": "2024-11-08",
+      "resolutionDate": "2024-11-08",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Brandon Leibrandt assigned to Scranton/Wilkes-Barre RailRiders."
+    },
+    {
       "id": 805786,
       "person": {
         "id": 605335,
@@ -1736,6 +1716,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "New York Yankees signed free agent LHP Brandon Leibrandt to a minor league contract."
+    },
+    {
+      "id": 822819,
+      "person": {
+        "id": 605335,
+        "fullName": "Brandon Leibrandt",
+        "link": "/api/v1/people/605335",
+        "nameSlug": "brandon-leibrandt-605335"
+      },
+      "toTeam": {
+        "id": 531,
+        "name": "Scranton/Wilkes-Barre Highlanders",
+        "link": "/api/v1/teams/531"
+      },
+      "date": "2024-11-08",
+      "effectiveDate": "2024-11-08",
+      "resolutionDate": "2024-11-08",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Scranton/Wilkes-Barre RailRiders activated LHP Brandon Leibrandt."
     },
     {
       "id": 834387,
@@ -1838,7 +1838,7 @@
       "description": "Scranton/Wilkes-Barre RailRiders released LHP Brandon Leibrandt."
     },
     {
-      "id": 880345,
+      "id": 880346,
       "person": {
         "id": 605335,
         "fullName": "Brandon Leibrandt",
@@ -1846,16 +1846,16 @@
         "nameSlug": "brandon-leibrandt-605335"
       },
       "toTeam": {
-        "id": 113,
-        "name": "Cincinnati Reds",
-        "link": "/api/v1/teams/113"
+        "id": 416,
+        "name": "Louisville Bats",
+        "link": "/api/v1/teams/416"
       },
       "date": "2025-12-27",
       "effectiveDate": "2025-12-27",
       "resolutionDate": "2025-12-27",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Cincinnati Reds signed free agent LHP Brandon Leibrandt to a minor league contract."
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Brandon Leibrandt assigned to Louisville Bats."
     },
     {
       "id": 893773,
@@ -1878,7 +1878,7 @@
       "description": "Louisville Bats activated LHP Brandon Leibrandt."
     },
     {
-      "id": 880346,
+      "id": 880345,
       "person": {
         "id": 605335,
         "fullName": "Brandon Leibrandt",
@@ -1886,16 +1886,16 @@
         "nameSlug": "brandon-leibrandt-605335"
       },
       "toTeam": {
-        "id": 416,
-        "name": "Louisville Bats",
-        "link": "/api/v1/teams/416"
+        "id": 113,
+        "name": "Cincinnati Reds",
+        "link": "/api/v1/teams/113"
       },
       "date": "2025-12-27",
       "effectiveDate": "2025-12-27",
       "resolutionDate": "2025-12-27",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "LHP Brandon Leibrandt assigned to Louisville Bats."
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Cincinnati Reds signed free agent LHP Brandon Leibrandt to a minor league contract."
     },
     {
       "id": 891361,

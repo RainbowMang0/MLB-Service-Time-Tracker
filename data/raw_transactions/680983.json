@@ -1,7 +1,7 @@
 {
   "player_id": 680983,
-  "fetched_at": "2026-11-15T23:46:51Z",
-  "checksum": "sha256:cea276d9c201d207e68e8f4e16c3dc3e3bd35179c6c6960b8ecd5003ee339ba2",
+  "fetched_at": "2026-12-16T20:51:11Z",
+  "checksum": "sha256:5a18d47080bc75b4024098c09d80847db16a27828fa5ae68d72d7fd73111d322",
   "transactions": [
     {
       "id": 354476,
@@ -726,6 +726,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Kelvin Cáceres assigned to Cardenales de Lara."
+    },
+    {
+      "id": 952728,
+      "person": {
+        "id": 680983,
+        "fullName": "Kelvin Cáceres",
+        "link": "/api/v1/people/680983",
+        "nameSlug": "kelvin-caceres-680983"
+      },
+      "toTeam": {
+        "id": 670,
+        "name": "Gigantes del Cibao",
+        "link": "/api/v1/teams/670"
+      },
+      "date": "2026-12-15",
+      "effectiveDate": "2026-12-15",
+      "resolutionDate": "2026-12-15",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Kelvin Cáceres assigned to Gigantes del Cibao."
     }
   ]
 }

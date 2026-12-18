@@ -1,7 +1,7 @@
 {
   "player_id": 489265,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:ea1a5ae4964d959b086cb4865239571b48f89d9185421ec8870ec3ab374dffe5",
+  "fetched_at": "2026-12-14T07:47:23Z",
+  "checksum": "sha256:14b4f571353c49d28d44b510c6d3b6d861ccc97632b90ace9a0449febb5cf0b0",
   "transactions": [
     {
       "id": 1200,
@@ -521,7 +521,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2017-01-29",
@@ -790,7 +790,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2019-01-29",
@@ -1005,7 +1005,7 @@
       "description": "Charros de Jalisco placed RHP Sergio Romo on the reserve list."
     },
     {
-      "id": 470370,
+      "id": 477233,
       "person": {
         "id": 489265,
         "fullName": "Sergio Romo",
@@ -1022,7 +1022,7 @@
       "resolutionDate": "2021-02-18",
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
-      "description": "Oakland Athletics signed free agent RHP Sergio Romo."
+      "description": "Oakland Athletics signed free agent P Sergio Romo."
     },
     {
       "id": 478043,
@@ -1045,7 +1045,7 @@
       "description": "Oakland Athletics signed free agent P Sergio Romo."
     },
     {
-      "id": 477233,
+      "id": 470370,
       "person": {
         "id": 489265,
         "fullName": "Sergio Romo",
@@ -1062,7 +1062,7 @@
       "resolutionDate": "2021-02-18",
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
-      "description": "Oakland Athletics signed free agent P Sergio Romo."
+      "description": "Oakland Athletics signed free agent RHP Sergio Romo."
     },
     {
       "id": 523169,
@@ -1314,26 +1314,6 @@
       "description": "RHP Sergio Romo elected free agency."
     },
     {
-      "id": 676274,
-      "person": {
-        "id": 489265,
-        "fullName": "Sergio Romo",
-        "link": "/api/v1/people/489265",
-        "nameSlug": "sergio-romo-489265"
-      },
-      "toTeam": {
-        "id": 560,
-        "name": "Acereros del Norte",
-        "link": "/api/v1/teams/560"
-      },
-      "date": "2022-08-04",
-      "effectiveDate": "2022-08-04",
-      "resolutionDate": "2022-08-04",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Acereros del Norte activated RHP Sergio Romo."
-    },
-    {
       "id": 643324,
       "person": {
         "id": 489265,
@@ -1352,6 +1332,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Acereros del Norte signed free agent RHP Sergio Romo."
+    },
+    {
+      "id": 676274,
+      "person": {
+        "id": 489265,
+        "fullName": "Sergio Romo",
+        "link": "/api/v1/people/489265",
+        "nameSlug": "sergio-romo-489265"
+      },
+      "toTeam": {
+        "id": 560,
+        "name": "Acereros del Norte",
+        "link": "/api/v1/teams/560"
+      },
+      "date": "2022-08-04",
+      "effectiveDate": "2022-08-04",
+      "resolutionDate": "2022-08-04",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Acereros del Norte activated RHP Sergio Romo."
     },
     {
       "id": 676275,
@@ -1374,26 +1374,6 @@
       "description": "San Francisco Giants signed free agent RHP Sergio Romo to a minor league contract and invited him to spring training."
     },
     {
-      "id": 677897,
-      "person": {
-        "id": 489265,
-        "fullName": "Sergio Romo",
-        "link": "/api/v1/people/489265",
-        "nameSlug": "sergio-romo-489265"
-      },
-      "toTeam": {
-        "id": 137,
-        "name": "San Francisco Giants",
-        "link": "/api/v1/teams/137"
-      },
-      "date": "2023-03-18",
-      "effectiveDate": "2023-03-18",
-      "resolutionDate": "2023-03-18",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "RHP Sergio Romo roster status changed by San Francisco Giants."
-    },
-    {
       "id": 676276,
       "person": {
         "id": 489265,
@@ -1412,6 +1392,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Sergio Romo assigned to Sacramento River Cats."
+    },
+    {
+      "id": 677897,
+      "person": {
+        "id": 489265,
+        "fullName": "Sergio Romo",
+        "link": "/api/v1/people/489265",
+        "nameSlug": "sergio-romo-489265"
+      },
+      "toTeam": {
+        "id": 137,
+        "name": "San Francisco Giants",
+        "link": "/api/v1/teams/137"
+      },
+      "date": "2023-03-18",
+      "effectiveDate": "2023-03-18",
+      "resolutionDate": "2023-03-18",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "RHP Sergio Romo roster status changed by San Francisco Giants."
     },
     {
       "id": 679910,

@@ -1,28 +1,8 @@
 {
   "player_id": 805805,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:2f165d4dd35d043497976d5417ca9295232535f9c60cb05e2ba776ed51b0443f",
+  "fetched_at": "2026-12-14T09:04:50Z",
+  "checksum": "sha256:5eb7d0996f87e9b56e5dfdf14de3ff2f6628ea96bab4c66aa6afe0de392d9b56",
   "transactions": [
-    {
-      "id": 637983,
-      "person": {
-        "id": 805805,
-        "fullName": "Walker Jenkins",
-        "link": "/api/v1/people/805805",
-        "nameSlug": "walker-jenkins-805805"
-      },
-      "toTeam": {
-        "id": 5582,
-        "name": "High School Workout",
-        "link": "/api/v1/teams/5582"
-      },
-      "date": "2022-07-01",
-      "effectiveDate": "2022-07-01",
-      "resolutionDate": "2022-07-01",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "High School Workout activated OF Walker Jenkins."
-    },
     {
       "id": 634483,
       "person": {
@@ -64,7 +44,7 @@
       "description": "High School Workout activated OF Walker Jenkins."
     },
     {
-      "id": 714350,
+      "id": 637983,
       "person": {
         "id": 805805,
         "fullName": "Walker Jenkins",
@@ -72,16 +52,16 @@
         "nameSlug": "walker-jenkins-805805"
       },
       "toTeam": {
-        "id": 2494,
-        "name": "USA Baseball 18U National Team",
-        "link": "/api/v1/teams/2494"
+        "id": 5582,
+        "name": "High School Workout",
+        "link": "/api/v1/teams/5582"
       },
-      "date": "2022-08-24",
-      "effectiveDate": "2022-08-24",
-      "resolutionDate": "2022-08-24",
+      "date": "2022-07-01",
+      "effectiveDate": "2022-07-01",
+      "resolutionDate": "2022-07-01",
       "typeCode": "SC",
       "typeDesc": "Status Change",
-      "description": "USA Baseball 18U National Team activated OF Walker Jenkins."
+      "description": "High School Workout activated OF Walker Jenkins."
     },
     {
       "id": 648442,
@@ -102,6 +82,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "OF Walker Jenkins assigned to USA Baseball 18U National Team."
+    },
+    {
+      "id": 714350,
+      "person": {
+        "id": 805805,
+        "fullName": "Walker Jenkins",
+        "link": "/api/v1/people/805805",
+        "nameSlug": "walker-jenkins-805805"
+      },
+      "toTeam": {
+        "id": 2494,
+        "name": "USA Baseball 18U National Team",
+        "link": "/api/v1/teams/2494"
+      },
+      "date": "2022-08-24",
+      "effectiveDate": "2022-08-24",
+      "resolutionDate": "2022-08-24",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "USA Baseball 18U National Team activated OF Walker Jenkins."
     },
     {
       "id": 714351,
@@ -311,7 +311,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2024-09-09",
@@ -330,7 +330,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2025-04-09",
@@ -350,7 +350,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {
@@ -366,7 +366,7 @@
       "description": "Wichita Wind Surge sent OF Walker Jenkins on a rehab assignment to FCL Twins."
     },
     {
-      "id": 845055,
+      "id": 848438,
       "person": {
         "id": 805805,
         "fullName": "Walker Jenkins",
@@ -375,7 +375,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {
@@ -391,7 +391,7 @@
       "description": "Wichita Wind Surge sent OF Walker Jenkins on a rehab assignment to Fort Myers Mighty Mussels."
     },
     {
-      "id": 848438,
+      "id": 845055,
       "person": {
         "id": 805805,
         "fullName": "Walker Jenkins",
@@ -400,7 +400,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {
@@ -425,7 +425,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2025-06-17",
@@ -445,7 +445,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {

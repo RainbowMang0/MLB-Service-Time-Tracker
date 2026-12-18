@@ -1,7 +1,7 @@
 {
   "player_id": 630111,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:d5c774cde03974613638c943ecd27ea8e5c871d2ffcd5c25834cb9fd76c1e4ef",
+  "fetched_at": "2026-12-14T08:18:36Z",
+  "checksum": "sha256:03f30b3d8824babf73692e0b8efb92a761c52a9e17c1f47a58df9b6f8b71f080",
   "transactions": [
     {
       "id": 143800,
@@ -501,6 +501,26 @@
       "description": "LF Yasmany Tomas elected free agency."
     },
     {
+      "id": 464498,
+      "person": {
+        "id": 630111,
+        "fullName": "Yasmany Tomás",
+        "link": "/api/v1/people/630111",
+        "nameSlug": "yasmany-tomas-630111"
+      },
+      "toTeam": {
+        "id": 259,
+        "name": "Fresno Grizzlies",
+        "link": "/api/v1/teams/259"
+      },
+      "date": "2020-11-14",
+      "effectiveDate": "2020-11-14",
+      "resolutionDate": "2020-11-14",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "OF Yasmany Tomas assigned to Fresno Grizzlies."
+    },
+    {
       "id": 457635,
       "person": {
         "id": 630111,
@@ -522,26 +542,6 @@
     },
     {
       "id": 457636,
-      "person": {
-        "id": 630111,
-        "fullName": "Yasmany Tomás",
-        "link": "/api/v1/people/630111",
-        "nameSlug": "yasmany-tomas-630111"
-      },
-      "toTeam": {
-        "id": 259,
-        "name": "Fresno Grizzlies",
-        "link": "/api/v1/teams/259"
-      },
-      "date": "2020-11-14",
-      "effectiveDate": "2020-11-14",
-      "resolutionDate": "2020-11-14",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "OF Yasmany Tomas assigned to Fresno Grizzlies."
-    },
-    {
-      "id": 464498,
       "person": {
         "id": 630111,
         "fullName": "Yasmany Tomás",
@@ -641,30 +641,6 @@
       "description": "Washington Nationals signed free agent RF Yasmany Tomas."
     },
     {
-      "id": 483217,
-      "person": {
-        "id": 630111,
-        "fullName": "Yasmany Tomás",
-        "link": "/api/v1/people/630111",
-        "nameSlug": "yasmany-tomas-630111"
-      },
-      "fromTeam": {
-        "id": 3280,
-        "name": "Nationals Alternate Training Site",
-        "link": "/api/v1/teams/3280"
-      },
-      "toTeam": {
-        "id": 534,
-        "name": "Rochester Red Wings",
-        "link": "/api/v1/teams/534"
-      },
-      "date": "2021-05-03",
-      "effectiveDate": "2021-05-03",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RF Yasmany Tomas assigned to Rochester Red Wings from Nationals Alternate Training Site."
-    },
-    {
       "id": 488955,
       "person": {
         "id": 630111,
@@ -723,6 +699,30 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RF Yasmany Tomas assigned to Rochester Red Wings."
+    },
+    {
+      "id": 483217,
+      "person": {
+        "id": 630111,
+        "fullName": "Yasmany Tomás",
+        "link": "/api/v1/people/630111",
+        "nameSlug": "yasmany-tomas-630111"
+      },
+      "fromTeam": {
+        "id": 3280,
+        "name": "Nationals Alternate Training Site",
+        "link": "/api/v1/teams/3280"
+      },
+      "toTeam": {
+        "id": 534,
+        "name": "Rochester Red Wings",
+        "link": "/api/v1/teams/534"
+      },
+      "date": "2021-05-03",
+      "effectiveDate": "2021-05-03",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RF Yasmany Tomas assigned to Rochester Red Wings from Nationals Alternate Training Site."
     },
     {
       "id": 495034,
@@ -859,7 +859,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2023-01-29",
@@ -910,7 +910,7 @@
       "description": "Caneros de los Mochis placed RF Yasmany Tomás on the reserve list."
     },
     {
-      "id": 801697,
+      "id": 733359,
       "person": {
         "id": 630111,
         "fullName": "Yasmany Tomás",
@@ -930,7 +930,7 @@
       "description": "Caneros de los Mochis activated RF Yasmany Tomás from the reserve list."
     },
     {
-      "id": 733359,
+      "id": 801697,
       "person": {
         "id": 630111,
         "fullName": "Yasmany Tomás",
@@ -970,7 +970,7 @@
       "description": "Caneros de los Mochis placed RF Yasmany Tomás on the reserve list."
     },
     {
-      "id": 872679,
+      "id": 806586,
       "person": {
         "id": 630111,
         "fullName": "Yasmany Tomás",
@@ -990,7 +990,7 @@
       "description": "Caneros de los Mochis activated RF Yasmany Tomás from the reserve list."
     },
     {
-      "id": 806586,
+      "id": 872679,
       "person": {
         "id": 630111,
         "fullName": "Yasmany Tomás",

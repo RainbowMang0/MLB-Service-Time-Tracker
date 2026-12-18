@@ -1,7 +1,7 @@
 {
   "player_id": 434669,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:f2648b3c9389abef814ddd6f014b7cea752df8421739400ba63872bdda0787f2",
+  "fetched_at": "2026-12-14T07:24:29Z",
+  "checksum": "sha256:b499945d67432d1c9928fc087ad2c590c0a4cefea75168eb56b9968deacda50f",
   "transactions": [
     {
       "id": 2775,
@@ -338,7 +338,7 @@
       },
       "toTeam": {
         "id": 1192,
-        "name": "Mexico Rojo",
+        "name": "Mexico",
         "link": "/api/v1/teams/1192"
       },
       "date": "2012-02-01",
@@ -369,6 +369,26 @@
       "description": "RHP Luis Mendoza assigned to Yaquis de Obregon."
     },
     {
+      "id": 143290,
+      "person": {
+        "id": 434669,
+        "fullName": "Luis Mendoza",
+        "link": "/api/v1/people/434669",
+        "nameSlug": "luis-mendoza-434669"
+      },
+      "toTeam": {
+        "id": 1192,
+        "name": "Mexico",
+        "link": "/api/v1/teams/1192"
+      },
+      "date": "2013-01-31",
+      "effectiveDate": "2013-01-31",
+      "resolutionDate": "2013-01-31",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Mexico activated RHP Luis Mendoza."
+    },
+    {
       "id": 143102,
       "person": {
         "id": 434669,
@@ -387,26 +407,6 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "Luis Mendoza assigned to Mexico."
-    },
-    {
-      "id": 143290,
-      "person": {
-        "id": 434669,
-        "fullName": "Luis Mendoza",
-        "link": "/api/v1/people/434669",
-        "nameSlug": "luis-mendoza-434669"
-      },
-      "toTeam": {
-        "id": 1192,
-        "name": "Mexico Rojo",
-        "link": "/api/v1/teams/1192"
-      },
-      "date": "2013-01-31",
-      "effectiveDate": "2013-01-31",
-      "resolutionDate": "2013-01-31",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Mexico activated RHP Luis Mendoza."
     },
     {
       "id": 174806,
@@ -717,26 +717,6 @@
       "description": "Naranjeros de Hermosillo placed RHP Luis Mendoza on the reserve list."
     },
     {
-      "id": 471534,
-      "person": {
-        "id": 434669,
-        "fullName": "Luis Mendoza",
-        "link": "/api/v1/people/434669",
-        "nameSlug": "luis-mendoza-434669"
-      },
-      "toTeam": {
-        "id": 674,
-        "name": "Charros de Jalisco",
-        "link": "/api/v1/teams/674"
-      },
-      "date": "2020-12-15",
-      "effectiveDate": "2020-12-15",
-      "resolutionDate": "2020-12-15",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Luis Mendoza assigned to Charros de Jalisco."
-    },
-    {
       "id": 458295,
       "person": {
         "id": 434669,
@@ -778,6 +758,26 @@
     },
     {
       "id": 471724,
+      "person": {
+        "id": 434669,
+        "fullName": "Luis Mendoza",
+        "link": "/api/v1/people/434669",
+        "nameSlug": "luis-mendoza-434669"
+      },
+      "toTeam": {
+        "id": 674,
+        "name": "Charros de Jalisco",
+        "link": "/api/v1/teams/674"
+      },
+      "date": "2020-12-15",
+      "effectiveDate": "2020-12-15",
+      "resolutionDate": "2020-12-15",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Luis Mendoza assigned to Charros de Jalisco."
+    },
+    {
+      "id": 471534,
       "person": {
         "id": 434669,
         "fullName": "Luis Mendoza",

@@ -1,7 +1,7 @@
 {
   "player_id": 602080,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:d331cefbdb36b616baee1c29739928c9d3d217c3d4795e70b0816e6ee46f2358",
+  "fetched_at": "2026-12-14T08:10:54Z",
+  "checksum": "sha256:93471b89bff88b11310b6a0f2ed9fc769c4aeb1e0f5706db96841f7aed8b542f",
   "transactions": [
     {
       "id": 78243,
@@ -1076,7 +1076,7 @@
       "description": "C Erick Castillo elected free agency."
     },
     {
-      "id": 457012,
+      "id": 472430,
       "person": {
         "id": 602080,
         "fullName": "Erick Castillo",
@@ -1096,7 +1096,7 @@
       "description": "C Erick Castillo assigned to Caribes de Anzoategui."
     },
     {
-      "id": 472430,
+      "id": 457012,
       "person": {
         "id": 602080,
         "fullName": "Erick Castillo",
@@ -1268,26 +1268,6 @@
       "description": "C Erick Castillo,  and  assigned to Leones del Caracas."
     },
     {
-      "id": 606589,
-      "person": {
-        "id": 602080,
-        "fullName": "Erick Castillo",
-        "link": "/api/v1/people/602080",
-        "nameSlug": "erick-castillo-602080"
-      },
-      "toTeam": {
-        "id": 112,
-        "name": "Chicago Cubs",
-        "link": "/api/v1/teams/112"
-      },
-      "date": "2022-03-17",
-      "effectiveDate": "2022-03-17",
-      "resolutionDate": "2022-03-17",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "C Erick Castillo assigned to Chicago Cubs."
-    },
-    {
       "id": 612566,
       "person": {
         "id": 602080,
@@ -1306,6 +1286,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "C Erick Castillo roster status changed by Chicago Cubs."
+    },
+    {
+      "id": 606589,
+      "person": {
+        "id": 602080,
+        "fullName": "Erick Castillo",
+        "link": "/api/v1/people/602080",
+        "nameSlug": "erick-castillo-602080"
+      },
+      "toTeam": {
+        "id": 112,
+        "name": "Chicago Cubs",
+        "link": "/api/v1/teams/112"
+      },
+      "date": "2022-03-17",
+      "effectiveDate": "2022-03-17",
+      "resolutionDate": "2022-03-17",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "C Erick Castillo assigned to Chicago Cubs."
     },
     {
       "id": 610534,
@@ -1417,7 +1417,6 @@
       },
       "toTeam": {
         "id": 5440,
-        "name": "Panama",
         "link": "/api/v1/teams/5440"
       },
       "date": "2023-01-30",

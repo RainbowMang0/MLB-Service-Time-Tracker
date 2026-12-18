@@ -1,7 +1,7 @@
 {
   "player_id": 668715,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:e4d77a55bcde059a336f3dd32e7819fde828d5374be43e6813e1bdf98cc4ee07",
+  "fetched_at": "2026-12-14T08:34:06Z",
+  "checksum": "sha256:83e624930da6d0f3e039a8d763562d12994aa49675cbf0705ef3de63372eaab7",
   "transactions": [
     {
       "id": 411316,
@@ -108,6 +108,26 @@
       "description": "SS Spencer Steer assigned to Fort Myers Mighty Mussels."
     },
     {
+      "id": 481866,
+      "person": {
+        "id": 668715,
+        "fullName": "Spencer Steer",
+        "link": "/api/v1/people/668715",
+        "nameSlug": "spencer-steer-668715"
+      },
+      "toTeam": {
+        "id": 509,
+        "name": "Fort Myers Mighty Mussels",
+        "link": "/api/v1/teams/509"
+      },
+      "date": "2021-02-12",
+      "effectiveDate": "2021-02-12",
+      "resolutionDate": "2021-02-12",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS Spencer Steer assigned to Fort Myers Mighty Mussels."
+    },
+    {
       "id": 466215,
       "person": {
         "id": 668715,
@@ -128,7 +148,7 @@
       "description": "SS Spencer Steer assigned to Fort Myers Mighty Mussels."
     },
     {
-      "id": 481866,
+      "id": 473062,
       "person": {
         "id": 668715,
         "fullName": "Spencer Steer",
@@ -136,16 +156,16 @@
         "nameSlug": "spencer-steer-668715"
       },
       "toTeam": {
-        "id": 509,
-        "name": "Fort Myers Mighty Mussels",
-        "link": "/api/v1/teams/509"
+        "id": 142,
+        "name": "Minnesota Twins",
+        "link": "/api/v1/teams/142"
       },
-      "date": "2021-02-12",
-      "effectiveDate": "2021-02-12",
-      "resolutionDate": "2021-02-12",
+      "date": "2021-03-03",
+      "effectiveDate": "2021-03-03",
+      "resolutionDate": "2021-03-03",
       "typeCode": "ASG",
       "typeDesc": "Assigned",
-      "description": "SS Spencer Steer assigned to Fort Myers Mighty Mussels."
+      "description": "SS Spencer Steer assigned to Minnesota Twins ."
     },
     {
       "id": 474899,
@@ -168,7 +188,7 @@
       "description": "SS Spencer Steer assigned to Minnesota Twins ."
     },
     {
-      "id": 473062,
+      "id": 489530,
       "person": {
         "id": 668715,
         "fullName": "Spencer Steer",
@@ -176,16 +196,16 @@
         "nameSlug": "spencer-steer-668715"
       },
       "toTeam": {
-        "id": 142,
-        "name": "Minnesota Twins",
-        "link": "/api/v1/teams/142"
+        "id": 492,
+        "name": "Cedar Rapids Kernels",
+        "link": "/api/v1/teams/492"
       },
-      "date": "2021-03-03",
-      "effectiveDate": "2021-03-03",
-      "resolutionDate": "2021-03-03",
+      "date": "2021-05-01",
+      "effectiveDate": "2021-05-01",
+      "resolutionDate": "2021-05-01",
       "typeCode": "ASG",
       "typeDesc": "Assigned",
-      "description": "SS Spencer Steer assigned to Minnesota Twins ."
+      "description": "SS Spencer Steer assigned to Cedar Rapids Kernels."
     },
     {
       "id": 482206,
@@ -212,47 +232,27 @@
       "description": "SS Spencer Steer assigned to Cedar Rapids Kernels from Fort Myers Mighty Mussels."
     },
     {
-      "id": 482214,
-      "person": {
-        "id": 668715,
-        "fullName": "Spencer Steer",
-        "link": "/api/v1/people/668715",
-        "nameSlug": "spencer-steer-668715"
-      },
-      "toTeam": {
-        "id": 492,
-        "name": "Cedar Rapids Kernels",
-        "link": "/api/v1/teams/492"
-      },
-      "date": "2021-05-01",
-      "effectiveDate": "2021-05-01",
-      "resolutionDate": "2021-05-01",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "SS Spencer Steer assigned to Cedar Rapids Kernels."
-    },
-    {
-      "id": 489530,
-      "person": {
-        "id": 668715,
-        "fullName": "Spencer Steer",
-        "link": "/api/v1/people/668715",
-        "nameSlug": "spencer-steer-668715"
-      },
-      "toTeam": {
-        "id": 492,
-        "name": "Cedar Rapids Kernels",
-        "link": "/api/v1/teams/492"
-      },
-      "date": "2021-05-01",
-      "effectiveDate": "2021-05-01",
-      "resolutionDate": "2021-05-01",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "SS Spencer Steer assigned to Cedar Rapids Kernels."
-    },
-    {
       "id": 488691,
+      "person": {
+        "id": 668715,
+        "fullName": "Spencer Steer",
+        "link": "/api/v1/people/668715",
+        "nameSlug": "spencer-steer-668715"
+      },
+      "toTeam": {
+        "id": 492,
+        "name": "Cedar Rapids Kernels",
+        "link": "/api/v1/teams/492"
+      },
+      "date": "2021-05-01",
+      "effectiveDate": "2021-05-01",
+      "resolutionDate": "2021-05-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS Spencer Steer assigned to Cedar Rapids Kernels."
+    },
+    {
+      "id": 482214,
       "person": {
         "id": 668715,
         "fullName": "Spencer Steer",
@@ -286,7 +286,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2021-06-28",
@@ -294,26 +294,6 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "SS Spencer Steer assigned to Wichita Wind Surge from Cedar Rapids Kernels."
-    },
-    {
-      "id": 605910,
-      "person": {
-        "id": 668715,
-        "fullName": "Spencer Steer",
-        "link": "/api/v1/people/668715",
-        "nameSlug": "spencer-steer-668715"
-      },
-      "toTeam": {
-        "id": 142,
-        "name": "Minnesota Twins",
-        "link": "/api/v1/teams/142"
-      },
-      "date": "2022-03-13",
-      "effectiveDate": "2022-03-13",
-      "resolutionDate": "2022-03-13",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "Minnesota Twins invited non-roster SS Spencer Steer to spring training."
     },
     {
       "id": 612015,
@@ -336,6 +316,26 @@
       "description": "SS Spencer Steer roster status changed by Minnesota Twins."
     },
     {
+      "id": 605910,
+      "person": {
+        "id": 668715,
+        "fullName": "Spencer Steer",
+        "link": "/api/v1/people/668715",
+        "nameSlug": "spencer-steer-668715"
+      },
+      "toTeam": {
+        "id": 142,
+        "name": "Minnesota Twins",
+        "link": "/api/v1/teams/142"
+      },
+      "date": "2022-03-13",
+      "effectiveDate": "2022-03-13",
+      "resolutionDate": "2022-03-13",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "Minnesota Twins invited non-roster SS Spencer Steer to spring training."
+    },
+    {
       "id": 623845,
       "person": {
         "id": 668715,
@@ -345,7 +345,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {
@@ -567,26 +567,6 @@
       "description": "1B Spencer Steer changed number to 42."
     },
     {
-      "id": 926330,
-      "person": {
-        "id": 668715,
-        "fullName": "Spencer Steer",
-        "link": "/api/v1/people/668715",
-        "nameSlug": "spencer-steer-668715"
-      },
-      "toTeam": {
-        "id": 113,
-        "name": "Cincinnati Reds",
-        "link": "/api/v1/teams/113"
-      },
-      "date": "2026-04-16",
-      "effectiveDate": "2026-04-16",
-      "resolutionDate": "2026-04-16",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Cincinnati Reds activated 1B Spencer Steer."
-    },
-    {
       "id": 900444,
       "person": {
         "id": 668715,
@@ -605,6 +585,26 @@
       "typeCode": "NUM",
       "typeDesc": "Number Change",
       "description": "1B Spencer Steer changed number to 7."
+    },
+    {
+      "id": 926330,
+      "person": {
+        "id": 668715,
+        "fullName": "Spencer Steer",
+        "link": "/api/v1/people/668715",
+        "nameSlug": "spencer-steer-668715"
+      },
+      "toTeam": {
+        "id": 113,
+        "name": "Cincinnati Reds",
+        "link": "/api/v1/teams/113"
+      },
+      "date": "2026-04-16",
+      "effectiveDate": "2026-04-16",
+      "resolutionDate": "2026-04-16",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Cincinnati Reds activated 1B Spencer Steer."
     },
     {
       "id": 931507,

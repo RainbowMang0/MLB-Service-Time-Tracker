@@ -1,7 +1,7 @@
 {
   "player_id": 506702,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:ea3dad1a4d45371d84196da240605446954059810a8b982a66a8f4cd477d9255",
+  "fetched_at": "2026-12-14T07:47:23Z",
+  "checksum": "sha256:114fd5f0177d29f0787f3bec292653f3b3818d46ee0214c22cf097ad2f42a60b",
   "transactions": [
     {
       "id": 9625,
@@ -234,6 +234,26 @@
       "description": "Auburn Doubledays sent C Sandy Leon on a rehab assignment to Harrisburg Senators."
     },
     {
+      "id": 128196,
+      "person": {
+        "id": 506702,
+        "fullName": "Sandy León",
+        "link": "/api/v1/people/506702",
+        "nameSlug": "sandy-leon-506702"
+      },
+      "toTeam": {
+        "id": 547,
+        "name": "Harrisburg Senators",
+        "link": "/api/v1/teams/547"
+      },
+      "date": "2012-07-04",
+      "effectiveDate": "2012-07-18",
+      "resolutionDate": "2012-07-04",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Sandy Leon roster status changed by Harrisburg Senators."
+    },
+    {
       "id": 128195,
       "person": {
         "id": 506702,
@@ -257,26 +277,6 @@
       "typeCode": "OPT",
       "typeDesc": "Optioned",
       "description": "Washington Nationals optioned Sandy Leon to Harrisburg Senators."
-    },
-    {
-      "id": 128196,
-      "person": {
-        "id": 506702,
-        "fullName": "Sandy León",
-        "link": "/api/v1/people/506702",
-        "nameSlug": "sandy-leon-506702"
-      },
-      "toTeam": {
-        "id": 547,
-        "name": "Harrisburg Senators",
-        "link": "/api/v1/teams/547"
-      },
-      "date": "2012-07-04",
-      "effectiveDate": "2012-07-18",
-      "resolutionDate": "2012-07-04",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Sandy Leon roster status changed by Harrisburg Senators."
     },
     {
       "id": 129909,
@@ -1199,6 +1199,46 @@
       "description": "C Sandy Leon assigned to Tigres del Licey."
     },
     {
+      "id": 469277,
+      "person": {
+        "id": 506702,
+        "fullName": "Sandy León",
+        "link": "/api/v1/people/506702",
+        "nameSlug": "sandy-leon-506702"
+      },
+      "toTeam": {
+        "id": 3898,
+        "name": "Wichita Turbo Tubs",
+        "link": "/api/v1/teams/3898"
+      },
+      "date": "2021-01-03",
+      "effectiveDate": "2021-01-03",
+      "resolutionDate": "2021-01-03",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "C Sandy Leon assigned to Wichita Wind Surge."
+    },
+    {
+      "id": 469900,
+      "person": {
+        "id": 506702,
+        "fullName": "Sandy León",
+        "link": "/api/v1/people/506702",
+        "nameSlug": "sandy-leon-506702"
+      },
+      "toTeam": {
+        "id": 146,
+        "name": "Miami Marlins",
+        "link": "/api/v1/teams/146"
+      },
+      "date": "2021-01-03",
+      "effectiveDate": "2021-01-03",
+      "resolutionDate": "2021-01-03",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Miami Marlins signed free agent C Sandy Leon to a minor league contract and invited him to spring training."
+    },
+    {
       "id": 474957,
       "person": {
         "id": 506702,
@@ -1228,7 +1268,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2021-01-03",
@@ -1257,46 +1297,6 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Miami Marlins signed free agent C Sandy Leon to a minor league contract and invited him to spring training."
-    },
-    {
-      "id": 469900,
-      "person": {
-        "id": 506702,
-        "fullName": "Sandy León",
-        "link": "/api/v1/people/506702",
-        "nameSlug": "sandy-leon-506702"
-      },
-      "toTeam": {
-        "id": 146,
-        "name": "Miami Marlins",
-        "link": "/api/v1/teams/146"
-      },
-      "date": "2021-01-03",
-      "effectiveDate": "2021-01-03",
-      "resolutionDate": "2021-01-03",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Miami Marlins signed free agent C Sandy Leon to a minor league contract and invited him to spring training."
-    },
-    {
-      "id": 469277,
-      "person": {
-        "id": 506702,
-        "fullName": "Sandy León",
-        "link": "/api/v1/people/506702",
-        "nameSlug": "sandy-leon-506702"
-      },
-      "toTeam": {
-        "id": 3898,
-        "name": "Wichita Wind Surge",
-        "link": "/api/v1/teams/3898"
-      },
-      "date": "2021-01-03",
-      "effectiveDate": "2021-01-03",
-      "resolutionDate": "2021-01-03",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "C Sandy Leon assigned to Wichita Wind Surge."
     },
     {
       "id": 469276,
@@ -1383,26 +1383,6 @@
       "description": "Columbus Clippers activated C Sandy Leon."
     },
     {
-      "id": 600514,
-      "person": {
-        "id": 506702,
-        "fullName": "Sandy León",
-        "link": "/api/v1/people/506702",
-        "nameSlug": "sandy-leon-506702"
-      },
-      "toTeam": {
-        "id": 114,
-        "name": "Cleveland Guardians",
-        "link": "/api/v1/teams/114"
-      },
-      "date": "2021-11-22",
-      "effectiveDate": "2021-11-22",
-      "resolutionDate": "2021-11-22",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Cleveland Guardians signed free agent C Sandy Leon."
-    },
-    {
       "id": 600515,
       "person": {
         "id": 506702,
@@ -1421,6 +1401,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "C Sandy Leon assigned to Columbus Clippers."
+    },
+    {
+      "id": 600514,
+      "person": {
+        "id": 506702,
+        "fullName": "Sandy León",
+        "link": "/api/v1/people/506702",
+        "nameSlug": "sandy-leon-506702"
+      },
+      "toTeam": {
+        "id": 114,
+        "name": "Cleveland Guardians",
+        "link": "/api/v1/teams/114"
+      },
+      "date": "2021-11-22",
+      "effectiveDate": "2021-11-22",
+      "resolutionDate": "2021-11-22",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Cleveland Guardians signed free agent C Sandy Leon."
     },
     {
       "id": 602870,
@@ -1758,26 +1758,6 @@
       "description": "Round Rock Express activated C Sandy Leon."
     },
     {
-      "id": 672764,
-      "person": {
-        "id": 506702,
-        "fullName": "Sandy León",
-        "link": "/api/v1/people/506702",
-        "nameSlug": "sandy-leon-506702"
-      },
-      "toTeam": {
-        "id": 140,
-        "name": "Texas Rangers",
-        "link": "/api/v1/teams/140"
-      },
-      "date": "2023-02-06",
-      "effectiveDate": "2023-02-06",
-      "resolutionDate": "2023-02-06",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Texas Rangers signed free agent C Sandy Leon to a minor league contract and invited him to spring training."
-    },
-    {
       "id": 672765,
       "person": {
         "id": 506702,
@@ -1796,6 +1776,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "C Sandy Leon assigned to Round Rock Express."
+    },
+    {
+      "id": 672764,
+      "person": {
+        "id": 506702,
+        "fullName": "Sandy León",
+        "link": "/api/v1/people/506702",
+        "nameSlug": "sandy-leon-506702"
+      },
+      "toTeam": {
+        "id": 140,
+        "name": "Texas Rangers",
+        "link": "/api/v1/teams/140"
+      },
+      "date": "2023-02-06",
+      "effectiveDate": "2023-02-06",
+      "resolutionDate": "2023-02-06",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Texas Rangers signed free agent C Sandy Leon to a minor league contract and invited him to spring training."
     },
     {
       "id": 677327,
@@ -1966,26 +1966,6 @@
       "description": "C Sandy León elected free agency."
     },
     {
-      "id": 708205,
-      "person": {
-        "id": 506702,
-        "fullName": "Sandy León",
-        "link": "/api/v1/people/506702",
-        "nameSlug": "sandy-leon-506702"
-      },
-      "toTeam": {
-        "id": 445,
-        "name": "Columbus Clippers",
-        "link": "/api/v1/teams/445"
-      },
-      "date": "2023-07-01",
-      "effectiveDate": "2023-07-01",
-      "resolutionDate": "2023-07-01",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "C Sandy León assigned to Columbus Clippers."
-    },
-    {
       "id": 708204,
       "person": {
         "id": 506702,
@@ -2004,6 +1984,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Cleveland Guardians signed free agent C Sandy León to a minor league contract."
+    },
+    {
+      "id": 708205,
+      "person": {
+        "id": 506702,
+        "fullName": "Sandy León",
+        "link": "/api/v1/people/506702",
+        "nameSlug": "sandy-leon-506702"
+      },
+      "toTeam": {
+        "id": 445,
+        "name": "Columbus Clippers",
+        "link": "/api/v1/teams/445"
+      },
+      "date": "2023-07-01",
+      "effectiveDate": "2023-07-01",
+      "resolutionDate": "2023-07-01",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "C Sandy León assigned to Columbus Clippers."
     },
     {
       "id": 717947,
@@ -2046,26 +2046,6 @@
       "description": "Columbus Clippers activated C Sandy León from the 7-day injured list."
     },
     {
-      "id": 729401,
-      "person": {
-        "id": 506702,
-        "fullName": "Sandy León",
-        "link": "/api/v1/people/506702",
-        "nameSlug": "sandy-leon-506702"
-      },
-      "toTeam": {
-        "id": 699,
-        "name": "Tigres de Aragua",
-        "link": "/api/v1/teams/699"
-      },
-      "date": "2023-10-20",
-      "effectiveDate": "2023-10-20",
-      "resolutionDate": "2023-10-20",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "C Sandy León assigned to Tigres de Aragua."
-    },
-    {
       "id": 731753,
       "person": {
         "id": 506702,
@@ -2084,6 +2064,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Tigres de Aragua activated C Sandy León."
+    },
+    {
+      "id": 729401,
+      "person": {
+        "id": 506702,
+        "fullName": "Sandy León",
+        "link": "/api/v1/people/506702",
+        "nameSlug": "sandy-leon-506702"
+      },
+      "toTeam": {
+        "id": 699,
+        "name": "Tigres de Aragua",
+        "link": "/api/v1/teams/699"
+      },
+      "date": "2023-10-20",
+      "effectiveDate": "2023-10-20",
+      "resolutionDate": "2023-10-20",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "C Sandy León assigned to Tigres de Aragua."
     },
     {
       "id": 731752,
@@ -2146,26 +2146,6 @@
       "description": "Kansas City Royals signed free agent C Sandy León to a minor league contract."
     },
     {
-      "id": 756847,
-      "person": {
-        "id": 506702,
-        "fullName": "Sandy León",
-        "link": "/api/v1/people/506702",
-        "nameSlug": "sandy-leon-506702"
-      },
-      "toTeam": {
-        "id": 118,
-        "name": "Kansas City Royals",
-        "link": "/api/v1/teams/118"
-      },
-      "date": "2024-02-23",
-      "effectiveDate": "2024-02-23",
-      "resolutionDate": "2024-02-23",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "C Sandy León roster status changed by Kansas City Royals."
-    },
-    {
       "id": 743052,
       "person": {
         "id": 506702,
@@ -2184,6 +2164,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "C Sandy León assigned to Kansas City Royals."
+    },
+    {
+      "id": 756847,
+      "person": {
+        "id": 506702,
+        "fullName": "Sandy León",
+        "link": "/api/v1/people/506702",
+        "nameSlug": "sandy-leon-506702"
+      },
+      "toTeam": {
+        "id": 118,
+        "name": "Kansas City Royals",
+        "link": "/api/v1/teams/118"
+      },
+      "date": "2024-02-23",
+      "effectiveDate": "2024-02-23",
+      "resolutionDate": "2024-02-23",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "C Sandy León roster status changed by Kansas City Royals."
     },
     {
       "id": 756846,
@@ -2286,26 +2286,6 @@
       "description": "C Sandy León roster status changed by Atlanta Braves."
     },
     {
-      "id": 812578,
-      "person": {
-        "id": 506702,
-        "fullName": "Sandy León",
-        "link": "/api/v1/people/506702",
-        "nameSlug": "sandy-leon-506702"
-      },
-      "toTeam": {
-        "id": 144,
-        "name": "Atlanta Braves",
-        "link": "/api/v1/teams/144"
-      },
-      "date": "2025-01-29",
-      "effectiveDate": "2025-01-29",
-      "resolutionDate": "2025-01-29",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "Atlanta Braves invited non-roster C Sandy León to spring training."
-    },
-    {
       "id": 815251,
       "person": {
         "id": 506702,
@@ -2324,6 +2304,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "C Sandy León roster status changed by Atlanta Braves."
+    },
+    {
+      "id": 812578,
+      "person": {
+        "id": 506702,
+        "fullName": "Sandy León",
+        "link": "/api/v1/people/506702",
+        "nameSlug": "sandy-leon-506702"
+      },
+      "toTeam": {
+        "id": 144,
+        "name": "Atlanta Braves",
+        "link": "/api/v1/teams/144"
+      },
+      "date": "2025-01-29",
+      "effectiveDate": "2025-01-29",
+      "resolutionDate": "2025-01-29",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "Atlanta Braves invited non-roster C Sandy León to spring training."
     },
     {
       "id": 856938,

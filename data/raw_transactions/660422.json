@@ -1,7 +1,7 @@
 {
   "player_id": 660422,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:b182be576a20f005637966756edf862733789ca99642775a1ac585be458ad314",
+  "fetched_at": "2026-12-14T08:26:21Z",
+  "checksum": "sha256:8c4b752917aab27073855347c43c0c843b5be933b1a29c33371bf7885318b836",
   "transactions": [
     {
       "id": 212559,
@@ -164,26 +164,6 @@
       "description": "RHP Jorge Guzman assigned to Greeneville Astros from GCL Astros."
     },
     {
-      "id": 293248,
-      "person": {
-        "id": 660422,
-        "fullName": "Jorge Guzmán",
-        "link": "/api/v1/people/660422",
-        "nameSlug": "jorge-guzman-660422"
-      },
-      "toTeam": {
-        "id": 475,
-        "name": "FCL Yankees",
-        "link": "/api/v1/teams/475"
-      },
-      "date": "2016-11-17",
-      "effectiveDate": "2016-11-17",
-      "resolutionDate": "2016-11-17",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Jorge Guzman assigned to GCL Yankees East."
-    },
-    {
       "id": 293243,
       "person": {
         "id": 660422,
@@ -206,6 +186,26 @@
       "typeCode": "TR",
       "typeDesc": "Trade",
       "description": "New York Yankees traded C Brian McCann and cash to Houston Astros for RHP Albert Abreu and RHP Jorge Guzman."
+    },
+    {
+      "id": 293248,
+      "person": {
+        "id": 660422,
+        "fullName": "Jorge Guzmán",
+        "link": "/api/v1/people/660422",
+        "nameSlug": "jorge-guzman-660422"
+      },
+      "toTeam": {
+        "id": 475,
+        "name": "FCL Yankees",
+        "link": "/api/v1/teams/475"
+      },
+      "date": "2016-11-17",
+      "effectiveDate": "2016-11-17",
+      "resolutionDate": "2016-11-17",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Jorge Guzman assigned to GCL Yankees East."
     },
     {
       "id": 317016,
@@ -466,7 +466,7 @@
       },
       "toTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "date": "2020-03-06",
@@ -1026,26 +1026,6 @@
       "description": "RHP Jorge Guzman assigned to Sacramento River Cats from ACL Giants Black."
     },
     {
-      "id": 628842,
-      "person": {
-        "id": 660422,
-        "fullName": "Jorge Guzmán",
-        "link": "/api/v1/people/660422",
-        "nameSlug": "jorge-guzman-660422"
-      },
-      "toTeam": {
-        "id": 408,
-        "name": "ACL Giants",
-        "link": "/api/v1/teams/408"
-      },
-      "date": "2022-06-06",
-      "effectiveDate": "2022-06-06",
-      "resolutionDate": "2022-06-06",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Jorge Guzman assigned to ACL Giants Black."
-    },
-    {
       "id": 632270,
       "person": {
         "id": 660422,
@@ -1066,7 +1046,7 @@
       "description": "sent RHP Jorge Guzman on a rehab assignment to ACL Giants Black."
     },
     {
-      "id": 632273,
+      "id": 632274,
       "person": {
         "id": 660422,
         "fullName": "Jorge Guzmán",
@@ -1091,7 +1071,27 @@
       "description": "Sacramento River Cats sent RHP Jorge Guzman on a rehab assignment to ACL Giants Black."
     },
     {
-      "id": 632274,
+      "id": 628842,
+      "person": {
+        "id": 660422,
+        "fullName": "Jorge Guzmán",
+        "link": "/api/v1/people/660422",
+        "nameSlug": "jorge-guzman-660422"
+      },
+      "toTeam": {
+        "id": 408,
+        "name": "ACL Giants",
+        "link": "/api/v1/teams/408"
+      },
+      "date": "2022-06-06",
+      "effectiveDate": "2022-06-06",
+      "resolutionDate": "2022-06-06",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Jorge Guzman assigned to ACL Giants Black."
+    },
+    {
+      "id": 632273,
       "person": {
         "id": 660422,
         "fullName": "Jorge Guzmán",

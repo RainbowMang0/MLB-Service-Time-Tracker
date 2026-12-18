@@ -1,7 +1,7 @@
 {
   "player_id": 517414,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:ddf9bada6e15bba4abc339e5daf9016b4b3b99bc37e91b9de9448caeffcc01fa",
+  "fetched_at": "2026-12-14T07:47:23Z",
+  "checksum": "sha256:bd49ad00a1ef05ec1df2e35e0b23c84681262176e1a4804d452728b9433d133a",
   "transactions": [
     {
       "id": 35643,
@@ -1216,7 +1216,6 @@
       },
       "toTeam": {
         "id": 5440,
-        "name": "Panama",
         "link": "/api/v1/teams/5440"
       },
       "date": "2022-01-22",
@@ -1387,26 +1386,6 @@
       "description": "RHP Randall Delgado assigned to Panama."
     },
     {
-      "id": 661560,
-      "person": {
-        "id": 517414,
-        "fullName": "Randall Delgado",
-        "link": "/api/v1/people/517414",
-        "nameSlug": "randall-delgado-517414"
-      },
-      "toTeam": {
-        "id": 667,
-        "name": "Aguilas Cibaenas",
-        "link": "/api/v1/teams/667"
-      },
-      "date": "2022-11-23",
-      "effectiveDate": "2022-11-23",
-      "resolutionDate": "2022-11-23",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Randall Delgado assigned to Aguilas Cibaenas."
-    },
-    {
       "id": 670846,
       "person": {
         "id": 517414,
@@ -1447,7 +1426,27 @@
       "description": "RHP Randall Delgado assigned to Toros del Este."
     },
     {
-      "id": 668977,
+      "id": 661560,
+      "person": {
+        "id": 517414,
+        "fullName": "Randall Delgado",
+        "link": "/api/v1/people/517414",
+        "nameSlug": "randall-delgado-517414"
+      },
+      "toTeam": {
+        "id": 667,
+        "name": "Aguilas Cibaenas",
+        "link": "/api/v1/teams/667"
+      },
+      "date": "2022-11-23",
+      "effectiveDate": "2022-11-23",
+      "resolutionDate": "2022-11-23",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Randall Delgado assigned to Aguilas Cibaenas."
+    },
+    {
+      "id": 669787,
       "person": {
         "id": 517414,
         "fullName": "Randall Delgado",
@@ -1467,7 +1466,7 @@
       "description": "Panama activated RHP Randall Delgado."
     },
     {
-      "id": 669787,
+      "id": 668977,
       "person": {
         "id": 517414,
         "fullName": "Randall Delgado",

@@ -1,7 +1,7 @@
 {
   "player_id": 605255,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:0f20451df93e055e5183b2ad1528b02d47513aa896ff9a1440b6c5545590e4f3",
+  "fetched_at": "2026-12-14T08:10:54Z",
+  "checksum": "sha256:85ba6a5035d602ba062a23feaa3b0010731c2f5bbf8daeef1b1b1b7eaaf55fb8",
   "transactions": [
     {
       "id": 198129,
@@ -455,7 +455,7 @@
       },
       "fromTeam": {
         "id": 3898,
-        "name": "Wichita Wind Surge",
+        "name": "Wichita Turbo Tubs",
         "link": "/api/v1/teams/3898"
       },
       "toTeam": {
@@ -494,26 +494,6 @@
       "description": "Las Vegas Aviators claimed RHP Brett Graves off waivers from Jacksonville Jumbo Shrimp."
     },
     {
-      "id": 458853,
-      "person": {
-        "id": 605255,
-        "fullName": "Brett Graves",
-        "link": "/api/v1/people/605255",
-        "nameSlug": "brett-graves-605255"
-      },
-      "toTeam": {
-        "id": 133,
-        "name": "Athletics",
-        "link": "/api/v1/teams/133"
-      },
-      "date": "2020-12-10",
-      "effectiveDate": "2020-12-10",
-      "resolutionDate": "2020-12-10",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Brett Graves assigned to Oakland Athletics."
-    },
-    {
       "id": 483373,
       "person": {
         "id": 605255,
@@ -532,6 +512,26 @@
       "typeCode": "CLW",
       "typeDesc": "Claimed Off Waivers",
       "description": "Las Vegas Aviators claimed RHP Brett Graves off waivers."
+    },
+    {
+      "id": 458853,
+      "person": {
+        "id": 605255,
+        "fullName": "Brett Graves",
+        "link": "/api/v1/people/605255",
+        "nameSlug": "brett-graves-605255"
+      },
+      "toTeam": {
+        "id": 133,
+        "name": "Athletics",
+        "link": "/api/v1/teams/133"
+      },
+      "date": "2020-12-10",
+      "effectiveDate": "2020-12-10",
+      "resolutionDate": "2020-12-10",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Brett Graves assigned to Oakland Athletics."
     },
     {
       "id": 484054,

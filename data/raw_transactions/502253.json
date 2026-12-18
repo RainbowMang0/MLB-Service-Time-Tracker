@@ -1,7 +1,7 @@
 {
   "player_id": 502253,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:d06ea3c5104c830d707206a773eead89356cdfb729e4879eb7c450fc643820fa",
+  "fetched_at": "2026-12-16T20:51:11Z",
+  "checksum": "sha256:23cdefdd2168790cc4e032f09a082aa84561b534fe5bca7874b8ed2f973404d7",
   "transactions": [
     {
       "id": 1357,
@@ -2194,6 +2194,26 @@
       "typeCode": "REL",
       "typeDesc": "Released",
       "description": "Toros de Tijuana released RHP Alex Sanabia."
+    },
+    {
+      "id": 952709,
+      "person": {
+        "id": 502253,
+        "fullName": "Alex Sanabia",
+        "link": "/api/v1/people/502253",
+        "nameSlug": "alex-sanabia-502253"
+      },
+      "toTeam": {
+        "id": 689,
+        "name": "Leones de Ponce",
+        "link": "/api/v1/teams/689"
+      },
+      "date": "2026-12-14",
+      "effectiveDate": "2026-12-14",
+      "resolutionDate": "2026-12-14",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Alex Sanabia assigned to Leones de Ponce."
     }
   ]
 }
