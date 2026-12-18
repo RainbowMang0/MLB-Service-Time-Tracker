@@ -1,7 +1,7 @@
 {
   "player_id": 663959,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:ab78430d154eaf743ffd8c79cb3ee5e7f23cd9e0c857eebc7f09b760458a26ec",
+  "fetched_at": "2026-12-18T17:28:13Z",
+  "checksum": "sha256:eb6aa093fdf45da5c61339c448377d2009ad70ee0f9a462d56a94b54d41e20aa",
   "transactions": [
     {
       "id": 317627,
@@ -858,6 +858,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Tecos de los Dos Laredos activated RHP Tyler Ivey from the reserve list."
+    },
+    {
+      "id": 952967,
+      "person": {
+        "id": 663959,
+        "fullName": "Tyler Ivey",
+        "link": "/api/v1/people/663959",
+        "nameSlug": "tyler-ivey-663959"
+      },
+      "toTeam": {
+        "id": 5482,
+        "name": "Algodoneros de Guasave",
+        "link": "/api/v1/teams/5482"
+      },
+      "date": "2026-12-17",
+      "effectiveDate": "2026-12-17",
+      "resolutionDate": "2026-12-17",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Tyler Ivey assigned to Algodoneros de Guasave."
     }
   ]
 }

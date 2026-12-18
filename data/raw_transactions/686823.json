@@ -1,7 +1,7 @@
 {
   "player_id": 686823,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:ed349b6ca33013615b4fdcc256085d20c58e2160ba2784c71c60e41740661ed3",
+  "fetched_at": "2026-12-18T17:28:13Z",
+  "checksum": "sha256:ad5c8616558984127d2d0d1843173bd068735be22a6d29e9fe19a5d24916fcc1",
   "transactions": [
     {
       "id": 408972,
@@ -973,6 +973,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "LF Will Brennan elected free agency."
+    },
+    {
+      "id": 952927,
+      "person": {
+        "id": 686823,
+        "fullName": "Will Brennan",
+        "link": "/api/v1/people/686823",
+        "nameSlug": "will-brennan-686823"
+      },
+      "toTeam": {
+        "id": 113,
+        "name": "Cincinnati Reds",
+        "link": "/api/v1/teams/113"
+      },
+      "date": "2026-12-16",
+      "effectiveDate": "2026-12-16",
+      "resolutionDate": "2026-12-16",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Cincinnati Reds signed free agent LF Will Brennan to a minor league contract."
+    },
+    {
+      "id": 952928,
+      "person": {
+        "id": 686823,
+        "fullName": "Will Brennan",
+        "link": "/api/v1/people/686823",
+        "nameSlug": "will-brennan-686823"
+      },
+      "toTeam": {
+        "id": 416,
+        "name": "Louisville Bats",
+        "link": "/api/v1/teams/416"
+      },
+      "date": "2026-12-16",
+      "effectiveDate": "2026-12-16",
+      "resolutionDate": "2026-12-16",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LF Will Brennan assigned to Louisville Bats."
     }
   ]
 }

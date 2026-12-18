@@ -1,7 +1,7 @@
 {
   "player_id": 649966,
-  "fetched_at": "2026-12-13T03:59:52Z",
-  "checksum": "sha256:7004b9779feaa9e1e27d9319550100eafa364ecac51a962d032b899f85d1d081",
+  "fetched_at": "2026-12-18T17:28:13Z",
+  "checksum": "sha256:eeec61d6881b8a03b3c1846cef1bee0febc27a31925ba34b380cd7b725c1b7de",
   "transactions": [
     {
       "id": 177726,
@@ -2052,6 +2052,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Naranjeros de Hermosillo activated 2B Luis Urías from the reserve list."
+    },
+    {
+      "id": 952972,
+      "person": {
+        "id": 649966,
+        "fullName": "Luis Urías",
+        "link": "/api/v1/people/649966",
+        "nameSlug": "luis-urias-649966"
+      },
+      "toTeam": {
+        "id": 677,
+        "name": "Naranjeros de Hermosillo",
+        "link": "/api/v1/teams/677"
+      },
+      "date": "2026-12-17",
+      "effectiveDate": "2026-12-17",
+      "resolutionDate": "2026-12-17",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Naranjeros de Hermosillo placed 2B Luis Urías on the reserve list."
     }
   ]
 }
