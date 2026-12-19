@@ -1,7 +1,7 @@
 {
   "player_id": 693049,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:e47501daa3887740d0861c02979e896915cf5d64a50337013fd399d6c9a505fe",
+  "fetched_at": "2026-12-19T16:38:19Z",
+  "checksum": "sha256:9276c8d0e259421d898fa5aedb4807d60b5c20f4d8b56050b919c93ca039b79d",
   "transactions": [
     {
       "id": 602813,
@@ -1089,6 +1089,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RF Oscar Colás assigned to Senadores de San Juan."
+    },
+    {
+      "id": 953019,
+      "person": {
+        "id": 693049,
+        "fullName": "Oscar Colás",
+        "link": "/api/v1/people/693049",
+        "nameSlug": "oscar-colas-693049"
+      },
+      "toTeam": {
+        "id": 679,
+        "name": "Venados de Mazatlan",
+        "link": "/api/v1/teams/679"
+      },
+      "date": "2026-12-18",
+      "effectiveDate": "2026-12-18",
+      "resolutionDate": "2026-12-18",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RF Oscar Colás assigned to Venados de Mazatlan."
     }
   ]
 }

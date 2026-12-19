@@ -1,7 +1,7 @@
 {
   "player_id": 622503,
-  "fetched_at": "2026-11-30T00:32:41Z",
-  "checksum": "sha256:439d30b2e25473bfde2fbb7edb79b4aa57577579370ee5ef640be537fca8cce2",
+  "fetched_at": "2026-12-19T16:38:19Z",
+  "checksum": "sha256:9fb754bf29d3329b100a1e814ff31b1e5ab0fb2f568ac7ff9575811b0d4b6450",
   "transactions": [
     {
       "id": 120311,
@@ -3213,6 +3213,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Aguilas Cibaenas activated RHP Nabil Crismatt."
+    },
+    {
+      "id": 952980,
+      "person": {
+        "id": 622503,
+        "fullName": "Nabil Crismatt",
+        "link": "/api/v1/people/622503",
+        "nameSlug": "nabil-crismatt-622503"
+      },
+      "toTeam": {
+        "id": 698,
+        "name": "Tiburones de La Guaira",
+        "link": "/api/v1/teams/698"
+      },
+      "date": "2026-12-18",
+      "effectiveDate": "2026-12-18",
+      "resolutionDate": "2026-12-18",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Nabil Crismatt assigned to Tiburones de La Guaira."
     }
   ]
 }

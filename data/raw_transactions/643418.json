@@ -1,7 +1,7 @@
 {
   "player_id": 643418,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:6ca5059edf0b42161ac19f183aa2a1c64255ae373e78ad089a4aface92629074",
+  "fetched_at": "2026-12-19T16:38:19Z",
+  "checksum": "sha256:74bb951b47a5a6c5109d6f8b0d631565c1a31e497bac41675f416b80cd9a63eb",
   "transactions": [
     {
       "id": 160271,
@@ -1578,6 +1578,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "2B Shed Long Jr. assigned to Cangrejeros de Santurce."
+    },
+    {
+      "id": 953007,
+      "person": {
+        "id": 643418,
+        "fullName": "Shed Long Jr.",
+        "link": "/api/v1/people/643418",
+        "nameSlug": "shed-long-jr-643418"
+      },
+      "toTeam": {
+        "id": 4087,
+        "name": "Senadores de San Juan",
+        "link": "/api/v1/teams/4087"
+      },
+      "date": "2026-12-18",
+      "effectiveDate": "2026-12-18",
+      "resolutionDate": "2026-12-18",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "2B Shed Long Jr. assigned to Senadores de San Juan."
     }
   ]
 }
