@@ -1,7 +1,7 @@
 {
   "player_id": 675989,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:824a65ce2f55cb3efc9dbf20491833ad452636e8ccca89b2c4f7826c006159c2",
+  "fetched_at": "2026-12-20T22:15:41Z",
+  "checksum": "sha256:ff5c29dd68a15c10719219af8bbbea8d982de0a061c1cf58451b4f292f4f685b",
   "transactions": [
     {
       "id": 320805,
@@ -332,26 +332,6 @@
       "description": "RHP Cody Bolton assigned to Altoona Curve from Pirates Alternate Training Site."
     },
     {
-      "id": 474761,
-      "person": {
-        "id": 675989,
-        "fullName": "Cody Bolton",
-        "link": "/api/v1/people/675989",
-        "nameSlug": "cody-bolton-675989"
-      },
-      "toTeam": {
-        "id": 134,
-        "name": "Pittsburgh Pirates",
-        "link": "/api/v1/teams/134"
-      },
-      "date": "2021-02-02",
-      "effectiveDate": "2021-02-02",
-      "resolutionDate": "2021-02-02",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "P Cody Bolton assigned to Pittsburgh Pirates ."
-    },
-    {
       "id": 461425,
       "person": {
         "id": 675989,
@@ -370,6 +350,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "Pittsburgh Pirates invited non-roster RHP Cody Bolton to spring training."
+    },
+    {
+      "id": 474761,
+      "person": {
+        "id": 675989,
+        "fullName": "Cody Bolton",
+        "link": "/api/v1/people/675989",
+        "nameSlug": "cody-bolton-675989"
+      },
+      "toTeam": {
+        "id": 134,
+        "name": "Pittsburgh Pirates",
+        "link": "/api/v1/teams/134"
+      },
+      "date": "2021-02-02",
+      "effectiveDate": "2021-02-02",
+      "resolutionDate": "2021-02-02",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "P Cody Bolton assigned to Pittsburgh Pirates ."
     },
     {
       "id": 484929,
@@ -1213,30 +1213,6 @@
       "description": "RHP Cody Bolton assigned to Columbus Clippers."
     },
     {
-      "id": 826776,
-      "person": {
-        "id": 675989,
-        "fullName": "Cody Bolton",
-        "link": "/api/v1/people/675989",
-        "nameSlug": "cody-bolton-675989"
-      },
-      "fromTeam": {
-        "id": 114,
-        "name": "Cleveland Guardians",
-        "link": "/api/v1/teams/114"
-      },
-      "toTeam": {
-        "id": 445,
-        "name": "Columbus Clippers",
-        "link": "/api/v1/teams/445"
-      },
-      "date": "2025-04-08",
-      "effectiveDate": "2025-04-08",
-      "typeCode": "OPT",
-      "typeDesc": "Optioned",
-      "description": "Cleveland Guardians optioned RHP Cody Bolton to Columbus Clippers."
-    },
-    {
       "id": 826759,
       "person": {
         "id": 675989,
@@ -1259,6 +1235,30 @@
       "typeCode": "TR",
       "typeDesc": "Trade",
       "description": "Seattle Mariners traded RHP Cody Bolton to Cleveland Guardians for cash."
+    },
+    {
+      "id": 826776,
+      "person": {
+        "id": 675989,
+        "fullName": "Cody Bolton",
+        "link": "/api/v1/people/675989",
+        "nameSlug": "cody-bolton-675989"
+      },
+      "fromTeam": {
+        "id": 114,
+        "name": "Cleveland Guardians",
+        "link": "/api/v1/teams/114"
+      },
+      "toTeam": {
+        "id": 445,
+        "name": "Columbus Clippers",
+        "link": "/api/v1/teams/445"
+      },
+      "date": "2025-04-08",
+      "effectiveDate": "2025-04-08",
+      "typeCode": "OPT",
+      "typeDesc": "Optioned",
+      "description": "Cleveland Guardians optioned RHP Cody Bolton to Columbus Clippers."
     },
     {
       "id": 827252,
@@ -1389,26 +1389,6 @@
       "description": "Cleveland Guardians released RHP Cody Bolton."
     },
     {
-      "id": 858699,
-      "person": {
-        "id": 675989,
-        "fullName": "Cody Bolton",
-        "link": "/api/v1/people/675989",
-        "nameSlug": "cody-bolton-675989"
-      },
-      "toTeam": {
-        "id": 117,
-        "name": "Houston Astros",
-        "link": "/api/v1/teams/117"
-      },
-      "date": "2025-07-24",
-      "effectiveDate": "2025-07-24",
-      "resolutionDate": "2025-07-24",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Houston Astros signed free agent RHP Cody Bolton to a minor league contract."
-    },
-    {
       "id": 858700,
       "person": {
         "id": 675989,
@@ -1427,6 +1407,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Cody Bolton assigned to FCL Astros."
+    },
+    {
+      "id": 858699,
+      "person": {
+        "id": 675989,
+        "fullName": "Cody Bolton",
+        "link": "/api/v1/people/675989",
+        "nameSlug": "cody-bolton-675989"
+      },
+      "toTeam": {
+        "id": 117,
+        "name": "Houston Astros",
+        "link": "/api/v1/teams/117"
+      },
+      "date": "2025-07-24",
+      "effectiveDate": "2025-07-24",
+      "resolutionDate": "2025-07-24",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Houston Astros signed free agent RHP Cody Bolton to a minor league contract."
     },
     {
       "id": 861950,
@@ -1449,7 +1449,7 @@
       "description": "FCL Astros activated RHP Cody Bolton."
     },
     {
-      "id": 865776,
+      "id": 865655,
       "person": {
         "id": 675989,
         "fullName": "Cody Bolton",
@@ -1469,7 +1469,7 @@
       "description": "sent RHP Cody Bolton on a rehab assignment to Fayetteville Woodpeckers."
     },
     {
-      "id": 865655,
+      "id": 865776,
       "person": {
         "id": 675989,
         "fullName": "Cody Bolton",
@@ -1849,6 +1849,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Cody Bolton elected free agency."
+    },
+    {
+      "id": 952986,
+      "person": {
+        "id": 675989,
+        "fullName": "Cody Bolton",
+        "link": "/api/v1/people/675989",
+        "nameSlug": "cody-bolton-675989"
+      },
+      "toTeam": {
+        "id": 112,
+        "name": "Chicago Cubs",
+        "link": "/api/v1/teams/112"
+      },
+      "date": "2026-12-14",
+      "effectiveDate": "2026-12-14",
+      "resolutionDate": "2026-12-14",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Chicago Cubs signed free agent RHP Cody Bolton to a minor league contract."
+    },
+    {
+      "id": 952987,
+      "person": {
+        "id": 675989,
+        "fullName": "Cody Bolton",
+        "link": "/api/v1/people/675989",
+        "nameSlug": "cody-bolton-675989"
+      },
+      "toTeam": {
+        "id": 451,
+        "name": "Iowa Cubs",
+        "link": "/api/v1/teams/451"
+      },
+      "date": "2026-12-14",
+      "effectiveDate": "2026-12-14",
+      "resolutionDate": "2026-12-14",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Cody Bolton assigned to Iowa Cubs."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 669212,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:3545db08d206981fb7c8e45bae4a04a45716668036a874a3e50b98cb04a445ad",
+  "fetched_at": "2026-12-20T22:15:41Z",
+  "checksum": "sha256:6f82c19477bcf73a3fc9ff6e29e6510bd010c8c0eeef9330e0c733bd0b0ea2cc",
   "transactions": [
     {
       "id": 318709,
@@ -831,7 +831,7 @@
       "description": "Chicago Cubs sent RHP Eli Morgan on a rehab assignment to ACL Cubs."
     },
     {
-      "id": 865505,
+      "id": 866379,
       "person": {
         "id": 669212,
         "fullName": "Eli Morgan",
@@ -856,7 +856,7 @@
       "description": "Chicago Cubs sent RHP Eli Morgan on a rehab assignment to South Bend Cubs."
     },
     {
-      "id": 866379,
+      "id": 865505,
       "person": {
         "id": 669212,
         "fullName": "Eli Morgan",
@@ -1732,6 +1732,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Eli Morgan elected free agency."
+    },
+    {
+      "id": 952791,
+      "person": {
+        "id": 669212,
+        "fullName": "Eli Morgan",
+        "link": "/api/v1/people/669212",
+        "nameSlug": "eli-morgan-669212"
+      },
+      "toTeam": {
+        "id": 147,
+        "name": "New York Yankees",
+        "link": "/api/v1/teams/147"
+      },
+      "date": "2026-12-12",
+      "effectiveDate": "2026-12-12",
+      "resolutionDate": "2026-12-12",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "New York Yankees signed free agent RHP Eli Morgan to a minor league contract."
+    },
+    {
+      "id": 952792,
+      "person": {
+        "id": 669212,
+        "fullName": "Eli Morgan",
+        "link": "/api/v1/people/669212",
+        "nameSlug": "eli-morgan-669212"
+      },
+      "toTeam": {
+        "id": 531,
+        "name": "Scranton/Wilkes-Barre Highlanders",
+        "link": "/api/v1/teams/531"
+      },
+      "date": "2026-12-12",
+      "effectiveDate": "2026-12-12",
+      "resolutionDate": "2026-12-12",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Eli Morgan assigned to Scranton/Wilkes-Barre Highlanders."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 672851,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:fba9dbf5a97005d5bc4df7f32294d8de950e0b6a1440af960b6bc62afeda7163",
+  "fetched_at": "2026-12-20T22:15:41Z",
+  "checksum": "sha256:343bfdc6588a144fa8c3c49dd1d7e1fc0cf33b2b44ad6022fdb04cf8ba541ce4",
   "transactions": [
     {
       "id": 290708,
@@ -428,26 +428,6 @@
       "description": "Washington Nationals recalled RHP Joan Adon, , ,  and  from Rochester Red Wings."
     },
     {
-      "id": 658516,
-      "person": {
-        "id": 672851,
-        "fullName": "Joan Adon",
-        "link": "/api/v1/people/672851",
-        "nameSlug": "joan-adon-672851"
-      },
-      "toTeam": {
-        "id": 667,
-        "name": "Aguilas Cibaenas",
-        "link": "/api/v1/teams/667"
-      },
-      "date": "2021-10-27",
-      "effectiveDate": "2021-10-27",
-      "resolutionDate": "2021-10-27",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Aguilas Cibaenas activated RHP Joan Adon."
-    },
-    {
       "id": 522642,
       "person": {
         "id": 672851,
@@ -466,6 +446,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Joan Adon assigned to Aguilas Cibaenas."
+    },
+    {
+      "id": 658516,
+      "person": {
+        "id": 672851,
+        "fullName": "Joan Adon",
+        "link": "/api/v1/people/672851",
+        "nameSlug": "joan-adon-672851"
+      },
+      "toTeam": {
+        "id": 667,
+        "name": "Aguilas Cibaenas",
+        "link": "/api/v1/teams/667"
+      },
+      "date": "2021-10-27",
+      "effectiveDate": "2021-10-27",
+      "resolutionDate": "2021-10-27",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Aguilas Cibaenas activated RHP Joan Adon."
     },
     {
       "id": 629686,
@@ -1042,7 +1042,7 @@
       "description": "Rochester Red Wings placed RHP Joan Adon on the 7-day injured list."
     },
     {
-      "id": 841942,
+      "id": 842803,
       "person": {
         "id": 672851,
         "fullName": "Joan Adon",
@@ -1067,7 +1067,7 @@
       "description": "Rochester Red Wings sent RHP Joan Adon on a rehab assignment to Fredericksburg Nationals."
     },
     {
-      "id": 842803,
+      "id": 841942,
       "person": {
         "id": 672851,
         "fullName": "Joan Adon",
@@ -1172,26 +1172,6 @@
       "description": "RHP Joan Adon elected free agency."
     },
     {
-      "id": 901641,
-      "person": {
-        "id": 672851,
-        "fullName": "Joan Adon",
-        "link": "/api/v1/people/672851",
-        "nameSlug": "joan-adon-672851"
-      },
-      "toTeam": {
-        "id": 4444,
-        "name": "Caliente de Durango",
-        "link": "/api/v1/teams/4444"
-      },
-      "date": "2026-04-18",
-      "effectiveDate": "2026-04-18",
-      "resolutionDate": "2026-04-18",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Joan Adon assigned to Caliente de Durango."
-    },
-    {
       "id": 901643,
       "person": {
         "id": 672851,
@@ -1210,6 +1190,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Caliente de Durango placed RHP Joan Adon on the reserve list."
+    },
+    {
+      "id": 901641,
+      "person": {
+        "id": 672851,
+        "fullName": "Joan Adon",
+        "link": "/api/v1/people/672851",
+        "nameSlug": "joan-adon-672851"
+      },
+      "toTeam": {
+        "id": 4444,
+        "name": "Caliente de Durango",
+        "link": "/api/v1/teams/4444"
+      },
+      "date": "2026-04-18",
+      "effectiveDate": "2026-04-18",
+      "resolutionDate": "2026-04-18",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Joan Adon assigned to Caliente de Durango."
     },
     {
       "id": 901759,
@@ -1250,6 +1250,46 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Joan Adon assigned to Aguilas Cibaenas."
+    },
+    {
+      "id": 952755,
+      "person": {
+        "id": 672851,
+        "fullName": "Joan Adon",
+        "link": "/api/v1/people/672851",
+        "nameSlug": "joan-adon-672851"
+      },
+      "toTeam": {
+        "id": 118,
+        "name": "Kansas City Royals",
+        "link": "/api/v1/teams/118"
+      },
+      "date": "2026-12-12",
+      "effectiveDate": "2026-12-12",
+      "resolutionDate": "2026-12-12",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Kansas City Royals signed free agent RHP Joan Adon to a minor league contract."
+    },
+    {
+      "id": 952756,
+      "person": {
+        "id": 672851,
+        "fullName": "Joan Adon",
+        "link": "/api/v1/people/672851",
+        "nameSlug": "joan-adon-672851"
+      },
+      "toTeam": {
+        "id": 1350,
+        "name": "Northwest Arkansas Naturals",
+        "link": "/api/v1/teams/1350"
+      },
+      "date": "2026-12-12",
+      "effectiveDate": "2026-12-12",
+      "resolutionDate": "2026-12-12",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Joan Adon assigned to Northwest Arkansas Naturals."
     }
   ]
 }
