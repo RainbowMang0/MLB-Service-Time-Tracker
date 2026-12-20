@@ -1,7 +1,7 @@
 {
   "player_id": 683155,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:2e1ffb6f8f1041846d539f1f5cd3cfc949e41e40c8021d551dd8446e6592bf41",
+  "fetched_at": "2026-12-20T22:23:00Z",
+  "checksum": "sha256:1d4afcdf1f902e0bc45ad234bc784a8acf3718f70ba65277409b4e110db09522",
   "transactions": [
     {
       "id": 415139,
@@ -717,6 +717,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Joey Estes elected free agency."
+    },
+    {
+      "id": 952746,
+      "person": {
+        "id": 683155,
+        "fullName": "Joey Estes",
+        "link": "/api/v1/people/683155",
+        "nameSlug": "joey-estes-683155"
+      },
+      "toTeam": {
+        "id": 116,
+        "name": "Detroit Tigers",
+        "link": "/api/v1/teams/116"
+      },
+      "date": "2026-12-10",
+      "effectiveDate": "2026-12-10",
+      "resolutionDate": "2026-12-10",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Detroit Tigers signed free agent RHP Joey Estes to a minor league contract."
+    },
+    {
+      "id": 952747,
+      "person": {
+        "id": 683155,
+        "fullName": "Joey Estes",
+        "link": "/api/v1/people/683155",
+        "nameSlug": "joey-estes-683155"
+      },
+      "toTeam": {
+        "id": 512,
+        "name": "Toledo Mud Hens",
+        "link": "/api/v1/teams/512"
+      },
+      "date": "2026-12-10",
+      "effectiveDate": "2026-12-10",
+      "resolutionDate": "2026-12-10",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Joey Estes assigned to Toledo Mud Hens."
     }
   ]
 }

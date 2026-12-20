@@ -1,7 +1,7 @@
 {
   "player_id": 685005,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:5a4c4385c05b5fac51ab2bd72d285ccd3ba6639108e67d576a5434075004d2bc",
+  "fetched_at": "2026-12-20T22:23:00Z",
+  "checksum": "sha256:abf6ec2ca1af2dfc015b8ce592a14c3310dc04109f17288091443bf7e3dd7487",
   "transactions": [
     {
       "id": 389396,
@@ -1025,7 +1025,7 @@
       "description": "Houston Astros optioned RHP Christian Roa to Sugar Land Space Cowboys."
     },
     {
-      "id": 902011,
+      "id": 901822,
       "person": {
         "id": 685005,
         "fullName": "Christian Roa",
@@ -1045,7 +1045,7 @@
       "description": "Sugar Land Space Cowboys activated RHP Christian Roa."
     },
     {
-      "id": 901822,
+      "id": 902011,
       "person": {
         "id": 685005,
         "fullName": "Christian Roa",
@@ -1173,30 +1173,6 @@
       "description": "Minnesota Twins designated RHP Christian Roa for assignment."
     },
     {
-      "id": 907344,
-      "person": {
-        "id": 685005,
-        "fullName": "Christian Roa",
-        "link": "/api/v1/people/685005",
-        "nameSlug": "christian-roa-685005"
-      },
-      "fromTeam": {
-        "id": 110,
-        "name": "Baltimore Orioles",
-        "link": "/api/v1/teams/110"
-      },
-      "toTeam": {
-        "id": 568,
-        "name": "Norfolk Tides",
-        "link": "/api/v1/teams/568"
-      },
-      "date": "2026-05-10",
-      "effectiveDate": "2026-05-10",
-      "typeCode": "OPT",
-      "typeDesc": "Optioned",
-      "description": "Baltimore Orioles optioned RHP Christian Roa to Norfolk Tides."
-    },
-    {
       "id": 907343,
       "person": {
         "id": 685005,
@@ -1221,7 +1197,31 @@
       "description": "Baltimore Orioles claimed RHP Christian Roa off waivers from Minnesota Twins."
     },
     {
-      "id": 908021,
+      "id": 907344,
+      "person": {
+        "id": 685005,
+        "fullName": "Christian Roa",
+        "link": "/api/v1/people/685005",
+        "nameSlug": "christian-roa-685005"
+      },
+      "fromTeam": {
+        "id": 110,
+        "name": "Baltimore Orioles",
+        "link": "/api/v1/teams/110"
+      },
+      "toTeam": {
+        "id": 568,
+        "name": "Norfolk Tides",
+        "link": "/api/v1/teams/568"
+      },
+      "date": "2026-05-10",
+      "effectiveDate": "2026-05-10",
+      "typeCode": "OPT",
+      "typeDesc": "Optioned",
+      "description": "Baltimore Orioles optioned RHP Christian Roa to Norfolk Tides."
+    },
+    {
+      "id": 909303,
       "person": {
         "id": 685005,
         "fullName": "Christian Roa",
@@ -1241,7 +1241,7 @@
       "description": "Norfolk Tides activated RHP Christian Roa."
     },
     {
-      "id": 909303,
+      "id": 908021,
       "person": {
         "id": 685005,
         "fullName": "Christian Roa",
@@ -1281,30 +1281,6 @@
       "description": "Baltimore Orioles designated RHP Christian Roa for assignment."
     },
     {
-      "id": 909696,
-      "person": {
-        "id": 685005,
-        "fullName": "Christian Roa",
-        "link": "/api/v1/people/685005",
-        "nameSlug": "christian-roa-685005"
-      },
-      "fromTeam": {
-        "id": 110,
-        "name": "Baltimore Orioles",
-        "link": "/api/v1/teams/110"
-      },
-      "toTeam": {
-        "id": 112,
-        "name": "Chicago Cubs",
-        "link": "/api/v1/teams/112"
-      },
-      "date": "2026-05-17",
-      "effectiveDate": "2026-05-17",
-      "typeCode": "CLW",
-      "typeDesc": "Claimed Off Waivers",
-      "description": "Chicago Cubs claimed RHP Christian Roa off waivers from Baltimore Orioles."
-    },
-    {
       "id": 909697,
       "person": {
         "id": 685005,
@@ -1327,6 +1303,30 @@
       "typeCode": "OPT",
       "typeDesc": "Optioned",
       "description": "Chicago Cubs optioned RHP Christian Roa to Iowa Cubs."
+    },
+    {
+      "id": 909696,
+      "person": {
+        "id": 685005,
+        "fullName": "Christian Roa",
+        "link": "/api/v1/people/685005",
+        "nameSlug": "christian-roa-685005"
+      },
+      "fromTeam": {
+        "id": 110,
+        "name": "Baltimore Orioles",
+        "link": "/api/v1/teams/110"
+      },
+      "toTeam": {
+        "id": 112,
+        "name": "Chicago Cubs",
+        "link": "/api/v1/teams/112"
+      },
+      "date": "2026-05-17",
+      "effectiveDate": "2026-05-17",
+      "typeCode": "CLW",
+      "typeDesc": "Claimed Off Waivers",
+      "description": "Chicago Cubs claimed RHP Christian Roa off waivers from Baltimore Orioles."
     },
     {
       "id": 921958,
@@ -1447,6 +1447,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Christian Roa elected free agency."
+    },
+    {
+      "id": 952760,
+      "person": {
+        "id": 685005,
+        "fullName": "Christian Roa",
+        "link": "/api/v1/people/685005",
+        "nameSlug": "christian-roa-685005"
+      },
+      "toTeam": {
+        "id": 1350,
+        "name": "Northwest Arkansas Naturals",
+        "link": "/api/v1/teams/1350"
+      },
+      "date": "2026-12-10",
+      "effectiveDate": "2026-12-10",
+      "resolutionDate": "2026-12-10",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Christian Roa assigned to Northwest Arkansas Naturals."
+    },
+    {
+      "id": 952759,
+      "person": {
+        "id": 685005,
+        "fullName": "Christian Roa",
+        "link": "/api/v1/people/685005",
+        "nameSlug": "christian-roa-685005"
+      },
+      "toTeam": {
+        "id": 118,
+        "name": "Kansas City Royals",
+        "link": "/api/v1/teams/118"
+      },
+      "date": "2026-12-10",
+      "effectiveDate": "2026-12-10",
+      "resolutionDate": "2026-12-10",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Kansas City Royals signed free agent RHP Christian Roa to a minor league contract."
     }
   ]
 }

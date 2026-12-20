@@ -1,7 +1,7 @@
 {
   "player_id": 686482,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:59828710c93b3693c7410fde567e7dddb33cbdcb9a33f1d890c221264316c93e",
+  "fetched_at": "2026-12-20T22:23:00Z",
+  "checksum": "sha256:9e0676f5b96ebddc4a810b807cd5cc03159597dd6a99c7b1006bcb49e4f3c611",
   "transactions": [
     {
       "id": 408175,
@@ -124,6 +124,26 @@
       "description": "C Logan Driscoll assigned to Hudson Valley Renegades."
     },
     {
+      "id": 462619,
+      "person": {
+        "id": 686482,
+        "fullName": "Logan Driscoll",
+        "link": "/api/v1/people/686482",
+        "nameSlug": "logan-driscoll-686482"
+      },
+      "toTeam": {
+        "id": 537,
+        "name": "Hudson Valley Renegades",
+        "link": "/api/v1/teams/537"
+      },
+      "date": "2020-02-08",
+      "effectiveDate": "2020-02-08",
+      "resolutionDate": "2020-02-08",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "C Logan Driscoll assigned to Hudson Valley Renegades."
+    },
+    {
       "id": 438021,
       "person": {
         "id": 686482,
@@ -146,26 +166,6 @@
       "typeCode": "TR",
       "typeDesc": "Trade",
       "description": "Tampa Bay Rays traded RHP Emilio Pagan to San Diego Padres for C Logan Driscoll and CF Manuel Margot."
-    },
-    {
-      "id": 462619,
-      "person": {
-        "id": 686482,
-        "fullName": "Logan Driscoll",
-        "link": "/api/v1/people/686482",
-        "nameSlug": "logan-driscoll-686482"
-      },
-      "toTeam": {
-        "id": 537,
-        "name": "Hudson Valley Renegades",
-        "link": "/api/v1/teams/537"
-      },
-      "date": "2020-02-08",
-      "effectiveDate": "2020-02-08",
-      "resolutionDate": "2020-02-08",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "C Logan Driscoll assigned to Hudson Valley Renegades."
     },
     {
       "id": 467227,
@@ -682,26 +682,6 @@
       "description": "Durham Bulls placed C Logan Driscoll on the 7-day injured list."
     },
     {
-      "id": 864688,
-      "person": {
-        "id": 686482,
-        "fullName": "Logan Driscoll",
-        "link": "/api/v1/people/686482",
-        "nameSlug": "logan-driscoll-686482"
-      },
-      "toTeam": {
-        "id": 234,
-        "name": "Durham Bulls",
-        "link": "/api/v1/teams/234"
-      },
-      "date": "2025-04-17",
-      "effectiveDate": "2025-04-17",
-      "resolutionDate": "2025-04-17",
-      "typeCode": "REL",
-      "typeDesc": "Released",
-      "description": "Durham Bulls released C Logan Driscoll."
-    },
-    {
       "id": 831529,
       "person": {
         "id": 686482,
@@ -720,6 +700,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Durham Bulls transferred C Logan Driscoll from the 7-day injured list to the 60-day injured list."
+    },
+    {
+      "id": 864688,
+      "person": {
+        "id": 686482,
+        "fullName": "Logan Driscoll",
+        "link": "/api/v1/people/686482",
+        "nameSlug": "logan-driscoll-686482"
+      },
+      "toTeam": {
+        "id": 234,
+        "name": "Durham Bulls",
+        "link": "/api/v1/teams/234"
+      },
+      "date": "2025-04-17",
+      "effectiveDate": "2025-04-17",
+      "resolutionDate": "2025-04-17",
+      "typeCode": "REL",
+      "typeDesc": "Released",
+      "description": "Durham Bulls released C Logan Driscoll."
     },
     {
       "id": 864647,
@@ -742,26 +742,6 @@
       "description": "Tampa Bay Rays released C Logan Driscoll."
     },
     {
-      "id": 866451,
-      "person": {
-        "id": 686482,
-        "fullName": "Logan Driscoll",
-        "link": "/api/v1/people/686482",
-        "nameSlug": "logan-driscoll-686482"
-      },
-      "toTeam": {
-        "id": 234,
-        "name": "Durham Bulls",
-        "link": "/api/v1/teams/234"
-      },
-      "date": "2025-08-25",
-      "effectiveDate": "2025-08-25",
-      "resolutionDate": "2025-08-25",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "C Logan Driscoll assigned to Durham Bulls."
-    },
-    {
       "id": 866450,
       "person": {
         "id": 686482,
@@ -780,6 +760,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Tampa Bay Rays signed free agent C Logan Driscoll to a minor league contract."
+    },
+    {
+      "id": 866451,
+      "person": {
+        "id": 686482,
+        "fullName": "Logan Driscoll",
+        "link": "/api/v1/people/686482",
+        "nameSlug": "logan-driscoll-686482"
+      },
+      "toTeam": {
+        "id": 234,
+        "name": "Durham Bulls",
+        "link": "/api/v1/teams/234"
+      },
+      "date": "2025-08-25",
+      "effectiveDate": "2025-08-25",
+      "resolutionDate": "2025-08-25",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "C Logan Driscoll assigned to Durham Bulls."
     },
     {
       "id": 867723,
@@ -1118,6 +1118,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "C Logan Driscoll elected free agency."
+    },
+    {
+      "id": 952998,
+      "person": {
+        "id": 686482,
+        "fullName": "Logan Driscoll",
+        "link": "/api/v1/people/686482",
+        "nameSlug": "logan-driscoll-686482"
+      },
+      "toTeam": {
+        "id": 564,
+        "name": "Jacksonville Jumbo Shrimp",
+        "link": "/api/v1/teams/564"
+      },
+      "date": "2026-12-14",
+      "effectiveDate": "2026-12-14",
+      "resolutionDate": "2026-12-14",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "C Logan Driscoll assigned to Jacksonville Jumbo Shrimp."
+    },
+    {
+      "id": 952997,
+      "person": {
+        "id": 686482,
+        "fullName": "Logan Driscoll",
+        "link": "/api/v1/people/686482",
+        "nameSlug": "logan-driscoll-686482"
+      },
+      "toTeam": {
+        "id": 146,
+        "name": "Miami Marlins",
+        "link": "/api/v1/teams/146"
+      },
+      "date": "2026-12-14",
+      "effectiveDate": "2026-12-14",
+      "resolutionDate": "2026-12-14",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Miami Marlins signed free agent C Logan Driscoll to a minor league contract."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 687721,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:cea62497e92eee61de62b161a82d80b5e5107e0bbf9c4b50e62b413be45fbce0",
+  "fetched_at": "2026-12-20T22:23:00Z",
+  "checksum": "sha256:8e16fe70a82ed2aee4a9db3cc21c8dadc42d2a622719e305df9d8768b130f253",
   "transactions": [
     {
       "id": 438216,
@@ -148,7 +148,7 @@
       "description": "Aberdeen IronBirds placed RHP Cameron Weston on the 7-day injured list."
     },
     {
-      "id": 703463,
+      "id": 702591,
       "person": {
         "id": 687721,
         "fullName": "Cameron Weston",
@@ -173,7 +173,7 @@
       "description": "Aberdeen IronBirds sent RHP Cameron Weston on a rehab assignment to FCL Orioles."
     },
     {
-      "id": 702591,
+      "id": 703463,
       "person": {
         "id": 687721,
         "fullName": "Cameron Weston",
@@ -522,30 +522,6 @@
       "description": "RHP Cameron Weston roster status changed by Baltimore Orioles."
     },
     {
-      "id": 941048,
-      "person": {
-        "id": 687721,
-        "fullName": "Cameron Weston",
-        "link": "/api/v1/people/687721",
-        "nameSlug": "cameron-weston-687721"
-      },
-      "fromTeam": {
-        "id": 110,
-        "name": "Baltimore Orioles",
-        "link": "/api/v1/teams/110"
-      },
-      "toTeam": {
-        "id": 121,
-        "name": "New York Mets",
-        "link": "/api/v1/teams/121"
-      },
-      "date": "2026-09-03",
-      "effectiveDate": "2026-09-03",
-      "typeCode": "CLW",
-      "typeDesc": "Claimed Off Waivers",
-      "description": "New York Mets claimed RHP Cameron Weston off waivers from Baltimore Orioles."
-    },
-    {
       "id": 941051,
       "person": {
         "id": 687721,
@@ -568,6 +544,30 @@
       "typeCode": "OPT",
       "typeDesc": "Optioned",
       "description": "New York Mets optioned RHP Cameron Weston to Syracuse Mets."
+    },
+    {
+      "id": 941048,
+      "person": {
+        "id": 687721,
+        "fullName": "Cameron Weston",
+        "link": "/api/v1/people/687721",
+        "nameSlug": "cameron-weston-687721"
+      },
+      "fromTeam": {
+        "id": 110,
+        "name": "Baltimore Orioles",
+        "link": "/api/v1/teams/110"
+      },
+      "toTeam": {
+        "id": 121,
+        "name": "New York Mets",
+        "link": "/api/v1/teams/121"
+      },
+      "date": "2026-09-03",
+      "effectiveDate": "2026-09-03",
+      "typeCode": "CLW",
+      "typeDesc": "Claimed Off Waivers",
+      "description": "New York Mets claimed RHP Cameron Weston off waivers from Baltimore Orioles."
     },
     {
       "id": 941513,
@@ -704,6 +704,26 @@
       "typeCode": "CLW",
       "typeDesc": "Claimed Off Waivers",
       "description": "Miami Marlins claimed RHP Cameron Weston off waivers from New York Mets."
+    },
+    {
+      "id": 952693,
+      "person": {
+        "id": 687721,
+        "fullName": "Cameron Weston",
+        "link": "/api/v1/people/687721",
+        "nameSlug": "cameron-weston-687721"
+      },
+      "toTeam": {
+        "id": 146,
+        "name": "Miami Marlins",
+        "link": "/api/v1/teams/146"
+      },
+      "date": "2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "resolutionDate": "2026-12-01",
+      "typeCode": "DES",
+      "typeDesc": "Designated for Assignment",
+      "description": "Miami Marlins designated RHP Cameron Weston for assignment."
     }
   ]
 }

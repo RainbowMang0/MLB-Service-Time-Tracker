@@ -1,7 +1,7 @@
 {
   "player_id": 687478,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:3a935eac5291a496a2f978742a7ce7f5c89be26895a9b875592796c13943dfa5",
+  "fetched_at": "2026-12-20T22:23:00Z",
+  "checksum": "sha256:c1c64b13fe908c620c189df4f01d236e3e7d218f0a5d150dac42596b40a75a75",
   "transactions": [
     {
       "id": 410052,
@@ -148,7 +148,7 @@
       "description": "SS Cam Devanney assigned to Brewers Organization."
     },
     {
-      "id": 488317,
+      "id": 489158,
       "person": {
         "id": 687478,
         "fullName": "Cam Devanney",
@@ -192,7 +192,7 @@
       "description": "SS Cam Devanney assigned to Biloxi Shuckers from Brewers Organization."
     },
     {
-      "id": 489158,
+      "id": 488317,
       "person": {
         "id": 687478,
         "fullName": "Cam Devanney",
@@ -682,6 +682,46 @@
       "typeCode": "REL",
       "typeDesc": "Released",
       "description": "Pittsburgh Pirates released SS Cam Devanney."
+    },
+    {
+      "id": 952757,
+      "person": {
+        "id": 687478,
+        "fullName": "Cam Devanney",
+        "link": "/api/v1/people/687478",
+        "nameSlug": "cam-devanney-687478"
+      },
+      "toTeam": {
+        "id": 118,
+        "name": "Kansas City Royals",
+        "link": "/api/v1/teams/118"
+      },
+      "date": "2026-12-13",
+      "effectiveDate": "2026-12-13",
+      "resolutionDate": "2026-12-13",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Kansas City Royals signed free agent SS Cam Devanney to a minor league contract."
+    },
+    {
+      "id": 952758,
+      "person": {
+        "id": 687478,
+        "fullName": "Cam Devanney",
+        "link": "/api/v1/people/687478",
+        "nameSlug": "cam-devanney-687478"
+      },
+      "toTeam": {
+        "id": 1350,
+        "name": "Northwest Arkansas Naturals",
+        "link": "/api/v1/teams/1350"
+      },
+      "date": "2026-12-13",
+      "effectiveDate": "2026-12-13",
+      "resolutionDate": "2026-12-13",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS Cam Devanney assigned to Northwest Arkansas Naturals."
     }
   ]
 }

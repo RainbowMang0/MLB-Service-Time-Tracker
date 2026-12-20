@@ -1,7 +1,7 @@
 {
   "player_id": 680701,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:3ba75c61231f176d8000c49d957fc7881d034eae6aa2ed66779d9ff63dfc7e0e",
+  "fetched_at": "2026-12-20T22:23:00Z",
+  "checksum": "sha256:b01205fea51ba7cd90a255fe2ac01fd02488475dc0919b2db3e9c65539573b3f",
   "transactions": [
     {
       "id": 367766,
@@ -528,26 +528,6 @@
       "description": "LHP John Rooney elected free agency."
     },
     {
-      "id": 807062,
-      "person": {
-        "id": 680701,
-        "fullName": "John Rooney",
-        "link": "/api/v1/people/680701",
-        "nameSlug": "john-rooney-680701"
-      },
-      "toTeam": {
-        "id": 564,
-        "name": "Jacksonville Jumbo Shrimp",
-        "link": "/api/v1/teams/564"
-      },
-      "date": "2024-11-13",
-      "effectiveDate": "2024-11-13",
-      "resolutionDate": "2024-11-13",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "LHP John Rooney assigned to Jacksonville Jumbo Shrimp."
-    },
-    {
       "id": 840482,
       "person": {
         "id": 680701,
@@ -566,6 +546,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Jacksonville Jumbo Shrimp activated LHP John Rooney."
+    },
+    {
+      "id": 807063,
+      "person": {
+        "id": 680701,
+        "fullName": "John Rooney",
+        "link": "/api/v1/people/680701",
+        "nameSlug": "john-rooney-680701"
+      },
+      "toTeam": {
+        "id": 146,
+        "name": "Miami Marlins",
+        "link": "/api/v1/teams/146"
+      },
+      "date": "2024-11-13",
+      "effectiveDate": "2024-11-13",
+      "resolutionDate": "2024-11-13",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP John Rooney assigned to Miami Marlins."
     },
     {
       "id": 814428,
@@ -588,7 +588,7 @@
       "description": "LHP John Rooney roster status changed by Miami Marlins."
     },
     {
-      "id": 807063,
+      "id": 807062,
       "person": {
         "id": 680701,
         "fullName": "John Rooney",
@@ -596,16 +596,16 @@
         "nameSlug": "john-rooney-680701"
       },
       "toTeam": {
-        "id": 146,
-        "name": "Miami Marlins",
-        "link": "/api/v1/teams/146"
+        "id": 564,
+        "name": "Jacksonville Jumbo Shrimp",
+        "link": "/api/v1/teams/564"
       },
       "date": "2024-11-13",
       "effectiveDate": "2024-11-13",
       "resolutionDate": "2024-11-13",
       "typeCode": "ASG",
       "typeDesc": "Assigned",
-      "description": "LHP John Rooney assigned to Miami Marlins."
+      "description": "LHP John Rooney assigned to Jacksonville Jumbo Shrimp."
     },
     {
       "id": 861291,
@@ -804,6 +804,26 @@
       "description": "Houston Astros sent LHP John Rooney outright to Sugar Land Space Cowboys."
     },
     {
+      "id": 877370,
+      "person": {
+        "id": 680701,
+        "fullName": "John Rooney",
+        "link": "/api/v1/people/680701",
+        "nameSlug": "john-rooney-680701"
+      },
+      "toTeam": {
+        "id": 234,
+        "name": "Durham Bulls",
+        "link": "/api/v1/teams/234"
+      },
+      "date": "2025-11-15",
+      "effectiveDate": "2025-11-15",
+      "resolutionDate": "2025-11-15",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP John Rooney assigned to Durham Bulls."
+    },
+    {
       "id": 883242,
       "person": {
         "id": 680701,
@@ -842,26 +862,6 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Tampa Bay Rays signed free agent LHP John Rooney to a minor league contract."
-    },
-    {
-      "id": 877370,
-      "person": {
-        "id": 680701,
-        "fullName": "John Rooney",
-        "link": "/api/v1/people/680701",
-        "nameSlug": "john-rooney-680701"
-      },
-      "toTeam": {
-        "id": 234,
-        "name": "Durham Bulls",
-        "link": "/api/v1/teams/234"
-      },
-      "date": "2025-11-15",
-      "effectiveDate": "2025-11-15",
-      "resolutionDate": "2025-11-15",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "LHP John Rooney assigned to Durham Bulls."
     },
     {
       "id": 894038,
@@ -909,7 +909,7 @@
       "description": "Durham Bulls sent LHP John Rooney on a rehab assignment to Bowling Green Hot Rods."
     },
     {
-      "id": 907599,
+      "id": 907689,
       "person": {
         "id": 680701,
         "fullName": "John Rooney",
@@ -929,7 +929,7 @@
       "description": "Durham Bulls activated LHP John Rooney from the 7-day injured list."
     },
     {
-      "id": 907689,
+      "id": 907599,
       "person": {
         "id": 680701,
         "fullName": "John Rooney",
@@ -1087,6 +1087,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "LHP John Rooney elected free agency."
+    },
+    {
+      "id": 952751,
+      "person": {
+        "id": 680701,
+        "fullName": "John Rooney",
+        "link": "/api/v1/people/680701",
+        "nameSlug": "john-rooney-680701"
+      },
+      "toTeam": {
+        "id": 512,
+        "name": "Toledo Mud Hens",
+        "link": "/api/v1/teams/512"
+      },
+      "date": "2026-12-10",
+      "effectiveDate": "2026-12-10",
+      "resolutionDate": "2026-12-10",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP John Rooney assigned to Toledo Mud Hens."
+    },
+    {
+      "id": 952750,
+      "person": {
+        "id": 680701,
+        "fullName": "John Rooney",
+        "link": "/api/v1/people/680701",
+        "nameSlug": "john-rooney-680701"
+      },
+      "toTeam": {
+        "id": 116,
+        "name": "Detroit Tigers",
+        "link": "/api/v1/teams/116"
+      },
+      "date": "2026-12-10",
+      "effectiveDate": "2026-12-10",
+      "resolutionDate": "2026-12-10",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Detroit Tigers signed free agent LHP John Rooney to a minor league contract."
     }
   ]
 }

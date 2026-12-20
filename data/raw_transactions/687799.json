@@ -1,7 +1,7 @@
 {
   "player_id": 687799,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:74b6ad68f2d25037dc6133b58e8b646c2d93abf8b82de03e495fc603e5ce8721",
+  "fetched_at": "2026-12-20T22:23:00Z",
+  "checksum": "sha256:2ce8a4157e8e5e12cb34ef002adf151b7f59d96b38cf525497f2c9a6a7c66ff7",
   "transactions": [
     {
       "id": 407172,
@@ -725,26 +725,6 @@
       "description": "Tacoma Rainiers sent LF Cade Marlowe on a rehab assignment to ACL Mariners."
     },
     {
-      "id": 857245,
-      "person": {
-        "id": 687799,
-        "fullName": "Cade Marlowe",
-        "link": "/api/v1/people/687799",
-        "nameSlug": "cade-marlowe-687799"
-      },
-      "toTeam": {
-        "id": 403,
-        "name": "Everett AquaSox",
-        "link": "/api/v1/teams/403"
-      },
-      "date": "2025-07-18",
-      "effectiveDate": "2025-07-18",
-      "resolutionDate": "2025-07-18",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "sent LF Cade Marlowe on a rehab assignment to Everett AquaSox."
-    },
-    {
       "id": 856152,
       "person": {
         "id": 687799,
@@ -768,6 +748,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "Tacoma Rainiers sent LF Cade Marlowe on a rehab assignment to Everett AquaSox."
+    },
+    {
+      "id": 857245,
+      "person": {
+        "id": 687799,
+        "fullName": "Cade Marlowe",
+        "link": "/api/v1/people/687799",
+        "nameSlug": "cade-marlowe-687799"
+      },
+      "toTeam": {
+        "id": 403,
+        "name": "Everett AquaSox",
+        "link": "/api/v1/teams/403"
+      },
+      "date": "2025-07-18",
+      "effectiveDate": "2025-07-18",
+      "resolutionDate": "2025-07-18",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "sent LF Cade Marlowe on a rehab assignment to Everett AquaSox."
     },
     {
       "id": 857205,
@@ -950,26 +950,6 @@
       "description": "Salt Lake Bees released OF Cade Marlowe."
     },
     {
-      "id": 940020,
-      "person": {
-        "id": 687799,
-        "fullName": "Cade Marlowe",
-        "link": "/api/v1/people/687799",
-        "nameSlug": "cade-marlowe-687799"
-      },
-      "toTeam": {
-        "id": 561,
-        "name": "Salt Lake Bees",
-        "link": "/api/v1/teams/561"
-      },
-      "date": "2026-08-29",
-      "effectiveDate": "2026-08-29",
-      "resolutionDate": "2026-08-29",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "OF Cade Marlowe assigned to Salt Lake Bees."
-    },
-    {
       "id": 940019,
       "person": {
         "id": 687799,
@@ -990,6 +970,26 @@
       "description": "Los Angeles Angels signed free agent OF Cade Marlowe to a minor league contract."
     },
     {
+      "id": 940020,
+      "person": {
+        "id": 687799,
+        "fullName": "Cade Marlowe",
+        "link": "/api/v1/people/687799",
+        "nameSlug": "cade-marlowe-687799"
+      },
+      "toTeam": {
+        "id": 561,
+        "name": "Salt Lake Bees",
+        "link": "/api/v1/teams/561"
+      },
+      "date": "2026-08-29",
+      "effectiveDate": "2026-08-29",
+      "resolutionDate": "2026-08-29",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "OF Cade Marlowe assigned to Salt Lake Bees."
+    },
+    {
       "id": 948868,
       "person": {
         "id": 687799,
@@ -1008,6 +1008,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "OF Cade Marlowe elected free agency."
+    },
+    {
+      "id": 952743,
+      "person": {
+        "id": 687799,
+        "fullName": "Cade Marlowe",
+        "link": "/api/v1/people/687799",
+        "nameSlug": "cade-marlowe-687799"
+      },
+      "toTeam": {
+        "id": 115,
+        "name": "Colorado Rockies",
+        "link": "/api/v1/teams/115"
+      },
+      "date": "2026-12-10",
+      "effectiveDate": "2026-12-10",
+      "resolutionDate": "2026-12-10",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Colorado Rockies signed free agent OF Cade Marlowe to a minor league contract."
+    },
+    {
+      "id": 952744,
+      "person": {
+        "id": 687799,
+        "fullName": "Cade Marlowe",
+        "link": "/api/v1/people/687799",
+        "nameSlug": "cade-marlowe-687799"
+      },
+      "toTeam": {
+        "id": 342,
+        "name": "Albuquerque Isotopes",
+        "link": "/api/v1/teams/342"
+      },
+      "date": "2026-12-10",
+      "effectiveDate": "2026-12-10",
+      "resolutionDate": "2026-12-10",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "OF Cade Marlowe assigned to Albuquerque Isotopes."
     }
   ]
 }
