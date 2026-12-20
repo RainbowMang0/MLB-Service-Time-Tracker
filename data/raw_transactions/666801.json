@@ -1,7 +1,7 @@
 {
   "player_id": 666801,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:30b10feacb678a4149a986a90a31154e872f97a8568c6184a0be09cf3bcdd2de",
+  "fetched_at": "2026-12-20T22:08:22Z",
+  "checksum": "sha256:9014064bc8b4613b72d93a53add41961d2abbc90072f3a6c43bd7464ae75e442",
   "transactions": [
     {
       "id": 250726,
@@ -440,6 +440,26 @@
       "description": "Pittsburgh Pirates optioned SS Rodolfo Castro to Pirates Alternate Training Site."
     },
     {
+      "id": 488709,
+      "person": {
+        "id": 666801,
+        "fullName": "Rodolfo Castro",
+        "link": "/api/v1/people/666801",
+        "nameSlug": "rodolfo-castro-666801"
+      },
+      "toTeam": {
+        "id": 134,
+        "name": "Pittsburgh Pirates",
+        "link": "/api/v1/teams/134"
+      },
+      "date": "2021-04-26",
+      "effectiveDate": "2021-04-26",
+      "resolutionDate": "2021-04-26",
+      "typeCode": "CU",
+      "typeDesc": "Recalled",
+      "description": "Pittsburgh Pirates recalled SS Rodolfo Castro."
+    },
+    {
       "id": 489548,
       "person": {
         "id": 666801,
@@ -460,7 +480,7 @@
       "description": "Pittsburgh Pirates recalled SS Rodolfo Castro."
     },
     {
-      "id": 488709,
+      "id": 489547,
       "person": {
         "id": 666801,
         "fullName": "Rodolfo Castro",
@@ -468,16 +488,16 @@
         "nameSlug": "rodolfo-castro-666801"
       },
       "toTeam": {
-        "id": 134,
-        "name": "Pittsburgh Pirates",
-        "link": "/api/v1/teams/134"
+        "id": 452,
+        "name": "Altoona Curve",
+        "link": "/api/v1/teams/452"
       },
-      "date": "2021-04-26",
-      "effectiveDate": "2021-04-26",
-      "resolutionDate": "2021-04-26",
-      "typeCode": "CU",
-      "typeDesc": "Recalled",
-      "description": "Pittsburgh Pirates recalled SS Rodolfo Castro."
+      "date": "2021-04-30",
+      "effectiveDate": "2021-04-30",
+      "resolutionDate": "2021-04-30",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS Rodolfo Castro assigned to Altoona Curve."
     },
     {
       "id": 481227,
@@ -502,26 +522,6 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "SS Rodolfo Castro assigned to Altoona Curve from Pirates Alternate Training Site."
-    },
-    {
-      "id": 489547,
-      "person": {
-        "id": 666801,
-        "fullName": "Rodolfo Castro",
-        "link": "/api/v1/people/666801",
-        "nameSlug": "rodolfo-castro-666801"
-      },
-      "toTeam": {
-        "id": 452,
-        "name": "Altoona Curve",
-        "link": "/api/v1/teams/452"
-      },
-      "date": "2021-04-30",
-      "effectiveDate": "2021-04-30",
-      "resolutionDate": "2021-04-30",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "SS Rodolfo Castro assigned to Altoona Curve."
     },
     {
       "id": 488708,
@@ -660,26 +660,6 @@
       "description": "Pittsburgh Pirates recalled SS Rodolfo Castro."
     },
     {
-      "id": 517469,
-      "person": {
-        "id": 666801,
-        "fullName": "Rodolfo Castro",
-        "link": "/api/v1/people/666801",
-        "nameSlug": "rodolfo-castro-666801"
-      },
-      "toTeam": {
-        "id": 134,
-        "name": "Pittsburgh Pirates",
-        "link": "/api/v1/teams/134"
-      },
-      "date": "2021-08-23",
-      "effectiveDate": "2021-08-23",
-      "resolutionDate": "2021-08-23",
-      "typeCode": "CU",
-      "typeDesc": "Recalled",
-      "description": "Pittsburgh Pirates recalled SS Rodolfo Castro."
-    },
-    {
       "id": 513674,
       "person": {
         "id": 666801,
@@ -702,6 +682,26 @@
       "typeCode": "OPT",
       "typeDesc": "Optioned",
       "description": "Pittsburgh Pirates optioned SS Rodolfo Castro to Altoona Curve."
+    },
+    {
+      "id": 517469,
+      "person": {
+        "id": 666801,
+        "fullName": "Rodolfo Castro",
+        "link": "/api/v1/people/666801",
+        "nameSlug": "rodolfo-castro-666801"
+      },
+      "toTeam": {
+        "id": 134,
+        "name": "Pittsburgh Pirates",
+        "link": "/api/v1/teams/134"
+      },
+      "date": "2021-08-23",
+      "effectiveDate": "2021-08-23",
+      "resolutionDate": "2021-08-23",
+      "typeCode": "CU",
+      "typeDesc": "Recalled",
+      "description": "Pittsburgh Pirates recalled SS Rodolfo Castro."
     },
     {
       "id": 518472,
@@ -1495,6 +1495,26 @@
       "description": "Philadelphia Phillies sent SS Rodolfo Castro outright to Lehigh Valley IronPigs."
     },
     {
+      "id": 807538,
+      "person": {
+        "id": 666801,
+        "fullName": "Rodolfo Castro",
+        "link": "/api/v1/people/666801",
+        "nameSlug": "rodolfo-castro-666801"
+      },
+      "toTeam": {
+        "id": 669,
+        "name": "Estrellas Orientales",
+        "link": "/api/v1/teams/669"
+      },
+      "date": "2024-11-12",
+      "effectiveDate": "2024-11-12",
+      "resolutionDate": "2024-11-12",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Estrellas Orientales activated SS Rodolfo Castro."
+    },
+    {
       "id": 806077,
       "person": {
         "id": 666801,
@@ -1515,7 +1535,7 @@
       "description": "SS Rodolfo Castro assigned to Estrellas Orientales."
     },
     {
-      "id": 807538,
+      "id": 809915,
       "person": {
         "id": 666801,
         "fullName": "Rodolfo Castro",
@@ -1523,16 +1543,16 @@
         "nameSlug": "rodolfo-castro-666801"
       },
       "toTeam": {
-        "id": 669,
-        "name": "Estrellas Orientales",
-        "link": "/api/v1/teams/669"
+        "id": 143,
+        "name": "Philadelphia Phillies",
+        "link": "/api/v1/teams/143"
       },
-      "date": "2024-11-12",
-      "effectiveDate": "2024-11-12",
-      "resolutionDate": "2024-11-12",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Estrellas Orientales activated SS Rodolfo Castro."
+      "date": "2024-11-19",
+      "effectiveDate": "2024-11-19",
+      "resolutionDate": "2024-11-19",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "Philadelphia Phillies invited non-roster SS Rodolfo Castro to spring training."
     },
     {
       "id": 807539,
@@ -1575,26 +1595,6 @@
       "description": "SS Rodolfo Castro assigned to Lehigh Valley IronPigs."
     },
     {
-      "id": 809915,
-      "person": {
-        "id": 666801,
-        "fullName": "Rodolfo Castro",
-        "link": "/api/v1/people/666801",
-        "nameSlug": "rodolfo-castro-666801"
-      },
-      "toTeam": {
-        "id": 143,
-        "name": "Philadelphia Phillies",
-        "link": "/api/v1/teams/143"
-      },
-      "date": "2024-11-19",
-      "effectiveDate": "2024-11-19",
-      "resolutionDate": "2024-11-19",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "Philadelphia Phillies invited non-roster SS Rodolfo Castro to spring training."
-    },
-    {
       "id": 873248,
       "person": {
         "id": 666801,
@@ -1615,7 +1615,7 @@
       "description": "SS Rodolfo Castro assigned to Estrellas Orientales."
     },
     {
-      "id": 880677,
+      "id": 877846,
       "person": {
         "id": 666801,
         "fullName": "Rodolfo Castro",
@@ -1635,7 +1635,7 @@
       "description": "Estrellas Orientales activated SS Rodolfo Castro."
     },
     {
-      "id": 877846,
+      "id": 880677,
       "person": {
         "id": 666801,
         "fullName": "Rodolfo Castro",
@@ -1733,6 +1733,46 @@
       "typeCode": "REL",
       "typeDesc": "Released",
       "description": "Buffalo Bisons released SS Rodolfo Castro."
+    },
+    {
+      "id": 953005,
+      "person": {
+        "id": 666801,
+        "fullName": "Rodolfo Castro",
+        "link": "/api/v1/people/666801",
+        "nameSlug": "rodolfo-castro-666801"
+      },
+      "toTeam": {
+        "id": 141,
+        "name": "Toronto Blue Jays",
+        "link": "/api/v1/teams/141"
+      },
+      "date": "2026-12-14",
+      "effectiveDate": "2026-12-14",
+      "resolutionDate": "2026-12-14",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Toronto Blue Jays signed free agent SS Rodolfo Castro to a minor league contract."
+    },
+    {
+      "id": 953006,
+      "person": {
+        "id": 666801,
+        "fullName": "Rodolfo Castro",
+        "link": "/api/v1/people/666801",
+        "nameSlug": "rodolfo-castro-666801"
+      },
+      "toTeam": {
+        "id": 422,
+        "name": "Buffalo Bisons",
+        "link": "/api/v1/teams/422"
+      },
+      "date": "2026-12-14",
+      "effectiveDate": "2026-12-14",
+      "resolutionDate": "2026-12-14",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS Rodolfo Castro assigned to Buffalo Bisons."
     }
   ]
 }

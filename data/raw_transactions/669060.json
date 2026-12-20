@@ -1,7 +1,7 @@
 {
   "player_id": 669060,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:fa2000e5dce1cddc1b686ecc63799d5b9b5625d403eee6335b4ea5b9ce453fe3",
+  "fetched_at": "2026-12-20T22:08:22Z",
+  "checksum": "sha256:45a78b7c17caebd2f34956f8d06437763e70c4afddf78ed112b1350fed352908",
   "transactions": [
     {
       "id": 275313,
@@ -1167,7 +1167,7 @@
       "description": "Pittsburgh Pirates placed RHP Bryse Wilson on the 10-day injured list."
     },
     {
-      "id": 517425,
+      "id": 514151,
       "person": {
         "id": 669060,
         "fullName": "Bryse Wilson",
@@ -1187,7 +1187,7 @@
       "description": "Pittsburgh Pirates activated RHP Bryse Wilson from the 10-day injured list."
     },
     {
-      "id": 514151,
+      "id": 517425,
       "person": {
         "id": 669060,
         "fullName": "Bryse Wilson",
@@ -1956,26 +1956,6 @@
       "description": "Philadelphia Phillies signed free agent RHP Bryse Wilson to a minor league contract."
     },
     {
-      "id": 893839,
-      "person": {
-        "id": 669060,
-        "fullName": "Bryse Wilson",
-        "link": "/api/v1/people/669060",
-        "nameSlug": "bryse-wilson-669060"
-      },
-      "toTeam": {
-        "id": 1410,
-        "name": "Lehigh Valley IronPigs",
-        "link": "/api/v1/teams/1410"
-      },
-      "date": "2025-12-12",
-      "effectiveDate": "2025-12-12",
-      "resolutionDate": "2025-12-12",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Lehigh Valley IronPigs activated RHP Bryse Wilson."
-    },
-    {
       "id": 880462,
       "person": {
         "id": 669060,
@@ -1994,6 +1974,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Bryse Wilson assigned to Lehigh Valley IronPigs."
+    },
+    {
+      "id": 893839,
+      "person": {
+        "id": 669060,
+        "fullName": "Bryse Wilson",
+        "link": "/api/v1/people/669060",
+        "nameSlug": "bryse-wilson-669060"
+      },
+      "toTeam": {
+        "id": 1410,
+        "name": "Lehigh Valley IronPigs",
+        "link": "/api/v1/teams/1410"
+      },
+      "date": "2025-12-12",
+      "effectiveDate": "2025-12-12",
+      "resolutionDate": "2025-12-12",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Lehigh Valley IronPigs activated RHP Bryse Wilson."
     },
     {
       "id": 882540,
@@ -2036,26 +2036,6 @@
       "description": "Lehigh Valley IronPigs released RHP Bryse Wilson."
     },
     {
-      "id": 916105,
-      "person": {
-        "id": 669060,
-        "fullName": "Bryse Wilson",
-        "link": "/api/v1/people/669060",
-        "nameSlug": "bryse-wilson-669060"
-      },
-      "toTeam": {
-        "id": 1410,
-        "name": "Lehigh Valley IronPigs",
-        "link": "/api/v1/teams/1410"
-      },
-      "date": "2026-06-05",
-      "effectiveDate": "2026-06-05",
-      "resolutionDate": "2026-06-05",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Bryse Wilson assigned to Lehigh Valley IronPigs."
-    },
-    {
       "id": 916104,
       "person": {
         "id": 669060,
@@ -2074,6 +2054,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Philadelphia Phillies signed free agent RHP Bryse Wilson to a minor league contract."
+    },
+    {
+      "id": 916105,
+      "person": {
+        "id": 669060,
+        "fullName": "Bryse Wilson",
+        "link": "/api/v1/people/669060",
+        "nameSlug": "bryse-wilson-669060"
+      },
+      "toTeam": {
+        "id": 1410,
+        "name": "Lehigh Valley IronPigs",
+        "link": "/api/v1/teams/1410"
+      },
+      "date": "2026-06-05",
+      "effectiveDate": "2026-06-05",
+      "resolutionDate": "2026-06-05",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Bryse Wilson assigned to Lehigh Valley IronPigs."
     },
     {
       "id": 919930,
@@ -2464,6 +2464,46 @@
       "typeCode": "OUT",
       "typeDesc": "Outrighted",
       "description": "Milwaukee Brewers sent RHP Bryse Wilson outright to Nashville Sounds."
+    },
+    {
+      "id": 952993,
+      "person": {
+        "id": 669060,
+        "fullName": "Bryse Wilson",
+        "link": "/api/v1/people/669060",
+        "nameSlug": "bryse-wilson-669060"
+      },
+      "toTeam": {
+        "id": 113,
+        "name": "Cincinnati Reds",
+        "link": "/api/v1/teams/113"
+      },
+      "date": "2026-12-16",
+      "effectiveDate": "2026-12-16",
+      "resolutionDate": "2026-12-16",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Cincinnati Reds signed free agent RHP Bryse Wilson to a minor league contract."
+    },
+    {
+      "id": 952994,
+      "person": {
+        "id": 669060,
+        "fullName": "Bryse Wilson",
+        "link": "/api/v1/people/669060",
+        "nameSlug": "bryse-wilson-669060"
+      },
+      "toTeam": {
+        "id": 416,
+        "name": "Louisville Bats",
+        "link": "/api/v1/teams/416"
+      },
+      "date": "2026-12-16",
+      "effectiveDate": "2026-12-16",
+      "resolutionDate": "2026-12-16",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Bryse Wilson assigned to Louisville Bats."
     }
   ]
 }
