@@ -1,7 +1,7 @@
 {
   "player_id": 688497,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:439f57ce89d059253895bba76068945b70fe8ceb10947a815badffaa0c903ffb",
+  "fetched_at": "2026-12-20T22:30:18Z",
+  "checksum": "sha256:ad84d10ef01b42d8347bf880037c6d9023e02ffd3b77e29c0a6f2dcd0d119d1a",
   "transactions": [
     {
       "id": 411085,
@@ -150,26 +150,6 @@
       "description": "RHP Taylor Rashi assigned to Eugene Emeralds from Giants Organization."
     },
     {
-      "id": 611756,
-      "person": {
-        "id": 688497,
-        "fullName": "Taylor Rashi",
-        "link": "/api/v1/people/688497",
-        "nameSlug": "taylor-rashi-688497"
-      },
-      "toTeam": {
-        "id": 137,
-        "name": "San Francisco Giants",
-        "link": "/api/v1/teams/137"
-      },
-      "date": "2022-03-23",
-      "effectiveDate": "2022-03-23",
-      "resolutionDate": "2022-03-23",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "RHP Taylor Rashi roster status changed by San Francisco Giants."
-    },
-    {
       "id": 608016,
       "person": {
         "id": 688497,
@@ -188,6 +168,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Taylor Rashi assigned to San Francisco Giants."
+    },
+    {
+      "id": 611756,
+      "person": {
+        "id": 688497,
+        "fullName": "Taylor Rashi",
+        "link": "/api/v1/people/688497",
+        "nameSlug": "taylor-rashi-688497"
+      },
+      "toTeam": {
+        "id": 137,
+        "name": "San Francisco Giants",
+        "link": "/api/v1/teams/137"
+      },
+      "date": "2022-03-23",
+      "effectiveDate": "2022-03-23",
+      "resolutionDate": "2022-03-23",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "RHP Taylor Rashi roster status changed by San Francisco Giants."
     },
     {
       "id": 613207,
@@ -519,7 +519,7 @@
       "description": "RHP Taylor Rashi assigned to Amarillo Sod Poodles from Reno Aces."
     },
     {
-      "id": 799958,
+      "id": 828857,
       "person": {
         "id": 688497,
         "fullName": "Taylor Rashi",
@@ -539,7 +539,7 @@
       "description": "Reno Aces activated RHP Taylor Rashi."
     },
     {
-      "id": 828857,
+      "id": 799958,
       "person": {
         "id": 688497,
         "fullName": "Taylor Rashi",
@@ -755,26 +755,6 @@
       "description": "RHP Taylor Rashi roster status changed by Arizona Diamondbacks."
     },
     {
-      "id": 878268,
-      "person": {
-        "id": 688497,
-        "fullName": "Taylor Rashi",
-        "link": "/api/v1/people/688497",
-        "nameSlug": "taylor-rashi-688497"
-      },
-      "toTeam": {
-        "id": 109,
-        "name": "Arizona Diamondbacks",
-        "link": "/api/v1/teams/109"
-      },
-      "date": "2025-12-03",
-      "effectiveDate": "2025-12-03",
-      "resolutionDate": "2025-12-03",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Arizona Diamondbacks signed free agent RHP Taylor Rashi to a minor league contract."
-    },
-    {
       "id": 878269,
       "person": {
         "id": 688497,
@@ -793,6 +773,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Taylor Rashi assigned to Reno Aces."
+    },
+    {
+      "id": 878268,
+      "person": {
+        "id": 688497,
+        "fullName": "Taylor Rashi",
+        "link": "/api/v1/people/688497",
+        "nameSlug": "taylor-rashi-688497"
+      },
+      "toTeam": {
+        "id": 109,
+        "name": "Arizona Diamondbacks",
+        "link": "/api/v1/teams/109"
+      },
+      "date": "2025-12-03",
+      "effectiveDate": "2025-12-03",
+      "resolutionDate": "2025-12-03",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Arizona Diamondbacks signed free agent RHP Taylor Rashi to a minor league contract."
     },
     {
       "id": 894283,
@@ -1027,30 +1027,6 @@
       "description": "Minnesota Twins designated RHP Taylor Rashi for assignment."
     },
     {
-      "id": 936593,
-      "person": {
-        "id": 688497,
-        "fullName": "Taylor Rashi",
-        "link": "/api/v1/people/688497",
-        "nameSlug": "taylor-rashi-688497"
-      },
-      "fromTeam": {
-        "id": 142,
-        "name": "Minnesota Twins",
-        "link": "/api/v1/teams/142"
-      },
-      "toTeam": {
-        "id": 133,
-        "name": "Athletics",
-        "link": "/api/v1/teams/133"
-      },
-      "date": "2026-08-09",
-      "effectiveDate": "2026-08-09",
-      "typeCode": "CLW",
-      "typeDesc": "Claimed Off Waivers",
-      "description": "Athletics claimed RHP Taylor Rashi off waivers from Minnesota Twins."
-    },
-    {
       "id": 936594,
       "person": {
         "id": 688497,
@@ -1073,6 +1049,30 @@
       "typeCode": "OPT",
       "typeDesc": "Optioned",
       "description": "Athletics optioned RHP Taylor Rashi to Las Vegas Aviators."
+    },
+    {
+      "id": 936593,
+      "person": {
+        "id": 688497,
+        "fullName": "Taylor Rashi",
+        "link": "/api/v1/people/688497",
+        "nameSlug": "taylor-rashi-688497"
+      },
+      "fromTeam": {
+        "id": 142,
+        "name": "Minnesota Twins",
+        "link": "/api/v1/teams/142"
+      },
+      "toTeam": {
+        "id": 133,
+        "name": "Athletics",
+        "link": "/api/v1/teams/133"
+      },
+      "date": "2026-08-09",
+      "effectiveDate": "2026-08-09",
+      "typeCode": "CLW",
+      "typeDesc": "Claimed Off Waivers",
+      "description": "Athletics claimed RHP Taylor Rashi off waivers from Minnesota Twins."
     },
     {
       "id": 936949,
@@ -1205,6 +1205,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Taylor Rashi elected free agency."
+    },
+    {
+      "id": 953001,
+      "person": {
+        "id": 688497,
+        "fullName": "Taylor Rashi",
+        "link": "/api/v1/people/688497",
+        "nameSlug": "taylor-rashi-688497"
+      },
+      "toTeam": {
+        "id": 147,
+        "name": "New York Yankees",
+        "link": "/api/v1/teams/147"
+      },
+      "date": "2026-12-09",
+      "effectiveDate": "2026-12-09",
+      "resolutionDate": "2026-12-09",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "New York Yankees signed free agent RHP Taylor Rashi to a minor league contract."
+    },
+    {
+      "id": 953002,
+      "person": {
+        "id": 688497,
+        "fullName": "Taylor Rashi",
+        "link": "/api/v1/people/688497",
+        "nameSlug": "taylor-rashi-688497"
+      },
+      "toTeam": {
+        "id": 531,
+        "name": "Scranton/Wilkes-Barre Highlanders",
+        "link": "/api/v1/teams/531"
+      },
+      "date": "2026-12-09",
+      "effectiveDate": "2026-12-09",
+      "resolutionDate": "2026-12-09",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Taylor Rashi assigned to Scranton/Wilkes-Barre Highlanders."
     }
   ]
 }
