@@ -1,28 +1,8 @@
 {
   "player_id": 623437,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:6359242f7a301a65ba7feff033d4235cb1229e5f1c4c6af2b94a2e599b30d2b0",
+  "fetched_at": "2026-12-20T21:53:43Z",
+  "checksum": "sha256:c3867e10ccb63bd5e1c7b3d09299e34ceffc9ddff2b03d9a8ca596a8f50c2c9c",
   "transactions": [
-    {
-      "id": 157549,
-      "person": {
-        "id": 623437,
-        "fullName": "Justin Topa",
-        "link": "/api/v1/people/623437",
-        "nameSlug": "justin-topa-623437"
-      },
-      "toTeam": {
-        "id": 489,
-        "name": "Jamestown Jammers",
-        "link": "/api/v1/teams/489"
-      },
-      "date": "2013-06-13",
-      "effectiveDate": "2013-06-13",
-      "resolutionDate": "2013-06-13",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Justin Topa assigned to Jamestown Jammers."
-    },
     {
       "id": 157536,
       "person": {
@@ -42,6 +22,26 @@
       "typeCode": "SGN",
       "typeDesc": "Signed",
       "description": "Pittsburgh Pirates signed RHP Justin Topa."
+    },
+    {
+      "id": 157549,
+      "person": {
+        "id": 623437,
+        "fullName": "Justin Topa",
+        "link": "/api/v1/people/623437",
+        "nameSlug": "justin-topa-623437"
+      },
+      "toTeam": {
+        "id": 489,
+        "name": "Jamestown Jammers",
+        "link": "/api/v1/teams/489"
+      },
+      "date": "2013-06-13",
+      "effectiveDate": "2013-06-13",
+      "resolutionDate": "2013-06-13",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Justin Topa assigned to Jamestown Jammers."
     },
     {
       "id": 184309,
@@ -817,26 +817,6 @@
       "description": "Milwaukee Brewers optioned RHP Justin Topa to Brewers Alternate Training Site."
     },
     {
-      "id": 470936,
-      "person": {
-        "id": 623437,
-        "fullName": "Justin Topa",
-        "link": "/api/v1/people/623437",
-        "nameSlug": "justin-topa-623437"
-      },
-      "toTeam": {
-        "id": 3260,
-        "name": "Brewers Alternate Training Site",
-        "link": "/api/v1/teams/3260"
-      },
-      "date": "2020-09-16",
-      "effectiveDate": "2020-09-16",
-      "resolutionDate": "2020-09-16",
-      "typeCode": "OPT",
-      "typeDesc": "Optioned",
-      "description": "optioned RHP Justin Topa to Brewers Alternate Training Site."
-    },
-    {
       "id": 451512,
       "person": {
         "id": 623437,
@@ -859,6 +839,26 @@
       "typeCode": "CU",
       "typeDesc": "Recalled",
       "description": "Milwaukee Brewers recalled RHP Justin Topa from Brewers Alternate Training Site."
+    },
+    {
+      "id": 470936,
+      "person": {
+        "id": 623437,
+        "fullName": "Justin Topa",
+        "link": "/api/v1/people/623437",
+        "nameSlug": "justin-topa-623437"
+      },
+      "toTeam": {
+        "id": 3260,
+        "name": "Brewers Alternate Training Site",
+        "link": "/api/v1/teams/3260"
+      },
+      "date": "2020-09-16",
+      "effectiveDate": "2020-09-16",
+      "resolutionDate": "2020-09-16",
+      "typeCode": "OPT",
+      "typeDesc": "Optioned",
+      "description": "optioned RHP Justin Topa to Brewers Alternate Training Site."
     },
     {
       "id": 475910,
@@ -1219,7 +1219,7 @@
       "description": "Milwaukee Brewers sent RHP Justin Topa on a rehab assignment to Nashville Sounds."
     },
     {
-      "id": 651200,
+      "id": 651204,
       "person": {
         "id": 623437,
         "fullName": "Justin Topa",
@@ -1239,7 +1239,7 @@
       "description": "Milwaukee Brewers reassigned RHP Justin Topa to the minor leagues."
     },
     {
-      "id": 651204,
+      "id": 651200,
       "person": {
         "id": 623437,
         "fullName": "Justin Topa",
@@ -1279,7 +1279,7 @@
       "description": "Milwaukee Brewers activated RHP Justin Topa."
     },
     {
-      "id": 646255,
+      "id": 651203,
       "person": {
         "id": 623437,
         "fullName": "Justin Topa",
@@ -1296,7 +1296,7 @@
       "resolutionDate": "2022-08-13",
       "typeCode": "SC",
       "typeDesc": "Status Change",
-      "description": "Milwaukee Brewers activated RHP Justin Topa from the 60-day injured list."
+      "description": "Milwaukee Brewers reassigned RHP Justin Topa to the minor leagues."
     },
     {
       "id": 646265,
@@ -1319,7 +1319,7 @@
       "description": "Nashville Sounds activated RHP Justin Topa."
     },
     {
-      "id": 651203,
+      "id": 646255,
       "person": {
         "id": 623437,
         "fullName": "Justin Topa",
@@ -1336,7 +1336,7 @@
       "resolutionDate": "2022-08-13",
       "typeCode": "SC",
       "typeDesc": "Status Change",
-      "description": "Milwaukee Brewers reassigned RHP Justin Topa to the minor leagues."
+      "description": "Milwaukee Brewers activated RHP Justin Topa from the 60-day injured list."
     },
     {
       "id": 646257,
@@ -1715,7 +1715,7 @@
       "description": "Minnesota Twins placed RHP Justin Topa on the 15-day injured list retroactive to March 25, 2024. Left patellar tendinitis."
     },
     {
-      "id": 765484,
+      "id": 778322,
       "person": {
         "id": 623437,
         "fullName": "Justin Topa",
@@ -1740,7 +1740,7 @@
       "description": "Minnesota Twins sent RHP Justin Topa on a rehab assignment to St. Paul Saints."
     },
     {
-      "id": 778322,
+      "id": 765484,
       "person": {
         "id": 623437,
         "fullName": "Justin Topa",
@@ -2185,26 +2185,6 @@
       "description": "Omaha Storm Chasers released RHP Justin Topa."
     },
     {
-      "id": 937565,
-      "person": {
-        "id": 623437,
-        "fullName": "Justin Topa",
-        "link": "/api/v1/people/623437",
-        "nameSlug": "justin-topa-623437"
-      },
-      "toTeam": {
-        "id": 531,
-        "name": "Scranton/Wilkes-Barre Highlanders",
-        "link": "/api/v1/teams/531"
-      },
-      "date": "2026-08-14",
-      "effectiveDate": "2026-08-14",
-      "resolutionDate": "2026-08-14",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Justin Topa assigned to Scranton/Wilkes-Barre RailRiders."
-    },
-    {
       "id": 937564,
       "person": {
         "id": 623437,
@@ -2223,6 +2203,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "New York Yankees signed free agent RHP Justin Topa to a minor league contract."
+    },
+    {
+      "id": 937565,
+      "person": {
+        "id": 623437,
+        "fullName": "Justin Topa",
+        "link": "/api/v1/people/623437",
+        "nameSlug": "justin-topa-623437"
+      },
+      "toTeam": {
+        "id": 531,
+        "name": "Scranton/Wilkes-Barre Highlanders",
+        "link": "/api/v1/teams/531"
+      },
+      "date": "2026-08-14",
+      "effectiveDate": "2026-08-14",
+      "resolutionDate": "2026-08-14",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Justin Topa assigned to Scranton/Wilkes-Barre RailRiders."
     },
     {
       "id": 939274,
@@ -2347,6 +2347,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Justin Topa elected free agency."
+    },
+    {
+      "id": 952762,
+      "person": {
+        "id": 623437,
+        "fullName": "Justin Topa",
+        "link": "/api/v1/people/623437",
+        "nameSlug": "justin-topa-623437"
+      },
+      "toTeam": {
+        "id": 1350,
+        "name": "Northwest Arkansas Naturals",
+        "link": "/api/v1/teams/1350"
+      },
+      "date": "2026-12-12",
+      "effectiveDate": "2026-12-12",
+      "resolutionDate": "2026-12-12",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Justin Topa assigned to Northwest Arkansas Naturals."
+    },
+    {
+      "id": 952761,
+      "person": {
+        "id": 623437,
+        "fullName": "Justin Topa",
+        "link": "/api/v1/people/623437",
+        "nameSlug": "justin-topa-623437"
+      },
+      "toTeam": {
+        "id": 118,
+        "name": "Kansas City Royals",
+        "link": "/api/v1/teams/118"
+      },
+      "date": "2026-12-12",
+      "effectiveDate": "2026-12-12",
+      "resolutionDate": "2026-12-12",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Kansas City Royals signed free agent RHP Justin Topa to a minor league contract."
     }
   ]
 }
