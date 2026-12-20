@@ -1,7 +1,7 @@
 {
   "player_id": 606160,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:d72c48d71755a861b9ab99f0e58b1a1436f026441765b4e851b276943190ee91",
+  "fetched_at": "2026-12-20T21:46:24Z",
+  "checksum": "sha256:4d6bbf9f5c61aa288b4e10f593f2f3bda0efc64d8642690334ca533cfc322540",
   "transactions": [
     {
       "id": 87817,
@@ -1059,6 +1059,26 @@
       "description": "New York Mets placed RHP Rafael Montero on the 60-day disabled list. Tommy John surgery"
     },
     {
+      "id": 381977,
+      "person": {
+        "id": 606160,
+        "fullName": "Rafael Montero",
+        "link": "/api/v1/people/606160",
+        "nameSlug": "rafael-montero-606160"
+      },
+      "toTeam": {
+        "id": 552,
+        "name": "Syracuse Mets",
+        "link": "/api/v1/teams/552"
+      },
+      "date": "2018-11-02",
+      "effectiveDate": "2018-11-02",
+      "resolutionDate": "2018-11-02",
+      "typeCode": "DFA",
+      "typeDesc": "Declared Free Agency",
+      "description": "RHP Rafael Montero elected free agency."
+    },
+    {
       "id": 381973,
       "person": {
         "id": 606160,
@@ -1081,26 +1101,6 @@
       "typeCode": "OUT",
       "typeDesc": "Outrighted",
       "description": "New York Mets sent RHP Rafael Montero outright to Syracuse Chiefs."
-    },
-    {
-      "id": 381977,
-      "person": {
-        "id": 606160,
-        "fullName": "Rafael Montero",
-        "link": "/api/v1/people/606160",
-        "nameSlug": "rafael-montero-606160"
-      },
-      "toTeam": {
-        "id": 552,
-        "name": "Syracuse Mets",
-        "link": "/api/v1/teams/552"
-      },
-      "date": "2018-11-02",
-      "effectiveDate": "2018-11-02",
-      "resolutionDate": "2018-11-02",
-      "typeCode": "DFA",
-      "typeDesc": "Declared Free Agency",
-      "description": "RHP Rafael Montero elected free agency."
     },
     {
       "id": 385883,
@@ -1236,26 +1236,6 @@
       "description": "RHP Rafael Montero assigned to Nashville Sounds from Frisco RoughRiders."
     },
     {
-      "id": 448163,
-      "person": {
-        "id": 606160,
-        "fullName": "Rafael Montero",
-        "link": "/api/v1/people/606160",
-        "nameSlug": "rafael-montero-606160"
-      },
-      "toTeam": {
-        "id": 140,
-        "name": "Texas Rangers",
-        "link": "/api/v1/teams/140"
-      },
-      "date": "2019-07-22",
-      "effectiveDate": "2019-07-22",
-      "resolutionDate": "2019-07-22",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Texas Rangers activated RHP Rafael Montero."
-    },
-    {
       "id": 419158,
       "person": {
         "id": 606160,
@@ -1278,6 +1258,26 @@
       "typeCode": "SE",
       "typeDesc": "Selected",
       "description": "Texas Rangers selected the contract of RHP Rafael Montero from Nashville Sounds."
+    },
+    {
+      "id": 448163,
+      "person": {
+        "id": 606160,
+        "fullName": "Rafael Montero",
+        "link": "/api/v1/people/606160",
+        "nameSlug": "rafael-montero-606160"
+      },
+      "toTeam": {
+        "id": 140,
+        "name": "Texas Rangers",
+        "link": "/api/v1/teams/140"
+      },
+      "date": "2019-07-22",
+      "effectiveDate": "2019-07-22",
+      "resolutionDate": "2019-07-22",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Texas Rangers activated RHP Rafael Montero."
     },
     {
       "id": 448157,
@@ -1783,31 +1783,6 @@
       "description": "RHP Rafael Montero elected free agency."
     },
     {
-      "id": 893804,
-      "person": {
-        "id": 606160,
-        "fullName": "Rafael Montero",
-        "link": "/api/v1/people/606160",
-        "nameSlug": "rafael-montero-606160"
-      },
-      "fromTeam": {
-        "id": 531,
-        "name": "Scranton/Wilkes-Barre Highlanders",
-        "link": "/api/v1/teams/531"
-      },
-      "toTeam": {
-        "id": 531,
-        "name": "Scranton/Wilkes-Barre Highlanders",
-        "link": "/api/v1/teams/531"
-      },
-      "date": "2026-02-13",
-      "effectiveDate": "2026-02-13",
-      "resolutionDate": "2026-02-13",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Scranton/Wilkes-Barre RailRiders placed RHP Rafael Montero on the restricted list."
-    },
-    {
       "id": 886481,
       "person": {
         "id": 606160,
@@ -1846,6 +1821,31 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "New York Yankees signed free agent RHP Rafael Montero to a minor league contract and invited him to spring training."
+    },
+    {
+      "id": 893804,
+      "person": {
+        "id": 606160,
+        "fullName": "Rafael Montero",
+        "link": "/api/v1/people/606160",
+        "nameSlug": "rafael-montero-606160"
+      },
+      "fromTeam": {
+        "id": 531,
+        "name": "Scranton/Wilkes-Barre Highlanders",
+        "link": "/api/v1/teams/531"
+      },
+      "toTeam": {
+        "id": 531,
+        "name": "Scranton/Wilkes-Barre Highlanders",
+        "link": "/api/v1/teams/531"
+      },
+      "date": "2026-02-13",
+      "effectiveDate": "2026-02-13",
+      "resolutionDate": "2026-02-13",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Scranton/Wilkes-Barre RailRiders placed RHP Rafael Montero on the restricted list."
     },
     {
       "id": 896220,
@@ -1928,7 +1928,7 @@
       "description": "Scranton/Wilkes-Barre RailRiders placed RHP Rafael Montero on the temporarily inactive list."
     },
     {
-      "id": 929799,
+      "id": 924624,
       "person": {
         "id": 606160,
         "fullName": "Rafael Montero",
@@ -1948,7 +1948,7 @@
       "description": "Scranton/Wilkes-Barre RailRiders activated RHP Rafael Montero from the temporarily inactive list."
     },
     {
-      "id": 924624,
+      "id": 929799,
       "person": {
         "id": 606160,
         "fullName": "Rafael Montero",
@@ -1988,6 +1988,26 @@
       "description": "Scranton/Wilkes-Barre RailRiders released RHP Rafael Montero."
     },
     {
+      "id": 947438,
+      "person": {
+        "id": 606160,
+        "fullName": "Rafael Montero",
+        "link": "/api/v1/people/606160",
+        "nameSlug": "rafael-montero-606160"
+      },
+      "toTeam": {
+        "id": 667,
+        "name": "Aguilas Cibaenas",
+        "link": "/api/v1/teams/667"
+      },
+      "date": "2026-10-29",
+      "effectiveDate": "2026-10-29",
+      "resolutionDate": "2026-10-29",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Rafael Montero assigned to Aguilas Cibaenas."
+    },
+    {
       "id": 947439,
       "person": {
         "id": 606160,
@@ -2008,7 +2028,7 @@
       "description": "Aguilas Cibaenas activated RHP Rafael Montero."
     },
     {
-      "id": 947438,
+      "id": 952784,
       "person": {
         "id": 606160,
         "fullName": "Rafael Montero",
@@ -2016,16 +2036,36 @@
         "nameSlug": "rafael-montero-606160"
       },
       "toTeam": {
-        "id": 667,
-        "name": "Aguilas Cibaenas",
-        "link": "/api/v1/teams/667"
+        "id": 552,
+        "name": "Syracuse Mets",
+        "link": "/api/v1/teams/552"
       },
-      "date": "2026-10-29",
-      "effectiveDate": "2026-10-29",
-      "resolutionDate": "2026-10-29",
+      "date": "2026-12-11",
+      "effectiveDate": "2026-12-11",
+      "resolutionDate": "2026-12-11",
       "typeCode": "ASG",
       "typeDesc": "Assigned",
-      "description": "RHP Rafael Montero assigned to Aguilas Cibaenas."
+      "description": "RHP Rafael Montero assigned to Syracuse Mets."
+    },
+    {
+      "id": 952783,
+      "person": {
+        "id": 606160,
+        "fullName": "Rafael Montero",
+        "link": "/api/v1/people/606160",
+        "nameSlug": "rafael-montero-606160"
+      },
+      "toTeam": {
+        "id": 121,
+        "name": "New York Mets",
+        "link": "/api/v1/teams/121"
+      },
+      "date": "2026-12-11",
+      "effectiveDate": "2026-12-11",
+      "resolutionDate": "2026-12-11",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "New York Mets signed free agent RHP Rafael Montero to a minor league contract."
     }
   ]
 }
