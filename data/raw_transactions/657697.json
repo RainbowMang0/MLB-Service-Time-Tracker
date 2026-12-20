@@ -1,7 +1,7 @@
 {
   "player_id": 657697,
-  "fetched_at": "2026-11-25T21:12:42Z",
-  "checksum": "sha256:a359475a8574f688f170492f067be3b24a23184be4620a7a8d23aa1ebb2fe213",
+  "fetched_at": "2026-12-20T16:57:21Z",
+  "checksum": "sha256:4067428f7a772874cb8ab45172c72dd93a31ad47ca2353193b40775ebf053b65",
   "transactions": [
     {
       "id": 193091,
@@ -2458,6 +2458,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Vinny Nittoli assigned to Aguilas de Mexicali."
+    },
+    {
+      "id": 953054,
+      "person": {
+        "id": 657697,
+        "fullName": "Vinny Nittoli",
+        "link": "/api/v1/people/657697",
+        "nameSlug": "vinny-nittoli-657697"
+      },
+      "toTeam": {
+        "id": 673,
+        "name": "Aguilas de Mexicali",
+        "link": "/api/v1/teams/673"
+      },
+      "date": "2026-12-19",
+      "effectiveDate": "2026-12-19",
+      "resolutionDate": "2026-12-19",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Aguilas de Mexicali placed RHP Vinny Nittoli on the reserve list."
     }
   ]
 }
