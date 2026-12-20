@@ -1,7 +1,7 @@
 {
   "player_id": 646240,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:9b7d5e9b8fe6fdc0f45ee173ca8a927e85a471ababe77c2e6a95bf4e826df9dd",
+  "fetched_at": "2026-12-20T22:01:03Z",
+  "checksum": "sha256:e03444a1424403927eb00dbbefa67bb05a5df2c18a336c69fb856bc8b4aee880",
   "transactions": [
     {
       "id": 167574,
@@ -618,7 +618,7 @@
       "description": "Dominican Republic activated 3B Rafael Devers."
     },
     {
-      "id": 785725,
+      "id": 786168,
       "person": {
         "id": 646240,
         "fullName": "Rafael Devers",
@@ -638,7 +638,7 @@
       "description": "3B Rafael Devers assigned to American League All-Stars."
     },
     {
-      "id": 786168,
+      "id": 785725,
       "person": {
         "id": 646240,
         "fullName": "Rafael Devers",
@@ -802,26 +802,6 @@
       "description": "DH Rafael Devers changed number to 42."
     },
     {
-      "id": 942270,
-      "person": {
-        "id": 646240,
-        "fullName": "Rafael Devers",
-        "link": "/api/v1/people/646240",
-        "nameSlug": "rafael-devers-646240"
-      },
-      "toTeam": {
-        "id": 137,
-        "name": "San Francisco Giants",
-        "link": "/api/v1/teams/137"
-      },
-      "date": "2026-04-16",
-      "effectiveDate": "2026-09-13",
-      "resolutionDate": "2026-09-13",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "San Francisco Giants placed 1B Rafael Devers on the 60-day injured list. Core muscle injury."
-    },
-    {
       "id": 900034,
       "person": {
         "id": 646240,
@@ -840,6 +820,26 @@
       "typeCode": "NUM",
       "typeDesc": "Number Change",
       "description": "DH Rafael Devers changed number to 16."
+    },
+    {
+      "id": 942270,
+      "person": {
+        "id": 646240,
+        "fullName": "Rafael Devers",
+        "link": "/api/v1/people/646240",
+        "nameSlug": "rafael-devers-646240"
+      },
+      "toTeam": {
+        "id": 137,
+        "name": "San Francisco Giants",
+        "link": "/api/v1/teams/137"
+      },
+      "date": "2026-09-13",
+      "effectiveDate": "2026-09-13",
+      "resolutionDate": "2026-09-13",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "San Francisco Giants placed 1B Rafael Devers on the 60-day injured list. Core muscle injury."
     },
     {
       "id": 947857,

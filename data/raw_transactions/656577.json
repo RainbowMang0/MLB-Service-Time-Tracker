@@ -1,7 +1,7 @@
 {
   "player_id": 656577,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:5bf924554b1da6fb26f3410d02bb20b5f55d80df7ce1598a5572c748c9056cc1",
+  "fetched_at": "2026-12-20T22:01:03Z",
+  "checksum": "sha256:22588b440ecbd12d64e0080c1cd4ce29fa48f2f4b59aa75a8bd9bdffc6f34813",
   "transactions": [
     {
       "id": 197023,
@@ -648,6 +648,26 @@
       "description": "Atlanta Braves optioned C Alex Jackson to Gwinnett Stripers."
     },
     {
+      "id": 427550,
+      "person": {
+        "id": 656577,
+        "fullName": "Alex Jackson",
+        "link": "/api/v1/people/656577",
+        "nameSlug": "alex-jackson-656577"
+      },
+      "toTeam": {
+        "id": 144,
+        "name": "Atlanta Braves",
+        "link": "/api/v1/teams/144"
+      },
+      "date": "2019-09-05",
+      "effectiveDate": "2019-09-05",
+      "resolutionDate": "2019-09-05",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Atlanta Braves placed C Alex Jackson on the 60-day injured list. Left knee sprain."
+    },
+    {
       "id": 427548,
       "person": {
         "id": 656577,
@@ -670,26 +690,6 @@
       "typeCode": "CU",
       "typeDesc": "Recalled",
       "description": "Atlanta Braves recalled C Alex Jackson from Gwinnett Stripers."
-    },
-    {
-      "id": 427550,
-      "person": {
-        "id": 656577,
-        "fullName": "Alex Jackson",
-        "link": "/api/v1/people/656577",
-        "nameSlug": "alex-jackson-656577"
-      },
-      "toTeam": {
-        "id": 144,
-        "name": "Atlanta Braves",
-        "link": "/api/v1/teams/144"
-      },
-      "date": "2019-09-05",
-      "effectiveDate": "2019-09-05",
-      "resolutionDate": "2019-09-05",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Atlanta Braves placed C Alex Jackson on the 60-day injured list. Left knee sprain."
     },
     {
       "id": 432319,
@@ -1392,7 +1392,7 @@
       "description": "Milwaukee Brewers sent C Alex Jackson on a rehab assignment to ACL Brewers Blue."
     },
     {
-      "id": 636649,
+      "id": 638108,
       "person": {
         "id": 656577,
         "fullName": "Alex Jackson",
@@ -1417,7 +1417,7 @@
       "description": "Milwaukee Brewers sent C Alex Jackson on a rehab assignment to Nashville Sounds."
     },
     {
-      "id": 638108,
+      "id": 636649,
       "person": {
         "id": 656577,
         "fullName": "Alex Jackson",
@@ -1546,7 +1546,7 @@
       "description": "Milwaukee Brewers activated C Alex Jackson from the 60-day injured list."
     },
     {
-      "id": 679140,
+      "id": 663713,
       "person": {
         "id": 656577,
         "fullName": "Alex Jackson",
@@ -1586,7 +1586,7 @@
       "description": "Milwaukee Brewers invited non-roster C Alex Jackson to spring training."
     },
     {
-      "id": 663713,
+      "id": 679140,
       "person": {
         "id": 656577,
         "fullName": "Alex Jackson",
@@ -1942,7 +1942,7 @@
       "description": "C Alex Jackson elected free agency."
     },
     {
-      "id": 805780,
+      "id": 805781,
       "person": {
         "id": 656577,
         "fullName": "Alex Jackson",
@@ -1950,16 +1950,16 @@
         "nameSlug": "alex-jackson-656577"
       },
       "toTeam": {
-        "id": 113,
-        "name": "Cincinnati Reds",
-        "link": "/api/v1/teams/113"
+        "id": 416,
+        "name": "Louisville Bats",
+        "link": "/api/v1/teams/416"
       },
       "date": "2024-11-08",
       "effectiveDate": "2024-11-08",
       "resolutionDate": "2024-11-08",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Cincinnati Reds signed free agent C Alex Jackson to a minor league contract."
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "C Alex Jackson assigned to Louisville Bats."
     },
     {
       "id": 808953,
@@ -1982,7 +1982,7 @@
       "description": "Louisville Bats activated C Alex Jackson."
     },
     {
-      "id": 805781,
+      "id": 805780,
       "person": {
         "id": 656577,
         "fullName": "Alex Jackson",
@@ -1990,16 +1990,16 @@
         "nameSlug": "alex-jackson-656577"
       },
       "toTeam": {
-        "id": 416,
-        "name": "Louisville Bats",
-        "link": "/api/v1/teams/416"
+        "id": 113,
+        "name": "Cincinnati Reds",
+        "link": "/api/v1/teams/113"
       },
       "date": "2024-11-08",
       "effectiveDate": "2024-11-08",
       "resolutionDate": "2024-11-08",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "C Alex Jackson assigned to Louisville Bats."
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Cincinnati Reds signed free agent C Alex Jackson to a minor league contract."
     },
     {
       "id": 813510,
@@ -2046,26 +2046,6 @@
       "description": "New York Yankees traded C Jose Trevino to Cincinnati Reds for RHP Fernando Cruz and C Alex Jackson."
     },
     {
-      "id": 821737,
-      "person": {
-        "id": 656577,
-        "fullName": "Alex Jackson",
-        "link": "/api/v1/people/656577",
-        "nameSlug": "alex-jackson-656577"
-      },
-      "toTeam": {
-        "id": 147,
-        "name": "New York Yankees",
-        "link": "/api/v1/teams/147"
-      },
-      "date": "2025-02-05",
-      "effectiveDate": "2025-02-05",
-      "resolutionDate": "2025-02-05",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "C Alex Jackson roster status changed by New York Yankees."
-    },
-    {
       "id": 813511,
       "person": {
         "id": 656577,
@@ -2084,6 +2064,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "New York Yankees invited non-roster C Alex Jackson to spring training."
+    },
+    {
+      "id": 821737,
+      "person": {
+        "id": 656577,
+        "fullName": "Alex Jackson",
+        "link": "/api/v1/people/656577",
+        "nameSlug": "alex-jackson-656577"
+      },
+      "toTeam": {
+        "id": 147,
+        "name": "New York Yankees",
+        "link": "/api/v1/teams/147"
+      },
+      "date": "2025-02-05",
+      "effectiveDate": "2025-02-05",
+      "resolutionDate": "2025-02-05",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "C Alex Jackson roster status changed by New York Yankees."
     },
     {
       "id": 821738,
@@ -2106,7 +2106,7 @@
       "description": "Scranton/Wilkes-Barre RailRiders released C Alex Jackson."
     },
     {
-      "id": 821812,
+      "id": 822818,
       "person": {
         "id": 656577,
         "fullName": "Alex Jackson",
@@ -2121,9 +2121,9 @@
       "date": "2025-03-23",
       "effectiveDate": "2025-03-23",
       "resolutionDate": "2025-03-23",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "C Alex Jackson assigned to Scranton/Wilkes-Barre RailRiders."
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Scranton/Wilkes-Barre RailRiders activated C Alex Jackson."
     },
     {
       "id": 822845,
@@ -2166,7 +2166,7 @@
       "description": "New York Yankees signed free agent C Alex Jackson to a minor league contract."
     },
     {
-      "id": 822818,
+      "id": 821812,
       "person": {
         "id": 656577,
         "fullName": "Alex Jackson",
@@ -2181,9 +2181,9 @@
       "date": "2025-03-23",
       "effectiveDate": "2025-03-23",
       "resolutionDate": "2025-03-23",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Scranton/Wilkes-Barre RailRiders activated C Alex Jackson."
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "C Alex Jackson assigned to Scranton/Wilkes-Barre RailRiders."
     },
     {
       "id": 827746,
@@ -2398,26 +2398,6 @@
       "description": "Minnesota Twins traded 2B Payton Eeles to Baltimore Orioles for C Alex Jackson."
     },
     {
-      "id": 893422,
-      "person": {
-        "id": 656577,
-        "fullName": "Alex Jackson",
-        "link": "/api/v1/people/656577",
-        "nameSlug": "alex-jackson-656577"
-      },
-      "toTeam": {
-        "id": 142,
-        "name": "Minnesota Twins",
-        "link": "/api/v1/teams/142"
-      },
-      "date": "2026-03-25",
-      "effectiveDate": "2026-03-25",
-      "resolutionDate": "2026-03-25",
-      "typeCode": "DES",
-      "typeDesc": "Designated for Assignment",
-      "description": "Minnesota Twins designated C Alex Jackson for assignment."
-    },
-    {
       "id": 893877,
       "person": {
         "id": 656577,
@@ -2436,6 +2416,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "St. Paul Saints activated C Alex Jackson."
+    },
+    {
+      "id": 893422,
+      "person": {
+        "id": 656577,
+        "fullName": "Alex Jackson",
+        "link": "/api/v1/people/656577",
+        "nameSlug": "alex-jackson-656577"
+      },
+      "toTeam": {
+        "id": 142,
+        "name": "Minnesota Twins",
+        "link": "/api/v1/teams/142"
+      },
+      "date": "2026-03-25",
+      "effectiveDate": "2026-03-25",
+      "resolutionDate": "2026-03-25",
+      "typeCode": "DES",
+      "typeDesc": "Designated for Assignment",
+      "description": "Minnesota Twins designated C Alex Jackson for assignment."
     },
     {
       "id": 893724,
@@ -2616,6 +2616,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "C Alex Jackson elected free agency."
+    },
+    {
+      "id": 952952,
+      "person": {
+        "id": 656577,
+        "fullName": "Alex Jackson",
+        "link": "/api/v1/people/656577",
+        "nameSlug": "alex-jackson-656577"
+      },
+      "toTeam": {
+        "id": 422,
+        "name": "Buffalo Bisons",
+        "link": "/api/v1/teams/422"
+      },
+      "date": "2026-12-14",
+      "effectiveDate": "2026-12-14",
+      "resolutionDate": "2026-12-14",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "C Alex Jackson assigned to Buffalo Bisons."
+    },
+    {
+      "id": 952951,
+      "person": {
+        "id": 656577,
+        "fullName": "Alex Jackson",
+        "link": "/api/v1/people/656577",
+        "nameSlug": "alex-jackson-656577"
+      },
+      "toTeam": {
+        "id": 141,
+        "name": "Toronto Blue Jays",
+        "link": "/api/v1/teams/141"
+      },
+      "date": "2026-12-14",
+      "effectiveDate": "2026-12-14",
+      "resolutionDate": "2026-12-14",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Toronto Blue Jays signed free agent C Alex Jackson to a minor league contract."
     }
   ]
 }
