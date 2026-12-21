@@ -1,6 +1,6 @@
 {
   "player_id": 670871,
-  "fetched_at": "2026-12-20T16:57:21Z",
+  "fetched_at": "2026-12-21T20:52:59Z",
   "checksum": "sha256:2fcea3d0f8fdbbf1b5dbc0d168939c932eb83f030d70f8a59a97003cf3da796f",
   "transactions": [
     {
@@ -1208,26 +1208,6 @@
       "description": "Lehigh Valley IronPigs released RHP Guillo Zuñiga."
     },
     {
-      "id": 892770,
-      "person": {
-        "id": 670871,
-        "fullName": "Guillo Zuñiga",
-        "link": "/api/v1/people/670871",
-        "nameSlug": "guillo-zuniga-670871"
-      },
-      "toTeam": {
-        "id": 529,
-        "name": "Tacoma Rainiers",
-        "link": "/api/v1/teams/529"
-      },
-      "date": "2025-09-02",
-      "effectiveDate": "2025-09-02",
-      "resolutionDate": "2025-09-02",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Tacoma Rainiers activated RHP Guillo Zuñiga."
-    },
-    {
       "id": 867506,
       "person": {
         "id": 670871,
@@ -1248,7 +1228,27 @@
       "description": "Seattle Mariners signed free agent RHP Guillo Zuñiga to a minor league contract."
     },
     {
-      "id": 867822,
+      "id": 867507,
+      "person": {
+        "id": 670871,
+        "fullName": "Guillo Zuñiga",
+        "link": "/api/v1/people/670871",
+        "nameSlug": "guillo-zuniga-670871"
+      },
+      "toTeam": {
+        "id": 529,
+        "name": "Tacoma Rainiers",
+        "link": "/api/v1/teams/529"
+      },
+      "date": "2025-09-02",
+      "effectiveDate": "2025-09-02",
+      "resolutionDate": "2025-09-02",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Guillo Zuñiga assigned to Tacoma Rainiers."
+    },
+    {
+      "id": 892770,
       "person": {
         "id": 670871,
         "fullName": "Guillo Zuñiga",
@@ -1268,7 +1268,7 @@
       "description": "Tacoma Rainiers activated RHP Guillo Zuñiga."
     },
     {
-      "id": 867507,
+      "id": 867822,
       "person": {
         "id": 670871,
         "fullName": "Guillo Zuñiga",
@@ -1283,9 +1283,9 @@
       "date": "2025-09-02",
       "effectiveDate": "2025-09-02",
       "resolutionDate": "2025-09-02",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Guillo Zuñiga assigned to Tacoma Rainiers."
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Tacoma Rainiers activated RHP Guillo Zuñiga."
     },
     {
       "id": 883433,
