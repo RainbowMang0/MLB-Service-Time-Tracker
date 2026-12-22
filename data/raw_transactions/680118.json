@@ -1,7 +1,7 @@
 {
   "player_id": 680118,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:c28cb373cea95280ca50194f34bae909d6b21f7b23142043cd29faa5a978ecde",
+  "fetched_at": "2026-12-22T18:52:10Z",
+  "checksum": "sha256:2ec10aa350458a7f2f310671b7a2778a33fb373c013d09aa50e3af6d290d1b09",
   "transactions": [
     {
       "id": 347029,
@@ -1230,6 +1230,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "CF Dairon Blanco assigned to Estrellas Orientales."
+    },
+    {
+      "id": 953119,
+      "person": {
+        "id": 680118,
+        "fullName": "Dairon Blanco",
+        "link": "/api/v1/people/680118",
+        "nameSlug": "dairon-blanco-680118"
+      },
+      "toTeam": {
+        "id": 673,
+        "name": "Aguilas de Mexicali",
+        "link": "/api/v1/teams/673"
+      },
+      "date": "2026-12-21",
+      "effectiveDate": "2026-12-21",
+      "resolutionDate": "2026-12-21",
+      "typeCode": "SGN",
+      "typeDesc": "Signed",
+      "description": "Aguilas de Mexicali signed CF Dairon Blanco."
     }
   ]
 }

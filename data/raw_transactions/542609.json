@@ -1,7 +1,7 @@
 {
   "player_id": 542609,
-  "fetched_at": "2026-12-16T20:51:11Z",
-  "checksum": "sha256:4f590b086713d7864bcc63fcd5047459bd0f407c8b0f15da3f1459c61702ed08",
+  "fetched_at": "2026-12-22T18:52:10Z",
+  "checksum": "sha256:8ed60f784857b940d6994dd631874b51293ad89edb6e7579688b173a95076204",
   "transactions": [
     {
       "id": 6247,
@@ -1947,6 +1947,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Tomateros de Culiacan placed RHP Enrique Burgos on the reserve list."
+    },
+    {
+      "id": 953099,
+      "person": {
+        "id": 542609,
+        "fullName": "Enrique Burgos",
+        "link": "/api/v1/people/542609",
+        "nameSlug": "enrique-burgos-542609"
+      },
+      "toTeam": {
+        "id": 678,
+        "name": "Tomateros de Culiacan",
+        "link": "/api/v1/teams/678"
+      },
+      "date": "2026-12-21",
+      "effectiveDate": "2026-12-21",
+      "resolutionDate": "2026-12-21",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Tomateros de Culiacan activated RHP Enrique Burgos from the reserve list."
     }
   ]
 }

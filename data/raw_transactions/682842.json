@@ -1,7 +1,7 @@
 {
   "player_id": 682842,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:97ae18fe929d32b9bc55bd7318945e9207bde83bcdfd59ad505fbfd7ec0288de",
+  "fetched_at": "2026-12-22T18:52:10Z",
+  "checksum": "sha256:4e663cb181955574e0b7530e8821d556a4d9ae6ce38cca45e59fffd9232ab2cf",
   "transactions": [
     {
       "id": 366982,
@@ -1144,6 +1144,26 @@
       "typeCode": "NUM",
       "typeDesc": "Number Change",
       "description": "RHP Abner Uribe changed number to 45."
+    },
+    {
+      "id": 953096,
+      "person": {
+        "id": 682842,
+        "fullName": "Abner Uribe",
+        "link": "/api/v1/people/682842",
+        "nameSlug": "abner-uribe-682842"
+      },
+      "toTeam": {
+        "id": 672,
+        "name": "Tigres del Licey",
+        "link": "/api/v1/teams/672"
+      },
+      "date": "2026-12-21",
+      "effectiveDate": "2026-12-21",
+      "resolutionDate": "2026-12-21",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Abner Uribe assigned to Tigres del Licey."
     }
   ]
 }

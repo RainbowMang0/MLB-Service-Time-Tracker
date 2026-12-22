@@ -1,7 +1,7 @@
 {
   "player_id": 572138,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:07ad68868d8d21310f396e6ca12a21ba4944b3bda11476925fb3ff5511500a0b",
+  "fetched_at": "2026-12-22T18:52:10Z",
+  "checksum": "sha256:b272372ef494de53e48a8d5c94184061454bd1292566a31b8f33522c89fb4414",
   "transactions": [
     {
       "id": 17670,
@@ -1643,6 +1643,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Tomateros de Culiacan activated 1B Jon Singleton."
+    },
+    {
+      "id": 953098,
+      "person": {
+        "id": 572138,
+        "fullName": "Jon Singleton",
+        "link": "/api/v1/people/572138",
+        "nameSlug": "jon-singleton-572138"
+      },
+      "toTeam": {
+        "id": 678,
+        "name": "Tomateros de Culiacan",
+        "link": "/api/v1/teams/678"
+      },
+      "date": "2026-12-21",
+      "effectiveDate": "2026-12-21",
+      "resolutionDate": "2026-12-21",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Tomateros de Culiacan placed 1B Jon Singleton on the reserve list."
     }
   ]
 }

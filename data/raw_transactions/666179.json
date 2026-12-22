@@ -1,7 +1,7 @@
 {
   "player_id": 666179,
-  "fetched_at": "2026-11-11T19:19:55Z",
-  "checksum": "sha256:a90ab1893662b03e861cf928b4d94ca9db9d3abdc28d666645f7d77f6615102b",
+  "fetched_at": "2026-12-22T18:52:10Z",
+  "checksum": "sha256:daa589bcc1a580cf0e8bda134dd8f618d2596041f28183a49a178f9e4e81f614",
   "transactions": [
     {
       "id": 241845,
@@ -1050,6 +1050,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "1B Seth Beer assigned to Jaguares de Nayarit."
+    },
+    {
+      "id": 953104,
+      "person": {
+        "id": 666179,
+        "fullName": "Seth Beer",
+        "link": "/api/v1/people/666179",
+        "nameSlug": "seth-beer-666179"
+      },
+      "toTeam": {
+        "id": 6483,
+        "name": "Jaguares de Nayarit",
+        "link": "/api/v1/teams/6483"
+      },
+      "date": "2026-12-21",
+      "effectiveDate": "2026-12-21",
+      "resolutionDate": "2026-12-21",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Jaguares de Nayarit placed 1B Seth Beer on the reserve list."
     }
   ]
 }
