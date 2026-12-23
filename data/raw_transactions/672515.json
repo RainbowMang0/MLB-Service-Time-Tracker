@@ -1,7 +1,7 @@
 {
   "player_id": 672515,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:38fe3c6b042fa2f017a4364b9bc016f2d940b40953d478ebe85a796682e5d16d",
+  "fetched_at": "2026-12-23T18:45:43Z",
+  "checksum": "sha256:f3d102636cd3d94abcbcba1181bf45e1819df927cfe1e2586409655b73a6bcc8",
   "transactions": [
     {
       "id": 289970,
@@ -1054,6 +1054,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Arizona Diamondbacks activated C Gabriel Moreno from the paternity list."
+    },
+    {
+      "id": 953171,
+      "person": {
+        "id": 672515,
+        "fullName": "Gabriel Moreno",
+        "link": "/api/v1/people/672515",
+        "nameSlug": "gabriel-moreno-672515"
+      },
+      "toTeam": {
+        "id": 693,
+        "name": "Cardenales de Lara",
+        "link": "/api/v1/teams/693"
+      },
+      "date": "2026-12-23",
+      "effectiveDate": "2026-12-23",
+      "resolutionDate": "2026-12-23",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "C Gabriel Moreno assigned to Cardenales de Lara."
     }
   ]
 }

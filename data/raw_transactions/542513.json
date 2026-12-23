@@ -1,7 +1,7 @@
 {
   "player_id": 542513,
-  "fetched_at": "2026-11-25T21:12:42Z",
-  "checksum": "sha256:00fb31c532552a7b8f50901806e5be2c70e1c10daa8a208ed5a76b55295977d2",
+  "fetched_at": "2026-12-23T18:45:43Z",
+  "checksum": "sha256:b6a2de40ab6852b7b37d69a6344290db764031f49de7453871d428f8b8f10f65",
   "transactions": [
     {
       "id": 371034,
@@ -1895,6 +1895,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "C Tomás Telis assigned to Aguilas de Mexicali."
+    },
+    {
+      "id": 953149,
+      "person": {
+        "id": 542513,
+        "fullName": "Tomás Telis",
+        "link": "/api/v1/people/542513",
+        "nameSlug": "tomas-telis-542513"
+      },
+      "toTeam": {
+        "id": 673,
+        "name": "Aguilas de Mexicali",
+        "link": "/api/v1/teams/673"
+      },
+      "date": "2026-12-22",
+      "effectiveDate": "2026-12-22",
+      "resolutionDate": "2026-12-22",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Aguilas de Mexicali placed C Tomás Telis on the reserve list."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 660688,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:304b5080614fa9afd162f1a98eef5ecbd74a46bdb61e3fe4ba44cdd1f608a566",
+  "fetched_at": "2026-12-23T18:45:43Z",
+  "checksum": "sha256:3344f83ad43105cbaad94b9ae4ca00b336ae2ba54162ccaa868cfbf435ac3237",
   "transactions": [
     {
       "id": 370563,
@@ -1237,6 +1237,26 @@
       "typeCode": "NUM",
       "typeDesc": "Number Change",
       "description": "C Keibert Ruiz changed number to 20."
+    },
+    {
+      "id": 953135,
+      "person": {
+        "id": 660688,
+        "fullName": "Keibert Ruiz",
+        "link": "/api/v1/people/660688",
+        "nameSlug": "keibert-ruiz-660688"
+      },
+      "toTeam": {
+        "id": 695,
+        "name": "Leones del Caracas",
+        "link": "/api/v1/teams/695"
+      },
+      "date": "2026-12-22",
+      "effectiveDate": "2026-12-22",
+      "resolutionDate": "2026-12-22",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "C Keibert Ruiz assigned to Leones del Caracas."
     }
   ]
 }

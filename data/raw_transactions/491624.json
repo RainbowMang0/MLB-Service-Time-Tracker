@@ -1,7 +1,7 @@
 {
   "player_id": 491624,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:3155ba2e2e7cfa9169dede43e14a8178ae3bc0d284321fd6d7f55a458505fd9b",
+  "fetched_at": "2026-12-23T18:45:43Z",
+  "checksum": "sha256:4d1c4586ff9637bb3de8a46e258189398b785f917ffb9ddff62d9dd1c1f4906b",
   "transactions": [
     {
       "id": 664726,
@@ -2888,6 +2888,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Dorados de Chihuahua signed free agent RHP César Valdez."
+    },
+    {
+      "id": 953140,
+      "person": {
+        "id": 491624,
+        "fullName": "César Valdez",
+        "link": "/api/v1/people/491624",
+        "nameSlug": "cesar-valdez-491624"
+      },
+      "toTeam": {
+        "id": 672,
+        "name": "Tigres del Licey",
+        "link": "/api/v1/teams/672"
+      },
+      "date": "2026-12-22",
+      "effectiveDate": "2026-12-22",
+      "resolutionDate": "2026-12-22",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP César Valdez assigned to Tigres del Licey."
     }
   ]
 }
