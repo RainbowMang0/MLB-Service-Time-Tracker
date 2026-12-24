@@ -1,6 +1,6 @@
 {
   "player_id": 656620,
-  "fetched_at": "2026-12-23T18:45:43Z",
+  "fetched_at": "2026-12-24T18:24:20Z",
   "checksum": "sha256:930d22d8d46a32876a27e300ee649a94218ca5417c7518db7e38c7ed13cc6923",
   "transactions": [
     {
@@ -273,26 +273,6 @@
       "description": "RHP Gabe Klobosits assigned to Potomac Nationals from Hagerstown Suns."
     },
     {
-      "id": 464396,
-      "person": {
-        "id": 656620,
-        "fullName": "Gabe Klobosits",
-        "link": "/api/v1/people/656620",
-        "nameSlug": "gabe-klobosits-656620"
-      },
-      "toTeam": {
-        "id": 259,
-        "name": "Fresno Grizzlies",
-        "link": "/api/v1/teams/259"
-      },
-      "date": "2020-11-17",
-      "effectiveDate": "2020-11-17",
-      "resolutionDate": "2020-11-17",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Gabe Klobosits assigned to Fresno Grizzlies."
-    },
-    {
       "id": 455680,
       "person": {
         "id": 656620,
@@ -317,7 +297,7 @@
       "description": "RHP Gabe Klobosits assigned to Fresno Grizzlies from Fredericksburg Nationals."
     },
     {
-      "id": 469006,
+      "id": 464396,
       "person": {
         "id": 656620,
         "fullName": "Gabe Klobosits",
@@ -325,16 +305,16 @@
         "nameSlug": "gabe-klobosits-656620"
       },
       "toTeam": {
-        "id": 534,
-        "name": "Rochester Red Wings",
-        "link": "/api/v1/teams/534"
+        "id": 259,
+        "name": "Fresno Grizzlies",
+        "link": "/api/v1/teams/259"
       },
-      "date": "2021-02-12",
-      "effectiveDate": "2021-02-12",
-      "resolutionDate": "2021-02-12",
+      "date": "2020-11-17",
+      "effectiveDate": "2020-11-17",
+      "resolutionDate": "2020-11-17",
       "typeCode": "ASG",
       "typeDesc": "Assigned",
-      "description": "RHP Gabe Klobosits assigned to Rochester Red Wings."
+      "description": "RHP Gabe Klobosits assigned to Fresno Grizzlies."
     },
     {
       "id": 466744,
@@ -357,7 +337,7 @@
       "description": "RHP Gabe Klobosits assigned to Rochester Red Wings."
     },
     {
-      "id": 474487,
+      "id": 469006,
       "person": {
         "id": 656620,
         "fullName": "Gabe Klobosits",
@@ -365,16 +345,16 @@
         "nameSlug": "gabe-klobosits-656620"
       },
       "toTeam": {
-        "id": 120,
-        "name": "Washington Nationals",
-        "link": "/api/v1/teams/120"
+        "id": 534,
+        "name": "Rochester Red Wings",
+        "link": "/api/v1/teams/534"
       },
-      "date": "2021-02-17",
-      "effectiveDate": "2021-02-17",
-      "resolutionDate": "2021-02-17",
+      "date": "2021-02-12",
+      "effectiveDate": "2021-02-12",
+      "resolutionDate": "2021-02-12",
       "typeCode": "ASG",
       "typeDesc": "Assigned",
-      "description": "P Gabe Klobosits assigned to Washington Nationals ."
+      "description": "RHP Gabe Klobosits assigned to Rochester Red Wings."
     },
     {
       "id": 470306,
@@ -397,6 +377,26 @@
       "description": "Washington Nationals invited non-roster RHP Gabe Klobosits to spring training."
     },
     {
+      "id": 474487,
+      "person": {
+        "id": 656620,
+        "fullName": "Gabe Klobosits",
+        "link": "/api/v1/people/656620",
+        "nameSlug": "gabe-klobosits-656620"
+      },
+      "toTeam": {
+        "id": 120,
+        "name": "Washington Nationals",
+        "link": "/api/v1/teams/120"
+      },
+      "date": "2021-02-17",
+      "effectiveDate": "2021-02-17",
+      "resolutionDate": "2021-02-17",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "P Gabe Klobosits assigned to Washington Nationals ."
+    },
+    {
       "id": 479451,
       "person": {
         "id": 656620,
@@ -415,6 +415,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Nationals Organization activated RHP Gabe Klobosits. ABS test."
+    },
+    {
+      "id": 483124,
+      "person": {
+        "id": 656620,
+        "fullName": "Gabe Klobosits",
+        "link": "/api/v1/people/656620",
+        "nameSlug": "gabe-klobosits-656620"
+      },
+      "toTeam": {
+        "id": 547,
+        "name": "Harrisburg Senators",
+        "link": "/api/v1/teams/547"
+      },
+      "date": "2021-05-03",
+      "effectiveDate": "2021-05-03",
+      "resolutionDate": "2021-05-03",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Gabe Klobosits assigned to Harrisburg Senators."
     },
     {
       "id": 483091,
@@ -439,26 +459,6 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Gabe Klobosits assigned to Harrisburg Senators from Rochester Red Wings."
-    },
-    {
-      "id": 483124,
-      "person": {
-        "id": 656620,
-        "fullName": "Gabe Klobosits",
-        "link": "/api/v1/people/656620",
-        "nameSlug": "gabe-klobosits-656620"
-      },
-      "toTeam": {
-        "id": 547,
-        "name": "Harrisburg Senators",
-        "link": "/api/v1/teams/547"
-      },
-      "date": "2021-05-03",
-      "effectiveDate": "2021-05-03",
-      "resolutionDate": "2021-05-03",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Gabe Klobosits assigned to Harrisburg Senators."
     },
     {
       "id": 497782,
@@ -668,26 +668,6 @@
       "description": "Oakland Athletics claimed RHP Gabe Klobosits off waivers from Washington Nationals."
     },
     {
-      "id": 629639,
-      "person": {
-        "id": 656620,
-        "fullName": "Gabe Klobosits",
-        "link": "/api/v1/people/656620",
-        "nameSlug": "gabe-klobosits-656620"
-      },
-      "toTeam": {
-        "id": 133,
-        "name": "Athletics",
-        "link": "/api/v1/teams/133"
-      },
-      "date": "2022-06-08",
-      "effectiveDate": "2022-06-08",
-      "resolutionDate": "2022-06-08",
-      "typeCode": "DES",
-      "typeDesc": "Designated for Assignment",
-      "description": "Oakland Athletics designated RHP Gabe Klobosits for assignment."
-    },
-    {
       "id": 629760,
       "person": {
         "id": 656620,
@@ -706,6 +686,26 @@
       "typeCode": "REL",
       "typeDesc": "Released",
       "description": "Oakland Athletics released RHP Gabe Klobosits."
+    },
+    {
+      "id": 629639,
+      "person": {
+        "id": 656620,
+        "fullName": "Gabe Klobosits",
+        "link": "/api/v1/people/656620",
+        "nameSlug": "gabe-klobosits-656620"
+      },
+      "toTeam": {
+        "id": 133,
+        "name": "Athletics",
+        "link": "/api/v1/teams/133"
+      },
+      "date": "2022-06-08",
+      "effectiveDate": "2022-06-08",
+      "resolutionDate": "2022-06-08",
+      "typeCode": "DES",
+      "typeDesc": "Designated for Assignment",
+      "description": "Oakland Athletics designated RHP Gabe Klobosits for assignment."
     },
     {
       "id": 714243,

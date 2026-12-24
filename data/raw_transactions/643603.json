@@ -1,6 +1,6 @@
 {
   "player_id": 643603,
-  "fetched_at": "2026-12-23T18:45:43Z",
+  "fetched_at": "2026-12-24T18:24:20Z",
   "checksum": "sha256:3516d1ae8162dc08923c88a5472879e898d480fef64af80e0a691964a4cca5fc",
   "transactions": [
     {
@@ -1015,26 +1015,6 @@
       "description": "1B Tyler White assigned to Nashville Sounds from Biloxi Shuckers."
     },
     {
-      "id": 647092,
-      "person": {
-        "id": 643603,
-        "fullName": "Tyler White",
-        "link": "/api/v1/people/643603",
-        "nameSlug": "tyler-white-643603"
-      },
-      "toTeam": {
-        "id": 431,
-        "name": "Gwinnett Stripers",
-        "link": "/api/v1/teams/431"
-      },
-      "date": "2022-08-16",
-      "effectiveDate": "2022-08-16",
-      "resolutionDate": "2022-08-16",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Gwinnett Stripers activated 1B Tyler White."
-    },
-    {
       "id": 646816,
       "person": {
         "id": 643603,
@@ -1053,6 +1033,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "1B Tyler White assigned to Gwinnett Stripers."
+    },
+    {
+      "id": 647092,
+      "person": {
+        "id": 643603,
+        "fullName": "Tyler White",
+        "link": "/api/v1/people/643603",
+        "nameSlug": "tyler-white-643603"
+      },
+      "toTeam": {
+        "id": 431,
+        "name": "Gwinnett Stripers",
+        "link": "/api/v1/teams/431"
+      },
+      "date": "2022-08-16",
+      "effectiveDate": "2022-08-16",
+      "resolutionDate": "2022-08-16",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Gwinnett Stripers activated 1B Tyler White."
     },
     {
       "id": 646815,
@@ -1099,26 +1099,6 @@
       "description": "1B Tyler White elected free agency."
     },
     {
-      "id": 679131,
-      "person": {
-        "id": 643603,
-        "fullName": "Tyler White",
-        "link": "/api/v1/people/643603",
-        "nameSlug": "tyler-white-643603"
-      },
-      "toTeam": {
-        "id": 142,
-        "name": "Minnesota Twins",
-        "link": "/api/v1/teams/142"
-      },
-      "date": "2022-12-05",
-      "effectiveDate": "2022-12-05",
-      "resolutionDate": "2022-12-05",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "1B Tyler White roster status changed by Minnesota Twins."
-    },
-    {
       "id": 662547,
       "person": {
         "id": 643603,
@@ -1137,6 +1117,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Minnesota Twins signed free agent 1B Tyler White to a minor league contract."
+    },
+    {
+      "id": 679131,
+      "person": {
+        "id": 643603,
+        "fullName": "Tyler White",
+        "link": "/api/v1/people/643603",
+        "nameSlug": "tyler-white-643603"
+      },
+      "toTeam": {
+        "id": 142,
+        "name": "Minnesota Twins",
+        "link": "/api/v1/teams/142"
+      },
+      "date": "2022-12-05",
+      "effectiveDate": "2022-12-05",
+      "resolutionDate": "2022-12-05",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "1B Tyler White roster status changed by Minnesota Twins."
     },
     {
       "id": 665262,
