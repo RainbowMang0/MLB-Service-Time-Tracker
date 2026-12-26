@@ -1,6 +1,6 @@
 {
   "player_id": 668952,
-  "fetched_at": "2026-12-25T18:25:55Z",
+  "fetched_at": "2026-12-26T17:26:14Z",
   "checksum": "sha256:81da9706feb2e3d200923db37e5f4974cd5c212ae4b65e493fdfae8e379f7f46",
   "transactions": [
     {
@@ -184,6 +184,26 @@
       "description": "3B Ryan Kreidler assigned to Tigers Organization."
     },
     {
+      "id": 475125,
+      "person": {
+        "id": 668952,
+        "fullName": "Ryan Kreidler",
+        "link": "/api/v1/people/668952",
+        "nameSlug": "ryan-kreidler-668952"
+      },
+      "toTeam": {
+        "id": 116,
+        "name": "Detroit Tigers",
+        "link": "/api/v1/teams/116"
+      },
+      "date": "2021-03-10",
+      "effectiveDate": "2021-03-10",
+      "resolutionDate": "2021-03-10",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS Ryan Kreidler assigned to Detroit Tigers ."
+    },
+    {
       "id": 473279,
       "person": {
         "id": 668952,
@@ -204,7 +224,7 @@
       "description": "SS Ryan Kreidler assigned to Detroit Tigers ."
     },
     {
-      "id": 475125,
+      "id": 489518,
       "person": {
         "id": 668952,
         "fullName": "Ryan Kreidler",
@@ -212,16 +232,16 @@
         "nameSlug": "ryan-kreidler-668952"
       },
       "toTeam": {
-        "id": 116,
-        "name": "Detroit Tigers",
-        "link": "/api/v1/teams/116"
+        "id": 106,
+        "name": "Erie SeaWolves",
+        "link": "/api/v1/teams/106"
       },
-      "date": "2021-03-10",
-      "effectiveDate": "2021-03-10",
-      "resolutionDate": "2021-03-10",
+      "date": "2021-04-29",
+      "effectiveDate": "2021-04-29",
+      "resolutionDate": "2021-04-29",
       "typeCode": "ASG",
       "typeDesc": "Assigned",
-      "description": "SS Ryan Kreidler assigned to Detroit Tigers ."
+      "description": "SS Ryan Kreidler assigned to Erie SeaWolves."
     },
     {
       "id": 480845,
@@ -246,26 +266,6 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "SS Ryan Kreidler assigned to Erie SeaWolves from Tigers Alternate Training Site."
-    },
-    {
-      "id": 489518,
-      "person": {
-        "id": 668952,
-        "fullName": "Ryan Kreidler",
-        "link": "/api/v1/people/668952",
-        "nameSlug": "ryan-kreidler-668952"
-      },
-      "toTeam": {
-        "id": 106,
-        "name": "Erie SeaWolves",
-        "link": "/api/v1/teams/106"
-      },
-      "date": "2021-04-29",
-      "effectiveDate": "2021-04-29",
-      "resolutionDate": "2021-04-29",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "SS Ryan Kreidler assigned to Erie SeaWolves."
     },
     {
       "id": 488679,
@@ -655,30 +655,6 @@
       "description": "Toledo Mud Hens sent SS Ryan Kreidler on a rehab assignment to West Michigan Whitecaps."
     },
     {
-      "id": 714190,
-      "person": {
-        "id": 668952,
-        "fullName": "Ryan Kreidler",
-        "link": "/api/v1/people/668952",
-        "nameSlug": "ryan-kreidler-668952"
-      },
-      "fromTeam": {
-        "id": 512,
-        "name": "Toledo Mud Hens",
-        "link": "/api/v1/teams/512"
-      },
-      "toTeam": {
-        "id": 473,
-        "name": "FCL Tigers",
-        "link": "/api/v1/teams/473"
-      },
-      "date": "2023-07-15",
-      "effectiveDate": "2023-07-15",
-      "resolutionDate": "2023-07-15",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned"
-    },
-    {
       "id": 711424,
       "person": {
         "id": 668952,
@@ -702,6 +678,30 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "Toledo Mud Hens sent SS Ryan Kreidler on a rehab assignment to FCL Tigers."
+    },
+    {
+      "id": 714190,
+      "person": {
+        "id": 668952,
+        "fullName": "Ryan Kreidler",
+        "link": "/api/v1/people/668952",
+        "nameSlug": "ryan-kreidler-668952"
+      },
+      "fromTeam": {
+        "id": 512,
+        "name": "Toledo Mud Hens",
+        "link": "/api/v1/teams/512"
+      },
+      "toTeam": {
+        "id": 473,
+        "name": "FCL Tigers",
+        "link": "/api/v1/teams/473"
+      },
+      "date": "2023-07-15",
+      "effectiveDate": "2023-07-15",
+      "resolutionDate": "2023-07-15",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned"
     },
     {
       "id": 714250,

@@ -1,7 +1,7 @@
 {
   "player_id": 663959,
-  "fetched_at": "2026-12-18T17:28:13Z",
-  "checksum": "sha256:eb6aa093fdf45da5c61339c448377d2009ad70ee0f9a462d56a94b54d41e20aa",
+  "fetched_at": "2026-12-26T17:26:14Z",
+  "checksum": "sha256:511beb4e649ffe7b7f25ae6bfab10745d9b914ac57d9bd51a4c06fa019749e6d",
   "transactions": [
     {
       "id": 317627,
@@ -878,6 +878,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Tyler Ivey assigned to Algodoneros de Guasave."
+    },
+    {
+      "id": 953216,
+      "person": {
+        "id": 663959,
+        "fullName": "Tyler Ivey",
+        "link": "/api/v1/people/663959",
+        "nameSlug": "tyler-ivey-663959"
+      },
+      "toTeam": {
+        "id": 5482,
+        "name": "Algodoneros de Guasave",
+        "link": "/api/v1/teams/5482"
+      },
+      "date": "2026-12-25",
+      "effectiveDate": "2026-12-25",
+      "resolutionDate": "2026-12-25",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Algodoneros de Guasave placed RHP Tyler Ivey on the reserve list."
     }
   ]
 }

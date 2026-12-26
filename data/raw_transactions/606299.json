@@ -1,6 +1,6 @@
 {
   "player_id": 606299,
-  "fetched_at": "2026-12-25T18:25:55Z",
+  "fetched_at": "2026-12-26T17:26:14Z",
   "checksum": "sha256:28ba0f58b515ae7a265445b02f499a0688c877f7305c0aa82457b35760727687",
   "transactions": [
     {
@@ -383,30 +383,6 @@
       "description": "Atlanta Braves optioned 2B Jose Peraza to Gwinnett Braves."
     },
     {
-      "id": 240120,
-      "person": {
-        "id": 606299,
-        "fullName": "José Peraza",
-        "link": "/api/v1/people/606299",
-        "nameSlug": "jose-peraza-606299"
-      },
-      "fromTeam": {
-        "id": 144,
-        "name": "Atlanta Braves",
-        "link": "/api/v1/teams/144"
-      },
-      "toTeam": {
-        "id": 119,
-        "name": "Los Angeles Dodgers",
-        "link": "/api/v1/teams/119"
-      },
-      "date": "2015-07-30",
-      "effectiveDate": "2015-07-30",
-      "typeCode": "TR",
-      "typeDesc": "Trade",
-      "description": "Atlanta Braves traded LHP Alex Wood, RHP Jim Johnson, LHP Luis Avilan, 2B Jose Peraza, RHP Bronson Arroyo and cash to Los Angeles Dodgers for 2B Hector Olivera, LHP Paco Rodriguez and RHP Zack Bird."
-    },
-    {
       "id": 240203,
       "person": {
         "id": 606299,
@@ -429,6 +405,30 @@
       "typeCode": "OPT",
       "typeDesc": "Optioned",
       "description": "Los Angeles Dodgers optioned 2B Jose Peraza to Oklahoma City Dodgers."
+    },
+    {
+      "id": 240120,
+      "person": {
+        "id": 606299,
+        "fullName": "José Peraza",
+        "link": "/api/v1/people/606299",
+        "nameSlug": "jose-peraza-606299"
+      },
+      "fromTeam": {
+        "id": 144,
+        "name": "Atlanta Braves",
+        "link": "/api/v1/teams/144"
+      },
+      "toTeam": {
+        "id": 119,
+        "name": "Los Angeles Dodgers",
+        "link": "/api/v1/teams/119"
+      },
+      "date": "2015-07-30",
+      "effectiveDate": "2015-07-30",
+      "typeCode": "TR",
+      "typeDesc": "Trade",
+      "description": "Atlanta Braves traded LHP Alex Wood, RHP Jim Johnson, LHP Luis Avilan, 2B Jose Peraza, RHP Bronson Arroyo and cash to Los Angeles Dodgers for 2B Hector Olivera, LHP Paco Rodriguez and RHP Zack Bird."
     },
     {
       "id": 241644,
@@ -887,26 +887,6 @@
       "description": "Boston Red Sox recalled SS Jose Peraza from Red Sox Alternate Training Site."
     },
     {
-      "id": 454288,
-      "person": {
-        "id": 606299,
-        "fullName": "José Peraza",
-        "link": "/api/v1/people/606299",
-        "nameSlug": "jose-peraza-606299"
-      },
-      "toTeam": {
-        "id": 533,
-        "name": "Worcester Red Sox",
-        "link": "/api/v1/teams/533"
-      },
-      "date": "2020-10-28",
-      "effectiveDate": "2020-10-28",
-      "resolutionDate": "2020-10-28",
-      "typeCode": "DFA",
-      "typeDesc": "Declared Free Agency",
-      "description": "SS Jose Peraza elected free agency."
-    },
-    {
       "id": 454374,
       "person": {
         "id": 606299,
@@ -929,6 +909,26 @@
       "typeCode": "OUT",
       "typeDesc": "Outrighted",
       "description": "Boston Red Sox sent SS Jose Peraza outright to Pawtucket Red Sox."
+    },
+    {
+      "id": 454288,
+      "person": {
+        "id": 606299,
+        "fullName": "José Peraza",
+        "link": "/api/v1/people/606299",
+        "nameSlug": "jose-peraza-606299"
+      },
+      "toTeam": {
+        "id": 533,
+        "name": "Worcester Red Sox",
+        "link": "/api/v1/teams/533"
+      },
+      "date": "2020-10-28",
+      "effectiveDate": "2020-10-28",
+      "resolutionDate": "2020-10-28",
+      "typeCode": "DFA",
+      "typeDesc": "Declared Free Agency",
+      "description": "SS Jose Peraza elected free agency."
     },
     {
       "id": 474853,
@@ -1601,7 +1601,7 @@
       "description": "Syracuse Mets sent SS José Peraza on a rehab assignment to FCL Mets."
     },
     {
-      "id": 710255,
+      "id": 710734,
       "person": {
         "id": 606299,
         "fullName": "José Peraza",
@@ -1626,7 +1626,7 @@
       "description": "Syracuse Mets sent SS José Peraza on a rehab assignment to St. Lucie Mets."
     },
     {
-      "id": 710734,
+      "id": 710255,
       "person": {
         "id": 606299,
         "fullName": "José Peraza",
@@ -1735,26 +1735,6 @@
       "description": "Syracuse Mets activated SS José Peraza from the 7-day injured list."
     },
     {
-      "id": 729060,
-      "person": {
-        "id": 606299,
-        "fullName": "José Peraza",
-        "link": "/api/v1/people/606299",
-        "nameSlug": "jose-peraza-606299"
-      },
-      "toTeam": {
-        "id": 696,
-        "name": "Navegantes del Magallanes",
-        "link": "/api/v1/teams/696"
-      },
-      "date": "2023-10-18",
-      "effectiveDate": "2023-10-18",
-      "resolutionDate": "2023-10-18",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "SS José Peraza assigned to Navegantes del Magallanes."
-    },
-    {
       "id": 732059,
       "person": {
         "id": 606299,
@@ -1773,6 +1753,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Navegantes del Magallanes activated SS José Peraza."
+    },
+    {
+      "id": 729060,
+      "person": {
+        "id": 606299,
+        "fullName": "José Peraza",
+        "link": "/api/v1/people/606299",
+        "nameSlug": "jose-peraza-606299"
+      },
+      "toTeam": {
+        "id": 696,
+        "name": "Navegantes del Magallanes",
+        "link": "/api/v1/teams/696"
+      },
+      "date": "2023-10-18",
+      "effectiveDate": "2023-10-18",
+      "resolutionDate": "2023-10-18",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS José Peraza assigned to Navegantes del Magallanes."
     },
     {
       "id": 732058,
@@ -1919,26 +1919,6 @@
       "description": "Acereros del Norte activated 2B José Peraza from the reserve list."
     },
     {
-      "id": 872844,
-      "person": {
-        "id": 606299,
-        "fullName": "José Peraza",
-        "link": "/api/v1/people/606299",
-        "nameSlug": "jose-peraza-606299"
-      },
-      "toTeam": {
-        "id": 699,
-        "name": "Tigres de Aragua",
-        "link": "/api/v1/teams/699"
-      },
-      "date": "2025-10-15",
-      "effectiveDate": "2025-10-15",
-      "resolutionDate": "2025-10-15",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "2B José Peraza assigned to Tigres de Aragua."
-    },
-    {
       "id": 872903,
       "person": {
         "id": 606299,
@@ -1957,6 +1937,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Tigres de Aragua activated 2B José Peraza."
+    },
+    {
+      "id": 872844,
+      "person": {
+        "id": 606299,
+        "fullName": "José Peraza",
+        "link": "/api/v1/people/606299",
+        "nameSlug": "jose-peraza-606299"
+      },
+      "toTeam": {
+        "id": 699,
+        "name": "Tigres de Aragua",
+        "link": "/api/v1/teams/699"
+      },
+      "date": "2025-10-15",
+      "effectiveDate": "2025-10-15",
+      "resolutionDate": "2025-10-15",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "2B José Peraza assigned to Tigres de Aragua."
     },
     {
       "id": 905619,
