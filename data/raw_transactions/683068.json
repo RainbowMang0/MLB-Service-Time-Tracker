@@ -1,7 +1,7 @@
 {
   "player_id": 683068,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:58203d5e21c0693bb280727907ec2fabca5188bbfe0f02bb12df74ae0a2aae4a",
+  "fetched_at": "2026-12-27T23:14:12Z",
+  "checksum": "sha256:6f98a20ce316639586d488994a997aa6b69c60419630d840ea7ecfd3fe1ff895",
   "transactions": [
     {
       "id": 372925,
@@ -104,26 +104,6 @@
       "description": "AZL Rangers released LHP Zach Penrod."
     },
     {
-      "id": 720222,
-      "person": {
-        "id": 683068,
-        "fullName": "Zach Penrod",
-        "link": "/api/v1/people/683068",
-        "nameSlug": "zach-penrod-683068"
-      },
-      "toTeam": {
-        "id": 111,
-        "name": "Boston Red Sox",
-        "link": "/api/v1/teams/111"
-      },
-      "date": "2023-08-16",
-      "effectiveDate": "2023-08-16",
-      "resolutionDate": "2023-08-16",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Boston Red Sox signed free agent LHP Zach Penrod to a minor league contract."
-    },
-    {
       "id": 720223,
       "person": {
         "id": 683068,
@@ -142,6 +122,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "LHP Zach Penrod assigned to Greenville Drive."
+    },
+    {
+      "id": 720222,
+      "person": {
+        "id": 683068,
+        "fullName": "Zach Penrod",
+        "link": "/api/v1/people/683068",
+        "nameSlug": "zach-penrod-683068"
+      },
+      "toTeam": {
+        "id": 111,
+        "name": "Boston Red Sox",
+        "link": "/api/v1/teams/111"
+      },
+      "date": "2023-08-16",
+      "effectiveDate": "2023-08-16",
+      "resolutionDate": "2023-08-16",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Boston Red Sox signed free agent LHP Zach Penrod to a minor league contract."
     },
     {
       "id": 726107,
@@ -622,26 +622,6 @@
       "description": "LHP Zach Penrod elected free agency."
     },
     {
-      "id": 883059,
-      "person": {
-        "id": 683068,
-        "fullName": "Zach Penrod",
-        "link": "/api/v1/people/683068",
-        "nameSlug": "zach-penrod-683068"
-      },
-      "toTeam": {
-        "id": 534,
-        "name": "Rochester Red Wings",
-        "link": "/api/v1/teams/534"
-      },
-      "date": "2026-01-21",
-      "effectiveDate": "2026-01-21",
-      "resolutionDate": "2026-01-21",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "LHP Zach Penrod assigned to Rochester Red Wings."
-    },
-    {
       "id": 894274,
       "person": {
         "id": 683068,
@@ -682,6 +662,26 @@
       "description": "Washington Nationals signed free agent LHP Zach Penrod to a minor league contract."
     },
     {
+      "id": 883059,
+      "person": {
+        "id": 683068,
+        "fullName": "Zach Penrod",
+        "link": "/api/v1/people/683068",
+        "nameSlug": "zach-penrod-683068"
+      },
+      "toTeam": {
+        "id": 534,
+        "name": "Rochester Red Wings",
+        "link": "/api/v1/teams/534"
+      },
+      "date": "2026-01-21",
+      "effectiveDate": "2026-01-21",
+      "resolutionDate": "2026-01-21",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Zach Penrod assigned to Rochester Red Wings."
+    },
+    {
       "id": 935227,
       "person": {
         "id": 683068,
@@ -720,6 +720,46 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "LHP Zach Penrod assigned to Criollos de Caguas."
+    },
+    {
+      "id": 953082,
+      "person": {
+        "id": 683068,
+        "fullName": "Zach Penrod",
+        "link": "/api/v1/people/683068",
+        "nameSlug": "zach-penrod-683068"
+      },
+      "toTeam": {
+        "id": 110,
+        "name": "Baltimore Orioles",
+        "link": "/api/v1/teams/110"
+      },
+      "date": "2026-12-18",
+      "effectiveDate": "2026-12-18",
+      "resolutionDate": "2026-12-18",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Baltimore Orioles signed free agent LHP Zach Penrod to a minor league contract."
+    },
+    {
+      "id": 953083,
+      "person": {
+        "id": 683068,
+        "fullName": "Zach Penrod",
+        "link": "/api/v1/people/683068",
+        "nameSlug": "zach-penrod-683068"
+      },
+      "toTeam": {
+        "id": 568,
+        "name": "Norfolk Tides",
+        "link": "/api/v1/teams/568"
+      },
+      "date": "2026-12-18",
+      "effectiveDate": "2026-12-18",
+      "resolutionDate": "2026-12-18",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Zach Penrod assigned to Norfolk Tides."
     }
   ]
 }
