@@ -1,7 +1,7 @@
 {
   "player_id": 665861,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:1e682803644cf5d633445ab99c67efd820051e9e17cac7ed5dc87392d434b844",
+  "fetched_at": "2026-12-27T22:58:45Z",
+  "checksum": "sha256:9df0e8fa6135dcb439cdad30adb7a737f9bff01ae5a298b6dd811fcfb780d7e2",
   "transactions": [
     {
       "id": 248954,
@@ -731,29 +731,6 @@
       "description": "Kansas City Royals recalled C Sebastian Rivero from Northwest Arkansas Naturals."
     },
     {
-      "id": 620066,
-      "person": {
-        "id": 665861,
-        "fullName": "Sebastián Rivero",
-        "link": "/api/v1/people/665861",
-        "nameSlug": "sebastian-rivero-665861"
-      },
-      "fromTeam": {
-        "id": 1350,
-        "name": "Northwest Arkansas Naturals",
-        "link": "/api/v1/teams/1350"
-      },
-      "toTeam": {
-        "id": 118,
-        "name": "Kansas City Royals",
-        "link": "/api/v1/teams/118"
-      },
-      "date": "2022-05-09",
-      "typeCode": "CU",
-      "typeDesc": "Recalled",
-      "description": "Kansas City Royals recalled C Sebastian Rivero from Northwest Arkansas Naturals."
-    },
-    {
       "id": 620065,
       "person": {
         "id": 665861,
@@ -776,6 +753,29 @@
       "typeCode": "OPT",
       "typeDesc": "Optioned",
       "description": "Kansas City Royals optioned C Sebastian Rivero to Northwest Arkansas Naturals."
+    },
+    {
+      "id": 620066,
+      "person": {
+        "id": 665861,
+        "fullName": "Sebastián Rivero",
+        "link": "/api/v1/people/665861",
+        "nameSlug": "sebastian-rivero-665861"
+      },
+      "fromTeam": {
+        "id": 1350,
+        "name": "Northwest Arkansas Naturals",
+        "link": "/api/v1/teams/1350"
+      },
+      "toTeam": {
+        "id": 118,
+        "name": "Kansas City Royals",
+        "link": "/api/v1/teams/118"
+      },
+      "date": "2022-05-09",
+      "typeCode": "CU",
+      "typeDesc": "Recalled",
+      "description": "Kansas City Royals recalled C Sebastian Rivero from Northwest Arkansas Naturals."
     },
     {
       "id": 621071,
@@ -1049,26 +1049,6 @@
       "description": "Kansas City Royals released C Sebastian Rivero."
     },
     {
-      "id": 666778,
-      "person": {
-        "id": 665861,
-        "fullName": "Sebastián Rivero",
-        "link": "/api/v1/people/665861",
-        "nameSlug": "sebastian-rivero-665861"
-      },
-      "toTeam": {
-        "id": 145,
-        "name": "Chicago White Sox",
-        "link": "/api/v1/teams/145"
-      },
-      "date": "2022-12-13",
-      "effectiveDate": "2022-12-13",
-      "resolutionDate": "2022-12-13",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "C Sebastian Rivero roster status changed by Chicago White Sox."
-    },
-    {
       "id": 663416,
       "person": {
         "id": 665861,
@@ -1087,6 +1067,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Chicago White Sox signed free agent C Sebastian Rivero to a minor league contract."
+    },
+    {
+      "id": 666778,
+      "person": {
+        "id": 665861,
+        "fullName": "Sebastián Rivero",
+        "link": "/api/v1/people/665861",
+        "nameSlug": "sebastian-rivero-665861"
+      },
+      "toTeam": {
+        "id": 145,
+        "name": "Chicago White Sox",
+        "link": "/api/v1/teams/145"
+      },
+      "date": "2022-12-13",
+      "effectiveDate": "2022-12-13",
+      "resolutionDate": "2022-12-13",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "C Sebastian Rivero roster status changed by Chicago White Sox."
     },
     {
       "id": 663417,
@@ -1153,7 +1153,7 @@
       "description": "C Sebastián  Rivero assigned to Birmingham Barons from Charlotte Knights."
     },
     {
-      "id": 734060,
+      "id": 731797,
       "person": {
         "id": 665861,
         "fullName": "Sebastián Rivero",
@@ -1173,7 +1173,7 @@
       "description": "Tiburones de La Guaira activated C Sebastián  Rivero."
     },
     {
-      "id": 731797,
+      "id": 734060,
       "person": {
         "id": 665861,
         "fullName": "Sebastián Rivero",
@@ -1233,26 +1233,6 @@
       "description": "C Sebastián  Rivero elected free agency."
     },
     {
-      "id": 734062,
-      "person": {
-        "id": 665861,
-        "fullName": "Sebastián Rivero",
-        "link": "/api/v1/people/665861",
-        "nameSlug": "sebastian-rivero-665861"
-      },
-      "toTeam": {
-        "id": 144,
-        "name": "Atlanta Braves",
-        "link": "/api/v1/teams/144"
-      },
-      "date": "2023-11-13",
-      "effectiveDate": "2023-11-13",
-      "resolutionDate": "2023-11-13",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Atlanta Braves signed free agent C Sebastián  Rivero to a minor league contract."
-    },
-    {
       "id": 734063,
       "person": {
         "id": 665861,
@@ -1271,6 +1251,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "C Sebastián  Rivero assigned to Gwinnett Stripers."
+    },
+    {
+      "id": 734062,
+      "person": {
+        "id": 665861,
+        "fullName": "Sebastián Rivero",
+        "link": "/api/v1/people/665861",
+        "nameSlug": "sebastian-rivero-665861"
+      },
+      "toTeam": {
+        "id": 144,
+        "name": "Atlanta Braves",
+        "link": "/api/v1/teams/144"
+      },
+      "date": "2023-11-13",
+      "effectiveDate": "2023-11-13",
+      "resolutionDate": "2023-11-13",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Atlanta Braves signed free agent C Sebastián  Rivero to a minor league contract."
     },
     {
       "id": 739115,
@@ -1417,26 +1417,6 @@
       "description": "C Sebastián  Rivero elected free agency."
     },
     {
-      "id": 808777,
-      "person": {
-        "id": 665861,
-        "fullName": "Sebastián Rivero",
-        "link": "/api/v1/people/665861",
-        "nameSlug": "sebastian-rivero-665861"
-      },
-      "toTeam": {
-        "id": 108,
-        "name": "Los Angeles Angels",
-        "link": "/api/v1/teams/108"
-      },
-      "date": "2024-12-12",
-      "effectiveDate": "2024-12-12",
-      "resolutionDate": "2024-12-12",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Los Angeles Angels signed free agent C Sebastián  Rivero to a minor league contract."
-    },
-    {
       "id": 840041,
       "person": {
         "id": 665861,
@@ -1455,6 +1435,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Salt Lake Bees activated C Sebastián  Rivero."
+    },
+    {
+      "id": 808777,
+      "person": {
+        "id": 665861,
+        "fullName": "Sebastián Rivero",
+        "link": "/api/v1/people/665861",
+        "nameSlug": "sebastian-rivero-665861"
+      },
+      "toTeam": {
+        "id": 108,
+        "name": "Los Angeles Angels",
+        "link": "/api/v1/teams/108"
+      },
+      "date": "2024-12-12",
+      "effectiveDate": "2024-12-12",
+      "resolutionDate": "2024-12-12",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Los Angeles Angels signed free agent C Sebastián  Rivero to a minor league contract."
     },
     {
       "id": 840049,
@@ -1477,26 +1477,6 @@
       "description": "Salt Lake Bees activated C Sebastián  Rivero."
     },
     {
-      "id": 808778,
-      "person": {
-        "id": 665861,
-        "fullName": "Sebastián Rivero",
-        "link": "/api/v1/people/665861",
-        "nameSlug": "sebastian-rivero-665861"
-      },
-      "toTeam": {
-        "id": 561,
-        "name": "Salt Lake Bees",
-        "link": "/api/v1/teams/561"
-      },
-      "date": "2024-12-12",
-      "effectiveDate": "2024-12-12",
-      "resolutionDate": "2024-12-12",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "C Sebastián  Rivero assigned to Salt Lake Bees."
-    },
-    {
       "id": 813322,
       "person": {
         "id": 665861,
@@ -1517,7 +1497,27 @@
       "description": "C Sebastián  Rivero roster status changed by Los Angeles Angels."
     },
     {
-      "id": 840040,
+      "id": 808778,
+      "person": {
+        "id": 665861,
+        "fullName": "Sebastián Rivero",
+        "link": "/api/v1/people/665861",
+        "nameSlug": "sebastian-rivero-665861"
+      },
+      "toTeam": {
+        "id": 561,
+        "name": "Salt Lake Bees",
+        "link": "/api/v1/teams/561"
+      },
+      "date": "2024-12-12",
+      "effectiveDate": "2024-12-12",
+      "resolutionDate": "2024-12-12",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "C Sebastián  Rivero assigned to Salt Lake Bees."
+    },
+    {
+      "id": 840048,
       "person": {
         "id": 665861,
         "fullName": "Sebastián Rivero",
@@ -1537,7 +1537,7 @@
       "description": "C Sebastián  Rivero roster status changed by Los Angeles Angels."
     },
     {
-      "id": 840048,
+      "id": 840040,
       "person": {
         "id": 665861,
         "fullName": "Sebastián Rivero",
@@ -1745,7 +1745,7 @@
       "description": "Los Angeles Angels placed C Sebastián Rivero on the 10-day injured list. Left hamate fracture."
     },
     {
-      "id": 931275,
+      "id": 931949,
       "person": {
         "id": 665861,
         "fullName": "Sebastián Rivero",
@@ -1770,7 +1770,7 @@
       "description": "Los Angeles Angels sent C Sebastián Rivero on a rehab assignment to ACL Angels."
     },
     {
-      "id": 931949,
+      "id": 931275,
       "person": {
         "id": 665861,
         "fullName": "Sebastián Rivero",
@@ -1840,31 +1840,6 @@
       "description": "Los Angeles Angels placed C Sebastián Rivero on the 60-day injured list. Left hamate fracture."
     },
     {
-      "id": 938828,
-      "person": {
-        "id": 665861,
-        "fullName": "Sebastián Rivero",
-        "link": "/api/v1/people/665861",
-        "nameSlug": "sebastian-rivero-665861"
-      },
-      "fromTeam": {
-        "id": 108,
-        "name": "Los Angeles Angels",
-        "link": "/api/v1/teams/108"
-      },
-      "toTeam": {
-        "id": 561,
-        "name": "Salt Lake Bees",
-        "link": "/api/v1/teams/561"
-      },
-      "date": "2026-08-21",
-      "effectiveDate": "2026-08-21",
-      "resolutionDate": "2026-08-21",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "Los Angeles Angels sent C Sebastián Rivero on a rehab assignment to Salt Lake Bees."
-    },
-    {
       "id": 939741,
       "person": {
         "id": 665861,
@@ -1890,24 +1865,29 @@
       "description": "Los Angeles Angels sent C Sebastián Rivero on a rehab assignment to Salt Lake Bees."
     },
     {
-      "id": 940035,
+      "id": 938828,
       "person": {
         "id": 665861,
         "fullName": "Sebastián Rivero",
         "link": "/api/v1/people/665861",
         "nameSlug": "sebastian-rivero-665861"
       },
-      "toTeam": {
+      "fromTeam": {
         "id": 108,
         "name": "Los Angeles Angels",
         "link": "/api/v1/teams/108"
       },
-      "date": "2026-08-29",
-      "effectiveDate": "2026-08-29",
-      "resolutionDate": "2026-08-29",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Los Angeles Angels reassigned C Sebastián Rivero to the minor leagues."
+      "toTeam": {
+        "id": 561,
+        "name": "Salt Lake Bees",
+        "link": "/api/v1/teams/561"
+      },
+      "date": "2026-08-21",
+      "effectiveDate": "2026-08-21",
+      "resolutionDate": "2026-08-21",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "Los Angeles Angels sent C Sebastián Rivero on a rehab assignment to Salt Lake Bees."
     },
     {
       "id": 940036,
@@ -1928,6 +1908,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "C Sebastián Rivero assigned to Salt Lake Bees."
+    },
+    {
+      "id": 940035,
+      "person": {
+        "id": 665861,
+        "fullName": "Sebastián Rivero",
+        "link": "/api/v1/people/665861",
+        "nameSlug": "sebastian-rivero-665861"
+      },
+      "toTeam": {
+        "id": 108,
+        "name": "Los Angeles Angels",
+        "link": "/api/v1/teams/108"
+      },
+      "date": "2026-08-29",
+      "effectiveDate": "2026-08-29",
+      "resolutionDate": "2026-08-29",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Los Angeles Angels reassigned C Sebastián Rivero to the minor leagues."
     },
     {
       "id": 944529,
@@ -2016,6 +2016,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "C Sebastián Rivero elected free agency."
+    },
+    {
+      "id": 953288,
+      "person": {
+        "id": 665861,
+        "fullName": "Sebastián Rivero",
+        "link": "/api/v1/people/665861",
+        "nameSlug": "sebastian-rivero-665861"
+      },
+      "toTeam": {
+        "id": 116,
+        "name": "Detroit Tigers",
+        "link": "/api/v1/teams/116"
+      },
+      "date": "2026-12-14",
+      "effectiveDate": "2026-12-14",
+      "resolutionDate": "2026-12-14",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Detroit Tigers signed free agent C Sebastián Rivero to a minor league contract."
+    },
+    {
+      "id": 953289,
+      "person": {
+        "id": 665861,
+        "fullName": "Sebastián Rivero",
+        "link": "/api/v1/people/665861",
+        "nameSlug": "sebastian-rivero-665861"
+      },
+      "toTeam": {
+        "id": 512,
+        "name": "Toledo Mud Hens",
+        "link": "/api/v1/teams/512"
+      },
+      "date": "2026-12-14",
+      "effectiveDate": "2026-12-14",
+      "resolutionDate": "2026-12-14",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "C Sebastián Rivero assigned to Toledo Mud Hens."
     }
   ]
 }

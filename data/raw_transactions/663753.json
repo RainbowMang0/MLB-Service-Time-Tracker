@@ -1,7 +1,7 @@
 {
   "player_id": 663753,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:3b4eb2dba43f8fa2447752c50f89a383b2042d42f09959903c05e839203c34aa",
+  "fetched_at": "2026-12-27T22:58:45Z",
+  "checksum": "sha256:bd286cec2c51c5619596aa40c89b8352c901b9b6bbdd7e9f31ba53db15dca1fe",
   "transactions": [
     {
       "id": 361844,
@@ -116,26 +116,6 @@
       "description": "RHP Reiss Knehr assigned to AZL Padres 1 from Padres Extended Spring Training."
     },
     {
-      "id": 464168,
-      "person": {
-        "id": 663753,
-        "fullName": "Reiss Knehr",
-        "link": "/api/v1/people/663753",
-        "nameSlug": "reiss-knehr-663753"
-      },
-      "toTeam": {
-        "id": 103,
-        "name": "Lake Elsinore Storm",
-        "link": "/api/v1/teams/103"
-      },
-      "date": "2019-05-31",
-      "effectiveDate": "2019-05-31",
-      "resolutionDate": "2019-05-31",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Reiss Knehr assigned to Lake Elsinore Storm."
-    },
-    {
       "id": 404848,
       "person": {
         "id": 663753,
@@ -160,6 +140,26 @@
       "description": "RHP Reiss Knehr assigned to Lake Elsinore Storm from AZL Padres 1."
     },
     {
+      "id": 464168,
+      "person": {
+        "id": 663753,
+        "fullName": "Reiss Knehr",
+        "link": "/api/v1/people/663753",
+        "nameSlug": "reiss-knehr-663753"
+      },
+      "toTeam": {
+        "id": 103,
+        "name": "Lake Elsinore Storm",
+        "link": "/api/v1/teams/103"
+      },
+      "date": "2019-05-31",
+      "effectiveDate": "2019-05-31",
+      "resolutionDate": "2019-05-31",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Reiss Knehr assigned to Lake Elsinore Storm."
+    },
+    {
       "id": 427894,
       "person": {
         "id": 663753,
@@ -178,26 +178,6 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Reiss Knehr assigned to Peoria Javelinas."
-    },
-    {
-      "id": 469813,
-      "person": {
-        "id": 663753,
-        "fullName": "Reiss Knehr",
-        "link": "/api/v1/people/663753",
-        "nameSlug": "reiss-knehr-663753"
-      },
-      "toTeam": {
-        "id": 135,
-        "name": "San Diego Padres",
-        "link": "/api/v1/teams/135"
-      },
-      "date": "2021-02-12",
-      "effectiveDate": "2021-02-12",
-      "resolutionDate": "2021-02-12",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "San Diego Padres invited non-roster RHP Reiss Knehr to spring training."
     },
     {
       "id": 466508,
@@ -258,6 +238,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Reiss Knehr assigned to Fort Wayne TinCaps."
+    },
+    {
+      "id": 469813,
+      "person": {
+        "id": 663753,
+        "fullName": "Reiss Knehr",
+        "link": "/api/v1/people/663753",
+        "nameSlug": "reiss-knehr-663753"
+      },
+      "toTeam": {
+        "id": 135,
+        "name": "San Diego Padres",
+        "link": "/api/v1/teams/135"
+      },
+      "date": "2021-02-12",
+      "effectiveDate": "2021-02-12",
+      "resolutionDate": "2021-02-12",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "San Diego Padres invited non-roster RHP Reiss Knehr to spring training."
     },
     {
       "id": 484251,
@@ -1444,6 +1444,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Reiss Knehr elected free agency."
+    },
+    {
+      "id": 953257,
+      "person": {
+        "id": 663753,
+        "fullName": "Reiss Knehr",
+        "link": "/api/v1/people/663753",
+        "nameSlug": "reiss-knehr-663753"
+      },
+      "toTeam": {
+        "id": 112,
+        "name": "Chicago Cubs",
+        "link": "/api/v1/teams/112"
+      },
+      "date": "2026-12-17",
+      "effectiveDate": "2026-12-17",
+      "resolutionDate": "2026-12-17",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Chicago Cubs signed free agent RHP Reiss Knehr to a minor league contract."
+    },
+    {
+      "id": 953258,
+      "person": {
+        "id": 663753,
+        "fullName": "Reiss Knehr",
+        "link": "/api/v1/people/663753",
+        "nameSlug": "reiss-knehr-663753"
+      },
+      "toTeam": {
+        "id": 451,
+        "name": "Iowa Cubs",
+        "link": "/api/v1/teams/451"
+      },
+      "date": "2026-12-17",
+      "effectiveDate": "2026-12-17",
+      "resolutionDate": "2026-12-17",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Reiss Knehr assigned to Iowa Cubs."
     }
   ]
 }

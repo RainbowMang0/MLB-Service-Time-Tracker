@@ -1,7 +1,7 @@
 {
   "player_id": 663989,
-  "fetched_at": "2026-11-22T19:09:26Z",
-  "checksum": "sha256:5bcabfe3d08e3b4aa0305bcf0a4ed56aab9ddcd53cd3f3205407c0694849624f",
+  "fetched_at": "2026-12-27T22:58:45Z",
+  "checksum": "sha256:85699921b3a82f57c75a3718bc4d894c46d83bc92671a72bf811134ba8b51c97",
   "transactions": [
     {
       "id": 235268,
@@ -388,26 +388,6 @@
       "description": "AFL East Fall Stars activated LHP Nick Vespi."
     },
     {
-      "id": 605936,
-      "person": {
-        "id": 663989,
-        "fullName": "Nick Vespi",
-        "link": "/api/v1/people/663989",
-        "nameSlug": "nick-vespi-663989"
-      },
-      "toTeam": {
-        "id": 110,
-        "name": "Baltimore Orioles",
-        "link": "/api/v1/teams/110"
-      },
-      "date": "2022-03-13",
-      "effectiveDate": "2022-03-13",
-      "resolutionDate": "2022-03-13",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "Baltimore Orioles invited non-roster LHP Nick Vespi to spring training."
-    },
-    {
       "id": 612619,
       "person": {
         "id": 663989,
@@ -426,6 +406,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "LHP Nick Vespi roster status changed by Baltimore Orioles."
+    },
+    {
+      "id": 605936,
+      "person": {
+        "id": 663989,
+        "fullName": "Nick Vespi",
+        "link": "/api/v1/people/663989",
+        "nameSlug": "nick-vespi-663989"
+      },
+      "toTeam": {
+        "id": 110,
+        "name": "Baltimore Orioles",
+        "link": "/api/v1/teams/110"
+      },
+      "date": "2022-03-13",
+      "effectiveDate": "2022-03-13",
+      "resolutionDate": "2022-03-13",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "Baltimore Orioles invited non-roster LHP Nick Vespi to spring training."
     },
     {
       "id": 621583,
@@ -1804,6 +1804,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "LHP Nick Vespi assigned to Leones del Escogido."
+    },
+    {
+      "id": 953379,
+      "person": {
+        "id": 663989,
+        "fullName": "Nick Vespi",
+        "link": "/api/v1/people/663989",
+        "nameSlug": "nick-vespi-663989"
+      },
+      "toTeam": {
+        "id": 686,
+        "name": "Criollos de Caguas",
+        "link": "/api/v1/teams/686"
+      },
+      "date": "2026-12-27",
+      "effectiveDate": "2026-12-27",
+      "resolutionDate": "2026-12-27",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Nick Vespi assigned to Criollos de Caguas."
     }
   ]
 }
