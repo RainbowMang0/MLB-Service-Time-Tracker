@@ -1,7 +1,7 @@
 {
   "player_id": 665482,
-  "fetched_at": "2026-12-14T08:34:06Z",
-  "checksum": "sha256:fe1a9737f7ea12aa6c371edad5b6b7fc69a0441f0329d234b8a300033906aa53",
+  "fetched_at": "2026-12-27T17:51:01Z",
+  "checksum": "sha256:d118182621b50eb6d6b8beae4b71fc88a92e9e863017d66c9a839f198f88cf1a",
   "transactions": [
     {
       "id": 235800,
@@ -2047,6 +2047,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Toros de Tijuana activated CF Gilberto Celestino from the reserve list."
+    },
+    {
+      "id": 953349,
+      "person": {
+        "id": 665482,
+        "fullName": "Gilberto Celestino",
+        "link": "/api/v1/people/665482",
+        "nameSlug": "gilberto-celestino-665482"
+      },
+      "toTeam": {
+        "id": 671,
+        "name": "Leones del Escogido",
+        "link": "/api/v1/teams/671"
+      },
+      "date": "2026-12-27",
+      "effectiveDate": "2026-12-27",
+      "resolutionDate": "2026-12-27",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "CF Gilberto Celestino assigned to Leones del Escogido."
     }
   ]
 }

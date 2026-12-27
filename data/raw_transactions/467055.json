@@ -1,7 +1,7 @@
 {
   "player_id": 467055,
-  "fetched_at": "2026-11-15T18:34:09Z",
-  "checksum": "sha256:33032fac460172ba19e465d5c72a685dbc865dde12ed8512dbdef5024dd0504d",
+  "fetched_at": "2026-12-27T17:51:01Z",
+  "checksum": "sha256:1ad7d4a178456a93a69b41a78d1a8b86168e23d2e892a2e410d74bdb5c05173c",
   "transactions": [
     {
       "id": 25690,
@@ -1660,6 +1660,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Navegantes del Magallanes activated 3B Pablo Sandoval."
+    },
+    {
+      "id": 953341,
+      "person": {
+        "id": 467055,
+        "fullName": "Pablo Sandoval",
+        "link": "/api/v1/people/467055",
+        "nameSlug": "pablo-sandoval-467055"
+      },
+      "toTeam": {
+        "id": 696,
+        "name": "Navegantes del Magallanes",
+        "link": "/api/v1/teams/696"
+      },
+      "date": "2026-12-27",
+      "effectiveDate": "2026-12-27",
+      "resolutionDate": "2026-12-27",
+      "typeCode": "REL",
+      "typeDesc": "Released",
+      "description": "Navegantes del Magallanes released 3B Pablo Sandoval."
     }
   ]
 }

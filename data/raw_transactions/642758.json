@@ -1,7 +1,7 @@
 {
   "player_id": 642758,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:214f2a295935d8fba7bfe3c211ec33c3fa4626b01dbc69d2efd3f1a0cee10031",
+  "fetched_at": "2026-12-27T17:51:01Z",
+  "checksum": "sha256:3c7b7895cd0f26dded521c4a62467d3704dc0f52c8d1bc1ba63a6bb1c1fbf384",
   "transactions": [
     {
       "id": 154770,
@@ -2087,6 +2087,26 @@
       "typeCode": "TR",
       "typeDesc": "Trade",
       "description": "Leones del Escogido traded RHP Domingo Acevedo to Toros del Este."
+    },
+    {
+      "id": 953240,
+      "person": {
+        "id": 642758,
+        "fullName": "Domingo Acevedo",
+        "link": "/api/v1/people/642758",
+        "nameSlug": "domingo-acevedo-642758"
+      },
+      "toTeam": {
+        "id": 693,
+        "name": "Cardenales de Lara",
+        "link": "/api/v1/teams/693"
+      },
+      "date": "2026-12-26",
+      "effectiveDate": "2026-12-26",
+      "resolutionDate": "2026-12-26",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Domingo Acevedo assigned to Cardenales de Lara."
     }
   ]
 }

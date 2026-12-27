@@ -1,6 +1,6 @@
 {
   "player_id": 686654,
-  "fetched_at": "2026-12-26T17:26:14Z",
+  "fetched_at": "2026-12-27T17:51:01Z",
   "checksum": "sha256:bc84092500dd5c2273249566292caf682d56114c706e44c0f4401902595793c8",
   "transactions": [
     {
@@ -84,6 +84,26 @@
       "description": "AZL Mariners activated RHP Ty Adcock from the 60-day injured list."
     },
     {
+      "id": 462544,
+      "person": {
+        "id": 686654,
+        "fullName": "Ty Adcock",
+        "link": "/api/v1/people/686654",
+        "nameSlug": "ty-adcock-686654"
+      },
+      "toTeam": {
+        "id": 525,
+        "name": "Charleston Dirty Birds",
+        "link": "/api/v1/teams/525"
+      },
+      "date": "2019-11-20",
+      "effectiveDate": "2019-11-20",
+      "resolutionDate": "2019-11-20",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Ty Adcock assigned to West Virginia Power."
+    },
+    {
       "id": 443089,
       "person": {
         "id": 686654,
@@ -106,26 +126,6 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Ty Adcock assigned to West Virginia Power from AZL Mariners."
-    },
-    {
-      "id": 462544,
-      "person": {
-        "id": 686654,
-        "fullName": "Ty Adcock",
-        "link": "/api/v1/people/686654",
-        "nameSlug": "ty-adcock-686654"
-      },
-      "toTeam": {
-        "id": 525,
-        "name": "Charleston Dirty Birds",
-        "link": "/api/v1/teams/525"
-      },
-      "date": "2019-11-20",
-      "effectiveDate": "2019-11-20",
-      "resolutionDate": "2019-11-20",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Ty Adcock assigned to West Virginia Power."
     },
     {
       "id": 464985,
@@ -388,26 +388,6 @@
       "description": "Peoria Javelinas activated RHP Ty Adcock."
     },
     {
-      "id": 677883,
-      "person": {
-        "id": 686654,
-        "fullName": "Ty Adcock",
-        "link": "/api/v1/people/686654",
-        "nameSlug": "ty-adcock-686654"
-      },
-      "toTeam": {
-        "id": 136,
-        "name": "Seattle Mariners",
-        "link": "/api/v1/teams/136"
-      },
-      "date": "2023-03-19",
-      "effectiveDate": "2023-03-19",
-      "resolutionDate": "2023-03-19",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "RHP Ty Adcock roster status changed by Seattle Mariners."
-    },
-    {
       "id": 676382,
       "person": {
         "id": 686654,
@@ -426,6 +406,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Ty Adcock assigned to Seattle Mariners."
+    },
+    {
+      "id": 677883,
+      "person": {
+        "id": 686654,
+        "fullName": "Ty Adcock",
+        "link": "/api/v1/people/686654",
+        "nameSlug": "ty-adcock-686654"
+      },
+      "toTeam": {
+        "id": 136,
+        "name": "Seattle Mariners",
+        "link": "/api/v1/teams/136"
+      },
+      "date": "2023-03-19",
+      "effectiveDate": "2023-03-19",
+      "resolutionDate": "2023-03-19",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "RHP Ty Adcock roster status changed by Seattle Mariners."
     },
     {
       "id": 681478,
@@ -719,6 +719,26 @@
       "description": "Toledo Mud Hens transferred RHP Ty Adcock to the Development List."
     },
     {
+      "id": 765118,
+      "person": {
+        "id": 686654,
+        "fullName": "Ty Adcock",
+        "link": "/api/v1/people/686654",
+        "nameSlug": "ty-adcock-686654"
+      },
+      "toTeam": {
+        "id": 512,
+        "name": "Toledo Mud Hens",
+        "link": "/api/v1/teams/512"
+      },
+      "date": "2024-04-23",
+      "effectiveDate": "2024-04-23",
+      "resolutionDate": "2024-04-23",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Toledo Mud Hens activated RHP Ty Adcock."
+    },
+    {
       "id": 772522,
       "person": {
         "id": 686654,
@@ -740,26 +760,6 @@
     },
     {
       "id": 765125,
-      "person": {
-        "id": 686654,
-        "fullName": "Ty Adcock",
-        "link": "/api/v1/people/686654",
-        "nameSlug": "ty-adcock-686654"
-      },
-      "toTeam": {
-        "id": 512,
-        "name": "Toledo Mud Hens",
-        "link": "/api/v1/teams/512"
-      },
-      "date": "2024-04-23",
-      "effectiveDate": "2024-04-23",
-      "resolutionDate": "2024-04-23",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Toledo Mud Hens activated RHP Ty Adcock."
-    },
-    {
-      "id": 765118,
       "person": {
         "id": 686654,
         "fullName": "Ty Adcock",
@@ -839,30 +839,6 @@
       "description": "Syracuse Mets activated RHP Ty Adcock."
     },
     {
-      "id": 773548,
-      "person": {
-        "id": 686654,
-        "fullName": "Ty Adcock",
-        "link": "/api/v1/people/686654",
-        "nameSlug": "ty-adcock-686654"
-      },
-      "fromTeam": {
-        "id": 116,
-        "name": "Detroit Tigers",
-        "link": "/api/v1/teams/116"
-      },
-      "toTeam": {
-        "id": 121,
-        "name": "New York Mets",
-        "link": "/api/v1/teams/121"
-      },
-      "date": "2024-05-23",
-      "effectiveDate": "2024-05-23",
-      "typeCode": "CLW",
-      "typeDesc": "Claimed Off Waivers",
-      "description": "New York Mets claimed RHP Ty Adcock off waivers from Detroit Tigers."
-    },
-    {
       "id": 773549,
       "person": {
         "id": 686654,
@@ -885,6 +861,30 @@
       "typeCode": "OPT",
       "typeDesc": "Optioned",
       "description": "New York Mets optioned RHP Ty Adcock to Syracuse Mets."
+    },
+    {
+      "id": 773548,
+      "person": {
+        "id": 686654,
+        "fullName": "Ty Adcock",
+        "link": "/api/v1/people/686654",
+        "nameSlug": "ty-adcock-686654"
+      },
+      "fromTeam": {
+        "id": 116,
+        "name": "Detroit Tigers",
+        "link": "/api/v1/teams/116"
+      },
+      "toTeam": {
+        "id": 121,
+        "name": "New York Mets",
+        "link": "/api/v1/teams/121"
+      },
+      "date": "2024-05-23",
+      "effectiveDate": "2024-05-23",
+      "typeCode": "CLW",
+      "typeDesc": "Claimed Off Waivers",
+      "description": "New York Mets claimed RHP Ty Adcock off waivers from Detroit Tigers."
     },
     {
       "id": 783180,
@@ -1469,7 +1469,7 @@
       "description": "El Paso Chihuahuas sent RHP Ty Adcock on a rehab assignment to ACL Padres."
     },
     {
-      "id": 915571,
+      "id": 910654,
       "person": {
         "id": 686654,
         "fullName": "Ty Adcock",
@@ -1494,7 +1494,7 @@
       "description": "El Paso Chihuahuas sent RHP Ty Adcock on a rehab assignment to Fort Wayne TinCaps."
     },
     {
-      "id": 910654,
+      "id": 915571,
       "person": {
         "id": 686654,
         "fullName": "Ty Adcock",

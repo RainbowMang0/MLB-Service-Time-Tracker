@@ -1,7 +1,7 @@
 {
   "player_id": 681808,
-  "fetched_at": "2026-12-14T08:49:26Z",
-  "checksum": "sha256:a191a31779eb12fc383ca4810eb6bb4762d0bd759726daa2dfc2148e9d3a99f8",
+  "fetched_at": "2026-12-27T17:51:01Z",
+  "checksum": "sha256:c19d653f61e3433bf8f3e7384c7721763199af41529538ee3edb9caea7824155",
   "transactions": [
     {
       "id": 359871,
@@ -1228,6 +1228,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Chris Vallimont assigned to Toros del Este."
+    },
+    {
+      "id": 953348,
+      "person": {
+        "id": 681808,
+        "fullName": "Chris Vallimont",
+        "link": "/api/v1/people/681808",
+        "nameSlug": "chris-vallimont-681808"
+      },
+      "toTeam": {
+        "id": 671,
+        "name": "Leones del Escogido",
+        "link": "/api/v1/teams/671"
+      },
+      "date": "2026-12-27",
+      "effectiveDate": "2026-12-27",
+      "resolutionDate": "2026-12-27",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Chris Vallimont assigned to Leones del Escogido."
     }
   ]
 }

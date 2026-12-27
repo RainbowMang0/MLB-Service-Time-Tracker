@@ -1,7 +1,7 @@
 {
   "player_id": 593525,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:a969dcc694d25d8edcd2f0faca9762110bd4fd587de7f115ecb8ab19fcaf364d",
+  "fetched_at": "2026-12-27T17:51:01Z",
+  "checksum": "sha256:0961498b34f3ccfae9f6a05e54cffd3179692d40c2dafc5b97c777ee80a32dee",
   "transactions": [
     {
       "id": 47283,
@@ -1448,6 +1448,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "SS Orlando Calixte assigned to Leones del Escogido."
+    },
+    {
+      "id": 953248,
+      "person": {
+        "id": 593525,
+        "fullName": "Orlando Calixte",
+        "link": "/api/v1/people/593525",
+        "nameSlug": "orlando-calixte-593525"
+      },
+      "toTeam": {
+        "id": 679,
+        "name": "Venados de Mazatlan",
+        "link": "/api/v1/teams/679"
+      },
+      "date": "2026-12-26",
+      "effectiveDate": "2026-12-26",
+      "resolutionDate": "2026-12-26",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS Orlando Calixte assigned to Venados de Mazatlan."
     }
   ]
 }

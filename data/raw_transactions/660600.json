@@ -1,7 +1,7 @@
 {
   "player_id": 660600,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:851767706796d325946f3049c57929369a609636302104df29bf8f4cb92a26de",
+  "fetched_at": "2026-12-27T17:51:01Z",
+  "checksum": "sha256:92799a8845e018f84d907a48c022d084c027f0b632b4828fe1a17ba8f9e81099",
   "transactions": [
     {
       "id": 369074,
@@ -1907,6 +1907,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Enoli Paredes assigned to Gigantes del Cibao."
+    },
+    {
+      "id": 953285,
+      "person": {
+        "id": 660600,
+        "fullName": "Enoli Paredes",
+        "link": "/api/v1/people/660600",
+        "nameSlug": "enoli-paredes-660600"
+      },
+      "toTeam": {
+        "id": 696,
+        "name": "Navegantes del Magallanes",
+        "link": "/api/v1/teams/696"
+      },
+      "date": "2026-12-26",
+      "effectiveDate": "2026-12-26",
+      "resolutionDate": "2026-12-26",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Enoli Paredes assigned to Navegantes del Magallanes."
     }
   ]
 }

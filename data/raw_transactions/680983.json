@@ -1,7 +1,7 @@
 {
   "player_id": 680983,
-  "fetched_at": "2026-12-16T20:51:11Z",
-  "checksum": "sha256:5a18d47080bc75b4024098c09d80847db16a27828fa5ae68d72d7fd73111d322",
+  "fetched_at": "2026-12-27T17:51:01Z",
+  "checksum": "sha256:116d781de4e4e092258ce12ebb7a8a5c3c4ed2f4ce9023fbaf64911e01f397be",
   "transactions": [
     {
       "id": 354476,
@@ -746,6 +746,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Kelvin Cáceres assigned to Gigantes del Cibao."
+    },
+    {
+      "id": 953350,
+      "person": {
+        "id": 680983,
+        "fullName": "Kelvin Cáceres",
+        "link": "/api/v1/people/680983",
+        "nameSlug": "kelvin-caceres-680983"
+      },
+      "toTeam": {
+        "id": 671,
+        "name": "Leones del Escogido",
+        "link": "/api/v1/teams/671"
+      },
+      "date": "2026-12-27",
+      "effectiveDate": "2026-12-27",
+      "resolutionDate": "2026-12-27",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Kelvin Cáceres assigned to Leones del Escogido."
     }
   ]
 }

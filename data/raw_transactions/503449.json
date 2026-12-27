@@ -1,7 +1,7 @@
 {
   "player_id": 503449,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:7b51d3ae4569ab80573f1f27e44ea2040b2abc6af2dcb181b186f9225bfa69ba",
+  "fetched_at": "2026-12-27T17:51:01Z",
+  "checksum": "sha256:b7ce20341cf9f272014fb475830b6333783f3afd7c5ec5db6d65a63c6db94b58",
   "transactions": [
     {
       "id": 26440,
@@ -1775,6 +1775,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Wily Peralta assigned to Gigantes del Cibao."
+    },
+    {
+      "id": 953359,
+      "person": {
+        "id": 503449,
+        "fullName": "Wily Peralta",
+        "link": "/api/v1/people/503449",
+        "nameSlug": "wily-peralta-503449"
+      },
+      "toTeam": {
+        "id": 667,
+        "name": "Aguilas Cibaenas",
+        "link": "/api/v1/teams/667"
+      },
+      "date": "2026-12-27",
+      "effectiveDate": "2026-12-27",
+      "resolutionDate": "2026-12-27",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Wily Peralta assigned to Aguilas Cibaenas."
     }
   ]
 }

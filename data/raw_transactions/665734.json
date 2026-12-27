@@ -1,7 +1,7 @@
 {
   "player_id": 665734,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:c9833ce85bb4d44c1c2365f2392b81d77152d7586beee12378e8c905fbc1a160",
+  "fetched_at": "2026-12-27T17:51:01Z",
+  "checksum": "sha256:c0e37d6d04ac446850b91dea7cbb50649b61fb652b51ced4e76729fd87e2eb59",
   "transactions": [
     {
       "id": 368017,
@@ -1118,6 +1118,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Acereros del Norte signed free agent RHP Angel Felipe."
+    },
+    {
+      "id": 953356,
+      "person": {
+        "id": 665734,
+        "fullName": "Angel Felipe",
+        "link": "/api/v1/people/665734",
+        "nameSlug": "angel-felipe-665734"
+      },
+      "toTeam": {
+        "id": 672,
+        "name": "Tigres del Licey",
+        "link": "/api/v1/teams/672"
+      },
+      "date": "2026-12-27",
+      "effectiveDate": "2026-12-27",
+      "resolutionDate": "2026-12-27",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Angel Felipe assigned to Tigres del Licey."
     }
   ]
 }

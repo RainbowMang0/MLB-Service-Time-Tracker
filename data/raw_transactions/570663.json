@@ -1,7 +1,7 @@
 {
   "player_id": 570663,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:3bbb49de85c720f6c911b0ff02cb5407b60b6c0dd8278545ea0fc7a830e244c2",
+  "fetched_at": "2026-12-27T17:51:01Z",
+  "checksum": "sha256:b85e367a18941adf3c6fb19177f546faa95fca1e01cf0e148ad19c077088551e",
   "transactions": [
     {
       "id": 7401,
@@ -1794,6 +1794,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Hansel Robles assigned to Gigantes del Cibao."
+    },
+    {
+      "id": 953324,
+      "person": {
+        "id": 570663,
+        "fullName": "Hansel Robles",
+        "link": "/api/v1/people/570663",
+        "nameSlug": "hansel-robles-570663"
+      },
+      "toTeam": {
+        "id": 699,
+        "name": "Tigres de Aragua",
+        "link": "/api/v1/teams/699"
+      },
+      "date": "2026-12-27",
+      "effectiveDate": "2026-12-27",
+      "resolutionDate": "2026-12-27",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Hansel Robles assigned to Tigres de Aragua."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 622569,
-  "fetched_at": "2026-11-22T23:56:03Z",
-  "checksum": "sha256:3cb720d0d34b0c0ab5315b4e9eeac332c0bf776aa416f27aa2d5b4af7a191cf0",
+  "fetched_at": "2026-12-27T17:51:01Z",
+  "checksum": "sha256:4e28d260811959a4dfaf54f9530a1ded682f5c4a8eec9778b5da514f07d6d1ea",
   "transactions": [
     {
       "id": 120555,
@@ -2522,6 +2522,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "OF Pablo Reyes elected free agency."
+    },
+    {
+      "id": 953363,
+      "person": {
+        "id": 622569,
+        "fullName": "Pablo Reyes",
+        "link": "/api/v1/people/622569",
+        "nameSlug": "pablo-reyes-622569"
+      },
+      "toTeam": {
+        "id": 667,
+        "name": "Aguilas Cibaenas",
+        "link": "/api/v1/teams/667"
+      },
+      "date": "2026-12-27",
+      "effectiveDate": "2026-12-27",
+      "resolutionDate": "2026-12-27",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "OF Pablo Reyes assigned to Aguilas Cibaenas."
     }
   ]
 }

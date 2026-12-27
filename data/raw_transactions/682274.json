@@ -1,7 +1,7 @@
 {
   "player_id": 682274,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:0295acbf93871b9c9c26282a9e18db61bb3d4a0148b7a603b3c7faf8f41baa9f",
+  "fetched_at": "2026-12-27T17:51:01Z",
+  "checksum": "sha256:0a04b1fb78ea511f7094fa8c70d21f9f5a6f43205d8316c7604f8881d5679f7b",
   "transactions": [
     {
       "id": 358350,
@@ -1494,6 +1494,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Yaramil Hiraldo assigned to Toros del Este."
+    },
+    {
+      "id": 953361,
+      "person": {
+        "id": 682274,
+        "fullName": "Yaramil Hiraldo",
+        "link": "/api/v1/people/682274",
+        "nameSlug": "yaramil-hiraldo-682274"
+      },
+      "toTeam": {
+        "id": 667,
+        "name": "Aguilas Cibaenas",
+        "link": "/api/v1/teams/667"
+      },
+      "date": "2026-12-27",
+      "effectiveDate": "2026-12-27",
+      "resolutionDate": "2026-12-27",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Yaramil Hiraldo assigned to Aguilas Cibaenas."
     }
   ]
 }

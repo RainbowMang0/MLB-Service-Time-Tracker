@@ -1,7 +1,7 @@
 {
   "player_id": 682622,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:610d613e1b7609f0f7845d8308e414facd5fb9d0fe1e77fbb4921f295c00afcb",
+  "fetched_at": "2026-12-27T17:51:01Z",
+  "checksum": "sha256:2d60f44a0995aa05a027d9381bd58f541fcdcd3cc9777ef4954ce05cf75e094c",
   "transactions": [
     {
       "id": 365792,
@@ -1258,6 +1258,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RF Noelvi Marte assigned to Gigantes del Cibao."
+    },
+    {
+      "id": 953353,
+      "person": {
+        "id": 682622,
+        "fullName": "Noelvi Marte",
+        "link": "/api/v1/people/682622",
+        "nameSlug": "noelvi-marte-682622"
+      },
+      "toTeam": {
+        "id": 672,
+        "name": "Tigres del Licey",
+        "link": "/api/v1/teams/672"
+      },
+      "date": "2026-12-27",
+      "effectiveDate": "2026-12-27",
+      "resolutionDate": "2026-12-27",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RF Noelvi Marte assigned to Tigres del Licey."
     }
   ]
 }

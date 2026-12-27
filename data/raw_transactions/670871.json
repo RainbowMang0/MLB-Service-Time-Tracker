@@ -1,6 +1,6 @@
 {
   "player_id": 670871,
-  "fetched_at": "2026-12-26T17:26:14Z",
+  "fetched_at": "2026-12-27T17:51:01Z",
   "checksum": "sha256:2fcea3d0f8fdbbf1b5dbc0d168939c932eb83f030d70f8a59a97003cf3da796f",
   "transactions": [
     {
@@ -416,26 +416,6 @@
       "description": "Tulsa Drillers activated RHP Guillermo Zuniga from the 7-day injured list."
     },
     {
-      "id": 612187,
-      "person": {
-        "id": 670871,
-        "fullName": "Guillo Zuñiga",
-        "link": "/api/v1/people/670871",
-        "nameSlug": "guillo-zuniga-670871"
-      },
-      "toTeam": {
-        "id": 119,
-        "name": "Los Angeles Dodgers",
-        "link": "/api/v1/teams/119"
-      },
-      "date": "2022-03-19",
-      "effectiveDate": "2022-03-19",
-      "resolutionDate": "2022-03-19",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "RHP Guillermo Zuniga roster status changed by Los Angeles Dodgers."
-    },
-    {
       "id": 607293,
       "person": {
         "id": 670871,
@@ -454,6 +434,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Guillermo Zuniga assigned to Los Angeles Dodgers."
+    },
+    {
+      "id": 612187,
+      "person": {
+        "id": 670871,
+        "fullName": "Guillo Zuñiga",
+        "link": "/api/v1/people/670871",
+        "nameSlug": "guillo-zuniga-670871"
+      },
+      "toTeam": {
+        "id": 119,
+        "name": "Los Angeles Dodgers",
+        "link": "/api/v1/teams/119"
+      },
+      "date": "2022-03-19",
+      "effectiveDate": "2022-03-19",
+      "resolutionDate": "2022-03-19",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "RHP Guillermo Zuniga roster status changed by Los Angeles Dodgers."
     },
     {
       "id": 645334,
@@ -1128,6 +1128,26 @@
       "description": "Los Angeles Angels released RHP Guillo Zuñiga."
     },
     {
+      "id": 809936,
+      "person": {
+        "id": 670871,
+        "fullName": "Guillo Zuñiga",
+        "link": "/api/v1/people/670871",
+        "nameSlug": "guillo-zuniga-670871"
+      },
+      "toTeam": {
+        "id": 143,
+        "name": "Philadelphia Phillies",
+        "link": "/api/v1/teams/143"
+      },
+      "date": "2024-12-13",
+      "effectiveDate": "2024-12-13",
+      "resolutionDate": "2024-12-13",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "RHP Guillo Zuñiga roster status changed by Philadelphia Phillies."
+    },
+    {
       "id": 808840,
       "person": {
         "id": 670871,
@@ -1166,26 +1186,6 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Guillo Zuñiga assigned to Lehigh Valley IronPigs."
-    },
-    {
-      "id": 809936,
-      "person": {
-        "id": 670871,
-        "fullName": "Guillo Zuñiga",
-        "link": "/api/v1/people/670871",
-        "nameSlug": "guillo-zuniga-670871"
-      },
-      "toTeam": {
-        "id": 143,
-        "name": "Philadelphia Phillies",
-        "link": "/api/v1/teams/143"
-      },
-      "date": "2024-12-13",
-      "effectiveDate": "2024-12-13",
-      "resolutionDate": "2024-12-13",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "RHP Guillo Zuñiga roster status changed by Philadelphia Phillies."
     },
     {
       "id": 867174,
@@ -1248,7 +1248,7 @@
       "description": "RHP Guillo Zuñiga assigned to Tacoma Rainiers."
     },
     {
-      "id": 892770,
+      "id": 867822,
       "person": {
         "id": 670871,
         "fullName": "Guillo Zuñiga",
@@ -1268,7 +1268,7 @@
       "description": "Tacoma Rainiers activated RHP Guillo Zuñiga."
     },
     {
-      "id": 867822,
+      "id": 892770,
       "person": {
         "id": 670871,
         "fullName": "Guillo Zuñiga",

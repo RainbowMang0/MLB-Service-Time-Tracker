@@ -1,7 +1,7 @@
 {
   "player_id": 673111,
-  "fetched_at": "2026-11-30T00:56:54Z",
-  "checksum": "sha256:bc4d8f80477c1b11240ba3dc684018ef09d36765a5af73139394a55b515e35ac",
+  "fetched_at": "2026-12-27T17:51:01Z",
+  "checksum": "sha256:51bc95216e3e351defd0fe33d178b8018a6aa749bf04f6eb884d5cc4e49354f6",
   "transactions": [
     {
       "id": 293573,
@@ -620,6 +620,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Gigantes del Cibao activated LHP José Lopez."
+    },
+    {
+      "id": 953358,
+      "person": {
+        "id": 673111,
+        "fullName": "José Lopez",
+        "link": "/api/v1/people/673111",
+        "nameSlug": "jose-lopez-673111"
+      },
+      "toTeam": {
+        "id": 672,
+        "name": "Tigres del Licey",
+        "link": "/api/v1/teams/672"
+      },
+      "date": "2026-12-27",
+      "effectiveDate": "2026-12-27",
+      "resolutionDate": "2026-12-27",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP José Lopez assigned to Tigres del Licey."
     }
   ]
 }

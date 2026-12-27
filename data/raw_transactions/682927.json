@@ -1,7 +1,7 @@
 {
   "player_id": 682927,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:add1700d4afc3c99871641a942b8899563e0c673ae134733a1e849528ae04d8a",
+  "fetched_at": "2026-12-27T17:51:01Z",
+  "checksum": "sha256:ca870055f15b1ee9c5fe9974845be25867f13f492f3c1336afa00665d2b99ab1",
   "transactions": [
     {
       "id": 371324,
@@ -1355,6 +1355,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Toros del Este activated RF Ronny Simon."
+    },
+    {
+      "id": 953335,
+      "person": {
+        "id": 682927,
+        "fullName": "Ronny Simon",
+        "link": "/api/v1/people/682927",
+        "nameSlug": "ronny-simon-682927"
+      },
+      "toTeam": {
+        "id": 669,
+        "name": "Estrellas Orientales",
+        "link": "/api/v1/teams/669"
+      },
+      "date": "2026-12-27",
+      "effectiveDate": "2026-12-27",
+      "resolutionDate": "2026-12-27",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RF Ronny Simon assigned to Estrellas Orientales."
     }
   ]
 }

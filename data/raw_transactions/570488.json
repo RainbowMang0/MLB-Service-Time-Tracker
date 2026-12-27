@@ -1,7 +1,7 @@
 {
   "player_id": 570488,
-  "fetched_at": "2026-12-04T20:25:43Z",
-  "checksum": "sha256:d33ace8d785372989ea17f2e3cda20db6e1c4828e6e07153f3fcf3cf2f11e5de",
+  "fetched_at": "2026-12-27T17:51:01Z",
+  "checksum": "sha256:d72c4eb7ca75ba3fab9d566f328e7d1f2197b4fdd4245c2dda03e140d471f8f6",
   "transactions": [
     {
       "id": 7130,
@@ -2224,6 +2224,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Phillips Valdez assigned to LIDOM All-Stars."
+    },
+    {
+      "id": 953354,
+      "person": {
+        "id": 570488,
+        "fullName": "Phillips Valdez",
+        "link": "/api/v1/people/570488",
+        "nameSlug": "phillips-valdez-570488"
+      },
+      "toTeam": {
+        "id": 672,
+        "name": "Tigres del Licey",
+        "link": "/api/v1/teams/672"
+      },
+      "date": "2026-12-27",
+      "effectiveDate": "2026-12-27",
+      "resolutionDate": "2026-12-27",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Phillips Valdez assigned to Tigres del Licey."
     }
   ]
 }

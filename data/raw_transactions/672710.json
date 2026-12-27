@@ -1,7 +1,7 @@
 {
   "player_id": 672710,
-  "fetched_at": "2026-11-18T20:05:22Z",
-  "checksum": "sha256:b87c0c8ca7e6472abf393f326de588886ee8e176706d36d26a2baca47cb3c79f",
+  "fetched_at": "2026-12-27T17:51:01Z",
+  "checksum": "sha256:365dbd96eb788bf95905bce7b3bedda0c9c8451196ad76d5d0bf95ac0d8a18ef",
   "transactions": [
     {
       "id": 290533,
@@ -1400,6 +1400,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Roansy Contreras assigned to Toros del Este."
+    },
+    {
+      "id": 953347,
+      "person": {
+        "id": 672710,
+        "fullName": "Roansy Contreras",
+        "link": "/api/v1/people/672710",
+        "nameSlug": "roansy-contreras-672710"
+      },
+      "toTeam": {
+        "id": 671,
+        "name": "Leones del Escogido",
+        "link": "/api/v1/teams/671"
+      },
+      "date": "2026-12-27",
+      "effectiveDate": "2026-12-27",
+      "resolutionDate": "2026-12-27",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Roansy Contreras assigned to Leones del Escogido."
     }
   ]
 }

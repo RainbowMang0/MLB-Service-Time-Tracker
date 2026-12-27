@@ -1,7 +1,7 @@
 {
   "player_id": 665839,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:2db2939cc6bfaaadf3b28a46a6ee05f68b2e73302103d1195a46a28d5590976f",
+  "fetched_at": "2026-12-27T17:51:01Z",
+  "checksum": "sha256:ead39ef07c97895858a0d4cac1b22a5d2107f31863eb315474f0ec34135e5bb1",
   "transactions": [
     {
       "id": 248976,
@@ -1581,6 +1581,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "1B Enmanuel Valdez elected free agency."
+    },
+    {
+      "id": 953323,
+      "person": {
+        "id": 665839,
+        "fullName": "Enmanuel Valdez",
+        "link": "/api/v1/people/665839",
+        "nameSlug": "enmanuel-valdez-665839"
+      },
+      "toTeam": {
+        "id": 699,
+        "name": "Tigres de Aragua",
+        "link": "/api/v1/teams/699"
+      },
+      "date": "2026-12-27",
+      "effectiveDate": "2026-12-27",
+      "resolutionDate": "2026-12-27",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "1B Enmanuel Valdez assigned to Tigres de Aragua."
     }
   ]
 }

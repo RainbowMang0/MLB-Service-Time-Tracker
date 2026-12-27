@@ -1,7 +1,7 @@
 {
   "player_id": 642584,
-  "fetched_at": "2026-12-04T20:25:43Z",
-  "checksum": "sha256:5f21b684f1ce93449064175c23ded2e09a81ee064ec9c082b7cdad3733c3b2c6",
+  "fetched_at": "2026-12-27T17:51:01Z",
+  "checksum": "sha256:96e1771edc73f8263a7f44089b039f1e686a0d4690fca4ea0ad8ec51cd2ab929",
   "transactions": [
     {
       "id": 370529,
@@ -1280,6 +1280,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Franklyn Kilome assigned to Navegantes del Magallanes."
+    },
+    {
+      "id": 953340,
+      "person": {
+        "id": 642584,
+        "fullName": "Franklyn Kilome",
+        "link": "/api/v1/people/642584",
+        "nameSlug": "franklyn-kilome-642584"
+      },
+      "toTeam": {
+        "id": 696,
+        "name": "Navegantes del Magallanes",
+        "link": "/api/v1/teams/696"
+      },
+      "date": "2026-12-27",
+      "effectiveDate": "2026-12-27",
+      "resolutionDate": "2026-12-27",
+      "typeCode": "REL",
+      "typeDesc": "Released",
+      "description": "Navegantes del Magallanes released RHP Franklyn Kilome."
     }
   ]
 }

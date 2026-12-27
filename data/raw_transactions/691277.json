@@ -1,7 +1,7 @@
 {
   "player_id": 691277,
-  "fetched_at": "2026-12-03T14:38:22Z",
-  "checksum": "sha256:4da184e8b7bcc7a58c8773c038f59c89bb520272f5991f45db3b2aad5c6fe7a2",
+  "fetched_at": "2026-12-27T17:51:01Z",
+  "checksum": "sha256:db649056631f0759c089fea88f14aed0122f3b8c843fa976f29cfec8ab073a27",
   "transactions": [
     {
       "id": 415056,
@@ -1084,6 +1084,26 @@
       "typeCode": "NUM",
       "typeDesc": "Number Change",
       "description": "1B Deyvison De Los Santos changed number to 21."
+    },
+    {
+      "id": 953338,
+      "person": {
+        "id": 691277,
+        "fullName": "Deyvison De Los Santos",
+        "link": "/api/v1/people/691277",
+        "nameSlug": "deyvison-de-los-santos-691277"
+      },
+      "toTeam": {
+        "id": 669,
+        "name": "Estrellas Orientales",
+        "link": "/api/v1/teams/669"
+      },
+      "date": "2026-12-27",
+      "effectiveDate": "2026-12-27",
+      "resolutionDate": "2026-12-27",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "1B Deyvison De Los Santos assigned to Estrellas Orientales."
     }
   ]
 }

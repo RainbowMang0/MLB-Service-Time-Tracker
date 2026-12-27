@@ -1,7 +1,7 @@
 {
   "player_id": 660896,
-  "fetched_at": "2026-12-23T18:45:43Z",
-  "checksum": "sha256:0918f5d095ea7418d94c711eaf190713e1f4c3d371c4ea4033e453929423bd36",
+  "fetched_at": "2026-12-27T17:51:01Z",
+  "checksum": "sha256:20cf6dc3225af205a1ed3e8eacd94dfed2312e0a402f79dee8a3b9002ecac0af",
   "transactions": [
     {
       "id": 370539,
@@ -1652,6 +1652,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Jorge Alcala assigned to Aguilas Cibaenas."
+    },
+    {
+      "id": 953246,
+      "person": {
+        "id": 660896,
+        "fullName": "Jorge Alcala",
+        "link": "/api/v1/people/660896",
+        "nameSlug": "jorge-alcala-660896"
+      },
+      "toTeam": {
+        "id": 698,
+        "name": "Tiburones de La Guaira",
+        "link": "/api/v1/teams/698"
+      },
+      "date": "2026-12-26",
+      "effectiveDate": "2026-12-26",
+      "resolutionDate": "2026-12-26",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Jorge Alcala assigned to Tiburones de La Guaira."
     }
   ]
 }

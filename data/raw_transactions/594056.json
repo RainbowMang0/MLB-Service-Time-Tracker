@@ -1,7 +1,7 @@
 {
   "player_id": 594056,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:773d3ddd184931c1d09fc3b09214884643cc0d7166ef6ec35a3ca502df503623",
+  "fetched_at": "2026-12-27T17:51:01Z",
+  "checksum": "sha256:17e141f731bd7303a14e7d33d38b7d964a9a00e38044b93109c745d26d32c797",
   "transactions": [
     {
       "id": 48714,
@@ -1992,6 +1992,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "LHP Reymin Guduan assigned to Toros del Este."
+    },
+    {
+      "id": 953351,
+      "person": {
+        "id": 594056,
+        "fullName": "Reymin Guduan",
+        "link": "/api/v1/people/594056",
+        "nameSlug": "reymin-guduan-594056"
+      },
+      "toTeam": {
+        "id": 671,
+        "name": "Leones del Escogido",
+        "link": "/api/v1/teams/671"
+      },
+      "date": "2026-12-27",
+      "effectiveDate": "2026-12-27",
+      "resolutionDate": "2026-12-27",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Reymin Guduan assigned to Leones del Escogido."
     }
   ]
 }
