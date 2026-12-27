@@ -1,7 +1,7 @@
 {
   "player_id": 646242,
-  "fetched_at": "2026-11-15T18:34:09Z",
-  "checksum": "sha256:bd2ec7c5e2a5f2e4ac083548ab45b4018958ac37407c8fe2504bfba14963236b",
+  "fetched_at": "2026-12-27T22:51:00Z",
+  "checksum": "sha256:a9b498afa166b576746a5ce3c327ad5ba20d8ac90a9463b384f02d7af5218fa2",
   "transactions": [
     {
       "id": 167578,
@@ -1272,26 +1272,6 @@
       "description": "LHP Jhonathan Diaz elected free agency."
     },
     {
-      "id": 739664,
-      "person": {
-        "id": 646242,
-        "fullName": "Jhonathan Díaz",
-        "link": "/api/v1/people/646242",
-        "nameSlug": "jhonathan-diaz-646242"
-      },
-      "toTeam": {
-        "id": 136,
-        "name": "Seattle Mariners",
-        "link": "/api/v1/teams/136"
-      },
-      "date": "2024-02-07",
-      "effectiveDate": "2024-02-07",
-      "resolutionDate": "2024-02-07",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Seattle Mariners signed free agent LHP Jhonathan Diaz to a minor league contract and invited him to spring training."
-    },
-    {
       "id": 739665,
       "person": {
         "id": 646242,
@@ -1312,28 +1292,24 @@
       "description": "LHP Jhonathan Diaz assigned to Tacoma Rainiers."
     },
     {
-      "id": 773402,
+      "id": 739664,
       "person": {
         "id": 646242,
         "fullName": "Jhonathan Díaz",
         "link": "/api/v1/people/646242",
         "nameSlug": "jhonathan-diaz-646242"
       },
-      "fromTeam": {
-        "id": 529,
-        "name": "Tacoma Rainiers",
-        "link": "/api/v1/teams/529"
-      },
       "toTeam": {
         "id": 136,
         "name": "Seattle Mariners",
         "link": "/api/v1/teams/136"
       },
-      "date": "2024-05-22",
-      "effectiveDate": "2024-05-22",
-      "typeCode": "SE",
-      "typeDesc": "Selected",
-      "description": "Seattle Mariners selected the contract of LHP Jhonathan Diaz from Tacoma Rainiers."
+      "date": "2024-02-07",
+      "effectiveDate": "2024-02-07",
+      "resolutionDate": "2024-02-07",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Seattle Mariners signed free agent LHP Jhonathan Diaz to a minor league contract and invited him to spring training."
     },
     {
       "id": 773403,
@@ -1358,6 +1334,30 @@
       "typeCode": "OPT",
       "typeDesc": "Optioned",
       "description": "Seattle Mariners optioned LHP Jhonathan Diaz to Tacoma Rainiers."
+    },
+    {
+      "id": 773402,
+      "person": {
+        "id": 646242,
+        "fullName": "Jhonathan Díaz",
+        "link": "/api/v1/people/646242",
+        "nameSlug": "jhonathan-diaz-646242"
+      },
+      "fromTeam": {
+        "id": 529,
+        "name": "Tacoma Rainiers",
+        "link": "/api/v1/teams/529"
+      },
+      "toTeam": {
+        "id": 136,
+        "name": "Seattle Mariners",
+        "link": "/api/v1/teams/136"
+      },
+      "date": "2024-05-22",
+      "effectiveDate": "2024-05-22",
+      "typeCode": "SE",
+      "typeDesc": "Selected",
+      "description": "Seattle Mariners selected the contract of LHP Jhonathan Diaz from Tacoma Rainiers."
     },
     {
       "id": 779389,
@@ -1940,26 +1940,6 @@
       "description": "LHP Jhonathan Díaz assigned to Tacoma Rainiers."
     },
     {
-      "id": 897518,
-      "person": {
-        "id": 646242,
-        "fullName": "Jhonathan Díaz",
-        "link": "/api/v1/people/646242",
-        "nameSlug": "jhonathan-diaz-646242"
-      },
-      "toTeam": {
-        "id": 136,
-        "name": "Seattle Mariners",
-        "link": "/api/v1/teams/136"
-      },
-      "date": "2026-02-09",
-      "effectiveDate": "2026-02-09",
-      "resolutionDate": "2026-02-09",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "LHP Jhonathan Díaz roster status changed by Seattle Mariners."
-    },
-    {
       "id": 886466,
       "person": {
         "id": 646242,
@@ -1978,6 +1958,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Seattle Mariners signed free agent LHP Jhonathan Díaz."
+    },
+    {
+      "id": 897518,
+      "person": {
+        "id": 646242,
+        "fullName": "Jhonathan Díaz",
+        "link": "/api/v1/people/646242",
+        "nameSlug": "jhonathan-diaz-646242"
+      },
+      "toTeam": {
+        "id": 136,
+        "name": "Seattle Mariners",
+        "link": "/api/v1/teams/136"
+      },
+      "date": "2026-02-09",
+      "effectiveDate": "2026-02-09",
+      "resolutionDate": "2026-02-09",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "LHP Jhonathan Díaz roster status changed by Seattle Mariners."
     },
     {
       "id": 886468,
@@ -2206,6 +2206,46 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "LHP Jhonathan Díaz assigned to Navegantes del Magallanes."
+    },
+    {
+      "id": 953321,
+      "person": {
+        "id": 646242,
+        "fullName": "Jhonathan Díaz",
+        "link": "/api/v1/people/646242",
+        "nameSlug": "jhonathan-diaz-646242"
+      },
+      "toTeam": {
+        "id": 422,
+        "name": "Buffalo Bisons",
+        "link": "/api/v1/teams/422"
+      },
+      "date": "2026-12-16",
+      "effectiveDate": "2026-12-16",
+      "resolutionDate": "2026-12-16",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Jhonathan Díaz assigned to Buffalo Bisons."
+    },
+    {
+      "id": 953320,
+      "person": {
+        "id": 646242,
+        "fullName": "Jhonathan Díaz",
+        "link": "/api/v1/people/646242",
+        "nameSlug": "jhonathan-diaz-646242"
+      },
+      "toTeam": {
+        "id": 141,
+        "name": "Toronto Blue Jays",
+        "link": "/api/v1/teams/141"
+      },
+      "date": "2026-12-16",
+      "effectiveDate": "2026-12-16",
+      "resolutionDate": "2026-12-16",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Toronto Blue Jays signed free agent LHP Jhonathan Díaz to a minor league contract."
     }
   ]
 }

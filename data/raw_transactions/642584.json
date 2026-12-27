@@ -1,7 +1,7 @@
 {
   "player_id": 642584,
-  "fetched_at": "2026-12-27T17:51:01Z",
-  "checksum": "sha256:96e1771edc73f8263a7f44089b039f1e686a0d4690fca4ea0ad8ec51cd2ab929",
+  "fetched_at": "2026-12-27T22:51:00Z",
+  "checksum": "sha256:9491c795438eea030704a1065f24b5b788a346d60d5c39c2ed24d6eea36c58aa",
   "transactions": [
     {
       "id": 370529,
@@ -703,7 +703,7 @@
       "description": "New York Mets recalled RHP Franklyn Kilome from Mets Alternate Training Site."
     },
     {
-      "id": 455956,
+      "id": 471244,
       "person": {
         "id": 642584,
         "fullName": "Franklyn Kilome",
@@ -723,7 +723,7 @@
       "description": "RHP Franklyn Kilome assigned to Leones del Escogido."
     },
     {
-      "id": 471244,
+      "id": 455956,
       "person": {
         "id": 642584,
         "fullName": "Franklyn Kilome",
@@ -875,26 +875,6 @@
       "description": "Syracuse Mets activated RHP Franklyn Kilome from the 7-day injured list."
     },
     {
-      "id": 522612,
-      "person": {
-        "id": 642584,
-        "fullName": "Franklyn Kilome",
-        "link": "/api/v1/people/642584",
-        "nameSlug": "franklyn-kilome-642584"
-      },
-      "toTeam": {
-        "id": 671,
-        "name": "Leones del Escogido",
-        "link": "/api/v1/teams/671"
-      },
-      "date": "2021-10-27",
-      "effectiveDate": "2021-10-27",
-      "resolutionDate": "2021-10-27",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Franklyn Kilome assigned to Leones del Escogido."
-    },
-    {
       "id": 604123,
       "person": {
         "id": 642584,
@@ -913,6 +893,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Leones del Escogido activated RHP Franklyn Kilome."
+    },
+    {
+      "id": 522612,
+      "person": {
+        "id": 642584,
+        "fullName": "Franklyn Kilome",
+        "link": "/api/v1/people/642584",
+        "nameSlug": "franklyn-kilome-642584"
+      },
+      "toTeam": {
+        "id": 671,
+        "name": "Leones del Escogido",
+        "link": "/api/v1/teams/671"
+      },
+      "date": "2021-10-27",
+      "effectiveDate": "2021-10-27",
+      "resolutionDate": "2021-10-27",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Franklyn Kilome assigned to Leones del Escogido."
     },
     {
       "id": 524376,
@@ -1042,26 +1042,6 @@
       "description": "RHP Franklyn Kilome assigned to Rochester Red Wings from Harrisburg Senators."
     },
     {
-      "id": 670886,
-      "person": {
-        "id": 642584,
-        "fullName": "Franklyn Kilome",
-        "link": "/api/v1/people/642584",
-        "nameSlug": "franklyn-kilome-642584"
-      },
-      "toTeam": {
-        "id": 671,
-        "name": "Leones del Escogido",
-        "link": "/api/v1/teams/671"
-      },
-      "date": "2022-10-28",
-      "effectiveDate": "2022-10-28",
-      "resolutionDate": "2022-10-28",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Leones del Escogido activated RHP Franklyn Kilome."
-    },
-    {
       "id": 657179,
       "person": {
         "id": 642584,
@@ -1080,6 +1060,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Franklyn Kilome assigned to Leones del Escogido."
+    },
+    {
+      "id": 670886,
+      "person": {
+        "id": 642584,
+        "fullName": "Franklyn Kilome",
+        "link": "/api/v1/people/642584",
+        "nameSlug": "franklyn-kilome-642584"
+      },
+      "toTeam": {
+        "id": 671,
+        "name": "Leones del Escogido",
+        "link": "/api/v1/teams/671"
+      },
+      "date": "2022-10-28",
+      "effectiveDate": "2022-10-28",
+      "resolutionDate": "2022-10-28",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Leones del Escogido activated RHP Franklyn Kilome."
     },
     {
       "id": 683028,
@@ -1282,7 +1282,7 @@
       "description": "RHP Franklyn Kilome assigned to Navegantes del Magallanes."
     },
     {
-      "id": 953340,
+      "id": 953369,
       "person": {
         "id": 642584,
         "fullName": "Franklyn Kilome",
@@ -1294,12 +1294,12 @@
         "name": "Navegantes del Magallanes",
         "link": "/api/v1/teams/696"
       },
-      "date": "2026-12-27",
-      "effectiveDate": "2026-12-27",
-      "resolutionDate": "2026-12-27",
-      "typeCode": "REL",
-      "typeDesc": "Released",
-      "description": "Navegantes del Magallanes released RHP Franklyn Kilome."
+      "date": "2026-12-03",
+      "effectiveDate": "2026-12-03",
+      "resolutionDate": "2026-12-03",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Navegantes del Magallanes activated RHP Franklyn Kilome."
     }
   ]
 }
