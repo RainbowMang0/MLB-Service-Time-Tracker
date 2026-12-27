@@ -1,7 +1,7 @@
 {
   "player_id": 570560,
-  "fetched_at": "2026-12-20T21:39:04Z",
-  "checksum": "sha256:c16a2b8444de4d6e07e04373ba9a1d7f9b8299d4fb44e3b4689e6a0de47596bd",
+  "fetched_at": "2026-12-27T22:27:50Z",
+  "checksum": "sha256:01978ea4979bd05e78be216d69a3a59632be4187abec3d0b5d673decec772560",
   "transactions": [
     {
       "id": 7247,
@@ -897,6 +897,26 @@
       "description": "Chicago White Sox selected the contract of 2B Yolmer Sanchez from White Sox Alternate Training Site."
     },
     {
+      "id": 470221,
+      "person": {
+        "id": 570560,
+        "fullName": "Yolmer Sánchez",
+        "link": "/api/v1/people/570560",
+        "nameSlug": "yolmer-sanchez-570560"
+      },
+      "toTeam": {
+        "id": 110,
+        "name": "Baltimore Orioles",
+        "link": "/api/v1/teams/110"
+      },
+      "date": "2020-10-30",
+      "effectiveDate": "2020-10-30",
+      "resolutionDate": "2020-10-30",
+      "typeCode": "CLW",
+      "typeDesc": "Claimed Off Waivers",
+      "description": "Baltimore Orioles claimed 2B Yolmer Sanchez off waivers from ."
+    },
+    {
       "id": 454479,
       "person": {
         "id": 570560,
@@ -919,26 +939,6 @@
       "typeCode": "CLW",
       "typeDesc": "Claimed Off Waivers",
       "description": "Baltimore Orioles claimed 2B Yolmer Sanchez off waivers from Chicago White Sox."
-    },
-    {
-      "id": 470221,
-      "person": {
-        "id": 570560,
-        "fullName": "Yolmer Sánchez",
-        "link": "/api/v1/people/570560",
-        "nameSlug": "yolmer-sanchez-570560"
-      },
-      "toTeam": {
-        "id": 110,
-        "name": "Baltimore Orioles",
-        "link": "/api/v1/teams/110"
-      },
-      "date": "2020-10-30",
-      "effectiveDate": "2020-10-30",
-      "resolutionDate": "2020-10-30",
-      "typeCode": "CLW",
-      "typeDesc": "Claimed Off Waivers",
-      "description": "Baltimore Orioles claimed 2B Yolmer Sanchez off waivers from ."
     },
     {
       "id": 474113,
@@ -1021,26 +1021,6 @@
       "description": "2B Yolmer Sanchez assigned to Gwinnett Stripers."
     },
     {
-      "id": 489879,
-      "person": {
-        "id": 570560,
-        "fullName": "Yolmer Sánchez",
-        "link": "/api/v1/people/570560",
-        "nameSlug": "yolmer-sanchez-570560"
-      },
-      "toTeam": {
-        "id": 431,
-        "name": "Gwinnett Stripers",
-        "link": "/api/v1/teams/431"
-      },
-      "date": "2021-05-04",
-      "effectiveDate": "2021-05-04",
-      "resolutionDate": "2021-05-04",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "2B Yolmer Sanchez assigned to Gwinnett Stripers."
-    },
-    {
       "id": 484448,
       "person": {
         "id": 570560,
@@ -1065,6 +1045,26 @@
       "description": "2B Yolmer Sanchez assigned to Gwinnett Stripers from Braves Alternate Training Site."
     },
     {
+      "id": 489879,
+      "person": {
+        "id": 570560,
+        "fullName": "Yolmer Sánchez",
+        "link": "/api/v1/people/570560",
+        "nameSlug": "yolmer-sanchez-570560"
+      },
+      "toTeam": {
+        "id": 431,
+        "name": "Gwinnett Stripers",
+        "link": "/api/v1/teams/431"
+      },
+      "date": "2021-05-04",
+      "effectiveDate": "2021-05-04",
+      "resolutionDate": "2021-05-04",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "2B Yolmer Sanchez assigned to Gwinnett Stripers."
+    },
+    {
       "id": 523812,
       "person": {
         "id": 570560,
@@ -1085,7 +1085,7 @@
       "description": "2B Yolmer Sanchez elected free agency."
     },
     {
-      "id": 612581,
+      "id": 603655,
       "person": {
         "id": 570560,
         "fullName": "Yolmer Sánchez",
@@ -1100,9 +1100,9 @@
       "date": "2022-02-09",
       "effectiveDate": "2022-02-09",
       "resolutionDate": "2022-02-09",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "2B Yolmer Sanchez roster status changed by Boston Red Sox."
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Boston Red Sox signed free agent 2B Yolmer Sanchez to a minor league contract and invited him to spring training."
     },
     {
       "id": 603656,
@@ -1125,7 +1125,7 @@
       "description": "2B Yolmer Sanchez assigned to Worcester Red Sox."
     },
     {
-      "id": 603655,
+      "id": 612581,
       "person": {
         "id": 570560,
         "fullName": "Yolmer Sánchez",
@@ -1140,9 +1140,9 @@
       "date": "2022-02-09",
       "effectiveDate": "2022-02-09",
       "resolutionDate": "2022-02-09",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Boston Red Sox signed free agent 2B Yolmer Sanchez to a minor league contract and invited him to spring training."
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "2B Yolmer Sanchez roster status changed by Boston Red Sox."
     },
     {
       "id": 633496,
@@ -1363,26 +1363,6 @@
       "description": "2B Yolmer Sanchez elected free agency."
     },
     {
-      "id": 657489,
-      "person": {
-        "id": 570560,
-        "fullName": "Yolmer Sánchez",
-        "link": "/api/v1/people/570560",
-        "nameSlug": "yolmer-sanchez-570560"
-      },
-      "toTeam": {
-        "id": 698,
-        "name": "Tiburones de La Guaira",
-        "link": "/api/v1/teams/698"
-      },
-      "date": "2022-10-31",
-      "effectiveDate": "2022-10-31",
-      "resolutionDate": "2022-10-31",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "2B Yolmer Sanchez assigned to Tiburones de La Guaira."
-    },
-    {
       "id": 666505,
       "person": {
         "id": 570560,
@@ -1403,7 +1383,7 @@
       "description": "Tiburones de La Guaira activated 2B Carlos Sanchez."
     },
     {
-      "id": 666506,
+      "id": 657489,
       "person": {
         "id": 570560,
         "fullName": "Yolmer Sánchez",
@@ -1411,16 +1391,16 @@
         "nameSlug": "yolmer-sanchez-570560"
       },
       "toTeam": {
-        "id": 144,
-        "name": "Atlanta Braves",
-        "link": "/api/v1/teams/144"
+        "id": 698,
+        "name": "Tiburones de La Guaira",
+        "link": "/api/v1/teams/698"
       },
-      "date": "2023-01-23",
-      "effectiveDate": "2023-01-23",
-      "resolutionDate": "2023-01-23",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Atlanta Braves signed free agent 2B Carlos Sanchez to a minor league contract."
+      "date": "2022-10-31",
+      "effectiveDate": "2022-10-31",
+      "resolutionDate": "2022-10-31",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "2B Yolmer Sanchez assigned to Tiburones de La Guaira."
     },
     {
       "id": 678947,
@@ -1441,6 +1421,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "2B Yolmer Sanchez roster status changed by Atlanta Braves."
+    },
+    {
+      "id": 666506,
+      "person": {
+        "id": 570560,
+        "fullName": "Yolmer Sánchez",
+        "link": "/api/v1/people/570560",
+        "nameSlug": "yolmer-sanchez-570560"
+      },
+      "toTeam": {
+        "id": 144,
+        "name": "Atlanta Braves",
+        "link": "/api/v1/teams/144"
+      },
+      "date": "2023-01-23",
+      "effectiveDate": "2023-01-23",
+      "resolutionDate": "2023-01-23",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Atlanta Braves signed free agent 2B Carlos Sanchez to a minor league contract."
     },
     {
       "id": 666507,
@@ -1483,26 +1483,6 @@
       "description": "2B Yolmer Sánchez elected free agency."
     },
     {
-      "id": 737612,
-      "person": {
-        "id": 570560,
-        "fullName": "Yolmer Sánchez",
-        "link": "/api/v1/people/570560",
-        "nameSlug": "yolmer-sanchez-570560"
-      },
-      "toTeam": {
-        "id": 552,
-        "name": "Syracuse Mets",
-        "link": "/api/v1/teams/552"
-      },
-      "date": "2024-01-15",
-      "effectiveDate": "2024-01-15",
-      "resolutionDate": "2024-01-15",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "2B Yolmer Sánchez assigned to Syracuse Mets."
-    },
-    {
       "id": 737613,
       "person": {
         "id": 570560,
@@ -1521,6 +1501,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "New York Mets signed free agent 2B Yolmer Sánchez to a minor league contract."
+    },
+    {
+      "id": 737612,
+      "person": {
+        "id": 570560,
+        "fullName": "Yolmer Sánchez",
+        "link": "/api/v1/people/570560",
+        "nameSlug": "yolmer-sanchez-570560"
+      },
+      "toTeam": {
+        "id": 552,
+        "name": "Syracuse Mets",
+        "link": "/api/v1/teams/552"
+      },
+      "date": "2024-01-15",
+      "effectiveDate": "2024-01-15",
+      "resolutionDate": "2024-01-15",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "2B Yolmer Sánchez assigned to Syracuse Mets."
     },
     {
       "id": 739049,
@@ -1623,26 +1623,6 @@
       "description": "3B Yolmer Sánchez elected free agency."
     },
     {
-      "id": 878729,
-      "person": {
-        "id": 570560,
-        "fullName": "Yolmer Sánchez",
-        "link": "/api/v1/people/570560",
-        "nameSlug": "yolmer-sanchez-570560"
-      },
-      "toTeam": {
-        "id": 108,
-        "name": "Los Angeles Angels",
-        "link": "/api/v1/teams/108"
-      },
-      "date": "2025-12-08",
-      "effectiveDate": "2025-12-08",
-      "resolutionDate": "2025-12-08",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Los Angeles Angels signed free agent 3B Yolmer Sánchez to a minor league contract."
-    },
-    {
       "id": 878730,
       "person": {
         "id": 570560,
@@ -1661,6 +1641,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "3B Yolmer Sánchez assigned to Salt Lake Bees."
+    },
+    {
+      "id": 878729,
+      "person": {
+        "id": 570560,
+        "fullName": "Yolmer Sánchez",
+        "link": "/api/v1/people/570560",
+        "nameSlug": "yolmer-sanchez-570560"
+      },
+      "toTeam": {
+        "id": 108,
+        "name": "Los Angeles Angels",
+        "link": "/api/v1/teams/108"
+      },
+      "date": "2025-12-08",
+      "effectiveDate": "2025-12-08",
+      "resolutionDate": "2025-12-08",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Los Angeles Angels signed free agent 3B Yolmer Sánchez to a minor league contract."
     },
     {
       "id": 884288,
@@ -1744,7 +1744,7 @@
       "effectiveDate": "2026-12-15",
       "typeCode": "TR",
       "typeDesc": "Trade",
-      "description": "Tigres de Aragua traded 3B Yolmer Sánchez to Bravos de Margarita."
+      "description": "Tigres de Aragua traded 3B Yolmer Sánchez to Bravos de Margarita for RF Ramón Flores."
     }
   ]
 }
