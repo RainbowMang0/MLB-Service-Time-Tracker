@@ -1,7 +1,7 @@
 {
   "player_id": 621114,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:86a4870ef776518223394b82097212f2e2ef1c5a324742e716f805cf5e78f234",
+  "fetched_at": "2026-12-27T22:43:16Z",
+  "checksum": "sha256:4fc29036b7c8edb78c8360f96787f0334450db31db88b8a17dd5c57831e80674",
   "transactions": [
     {
       "id": 216212,
@@ -173,7 +173,7 @@
       "description": "Kane County Cougars activated RHP Ryan Burr from the 7-day disabled list."
     },
     {
-      "id": 290019,
+      "id": 470950,
       "person": {
         "id": 621114,
         "fullName": "Ryan Burr",
@@ -193,7 +193,7 @@
       "description": "RHP Ryan Burr assigned to Arizona Diamondbacks Futures."
     },
     {
-      "id": 470950,
+      "id": 290019,
       "person": {
         "id": 621114,
         "fullName": "Ryan Burr",
@@ -601,6 +601,26 @@
       "description": "RHP Ryan Burr assigned to Charlotte Knights from White Sox Alternate Training Site."
     },
     {
+      "id": 475251,
+      "person": {
+        "id": 621114,
+        "fullName": "Ryan Burr",
+        "link": "/api/v1/people/621114",
+        "nameSlug": "ryan-burr-621114"
+      },
+      "toTeam": {
+        "id": 145,
+        "name": "Chicago White Sox",
+        "link": "/api/v1/teams/145"
+      },
+      "date": "2021-02-11",
+      "effectiveDate": "2021-02-11",
+      "resolutionDate": "2021-02-11",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "P Ryan Burr assigned to Chicago White Sox ."
+    },
+    {
       "id": 470114,
       "person": {
         "id": 621114,
@@ -639,26 +659,6 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "Chicago White Sox invited non-roster RHP Ryan Burr to spring training."
-    },
-    {
-      "id": 475251,
-      "person": {
-        "id": 621114,
-        "fullName": "Ryan Burr",
-        "link": "/api/v1/people/621114",
-        "nameSlug": "ryan-burr-621114"
-      },
-      "toTeam": {
-        "id": 145,
-        "name": "Chicago White Sox",
-        "link": "/api/v1/teams/145"
-      },
-      "date": "2021-02-11",
-      "effectiveDate": "2021-02-11",
-      "resolutionDate": "2021-02-11",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "P Ryan Burr assigned to Chicago White Sox ."
     },
     {
       "id": 483832,
@@ -974,26 +974,6 @@
       "description": "Chicago White Sox released RHP Ryan Burr."
     },
     {
-      "id": 649822,
-      "person": {
-        "id": 621114,
-        "fullName": "Ryan Burr",
-        "link": "/api/v1/people/621114",
-        "nameSlug": "ryan-burr-621114"
-      },
-      "toTeam": {
-        "id": 139,
-        "name": "Tampa Bay Rays",
-        "link": "/api/v1/teams/139"
-      },
-      "date": "2022-08-28",
-      "effectiveDate": "2022-08-28",
-      "resolutionDate": "2022-08-28",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Tampa Bay Rays signed free agent RHP Ryan Burr to a minor league contract."
-    },
-    {
       "id": 649823,
       "person": {
         "id": 621114,
@@ -1014,7 +994,7 @@
       "description": "RHP Ryan Burr assigned to FCL Rays."
     },
     {
-      "id": 671565,
+      "id": 649822,
       "person": {
         "id": 621114,
         "fullName": "Ryan Burr",
@@ -1026,12 +1006,12 @@
         "name": "Tampa Bay Rays",
         "link": "/api/v1/teams/139"
       },
-      "date": "2023-01-19",
-      "effectiveDate": "2023-01-19",
-      "resolutionDate": "2023-01-19",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "RHP Ryan Burr roster status changed by Tampa Bay Rays."
+      "date": "2022-08-28",
+      "effectiveDate": "2022-08-28",
+      "resolutionDate": "2022-08-28",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Tampa Bay Rays signed free agent RHP Ryan Burr to a minor league contract."
     },
     {
       "id": 666221,
@@ -1052,6 +1032,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "Tampa Bay Rays invited non-roster RHP Ryan Burr to spring training."
+    },
+    {
+      "id": 671565,
+      "person": {
+        "id": 621114,
+        "fullName": "Ryan Burr",
+        "link": "/api/v1/people/621114",
+        "nameSlug": "ryan-burr-621114"
+      },
+      "toTeam": {
+        "id": 139,
+        "name": "Tampa Bay Rays",
+        "link": "/api/v1/teams/139"
+      },
+      "date": "2023-01-19",
+      "effectiveDate": "2023-01-19",
+      "resolutionDate": "2023-01-19",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "RHP Ryan Burr roster status changed by Tampa Bay Rays."
     },
     {
       "id": 680358,
@@ -1760,31 +1760,6 @@
       "description": "Toronto Blue Jays sent RHP Ryan Burr on a rehab assignment to Dunedin Blue Jays."
     },
     {
-      "id": 840628,
-      "person": {
-        "id": 621114,
-        "fullName": "Ryan Burr",
-        "link": "/api/v1/people/621114",
-        "nameSlug": "ryan-burr-621114"
-      },
-      "fromTeam": {
-        "id": 141,
-        "name": "Toronto Blue Jays",
-        "link": "/api/v1/teams/141"
-      },
-      "toTeam": {
-        "id": 422,
-        "name": "Buffalo Bisons",
-        "link": "/api/v1/teams/422"
-      },
-      "date": "2025-05-25",
-      "effectiveDate": "2025-05-25",
-      "resolutionDate": "2025-05-25",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "Toronto Blue Jays sent RHP Ryan Burr on a rehab assignment to Buffalo Bisons."
-    },
-    {
       "id": 840625,
       "person": {
         "id": 621114,
@@ -1810,7 +1785,7 @@
       "description": "Toronto Blue Jays sent RHP Ryan Burr on a rehab assignment to Buffalo Bisons."
     },
     {
-      "id": 849543,
+      "id": 840628,
       "person": {
         "id": 621114,
         "fullName": "Ryan Burr",
@@ -1823,16 +1798,16 @@
         "link": "/api/v1/teams/141"
       },
       "toTeam": {
-        "id": 424,
-        "name": "Dunedin Blue Jays",
-        "link": "/api/v1/teams/424"
+        "id": 422,
+        "name": "Buffalo Bisons",
+        "link": "/api/v1/teams/422"
       },
-      "date": "2025-06-17",
-      "effectiveDate": "2025-06-17",
-      "resolutionDate": "2025-06-17",
+      "date": "2025-05-25",
+      "effectiveDate": "2025-05-25",
+      "resolutionDate": "2025-05-25",
       "typeCode": "ASG",
       "typeDesc": "Assigned",
-      "description": "Toronto Blue Jays sent RHP Ryan Burr on a rehab assignment to Dunedin Blue Jays."
+      "description": "Toronto Blue Jays sent RHP Ryan Burr on a rehab assignment to Buffalo Bisons."
     },
     {
       "id": 848759,
@@ -1860,7 +1835,32 @@
       "description": "Toronto Blue Jays sent RHP Ryan Burr on a rehab assignment to Dunedin Blue Jays."
     },
     {
-      "id": 849544,
+      "id": 849543,
+      "person": {
+        "id": 621114,
+        "fullName": "Ryan Burr",
+        "link": "/api/v1/people/621114",
+        "nameSlug": "ryan-burr-621114"
+      },
+      "fromTeam": {
+        "id": 141,
+        "name": "Toronto Blue Jays",
+        "link": "/api/v1/teams/141"
+      },
+      "toTeam": {
+        "id": 424,
+        "name": "Dunedin Blue Jays",
+        "link": "/api/v1/teams/424"
+      },
+      "date": "2025-06-17",
+      "effectiveDate": "2025-06-17",
+      "resolutionDate": "2025-06-17",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "Toronto Blue Jays sent RHP Ryan Burr on a rehab assignment to Dunedin Blue Jays."
+    },
+    {
+      "id": 850331,
       "person": {
         "id": 621114,
         "fullName": "Ryan Burr",
@@ -1885,7 +1885,7 @@
       "description": "Toronto Blue Jays sent RHP Ryan Burr on a rehab assignment to Buffalo Bisons."
     },
     {
-      "id": 850331,
+      "id": 849544,
       "person": {
         "id": 621114,
         "fullName": "Ryan Burr",
@@ -1950,6 +1950,26 @@
       "description": "Toronto Blue Jays placed RHP Ryan Burr on the 60-day injured list. Right shoulder rotator cuff strain."
     },
     {
+      "id": 874906,
+      "person": {
+        "id": 621114,
+        "fullName": "Ryan Burr",
+        "link": "/api/v1/people/621114",
+        "nameSlug": "ryan-burr-621114"
+      },
+      "toTeam": {
+        "id": 141,
+        "name": "Toronto Blue Jays",
+        "link": "/api/v1/teams/141"
+      },
+      "date": "2025-11-06",
+      "effectiveDate": "2025-11-06",
+      "resolutionDate": "2025-11-06",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Toronto Blue Jays activated RHP Ryan Burr from the 60-day injured list."
+    },
+    {
       "id": 874907,
       "person": {
         "id": 621114,
@@ -1970,7 +1990,7 @@
       "description": "RHP Ryan Burr elected free agency."
     },
     {
-      "id": 874906,
+      "id": 953293,
       "person": {
         "id": 621114,
         "fullName": "Ryan Burr",
@@ -1978,16 +1998,36 @@
         "nameSlug": "ryan-burr-621114"
       },
       "toTeam": {
-        "id": 141,
-        "name": "Toronto Blue Jays",
-        "link": "/api/v1/teams/141"
+        "id": 561,
+        "name": "Salt Lake Bees",
+        "link": "/api/v1/teams/561"
       },
-      "date": "2025-11-06",
-      "effectiveDate": "2025-11-06",
-      "resolutionDate": "2025-11-06",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Toronto Blue Jays activated RHP Ryan Burr from the 60-day injured list."
+      "date": "2026-12-11",
+      "effectiveDate": "2026-12-11",
+      "resolutionDate": "2026-12-11",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Ryan Burr assigned to Salt Lake Bees."
+    },
+    {
+      "id": 953292,
+      "person": {
+        "id": 621114,
+        "fullName": "Ryan Burr",
+        "link": "/api/v1/people/621114",
+        "nameSlug": "ryan-burr-621114"
+      },
+      "toTeam": {
+        "id": 108,
+        "name": "Los Angeles Angels",
+        "link": "/api/v1/teams/108"
+      },
+      "date": "2026-12-11",
+      "effectiveDate": "2026-12-11",
+      "resolutionDate": "2026-12-11",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Los Angeles Angels signed free agent RHP Ryan Burr to a minor league contract."
     }
   ]
 }
