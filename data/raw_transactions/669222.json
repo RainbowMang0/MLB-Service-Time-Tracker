@@ -1,7 +1,7 @@
 {
   "player_id": 669222,
-  "fetched_at": "2026-11-23T00:18:28Z",
-  "checksum": "sha256:46a85f0402c829f8a6ce2fb22e199fba78ec5db9a3b3ebbd7b4b35720fcf2d66",
+  "fetched_at": "2026-12-27T23:06:29Z",
+  "checksum": "sha256:0f19cd9c7c69d9c9e772d346ab5346413a9d1e20d8df32c8d0b4fac0ba6e0765",
   "transactions": [
     {
       "id": 270723,
@@ -448,7 +448,7 @@
       "description": "Cincinnati Reds placed CF Nick Senzel on the 10-day injured list."
     },
     {
-      "id": 451371,
+      "id": 478648,
       "person": {
         "id": 669222,
         "fullName": "Nick Senzel",
@@ -465,7 +465,7 @@
       "resolutionDate": "2020-09-14",
       "typeCode": "SC",
       "typeDesc": "Status Change",
-      "description": "Cincinnati Reds activated CF Nick Senzel from the 10-day injured list."
+      "description": "Cincinnati Reds activated OF Nick Senzel from the 10-day injured list."
     },
     {
       "id": 477874,
@@ -488,7 +488,7 @@
       "description": "Cincinnati Reds activated OF Nick Senzel from the 10 day injured list."
     },
     {
-      "id": 478648,
+      "id": 451371,
       "person": {
         "id": 669222,
         "fullName": "Nick Senzel",
@@ -505,7 +505,7 @@
       "resolutionDate": "2020-09-14",
       "typeCode": "SC",
       "typeDesc": "Status Change",
-      "description": "Cincinnati Reds activated OF Nick Senzel from the 10-day injured list."
+      "description": "Cincinnati Reds activated CF Nick Senzel from the 10-day injured list."
     },
     {
       "id": 490031,
@@ -797,7 +797,7 @@
       "description": "Cincinnati Reds placed OF Nick Senzel on the 10-day injured list retroactive to March 27, 2023. Left great toe surgery."
     },
     {
-      "id": 681554,
+      "id": 684464,
       "person": {
         "id": 669222,
         "fullName": "Nick Senzel",
@@ -822,7 +822,7 @@
       "description": "Cincinnati Reds sent OF Nick Senzel on a rehab assignment to Louisville Bats."
     },
     {
-      "id": 684464,
+      "id": 681554,
       "person": {
         "id": 669222,
         "fullName": "Nick Senzel",
@@ -1455,6 +1455,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Mayos de Navojoa placed 3B Nick Senzel on the reserve list."
+    },
+    {
+      "id": 953376,
+      "person": {
+        "id": 669222,
+        "fullName": "Nick Senzel",
+        "link": "/api/v1/people/669222",
+        "nameSlug": "nick-senzel-669222"
+      },
+      "toTeam": {
+        "id": 669,
+        "name": "Estrellas Orientales",
+        "link": "/api/v1/teams/669"
+      },
+      "date": "2026-12-27",
+      "effectiveDate": "2026-12-27",
+      "resolutionDate": "2026-12-27",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "3B Nick Senzel assigned to Estrellas Orientales."
     }
   ]
 }
