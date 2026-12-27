@@ -1,7 +1,7 @@
 {
   "player_id": 596271,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:ff8d148fbd9190518c5fb51c598adc9173728722b080ce466839409f3400424b",
+  "fetched_at": "2026-12-27T22:35:33Z",
+  "checksum": "sha256:94eeea65eb4bdf353c89d1b478854fb9cba515b7ef967a8dcfa34ff08fd30df1",
   "transactions": [
     {
       "id": 53698,
@@ -1511,26 +1511,6 @@
       "description": "Seattle Mariners released RHP Casey Lawrence."
     },
     {
-      "id": 437349,
-      "person": {
-        "id": 596271,
-        "fullName": "Casey Lawrence",
-        "link": "/api/v1/people/596271",
-        "nameSlug": "casey-lawrence-596271"
-      },
-      "toTeam": {
-        "id": 142,
-        "name": "Minnesota Twins",
-        "link": "/api/v1/teams/142"
-      },
-      "date": "2020-01-28",
-      "effectiveDate": "2020-01-28",
-      "resolutionDate": "2020-01-28",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Minnesota Twins signed free agent RHP Casey Lawrence to a minor league contract."
-    },
-    {
       "id": 437350,
       "person": {
         "id": 596271,
@@ -1549,6 +1529,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Casey Lawrence assigned to Rochester Red Wings."
+    },
+    {
+      "id": 437349,
+      "person": {
+        "id": 596271,
+        "fullName": "Casey Lawrence",
+        "link": "/api/v1/people/596271",
+        "nameSlug": "casey-lawrence-596271"
+      },
+      "toTeam": {
+        "id": 142,
+        "name": "Minnesota Twins",
+        "link": "/api/v1/teams/142"
+      },
+      "date": "2020-01-28",
+      "effectiveDate": "2020-01-28",
+      "resolutionDate": "2020-01-28",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Minnesota Twins signed free agent RHP Casey Lawrence to a minor league contract."
     },
     {
       "id": 439193,
@@ -1807,7 +1807,7 @@
       "description": "RHP Casey Lawrence elected free agency."
     },
     {
-      "id": 600794,
+      "id": 600795,
       "person": {
         "id": 596271,
         "fullName": "Casey Lawrence",
@@ -1815,16 +1815,16 @@
         "nameSlug": "casey-lawrence-596271"
       },
       "toTeam": {
-        "id": 141,
-        "name": "Toronto Blue Jays",
-        "link": "/api/v1/teams/141"
+        "id": 422,
+        "name": "Buffalo Bisons",
+        "link": "/api/v1/teams/422"
       },
       "date": "2021-11-29",
       "effectiveDate": "2021-11-29",
       "resolutionDate": "2021-11-29",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Toronto Blue Jays signed free agent RHP Casey Lawrence to a minor league contract and invited him to spring training."
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Casey Lawrence assigned to Buffalo Bisons."
     },
     {
       "id": 611561,
@@ -1847,7 +1847,7 @@
       "description": "RHP Casey Lawrence roster status changed by Toronto Blue Jays."
     },
     {
-      "id": 600795,
+      "id": 600794,
       "person": {
         "id": 596271,
         "fullName": "Casey Lawrence",
@@ -1855,16 +1855,16 @@
         "nameSlug": "casey-lawrence-596271"
       },
       "toTeam": {
-        "id": 422,
-        "name": "Buffalo Bisons",
-        "link": "/api/v1/teams/422"
+        "id": 141,
+        "name": "Toronto Blue Jays",
+        "link": "/api/v1/teams/141"
       },
       "date": "2021-11-29",
       "effectiveDate": "2021-11-29",
       "resolutionDate": "2021-11-29",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Casey Lawrence assigned to Buffalo Bisons."
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Toronto Blue Jays signed free agent RHP Casey Lawrence to a minor league contract and invited him to spring training."
     },
     {
       "id": 619412,
@@ -2416,26 +2416,6 @@
       "description": "Buffalo Bisons released RHP Casey Lawrence."
     },
     {
-      "id": 713759,
-      "person": {
-        "id": 596271,
-        "fullName": "Casey Lawrence",
-        "link": "/api/v1/people/596271",
-        "nameSlug": "casey-lawrence-596271"
-      },
-      "toTeam": {
-        "id": 235,
-        "name": "Memphis Redbirds",
-        "link": "/api/v1/teams/235"
-      },
-      "date": "2023-07-19",
-      "effectiveDate": "2023-07-19",
-      "resolutionDate": "2023-07-19",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Casey Lawrence assigned to Memphis Redbirds."
-    },
-    {
       "id": 713758,
       "person": {
         "id": 596271,
@@ -2454,6 +2434,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "St. Louis Cardinals signed free agent RHP Casey Lawrence to a minor league contract."
+    },
+    {
+      "id": 713759,
+      "person": {
+        "id": 596271,
+        "fullName": "Casey Lawrence",
+        "link": "/api/v1/people/596271",
+        "nameSlug": "casey-lawrence-596271"
+      },
+      "toTeam": {
+        "id": 235,
+        "name": "Memphis Redbirds",
+        "link": "/api/v1/teams/235"
+      },
+      "date": "2023-07-19",
+      "effectiveDate": "2023-07-19",
+      "resolutionDate": "2023-07-19",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Casey Lawrence assigned to Memphis Redbirds."
     },
     {
       "id": 713832,
@@ -2544,26 +2544,6 @@
       "description": "RHP Casey Lawrence elected free agency."
     },
     {
-      "id": 739670,
-      "person": {
-        "id": 596271,
-        "fullName": "Casey Lawrence",
-        "link": "/api/v1/people/596271",
-        "nameSlug": "casey-lawrence-596271"
-      },
-      "toTeam": {
-        "id": 136,
-        "name": "Seattle Mariners",
-        "link": "/api/v1/teams/136"
-      },
-      "date": "2024-02-07",
-      "effectiveDate": "2024-02-07",
-      "resolutionDate": "2024-02-07",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Seattle Mariners signed free agent RHP Casey Lawrence to a minor league contract and invited him to spring training."
-    },
-    {
       "id": 739671,
       "person": {
         "id": 596271,
@@ -2582,6 +2562,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Casey Lawrence assigned to Tacoma Rainiers."
+    },
+    {
+      "id": 739670,
+      "person": {
+        "id": 596271,
+        "fullName": "Casey Lawrence",
+        "link": "/api/v1/people/596271",
+        "nameSlug": "casey-lawrence-596271"
+      },
+      "toTeam": {
+        "id": 136,
+        "name": "Seattle Mariners",
+        "link": "/api/v1/teams/136"
+      },
+      "date": "2024-02-07",
+      "effectiveDate": "2024-02-07",
+      "resolutionDate": "2024-02-07",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Seattle Mariners signed free agent RHP Casey Lawrence to a minor league contract and invited him to spring training."
     },
     {
       "id": 805008,
@@ -2708,26 +2708,6 @@
       "description": "RHP Casey Lawrence elected free agency."
     },
     {
-      "id": 830984,
-      "person": {
-        "id": 596271,
-        "fullName": "Casey Lawrence",
-        "link": "/api/v1/people/596271",
-        "nameSlug": "casey-lawrence-596271"
-      },
-      "toTeam": {
-        "id": 529,
-        "name": "Tacoma Rainiers",
-        "link": "/api/v1/teams/529"
-      },
-      "date": "2025-04-17",
-      "effectiveDate": "2025-04-17",
-      "resolutionDate": "2025-04-17",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "RHP Casey Lawrence assigned to Tacoma Rainiers."
-    },
-    {
       "id": 830983,
       "person": {
         "id": 596271,
@@ -2746,6 +2726,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Seattle Mariners signed free agent RHP Casey Lawrence to a minor league contract."
+    },
+    {
+      "id": 830984,
+      "person": {
+        "id": 596271,
+        "fullName": "Casey Lawrence",
+        "link": "/api/v1/people/596271",
+        "nameSlug": "casey-lawrence-596271"
+      },
+      "toTeam": {
+        "id": 529,
+        "name": "Tacoma Rainiers",
+        "link": "/api/v1/teams/529"
+      },
+      "date": "2025-04-17",
+      "effectiveDate": "2025-04-17",
+      "resolutionDate": "2025-04-17",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Casey Lawrence assigned to Tacoma Rainiers."
     },
     {
       "id": 830986,
@@ -3052,26 +3052,6 @@
       "description": "Seattle Mariners sent RHP Casey Lawrence outright to Tacoma Rainiers."
     },
     {
-      "id": 841179,
-      "person": {
-        "id": 596271,
-        "fullName": "Casey Lawrence",
-        "link": "/api/v1/people/596271",
-        "nameSlug": "casey-lawrence-596271"
-      },
-      "toTeam": {
-        "id": 136,
-        "name": "Seattle Mariners",
-        "link": "/api/v1/teams/136"
-      },
-      "date": "2025-05-24",
-      "effectiveDate": "2025-05-24",
-      "resolutionDate": "2025-05-24",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Seattle Mariners signed free agent RHP Casey Lawrence to a minor league contract."
-    },
-    {
       "id": 840506,
       "person": {
         "id": 596271,
@@ -3110,6 +3090,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Casey Lawrence assigned to ACL Mariners."
+    },
+    {
+      "id": 841179,
+      "person": {
+        "id": 596271,
+        "fullName": "Casey Lawrence",
+        "link": "/api/v1/people/596271",
+        "nameSlug": "casey-lawrence-596271"
+      },
+      "toTeam": {
+        "id": 136,
+        "name": "Seattle Mariners",
+        "link": "/api/v1/teams/136"
+      },
+      "date": "2025-05-24",
+      "effectiveDate": "2025-05-24",
+      "resolutionDate": "2025-05-24",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Seattle Mariners signed free agent RHP Casey Lawrence to a minor league contract."
     },
     {
       "id": 841527,
@@ -3200,26 +3200,6 @@
       "description": "Seattle Mariners sent RHP Casey Lawrence outright to Tacoma Rainiers."
     },
     {
-      "id": 846923,
-      "person": {
-        "id": 596271,
-        "fullName": "Casey Lawrence",
-        "link": "/api/v1/people/596271",
-        "nameSlug": "casey-lawrence-596271"
-      },
-      "toTeam": {
-        "id": 136,
-        "name": "Seattle Mariners",
-        "link": "/api/v1/teams/136"
-      },
-      "date": "2025-06-10",
-      "effectiveDate": "2025-06-10",
-      "resolutionDate": "2025-06-10",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Seattle Mariners signed free agent RHP Casey Lawrence to a minor league contract."
-    },
-    {
       "id": 846924,
       "person": {
         "id": 596271,
@@ -3238,6 +3218,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Casey Lawrence assigned to ACL Mariners."
+    },
+    {
+      "id": 846923,
+      "person": {
+        "id": 596271,
+        "fullName": "Casey Lawrence",
+        "link": "/api/v1/people/596271",
+        "nameSlug": "casey-lawrence-596271"
+      },
+      "toTeam": {
+        "id": 136,
+        "name": "Seattle Mariners",
+        "link": "/api/v1/teams/136"
+      },
+      "date": "2025-06-10",
+      "effectiveDate": "2025-06-10",
+      "resolutionDate": "2025-06-10",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Seattle Mariners signed free agent RHP Casey Lawrence to a minor league contract."
     },
     {
       "id": 848098,
@@ -3403,26 +3403,6 @@
       "description": "Tacoma Rainiers released RHP Casey Lawrence."
     },
     {
-      "id": 937579,
-      "person": {
-        "id": 596271,
-        "fullName": "Casey Lawrence",
-        "link": "/api/v1/people/596271",
-        "nameSlug": "casey-lawrence-596271"
-      },
-      "toTeam": {
-        "id": 143,
-        "name": "Philadelphia Phillies",
-        "link": "/api/v1/teams/143"
-      },
-      "date": "2026-08-14",
-      "effectiveDate": "2026-08-14",
-      "resolutionDate": "2026-08-14",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Philadelphia Phillies signed free agent RHP Casey Lawrence to a minor league contract."
-    },
-    {
       "id": 937580,
       "person": {
         "id": 596271,
@@ -3443,6 +3423,26 @@
       "description": "RHP Casey Lawrence assigned to Lehigh Valley IronPigs."
     },
     {
+      "id": 937579,
+      "person": {
+        "id": 596271,
+        "fullName": "Casey Lawrence",
+        "link": "/api/v1/people/596271",
+        "nameSlug": "casey-lawrence-596271"
+      },
+      "toTeam": {
+        "id": 143,
+        "name": "Philadelphia Phillies",
+        "link": "/api/v1/teams/143"
+      },
+      "date": "2026-08-14",
+      "effectiveDate": "2026-08-14",
+      "resolutionDate": "2026-08-14",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Philadelphia Phillies signed free agent RHP Casey Lawrence to a minor league contract."
+    },
+    {
       "id": 949165,
       "person": {
         "id": 596271,
@@ -3461,6 +3461,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "RHP Casey Lawrence elected free agency."
+    },
+    {
+      "id": 953303,
+      "person": {
+        "id": 596271,
+        "fullName": "Casey Lawrence",
+        "link": "/api/v1/people/596271",
+        "nameSlug": "casey-lawrence-596271"
+      },
+      "toTeam": {
+        "id": 143,
+        "name": "Philadelphia Phillies",
+        "link": "/api/v1/teams/143"
+      },
+      "date": "2026-12-15",
+      "effectiveDate": "2026-12-15",
+      "resolutionDate": "2026-12-15",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Philadelphia Phillies signed free agent RHP Casey Lawrence to a minor league contract."
+    },
+    {
+      "id": 953304,
+      "person": {
+        "id": 596271,
+        "fullName": "Casey Lawrence",
+        "link": "/api/v1/people/596271",
+        "nameSlug": "casey-lawrence-596271"
+      },
+      "toTeam": {
+        "id": 1410,
+        "name": "Lehigh Valley IronPigs",
+        "link": "/api/v1/teams/1410"
+      },
+      "date": "2026-12-15",
+      "effectiveDate": "2026-12-15",
+      "resolutionDate": "2026-12-15",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Casey Lawrence assigned to Lehigh Valley IronPigs."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 608344,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:b62c9dded6f6f4ffc32804a99e33ab8c1d842b1915746dc2137db05a6f736e8f",
+  "fetched_at": "2026-12-27T22:35:33Z",
+  "checksum": "sha256:24ecc1d2dae38522e391de63b3553022711231aa7cfe60499eca550b8c035e82",
   "transactions": [
     {
       "id": 275918,
@@ -140,6 +140,26 @@
       "description": "LHP Cole  Irvin assigned to Williamsport Crosscutters from Clearwater Threshers."
     },
     {
+      "id": 312921,
+      "person": {
+        "id": 608344,
+        "fullName": "Cole Irvin",
+        "link": "/api/v1/people/608344",
+        "nameSlug": "cole-irvin-608344"
+      },
+      "toTeam": {
+        "id": 76,
+        "name": "FSL North Division All-Stars",
+        "link": "/api/v1/teams/76"
+      },
+      "date": "2017-06-16",
+      "effectiveDate": "2017-06-16",
+      "resolutionDate": "2017-06-16",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Cole  Irvin assigned to FSL North Division All-Stars."
+    },
+    {
       "id": 316204,
       "person": {
         "id": 608344,
@@ -162,26 +182,6 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "LHP Cole  Irvin assigned to Clearwater Threshers from Williamsport Crosscutters."
-    },
-    {
-      "id": 312921,
-      "person": {
-        "id": 608344,
-        "fullName": "Cole Irvin",
-        "link": "/api/v1/people/608344",
-        "nameSlug": "cole-irvin-608344"
-      },
-      "toTeam": {
-        "id": 76,
-        "name": "FSL North Division All-Stars",
-        "link": "/api/v1/teams/76"
-      },
-      "date": "2017-06-16",
-      "effectiveDate": "2017-06-16",
-      "resolutionDate": "2017-06-16",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "LHP Cole  Irvin assigned to FSL North Division All-Stars."
     },
     {
       "id": 320837,
@@ -764,7 +764,7 @@
       "description": "Philadelphia Phillies traded LHP Cole Irvin to Oakland Athletics for cash."
     },
     {
-      "id": 477238,
+      "id": 476366,
       "person": {
         "id": 608344,
         "fullName": "Cole Irvin",
@@ -781,7 +781,7 @@
       "resolutionDate": "2021-04-03",
       "typeCode": "NUM",
       "typeDesc": "Number Change",
-      "description": "P Cole Irvin changed number to 42."
+      "description": "P Cole Irvin changed number to 19."
     },
     {
       "id": 478049,
@@ -804,7 +804,7 @@
       "description": "LHP Cole Irvin,  and  changed number to 19."
     },
     {
-      "id": 476366,
+      "id": 477238,
       "person": {
         "id": 608344,
         "fullName": "Cole Irvin",
@@ -821,7 +821,7 @@
       "resolutionDate": "2021-04-03",
       "typeCode": "NUM",
       "typeDesc": "Number Change",
-      "description": "P Cole Irvin changed number to 19."
+      "description": "P Cole Irvin changed number to 42."
     },
     {
       "id": 619598,
@@ -1269,7 +1269,7 @@
       "description": "Minnesota Twins claimed LHP Cole Irvin off waivers from Baltimore Orioles."
     },
     {
-      "id": 799331,
+      "id": 799332,
       "person": {
         "id": 608344,
         "fullName": "Cole Irvin",
@@ -1289,7 +1289,7 @@
       "description": "Minnesota Twins activated LHP Cole Irvin."
     },
     {
-      "id": 799332,
+      "id": 799331,
       "person": {
         "id": 608344,
         "fullName": "Cole Irvin",
@@ -1559,6 +1559,46 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "LHP Cole Irvin elected free agency."
+    },
+    {
+      "id": 953308,
+      "person": {
+        "id": 608344,
+        "fullName": "Cole Irvin",
+        "link": "/api/v1/people/608344",
+        "nameSlug": "cole-irvin-608344"
+      },
+      "toTeam": {
+        "id": 135,
+        "name": "San Diego Padres",
+        "link": "/api/v1/teams/135"
+      },
+      "date": "2026-12-16",
+      "effectiveDate": "2026-12-16",
+      "resolutionDate": "2026-12-16",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "San Diego Padres signed free agent LHP Cole Irvin to a minor league contract."
+    },
+    {
+      "id": 953309,
+      "person": {
+        "id": 608344,
+        "fullName": "Cole Irvin",
+        "link": "/api/v1/people/608344",
+        "nameSlug": "cole-irvin-608344"
+      },
+      "toTeam": {
+        "id": 4904,
+        "name": "El Paso Chihuahuas",
+        "link": "/api/v1/teams/4904"
+      },
+      "date": "2026-12-16",
+      "effectiveDate": "2026-12-16",
+      "resolutionDate": "2026-12-16",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Cole Irvin assigned to El Paso Chihuahuas."
     }
   ]
 }
