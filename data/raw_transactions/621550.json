@@ -1,6 +1,6 @@
 {
   "player_id": 621550,
-  "fetched_at": "2026-12-27T17:51:01Z",
+  "fetched_at": "2026-12-28T22:03:43Z",
   "checksum": "sha256:c90601583c23e072166de49f1419e7b185abe11a372591104f9ed0b9cb73f4e0",
   "transactions": [
     {
@@ -914,7 +914,7 @@
       "description": "1B Patrick Wisdom elected free agency."
     },
     {
-      "id": 459446,
+      "id": 470125,
       "person": {
         "id": 621550,
         "fullName": "Patrick Wisdom",
@@ -954,7 +954,7 @@
       "description": "Chicago Cubs signed free agent 3B Patrick Wisdom."
     },
     {
-      "id": 470125,
+      "id": 459446,
       "person": {
         "id": 621550,
         "fullName": "Patrick Wisdom",
@@ -972,6 +972,46 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Chicago Cubs signed free agent 1B Patrick Wisdom to a minor league contract and invited him to spring training."
+    },
+    {
+      "id": 489819,
+      "person": {
+        "id": 621550,
+        "fullName": "Patrick Wisdom",
+        "link": "/api/v1/people/621550",
+        "nameSlug": "patrick-wisdom-621550"
+      },
+      "toTeam": {
+        "id": 451,
+        "name": "Iowa Cubs",
+        "link": "/api/v1/teams/451"
+      },
+      "date": "2021-04-30",
+      "effectiveDate": "2021-04-30",
+      "resolutionDate": "2021-04-30",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "3B Patrick Wisdom assigned to Iowa Cubs."
+    },
+    {
+      "id": 488982,
+      "person": {
+        "id": 621550,
+        "fullName": "Patrick Wisdom",
+        "link": "/api/v1/people/621550",
+        "nameSlug": "patrick-wisdom-621550"
+      },
+      "toTeam": {
+        "id": 451,
+        "name": "Iowa Cubs",
+        "link": "/api/v1/teams/451"
+      },
+      "date": "2021-04-30",
+      "effectiveDate": "2021-04-30",
+      "resolutionDate": "2021-04-30",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "3B Patrick Wisdom assigned to Iowa Cubs."
     },
     {
       "id": 481146,
@@ -996,46 +1036,6 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "3B Patrick Wisdom assigned to Iowa Cubs from Cubs Alternate Training Site."
-    },
-    {
-      "id": 488982,
-      "person": {
-        "id": 621550,
-        "fullName": "Patrick Wisdom",
-        "link": "/api/v1/people/621550",
-        "nameSlug": "patrick-wisdom-621550"
-      },
-      "toTeam": {
-        "id": 451,
-        "name": "Iowa Cubs",
-        "link": "/api/v1/teams/451"
-      },
-      "date": "2021-04-30",
-      "effectiveDate": "2021-04-30",
-      "resolutionDate": "2021-04-30",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "3B Patrick Wisdom assigned to Iowa Cubs."
-    },
-    {
-      "id": 489819,
-      "person": {
-        "id": 621550,
-        "fullName": "Patrick Wisdom",
-        "link": "/api/v1/people/621550",
-        "nameSlug": "patrick-wisdom-621550"
-      },
-      "toTeam": {
-        "id": 451,
-        "name": "Iowa Cubs",
-        "link": "/api/v1/teams/451"
-      },
-      "date": "2021-04-30",
-      "effectiveDate": "2021-04-30",
-      "resolutionDate": "2021-04-30",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "3B Patrick Wisdom assigned to Iowa Cubs."
     },
     {
       "id": 490696,
@@ -1122,7 +1122,7 @@
       "description": "Chicago Cubs placed 3B Patrick Wisdom on the 10-day injured list retroactive to August 26, 2022."
     },
     {
-      "id": 651441,
+      "id": 704928,
       "person": {
         "id": 621550,
         "fullName": "Patrick Wisdom",
@@ -1142,7 +1142,7 @@
       "description": "Chicago Cubs activated 3B Patrick Wisdom from the 10-day injured list."
     },
     {
-      "id": 704928,
+      "id": 651441,
       "person": {
         "id": 621550,
         "fullName": "Patrick Wisdom",
@@ -1416,26 +1416,6 @@
       "description": "Naranjeros de Hermosillo placed 1B Patrick Wisdom on the reserve list."
     },
     {
-      "id": 883454,
-      "person": {
-        "id": 621550,
-        "fullName": "Patrick Wisdom",
-        "link": "/api/v1/people/621550",
-        "nameSlug": "patrick-wisdom-621550"
-      },
-      "toTeam": {
-        "id": 136,
-        "name": "Seattle Mariners",
-        "link": "/api/v1/teams/136"
-      },
-      "date": "2026-01-20",
-      "effectiveDate": "2026-01-20",
-      "resolutionDate": "2026-01-20",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "1B Patrick Wisdom roster status changed by Seattle Mariners."
-    },
-    {
       "id": 882661,
       "person": {
         "id": 621550,
@@ -1474,6 +1454,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Seattle Mariners signed free agent 1B Patrick Wisdom to a minor league contract."
+    },
+    {
+      "id": 883454,
+      "person": {
+        "id": 621550,
+        "fullName": "Patrick Wisdom",
+        "link": "/api/v1/people/621550",
+        "nameSlug": "patrick-wisdom-621550"
+      },
+      "toTeam": {
+        "id": 136,
+        "name": "Seattle Mariners",
+        "link": "/api/v1/teams/136"
+      },
+      "date": "2026-01-20",
+      "effectiveDate": "2026-01-20",
+      "resolutionDate": "2026-01-20",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "1B Patrick Wisdom roster status changed by Seattle Mariners."
     },
     {
       "id": 898811,

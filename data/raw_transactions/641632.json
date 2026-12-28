@@ -1,7 +1,7 @@
 {
   "player_id": 641632,
-  "fetched_at": "2026-11-18T20:05:22Z",
-  "checksum": "sha256:4eac77610fdd6acd5db29ea5cd8f08eba9fb567a6046cdc239e6dc01df866373",
+  "fetched_at": "2026-12-28T22:03:43Z",
+  "checksum": "sha256:241a40fff6f2acc6e780da73938d579c0b41ca6395f2af2b863da1d65771ad6b",
   "transactions": [
     {
       "id": 157424,
@@ -1730,6 +1730,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Conner Greene assigned to Leones del Escogido."
+    },
+    {
+      "id": 953393,
+      "person": {
+        "id": 641632,
+        "fullName": "Conner Greene",
+        "link": "/api/v1/people/641632",
+        "nameSlug": "conner-greene-641632"
+      },
+      "toTeam": {
+        "id": 688,
+        "name": "Indios de Mayaguez",
+        "link": "/api/v1/teams/688"
+      },
+      "date": "2026-12-28",
+      "effectiveDate": "2026-12-28",
+      "resolutionDate": "2026-12-28",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Conner Greene assigned to Indios de Mayaguez."
     }
   ]
 }
