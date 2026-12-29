@@ -1,7 +1,7 @@
 {
   "player_id": 645444,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:c4ae74c96e716c16765e861191d1fce5e1547822a54d821aa3757c61f2b8fa71",
+  "fetched_at": "2026-12-29T19:41:25Z",
+  "checksum": "sha256:77feb2a88db80eef3c9c652c9ecf32bdca3b40821a5ef1ab4b050e0318ec995b",
   "transactions": [
     {
       "id": 163420,
@@ -1643,6 +1643,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "C Jose Herrera elected free agency."
+    },
+    {
+      "id": 953409,
+      "person": {
+        "id": 645444,
+        "fullName": "Jose Herrera",
+        "link": "/api/v1/people/645444",
+        "nameSlug": "jose-herrera-645444"
+      },
+      "toTeam": {
+        "id": 674,
+        "name": "Charros de Jalisco",
+        "link": "/api/v1/teams/674"
+      },
+      "date": "2026-12-28",
+      "effectiveDate": "2026-12-28",
+      "resolutionDate": "2026-12-28",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "C Jose Herrera assigned to Charros de Jalisco."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 464400,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:90e4e7b8184decdbe04f2319815eb8b2dee4fdee67a1e135f2e585ffea86a55f",
+  "fetched_at": "2026-12-29T19:41:25Z",
+  "checksum": "sha256:6cc22dae4766befe119c7398e0f8733f53bac0bbdf4698c93b4b2f97addc5567",
   "transactions": [
     {
       "id": 3548,
@@ -1347,6 +1347,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Tigres de Quintana Roo activated RHP Henry Sosa from the reserve list."
+    },
+    {
+      "id": 953413,
+      "person": {
+        "id": 464400,
+        "fullName": "Henry Sosa",
+        "link": "/api/v1/people/464400",
+        "nameSlug": "henry-sosa-464400"
+      },
+      "toTeam": {
+        "id": 689,
+        "name": "Leones de Ponce",
+        "link": "/api/v1/teams/689"
+      },
+      "date": "2026-12-28",
+      "effectiveDate": "2026-12-28",
+      "resolutionDate": "2026-12-28",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Henry Sosa assigned to Leones de Ponce."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 541650,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:83f433b822cdf969b29e8e46fed293aa55ba9adb743a00402f805b3755a36f6d",
+  "fetched_at": "2026-12-29T19:41:25Z",
+  "checksum": "sha256:9bfaf6cd644220815f7b76b6d3fe0039d4670ff06f4e14ee4c0975a39c628f84",
   "transactions": [
     {
       "id": 4975,
@@ -2413,6 +2413,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "SS Hernán Pérez assigned to Caribes de Anzoategui."
+    },
+    {
+      "id": 953396,
+      "person": {
+        "id": 541650,
+        "fullName": "Hernán Pérez",
+        "link": "/api/v1/people/541650",
+        "nameSlug": "hernan-perez-541650"
+      },
+      "toTeam": {
+        "id": 671,
+        "name": "Leones del Escogido",
+        "link": "/api/v1/teams/671"
+      },
+      "date": "2026-12-28",
+      "effectiveDate": "2026-12-28",
+      "resolutionDate": "2026-12-28",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS Hernán Pérez assigned to Leones del Escogido."
     }
   ]
 }

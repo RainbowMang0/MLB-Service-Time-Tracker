@@ -1,6 +1,6 @@
 {
   "player_id": 675659,
-  "fetched_at": "2026-12-28T22:03:43Z",
+  "fetched_at": "2026-12-29T19:41:25Z",
   "checksum": "sha256:f4d8b7cc08cd86f832e71f490e33d94709a5e844ee01f5464f996b14b7e098d7",
   "transactions": [
     {
@@ -156,7 +156,47 @@
       "description": "SS Greg Jones assigned to Bowling Green Hot Rods."
     },
     {
+      "id": 469298,
+      "person": {
+        "id": 675659,
+        "fullName": "Greg Jones",
+        "link": "/api/v1/people/675659",
+        "nameSlug": "greg-jones-675659"
+      },
+      "toTeam": {
+        "id": 139,
+        "name": "Tampa Bay Rays",
+        "link": "/api/v1/teams/139"
+      },
+      "date": "2021-02-12",
+      "effectiveDate": "2021-02-12",
+      "resolutionDate": "2021-02-12",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "Tampa Bay Rays invited non-roster SS Greg Jones to spring training."
+    },
+    {
       "id": 468018,
+      "person": {
+        "id": 675659,
+        "fullName": "Greg Jones",
+        "link": "/api/v1/people/675659",
+        "nameSlug": "greg-jones-675659"
+      },
+      "toTeam": {
+        "id": 233,
+        "name": "Charleston RiverDogs",
+        "link": "/api/v1/teams/233"
+      },
+      "date": "2021-02-12",
+      "effectiveDate": "2021-02-12",
+      "resolutionDate": "2021-02-12",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS Greg Jones assigned to Charleston RiverDogs."
+    },
+    {
+      "id": 465759,
       "person": {
         "id": 675659,
         "fullName": "Greg Jones",
@@ -194,46 +234,6 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "SS Greg Jones assigned to Tampa Bay Rays ."
-    },
-    {
-      "id": 469298,
-      "person": {
-        "id": 675659,
-        "fullName": "Greg Jones",
-        "link": "/api/v1/people/675659",
-        "nameSlug": "greg-jones-675659"
-      },
-      "toTeam": {
-        "id": 139,
-        "name": "Tampa Bay Rays",
-        "link": "/api/v1/teams/139"
-      },
-      "date": "2021-02-12",
-      "effectiveDate": "2021-02-12",
-      "resolutionDate": "2021-02-12",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "Tampa Bay Rays invited non-roster SS Greg Jones to spring training."
-    },
-    {
-      "id": 465759,
-      "person": {
-        "id": 675659,
-        "fullName": "Greg Jones",
-        "link": "/api/v1/people/675659",
-        "nameSlug": "greg-jones-675659"
-      },
-      "toTeam": {
-        "id": 233,
-        "name": "Charleston RiverDogs",
-        "link": "/api/v1/teams/233"
-      },
-      "date": "2021-02-12",
-      "effectiveDate": "2021-02-12",
-      "resolutionDate": "2021-02-12",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "SS Greg Jones assigned to Charleston RiverDogs."
     },
     {
       "id": 481721,
@@ -344,7 +344,7 @@
       "description": "Montgomery Biscuits activated SS Greg Jones from the 7-day injured list."
     },
     {
-      "id": 608484,
+      "id": 608273,
       "person": {
         "id": 675659,
         "fullName": "Greg Jones",
@@ -384,7 +384,7 @@
       "description": "SS Greg Jones assigned to Tampa Bay Rays."
     },
     {
-      "id": 608273,
+      "id": 608484,
       "person": {
         "id": 675659,
         "fullName": "Greg Jones",
@@ -815,7 +815,7 @@
       "description": "Albuquerque Isotopes placed SS Greg Jones on the 7-day injured list retroactive to April 22, 2024."
     },
     {
-      "id": 774155,
+      "id": 775642,
       "person": {
         "id": 675659,
         "fullName": "Greg Jones",
@@ -840,7 +840,7 @@
       "description": "Albuquerque Isotopes sent SS Greg Jones on a rehab assignment to ACL Rockies."
     },
     {
-      "id": 775642,
+      "id": 774155,
       "person": {
         "id": 675659,
         "fullName": "Greg Jones",
@@ -1765,26 +1765,6 @@
       "description": "LF Greg Jones elected free agency."
     },
     {
-      "id": 951779,
-      "person": {
-        "id": 675659,
-        "fullName": "Greg Jones",
-        "link": "/api/v1/people/675659",
-        "nameSlug": "greg-jones-675659"
-      },
-      "toTeam": {
-        "id": 147,
-        "name": "New York Yankees",
-        "link": "/api/v1/teams/147"
-      },
-      "date": "2026-11-24",
-      "effectiveDate": "2026-11-24",
-      "resolutionDate": "2026-11-24",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "New York Yankees signed free agent LF Greg Jones to a minor league contract."
-    },
-    {
       "id": 951780,
       "person": {
         "id": 675659,
@@ -1803,6 +1783,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "LF Greg Jones assigned to Scranton/Wilkes-Barre Highlanders."
+    },
+    {
+      "id": 951779,
+      "person": {
+        "id": 675659,
+        "fullName": "Greg Jones",
+        "link": "/api/v1/people/675659",
+        "nameSlug": "greg-jones-675659"
+      },
+      "toTeam": {
+        "id": 147,
+        "name": "New York Yankees",
+        "link": "/api/v1/teams/147"
+      },
+      "date": "2026-11-24",
+      "effectiveDate": "2026-11-24",
+      "resolutionDate": "2026-11-24",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "New York Yankees signed free agent LF Greg Jones to a minor league contract."
     }
   ]
 }

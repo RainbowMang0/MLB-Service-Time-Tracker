@@ -1,7 +1,7 @@
 {
   "player_id": 660766,
-  "fetched_at": "2026-12-10T02:32:30Z",
-  "checksum": "sha256:69cec746e429a034cb02b4e0465c2d030f2add37f72e54283b9983bee322b463",
+  "fetched_at": "2026-12-29T19:41:25Z",
+  "checksum": "sha256:32f7662d167f2ab381cbdf3cf76a216b359c89f6ca51277de0d9ea0b7e318c3a",
   "transactions": [
     {
       "id": 369941,
@@ -1658,6 +1658,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "1B Juan Yepez assigned to Algodoneros de Guasave."
+    },
+    {
+      "id": 953402,
+      "person": {
+        "id": 660766,
+        "fullName": "Juan Yepez",
+        "link": "/api/v1/people/660766",
+        "nameSlug": "juan-yepez-660766"
+      },
+      "toTeam": {
+        "id": 5482,
+        "name": "Algodoneros de Guasave",
+        "link": "/api/v1/teams/5482"
+      },
+      "date": "2026-12-28",
+      "effectiveDate": "2026-12-28",
+      "resolutionDate": "2026-12-28",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Algodoneros de Guasave placed 1B Juan Yepez on the reserve list."
     }
   ]
 }

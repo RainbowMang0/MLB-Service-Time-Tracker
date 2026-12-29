@@ -1,7 +1,7 @@
 {
   "player_id": 672580,
-  "fetched_at": "2026-11-18T20:05:22Z",
-  "checksum": "sha256:ecf3b1e914c64e1319065e00dd62529cc93182bb21cb0fe32a26d67a77c2948d",
+  "fetched_at": "2026-12-29T19:41:25Z",
+  "checksum": "sha256:a059a8b6566fb5636042dea726640c0235c0bc301848290cd9c5bbeaa8ad38bf",
   "transactions": [
     {
       "id": 290204,
@@ -1009,6 +1009,26 @@
       "typeCode": "TR",
       "typeDesc": "Trade",
       "description": "Seattle Mariners traded RHP Bryce Miller, RHP Logan Evans and LHP José A. Ferrer to Kansas City Royals for 3B Maikel Garcia, RHP L.P. Langevin and RHP James McArthur."
+    },
+    {
+      "id": 953420,
+      "person": {
+        "id": 672580,
+        "fullName": "Maikel Garcia",
+        "link": "/api/v1/people/672580",
+        "nameSlug": "maikel-garcia-672580"
+      },
+      "toTeam": {
+        "id": 698,
+        "name": "Tiburones de La Guaira",
+        "link": "/api/v1/teams/698"
+      },
+      "date": "2026-12-29",
+      "effectiveDate": "2026-12-29",
+      "resolutionDate": "2026-12-29",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "3B Maikel Garcia assigned to Tiburones de La Guaira."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 669288,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:0b5bbc9ddb2a9cb587f8f09fc7f8f39970035fc3b92eac688027f52856cfc662",
+  "fetched_at": "2026-12-29T19:41:25Z",
+  "checksum": "sha256:ce3cb84f84174b573dc0ba75ce6b36cef464c573f23427de50b97193bf65336a",
   "transactions": [
     {
       "id": 272389,
@@ -2478,6 +2478,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Caliente de Durango activated CF Daniel Johnson from the reserve list."
+    },
+    {
+      "id": 953415,
+      "person": {
+        "id": 669288,
+        "fullName": "Daniel Johnson",
+        "link": "/api/v1/people/669288",
+        "nameSlug": "daniel-johnson-669288"
+      },
+      "toTeam": {
+        "id": 677,
+        "name": "Naranjeros de Hermosillo",
+        "link": "/api/v1/teams/677"
+      },
+      "date": "2026-12-28",
+      "effectiveDate": "2026-12-28",
+      "resolutionDate": "2026-12-28",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "CF Daniel Johnson assigned to Naranjeros de Hermosillo."
     }
   ]
 }

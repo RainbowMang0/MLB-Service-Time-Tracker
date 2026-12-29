@@ -1,7 +1,7 @@
 {
   "player_id": 665856,
-  "fetched_at": "2026-12-14T08:34:06Z",
-  "checksum": "sha256:be38e1816b50fa314f727f7cfc5ab42dfe4df7e1b2e96ca2c03fefd3f051c706",
+  "fetched_at": "2026-12-29T19:41:25Z",
+  "checksum": "sha256:a86471b4163fdd958ce04f2ca6e8817488662097524345cba5fd20a48cf0a018",
   "transactions": [
     {
       "id": 248959,
@@ -1905,6 +1905,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "C Jair Camargo assigned to Charlotte Knights."
+    },
+    {
+      "id": 953395,
+      "person": {
+        "id": 665856,
+        "fullName": "Jair Camargo",
+        "link": "/api/v1/people/665856",
+        "nameSlug": "jair-camargo-665856"
+      },
+      "toTeam": {
+        "id": 688,
+        "name": "Indios de Mayaguez",
+        "link": "/api/v1/teams/688"
+      },
+      "date": "2026-12-28",
+      "effectiveDate": "2026-12-28",
+      "resolutionDate": "2026-12-28",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "C Jair Camargo assigned to Indios de Mayaguez."
     }
   ]
 }
