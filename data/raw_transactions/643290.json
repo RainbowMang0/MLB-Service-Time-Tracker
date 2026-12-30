@@ -1,7 +1,7 @@
 {
   "player_id": 643290,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:a6c05061075942f1d14c100c9dc4ae5fa092435e0b45c2dc91f4d9ab3ae5ab3e",
+  "fetched_at": "2026-12-30T23:47:38Z",
+  "checksum": "sha256:049d817b8aca7993a6683cb041821b004ea82529270b07824ac43b9b9d9dd52c",
   "transactions": [
     {
       "id": 179381,
@@ -1309,6 +1309,26 @@
       "typeCode": "REL",
       "typeDesc": "Released",
       "description": "Salt Lake Bees released RHP Justin Dunn."
+    },
+    {
+      "id": 953450,
+      "person": {
+        "id": 643290,
+        "fullName": "Justin Dunn",
+        "link": "/api/v1/people/643290",
+        "nameSlug": "justin-dunn-643290"
+      },
+      "toTeam": {
+        "id": 689,
+        "name": "Leones de Ponce",
+        "link": "/api/v1/teams/689"
+      },
+      "date": "2026-12-29",
+      "effectiveDate": "2026-12-29",
+      "resolutionDate": "2026-12-29",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Justin Dunn assigned to Leones de Ponce."
     }
   ]
 }
