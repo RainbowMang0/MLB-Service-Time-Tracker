@@ -1,7 +1,7 @@
 {
   "player_id": 593679,
-  "fetched_at": "2026-12-04T20:25:43Z",
-  "checksum": "sha256:b23a9530aaab8749cf9f0a0ba91eac82851df9d9e7305f1bc36cf1584927d40f",
+  "fetched_at": "2026-12-31T19:36:31Z",
+  "checksum": "sha256:24416dbcd56759c115dad4a21a7714014ead0bc757e457628cfc6baffa301cad",
   "transactions": [
     {
       "id": 370439,
@@ -1262,6 +1262,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Gabriel Ynoa assigned to Navegantes del Magallanes."
+    },
+    {
+      "id": 953537,
+      "person": {
+        "id": 593679,
+        "fullName": "Gabriel Ynoa",
+        "link": "/api/v1/people/593679",
+        "nameSlug": "gabriel-ynoa-593679"
+      },
+      "toTeam": {
+        "id": 698,
+        "name": "Tiburones de La Guaira",
+        "link": "/api/v1/teams/698"
+      },
+      "date": "2026-12-31",
+      "effectiveDate": "2026-12-31",
+      "resolutionDate": "2026-12-31",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Gabriel Ynoa assigned to Tiburones de La Guaira."
     }
   ]
 }

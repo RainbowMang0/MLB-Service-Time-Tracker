@@ -1,7 +1,7 @@
 {
   "player_id": 518542,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:116c35afcc97a580ed144a31be31a292668a78d509ee9580b683ea906094906f",
+  "fetched_at": "2026-12-31T19:36:31Z",
+  "checksum": "sha256:1a7f1495b4a01a65b097e9cba2f1f94b95da8ce091b82a08ff52802dc93f793b",
   "transactions": [
     {
       "id": 371079,
@@ -2394,6 +2394,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "C Juan Centeno assigned to Cangrejeros de Santurce."
+    },
+    {
+      "id": 953529,
+      "person": {
+        "id": 518542,
+        "fullName": "Juan Centeno",
+        "link": "/api/v1/people/518542",
+        "nameSlug": "juan-centeno-518542"
+      },
+      "toTeam": {
+        "id": 689,
+        "name": "Leones de Ponce",
+        "link": "/api/v1/teams/689"
+      },
+      "date": "2026-12-31",
+      "effectiveDate": "2026-12-31",
+      "resolutionDate": "2026-12-31",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "C Juan Centeno assigned to Leones de Ponce."
     }
   ]
 }

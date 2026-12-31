@@ -1,7 +1,7 @@
 {
   "player_id": 506560,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:3ea386f4519bdf03c1a8c33e181cd223012d9662790922f22499e0d523c93120",
+  "fetched_at": "2026-12-31T19:36:31Z",
+  "checksum": "sha256:a2c8daff8ec0493561595675966616a44183153c82e6809b2948899de8cca1cc",
   "transactions": [
     {
       "id": 25968,
@@ -1864,6 +1864,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Bravos de Margarita activated SS Alexi Amarista."
+    },
+    {
+      "id": 953534,
+      "person": {
+        "id": 506560,
+        "fullName": "Alexi Amarista",
+        "link": "/api/v1/people/506560",
+        "nameSlug": "alexi-amarista-506560"
+      },
+      "toTeam": {
+        "id": 693,
+        "name": "Cardenales de Lara",
+        "link": "/api/v1/teams/693"
+      },
+      "date": "2026-12-31",
+      "effectiveDate": "2026-12-31",
+      "resolutionDate": "2026-12-31",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "SS Alexi Amarista assigned to Cardenales de Lara."
     }
   ]
 }

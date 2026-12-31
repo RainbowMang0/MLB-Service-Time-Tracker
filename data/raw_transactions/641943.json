@@ -1,7 +1,7 @@
 {
   "player_id": 641943,
-  "fetched_at": "2026-12-08T01:28:04Z",
-  "checksum": "sha256:277c35dde27051b3cada56d099801b8a3fa36dd4eaf60dce9354b6937f19b7c9",
+  "fetched_at": "2026-12-31T19:36:31Z",
+  "checksum": "sha256:0797b3524b0c112863d0a190e062eaa3b11861077eda4a74f98765e55d7257cd",
   "transactions": [
     {
       "id": 272333,
@@ -2162,6 +2162,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "CF Joshua Palacios assigned to Cangrejeros de Santurce."
+    },
+    {
+      "id": 953526,
+      "person": {
+        "id": 641943,
+        "fullName": "Joshua Palacios",
+        "link": "/api/v1/people/641943",
+        "nameSlug": "joshua-palacios-641943"
+      },
+      "toTeam": {
+        "id": 689,
+        "name": "Leones de Ponce",
+        "link": "/api/v1/teams/689"
+      },
+      "date": "2026-12-31",
+      "effectiveDate": "2026-12-31",
+      "resolutionDate": "2026-12-31",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "CF Joshua Palacios assigned to Leones de Ponce."
     }
   ]
 }

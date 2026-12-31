@@ -1,7 +1,7 @@
 {
   "player_id": 665733,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:2c156c58485058add02d31384493a011cdfd6f3e5068f19ded74081fcc3cb1cf",
+  "fetched_at": "2026-12-31T19:36:31Z",
+  "checksum": "sha256:b35db660973f1d2c28b65edf0344bdfde310ea4130be8787ed1991d895dd25bc",
   "transactions": [
     {
       "id": 239452,
@@ -1599,6 +1599,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Antonio Santos assigned to Gigantes del Cibao."
+    },
+    {
+      "id": 953520,
+      "person": {
+        "id": 665733,
+        "fullName": "Antonio Santos",
+        "link": "/api/v1/people/665733",
+        "nameSlug": "antonio-santos-665733"
+      },
+      "toTeam": {
+        "id": 677,
+        "name": "Naranjeros de Hermosillo",
+        "link": "/api/v1/teams/677"
+      },
+      "date": "2026-12-30",
+      "effectiveDate": "2026-12-30",
+      "resolutionDate": "2026-12-30",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Antonio Santos assigned to Naranjeros de Hermosillo."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "player_id": 596043,
-  "fetched_at": "2026-12-03T14:38:22Z",
-  "checksum": "sha256:b3e44837e4bb1555605c5a1ea5c6cc455239b37a2bdac82924b61a5ac627ca1f",
+  "fetched_at": "2026-12-31T19:36:31Z",
+  "checksum": "sha256:eea601ae279c3fff41a1ae4d37c3982b2aaa1a7520e3146c0a6c557e171c23cb",
   "transactions": [
     {
       "id": 197645,
@@ -1649,6 +1649,46 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Daniel Mengden assigned to Gigantes del Cibao."
+    },
+    {
+      "id": 953507,
+      "person": {
+        "id": 596043,
+        "fullName": "Daniel Mengden",
+        "link": "/api/v1/people/596043",
+        "nameSlug": "daniel-mengden-596043"
+      },
+      "toTeam": {
+        "id": 678,
+        "name": "Tomateros de Culiacan",
+        "link": "/api/v1/teams/678"
+      },
+      "date": "2026-12-30",
+      "effectiveDate": "2026-12-30",
+      "resolutionDate": "2026-12-30",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Daniel Mengden assigned to Tomateros de Culiacan."
+    },
+    {
+      "id": 953508,
+      "person": {
+        "id": 596043,
+        "fullName": "Daniel Mengden",
+        "link": "/api/v1/people/596043",
+        "nameSlug": "daniel-mengden-596043"
+      },
+      "toTeam": {
+        "id": 678,
+        "name": "Tomateros de Culiacan",
+        "link": "/api/v1/teams/678"
+      },
+      "date": "2026-12-30",
+      "effectiveDate": "2026-12-30",
+      "resolutionDate": "2026-12-30",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Daniel Mengden assigned to Tomateros de Culiacan."
     }
   ]
 }

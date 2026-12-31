@@ -1,7 +1,7 @@
 {
   "player_id": 641561,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:6ea025ac1cec0b4a4f7109d82565a11f89af39a54f3383792de1afd7f1f13b35",
+  "fetched_at": "2026-12-31T19:36:31Z",
+  "checksum": "sha256:fce0bc577ba3a18a2ea9a8c3e8e7c578a3688063d154c033ee56495d40092609",
   "transactions": [
     {
       "id": 158983,
@@ -2017,6 +2017,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "CF Johneshwy Fargas assigned to Cangrejeros de Santurce."
+    },
+    {
+      "id": 953533,
+      "person": {
+        "id": 641561,
+        "fullName": "Johneshwy Fargas",
+        "link": "/api/v1/people/641561",
+        "nameSlug": "johneshwy-fargas-641561"
+      },
+      "toTeam": {
+        "id": 686,
+        "name": "Criollos de Caguas",
+        "link": "/api/v1/teams/686"
+      },
+      "date": "2026-12-31",
+      "effectiveDate": "2026-12-31",
+      "resolutionDate": "2026-12-31",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "CF Johneshwy Fargas assigned to Criollos de Caguas."
     }
   ]
 }

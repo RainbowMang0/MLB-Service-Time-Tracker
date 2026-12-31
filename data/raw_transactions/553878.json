@@ -1,7 +1,7 @@
 {
   "player_id": 553878,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:d950ea38098b0512933401aa8b16c08eeb61860bf3626014e85ceb3cb4247a7e",
+  "fetched_at": "2026-12-31T19:36:31Z",
+  "checksum": "sha256:0a075f9de29e7d58bd754f694f6fbb9832c5d03c54707d89456e6eea3cbe159c",
   "transactions": [
     {
       "id": 4910,
@@ -814,6 +814,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "LHP Felipe Vázquez assigned to Navegantes del Magallanes."
+    },
+    {
+      "id": 953531,
+      "person": {
+        "id": 553878,
+        "fullName": "Felipe Vázquez",
+        "link": "/api/v1/people/553878",
+        "nameSlug": "felipe-vazquez-553878"
+      },
+      "toTeam": {
+        "id": 693,
+        "name": "Cardenales de Lara",
+        "link": "/api/v1/teams/693"
+      },
+      "date": "2026-12-31",
+      "effectiveDate": "2026-12-31",
+      "resolutionDate": "2026-12-31",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Felipe Vázquez assigned to Cardenales de Lara."
     }
   ]
 }

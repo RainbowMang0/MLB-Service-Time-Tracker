@@ -1,7 +1,7 @@
 {
   "player_id": 663474,
-  "fetched_at": "2026-12-16T20:51:11Z",
-  "checksum": "sha256:5317a3230c23ce7674d524e496e26efd8255889ebb39659a2ef3f5461559d60c",
+  "fetched_at": "2026-12-31T19:36:31Z",
+  "checksum": "sha256:5bba7e5586915578297715f75f075fc95a3bc45ef996d8c5ff1b3d1b0be51bc5",
   "transactions": [
     {
       "id": 235420,
@@ -1314,6 +1314,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Triston McKenzie assigned to Tiburones de La Guaira."
+    },
+    {
+      "id": 953539,
+      "person": {
+        "id": 663474,
+        "fullName": "Triston McKenzie",
+        "link": "/api/v1/people/663474",
+        "nameSlug": "triston-mckenzie-663474"
+      },
+      "toTeam": {
+        "id": 698,
+        "name": "Tiburones de La Guaira",
+        "link": "/api/v1/teams/698"
+      },
+      "date": "2026-12-31",
+      "effectiveDate": "2026-12-31",
+      "resolutionDate": "2026-12-31",
+      "typeCode": "REL",
+      "typeDesc": "Released",
+      "description": "Tiburones de La Guaira released RHP Triston McKenzie."
     }
   ]
 }

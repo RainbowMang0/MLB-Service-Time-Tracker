@@ -1,7 +1,7 @@
 {
   "player_id": 622786,
-  "fetched_at": "2026-11-17T20:33:14Z",
-  "checksum": "sha256:81419f33d5de06ba252a7c52a69e322ae2d5b6e38bcdea0da3d5678d32bda5f8",
+  "fetched_at": "2026-12-31T19:36:31Z",
+  "checksum": "sha256:7ecc9af54a875185baca03ccd35ce80329a34bbe5dec869887d2187009dca7ee",
   "transactions": [
     {
       "id": 121183,
@@ -2026,6 +2026,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Jesus Tinoco assigned to Navegantes del Magallanes."
+    },
+    {
+      "id": 953546,
+      "person": {
+        "id": 622786,
+        "fullName": "Jesus Tinoco",
+        "link": "/api/v1/people/622786",
+        "nameSlug": "jesus-tinoco-622786"
+      },
+      "toTeam": {
+        "id": 695,
+        "name": "Leones del Caracas",
+        "link": "/api/v1/teams/695"
+      },
+      "date": "2026-12-31",
+      "effectiveDate": "2026-12-31",
+      "resolutionDate": "2026-12-31",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Jesus Tinoco assigned to Leones del Caracas."
     }
   ]
 }

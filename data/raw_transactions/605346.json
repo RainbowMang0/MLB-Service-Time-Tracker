@@ -1,7 +1,7 @@
 {
   "player_id": 605346,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:a931a9b01d132a21ec79739bb5482e20185e2c77379809ce58da4c01f6f8dc3b",
+  "fetched_at": "2026-12-31T19:36:31Z",
+  "checksum": "sha256:495fa7421d454967d521c473f2a187af6a2145cf8366814b5da8df2ad1ae6051",
   "transactions": [
     {
       "id": 100550,
@@ -2147,6 +2147,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "2B Jack López assigned to Cangrejeros de Santurce."
+    },
+    {
+      "id": 953528,
+      "person": {
+        "id": 605346,
+        "fullName": "Jack López",
+        "link": "/api/v1/people/605346",
+        "nameSlug": "jack-lopez-605346"
+      },
+      "toTeam": {
+        "id": 687,
+        "name": "Gigantes de Carolina",
+        "link": "/api/v1/teams/687"
+      },
+      "date": "2026-12-31",
+      "effectiveDate": "2026-12-31",
+      "resolutionDate": "2026-12-31",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "2B Jack López assigned to Gigantes de Carolina."
     }
   ]
 }

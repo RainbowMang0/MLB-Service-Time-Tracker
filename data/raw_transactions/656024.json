@@ -1,7 +1,7 @@
 {
   "player_id": 656024,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:e615e3e88e19cb7fbadd83db065615b92a396ee28969b8332b477e21a3af0947",
+  "fetched_at": "2026-12-31T19:36:31Z",
+  "checksum": "sha256:3f514256169e48f8e8d141e913f391249a3a9a7664fc74db92df4c4578c90a57",
   "transactions": [
     {
       "id": 369440,
@@ -1194,6 +1194,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "C Carlos Pérez assigned to Bravos de Margarita."
+    },
+    {
+      "id": 953538,
+      "person": {
+        "id": 656024,
+        "fullName": "Carlos Pérez",
+        "link": "/api/v1/people/656024",
+        "nameSlug": "carlos-perez-656024"
+      },
+      "toTeam": {
+        "id": 698,
+        "name": "Tiburones de La Guaira",
+        "link": "/api/v1/teams/698"
+      },
+      "date": "2026-12-31",
+      "effectiveDate": "2026-12-31",
+      "resolutionDate": "2026-12-31",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "C Carlos Pérez assigned to Tiburones de La Guaira."
     }
   ]
 }

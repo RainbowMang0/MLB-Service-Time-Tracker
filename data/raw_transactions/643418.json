@@ -1,7 +1,7 @@
 {
   "player_id": 643418,
-  "fetched_at": "2026-12-19T16:38:19Z",
-  "checksum": "sha256:74bb951b47a5a6c5109d6f8b0d631565c1a31e497bac41675f416b80cd9a63eb",
+  "fetched_at": "2026-12-31T19:36:31Z",
+  "checksum": "sha256:d235cc8390d0264c144b187813e32528590a9f36849ea52a92fc589160c865c2",
   "transactions": [
     {
       "id": 160271,
@@ -1598,6 +1598,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "2B Shed Long Jr. assigned to Senadores de San Juan."
+    },
+    {
+      "id": 953527,
+      "person": {
+        "id": 643418,
+        "fullName": "Shed Long Jr.",
+        "link": "/api/v1/people/643418",
+        "nameSlug": "shed-long-jr-643418"
+      },
+      "toTeam": {
+        "id": 686,
+        "name": "Criollos de Caguas",
+        "link": "/api/v1/teams/686"
+      },
+      "date": "2026-12-31",
+      "effectiveDate": "2026-12-31",
+      "resolutionDate": "2026-12-31",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "2B Shed Long Jr. assigned to Criollos de Caguas."
     }
   ]
 }

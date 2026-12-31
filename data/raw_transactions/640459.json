@@ -1,7 +1,7 @@
 {
   "player_id": 640459,
-  "fetched_at": "2026-12-14T08:18:36Z",
-  "checksum": "sha256:0eb0a3d0955f267ee6e16b78763fb36623d4e06e1ec2dc915be92948d709dc25",
+  "fetched_at": "2026-12-31T19:36:31Z",
+  "checksum": "sha256:99e4a9fbdd6b1263fafbcf563cd31a4787db22436734b560a603341aa8f6cb39",
   "transactions": [
     {
       "id": 159255,
@@ -2319,6 +2319,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "C Brian Navarreto assigned to LBPRC All-Stars."
+    },
+    {
+      "id": 953524,
+      "person": {
+        "id": 640459,
+        "fullName": "Brian Navarreto",
+        "link": "/api/v1/people/640459",
+        "nameSlug": "brian-navarreto-640459"
+      },
+      "toTeam": {
+        "id": 687,
+        "name": "Gigantes de Carolina",
+        "link": "/api/v1/teams/687"
+      },
+      "date": "2026-12-31",
+      "effectiveDate": "2026-12-31",
+      "resolutionDate": "2026-12-31",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "C Brian Navarreto assigned to Gigantes de Carolina."
     }
   ]
 }

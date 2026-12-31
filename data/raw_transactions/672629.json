@@ -1,7 +1,7 @@
 {
   "player_id": 672629,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:fe247a3e525dee7d35f3426f7a185d1a33f39ef03f5e4e7eb7f033d9720af682",
+  "fetched_at": "2026-12-31T19:36:31Z",
+  "checksum": "sha256:48383c2bbd92bce3ed0b5da165de901784d7800ad0216eb9643dc7bf33f00ae5",
   "transactions": [
     {
       "id": 290367,
@@ -2251,6 +2251,26 @@
       "typeCode": "CU",
       "typeDesc": "Recalled",
       "description": "Arizona Diamondbacks recalled RHP Gerardo Carrillo from Reno Aces."
+    },
+    {
+      "id": 953516,
+      "person": {
+        "id": 672629,
+        "fullName": "Gerardo Carrillo",
+        "link": "/api/v1/people/672629",
+        "nameSlug": "gerardo-carrillo-672629"
+      },
+      "toTeam": {
+        "id": 674,
+        "name": "Charros de Jalisco",
+        "link": "/api/v1/teams/674"
+      },
+      "date": "2026-12-30",
+      "effectiveDate": "2026-12-30",
+      "resolutionDate": "2026-12-30",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Gerardo Carrillo assigned to Charros de Jalisco."
     }
   ]
 }
