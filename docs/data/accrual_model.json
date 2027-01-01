@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31",
+ "generated_at": "2027-01-01",
  "source": "Measured from this project's own database: every player-season transition where the player was in the majors in the first season.",
  "method": "For each player-season in which a player accrued at least one day, record what he accrued the FOLLOWING season. Banded by cumulative credited service at the start of that following season. Excludes prorated seasons, the current unfinished season, and seasons credited by debut presumption rather than transactions.",
  "caveats": [
@@ -8,92 +8,92 @@
   "Bands with a small sample are marked enough_data: false and should not be presented as a distribution."
  ],
  "full_year_days": 172,
- "transitions": 21918,
+ "transitions": 23154,
  "min_band_sample": 100,
  "bands": [
   {
    "band": 0,
    "label": "0.000-1.000",
-   "sample": 7886,
+   "sample": 8349,
    "enough_data": true,
    "p20": 40,
-   "p50": 154,
+   "p50": 153,
    "p80": 172,
-   "mean": 116.8,
-   "share_full_year": 0.47,
-   "share_zero": 0.068
+   "mean": 116.5,
+   "share_full_year": 0.466,
+   "share_zero": 0.066
   },
   {
    "band": 1,
    "label": "1.000-2.000",
-   "sample": 2924,
+   "sample": 3128,
    "enough_data": true,
    "p20": 80,
    "p50": 172,
    "p80": 172,
-   "mean": 136.0,
-   "share_full_year": 0.645,
-   "share_zero": 0.053
+   "mean": 136.1,
+   "share_full_year": 0.647,
+   "share_zero": 0.049
   },
   {
    "band": 2,
    "label": "2.000-3.000",
-   "sample": 2307,
+   "sample": 2432,
    "enough_data": true,
-   "p20": 120,
+   "p20": 117,
    "p50": 172,
    "p80": 172,
-   "mean": 144.3,
-   "share_full_year": 0.717,
-   "share_zero": 0.042
+   "mean": 143.8,
+   "share_full_year": 0.71,
+   "share_zero": 0.04
   },
   {
    "band": 3,
    "label": "3.000-4.000",
-   "sample": 1841,
+   "sample": 1920,
    "enough_data": true,
    "p20": 139,
    "p50": 172,
    "p80": 172,
    "mean": 148.5,
    "share_full_year": 0.759,
-   "share_zero": 0.035
+   "share_zero": 0.033
   },
   {
    "band": 4,
    "label": "4.000-5.000",
-   "sample": 1507,
+   "sample": 1588,
    "enough_data": true,
-   "p20": 165,
+   "p20": 163,
    "p50": 172,
    "p80": 172,
-   "mean": 152.6,
-   "share_full_year": 0.792,
-   "share_zero": 0.029
+   "mean": 152.4,
+   "share_full_year": 0.79,
+   "share_zero": 0.028
   },
   {
    "band": 5,
    "label": "5.000-6.000",
-   "sample": 1231,
+   "sample": 1300,
    "enough_data": true,
    "p20": 172,
    "p50": 172,
    "p80": 172,
-   "mean": 155.4,
-   "share_full_year": 0.816,
-   "share_zero": 0.026
+   "mean": 155.7,
+   "share_full_year": 0.818,
+   "share_zero": 0.025
   },
   {
    "band": 6,
    "label": "6.000+",
-   "sample": 4222,
+   "sample": 4437,
    "enough_data": true,
    "p20": 172,
    "p50": 172,
    "p80": 172,
-   "mean": 157.2,
-   "share_full_year": 0.826,
-   "share_zero": 0.02
+   "mean": 157.0,
+   "share_full_year": 0.824,
+   "share_zero": 0.019
   }
  ]
 }
