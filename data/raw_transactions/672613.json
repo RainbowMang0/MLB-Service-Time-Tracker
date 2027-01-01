@@ -1,7 +1,7 @@
 {
   "player_id": 672613,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:3757ec62b41126dc3472e418bb0e07b1c0dcde2bf8dca9c58e2521471b6854ca",
+  "fetched_at": "2027-01-01T19:32:11Z",
+  "checksum": "sha256:947b05183ceffadbbc006241a3052a6f76b2e5b5a0f54603564be60be025cdf1",
   "transactions": [
     {
       "id": 290289,
@@ -1081,6 +1081,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "C Eliezer Alfonzo assigned to Navegantes del Magallanes."
+    },
+    {
+      "id": 953556,
+      "person": {
+        "id": 672613,
+        "fullName": "Eliezer Alfonzo",
+        "link": "/api/v1/people/672613",
+        "nameSlug": "eliezer-alfonzo-672613"
+      },
+      "toTeam": {
+        "id": 692,
+        "name": "Aguilas del Zulia",
+        "link": "/api/v1/teams/692"
+      },
+      "date": "2026-12-31",
+      "effectiveDate": "2026-12-31",
+      "resolutionDate": "2026-12-31",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "C Eliezer Alfonzo assigned to Aguilas del Zulia."
     }
   ]
 }

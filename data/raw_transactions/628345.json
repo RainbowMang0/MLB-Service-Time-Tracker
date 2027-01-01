@@ -1,7 +1,7 @@
 {
   "player_id": 628345,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:3642710dadeebfba4cfd76dca0d9301ca59be745b5bfd12615ed5fdb4a6dfe57",
+  "fetched_at": "2027-01-01T19:32:11Z",
+  "checksum": "sha256:7db14cdd2ae525b50e085171e086da878c2423e54ff20e21756a5063eb8b52df",
   "transactions": [
     {
       "id": 352130,
@@ -1613,6 +1613,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "LHP Darien Núñez assigned to Bravos de Margarita."
+    },
+    {
+      "id": 953557,
+      "person": {
+        "id": 628345,
+        "fullName": "Darien Núñez",
+        "link": "/api/v1/people/628345",
+        "nameSlug": "darien-nunez-628345"
+      },
+      "toTeam": {
+        "id": 692,
+        "name": "Aguilas del Zulia",
+        "link": "/api/v1/teams/692"
+      },
+      "date": "2026-12-31",
+      "effectiveDate": "2026-12-31",
+      "resolutionDate": "2026-12-31",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Darien Núñez assigned to Aguilas del Zulia."
     }
   ]
 }

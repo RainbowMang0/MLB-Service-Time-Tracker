@@ -1,7 +1,7 @@
 {
   "player_id": 596059,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:4e8a2ab41cc6923775a2d59dbe4054ff380bcc45eb5c72f48888ddc5feaccdeb",
+  "fetched_at": "2027-01-01T19:32:11Z",
+  "checksum": "sha256:d0efccbcd7c635d194cc5f178d18a0fec4d442f2e1b65745a57b3392ac1e5ede",
   "transactions": [
     {
       "id": 82073,
@@ -1375,6 +1375,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "2B Rougned Odor assigned to Navegantes del Magallanes."
+    },
+    {
+      "id": 953549,
+      "person": {
+        "id": 596059,
+        "fullName": "Rougned Odor",
+        "link": "/api/v1/people/596059",
+        "nameSlug": "rougned-odor-596059"
+      },
+      "toTeam": {
+        "id": 699,
+        "name": "Tigres de Aragua",
+        "link": "/api/v1/teams/699"
+      },
+      "date": "2026-12-31",
+      "effectiveDate": "2026-12-31",
+      "resolutionDate": "2026-12-31",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "2B Rougned Odor assigned to Tigres de Aragua."
     }
   ]
 }

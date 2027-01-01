@@ -1,7 +1,7 @@
 {
   "player_id": 575070,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:694e1eb2bc3fccd1f313a552c008acda1ee4ec0604c06b99d42ce3c912f98dd1",
+  "fetched_at": "2027-01-01T19:32:11Z",
+  "checksum": "sha256:356e75e471c2465c6e079933f156dc54467b7cb6dc290d6cd9ac3f13422794d7",
   "transactions": [
     {
       "id": 14943,
@@ -1779,6 +1779,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RHP Enderson Franco assigned to Navegantes del Magallanes."
+    },
+    {
+      "id": 953550,
+      "person": {
+        "id": 575070,
+        "fullName": "Enderson Franco",
+        "link": "/api/v1/people/575070",
+        "nameSlug": "enderson-franco-575070"
+      },
+      "toTeam": {
+        "id": 699,
+        "name": "Tigres de Aragua",
+        "link": "/api/v1/teams/699"
+      },
+      "date": "2026-12-31",
+      "effectiveDate": "2026-12-31",
+      "resolutionDate": "2026-12-31",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RHP Enderson Franco assigned to Tigres de Aragua."
     }
   ]
 }

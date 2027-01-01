@@ -1,7 +1,7 @@
 {
   "player_id": 694224,
-  "fetched_at": "2026-12-29T19:41:25Z",
-  "checksum": "sha256:1dfb9d423ac4d923176bd1c19011fb7b7dbd0316aef5ebc71137335b7c213e8a",
+  "fetched_at": "2027-01-01T19:32:11Z",
+  "checksum": "sha256:d93a9edaf2308ab0ce71c408f142727d383e6910d499033bd977f8340c1a5f53",
   "transactions": [
     {
       "id": 461967,
@@ -903,6 +903,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RF Gabriel Gonzalez assigned to Criollos de Caguas."
+    },
+    {
+      "id": 953554,
+      "person": {
+        "id": 694224,
+        "fullName": "Gabriel Gonzalez",
+        "link": "/api/v1/people/694224",
+        "nameSlug": "gabriel-gonzalez-694224"
+      },
+      "toTeam": {
+        "id": 692,
+        "name": "Aguilas del Zulia",
+        "link": "/api/v1/teams/692"
+      },
+      "date": "2026-12-31",
+      "effectiveDate": "2026-12-31",
+      "resolutionDate": "2026-12-31",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RF Gabriel Gonzalez assigned to Aguilas del Zulia."
     }
   ]
 }

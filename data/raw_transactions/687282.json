@@ -1,7 +1,7 @@
 {
   "player_id": 687282,
-  "fetched_at": "2026-11-22T19:09:26Z",
-  "checksum": "sha256:fa97470264a9d0e1fdac20fe12c9e140278c6f4ae8c4e80193162c72855c2438",
+  "fetched_at": "2027-01-01T19:32:11Z",
+  "checksum": "sha256:0e52f9f21fbae524e722cb69bb6051148247795a07ee1ab55ff3e07e902dca19",
   "transactions": [
     {
       "id": 493980,
@@ -883,6 +883,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "RF Gabriel Rincones Jr. assigned to Navegantes del Magallanes."
+    },
+    {
+      "id": 953551,
+      "person": {
+        "id": 687282,
+        "fullName": "Gabriel Rincones Jr.",
+        "link": "/api/v1/people/687282",
+        "nameSlug": "gabriel-rincones-jr-687282"
+      },
+      "toTeam": {
+        "id": 699,
+        "name": "Tigres de Aragua",
+        "link": "/api/v1/teams/699"
+      },
+      "date": "2026-12-31",
+      "effectiveDate": "2026-12-31",
+      "resolutionDate": "2026-12-31",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "RF Gabriel Rincones Jr. assigned to Tigres de Aragua."
     }
   ]
 }
